@@ -10,112 +10,160 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 3172	drop	Bristleback Hunter	3258	The Barrens	45.0	53.6	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 3172	drop	Starving Mountain Lion	2384	Hillsbrad Foothills	52.5	35.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 3173	trainer						Both	1500	Alchemy 120	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+3174	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3175	drop	Venture Co. Strip Miner	674	Stranglethorn Vale	41.6	43.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 3176	trainer						Both	1500	Alchemy 125	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3177	trainer						Both	2000	Alchemy 130	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3188	drop	Defias Inmate	1708	Stormwind Stockades			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+3230	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3448	trainer						Both	5000	Alchemy 165	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3449	vendor	Bliztik	2481	Duskwood	18.0	54.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3449	vendor	Montarr	4878	Thousand Needles	45.2	50.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3449	vendor	Vendor-Tron 1000	12245	Desolace	60.3	38.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+3449	vendor	Bliztik	2481	Duskwood	18.0	54.4	Both	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+3449	vendor	Montarr	4878	Thousand Needles	45.2	50.7	Horde	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+3449	vendor	Vendor-Tron 1000	12245	Desolace	60.3	38.1	Both	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3450	trainer						Both	6000	Alchemy 175	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+3451	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3452	trainer						Both	5000	Alchemy 160	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3454	vendor	Bro'kin	2480	Alterac Mountains	38.0	38.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+3453	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+3454	vendor	Bro'kin	2480	Alterac Mountains	38.0	38.0	Both	2500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 4508	quest	My First Real Potion	92110	Westfall	41.0	79.0	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 4508	quest	Wild Eyes	91920	Silverpine Forest	53.4	12.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 4942	quest	Liquid Stone	715	Badlands	25.9	44.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-6617	vendor	Defias Profiteer	1669	Westfall	43.5	66.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6617	vendor	Hagrus	3335	Orgrimmar	46.1	46.1	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6617	vendor	Xandar Goodbeard	1685	Loch Modan	82.6	63.2	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6618	vendor	Hagrus	3335	Orgrimmar	46.1	46.1	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6618	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6618	vendor	Vendor-Tron 1000	12245	Desolace	60.3	38.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6624	vendor	Kor'geld	3348	Orgrimmar	56.1	34.4	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6624	vendor	Soolie Berryfizz	5178	Ironforge	66.6	54.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-6624	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+6617	vendor	Defias Profiteer	1669	Westfall	43.5	66.9	Both	100		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6617	vendor	Hagrus	3335	Orgrimmar	46.1	46.1	Horde	100		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6617	vendor	Xandar Goodbeard	1685	Loch Modan	82.6	63.2	Alliance	100		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6618	vendor	Hagrus	3335	Orgrimmar	46.1	46.1	Horde	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6618	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6618	vendor	Vendor-Tron 1000	12245	Desolace	60.3	38.1	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6624	vendor	Kor'geld	3348	Orgrimmar	56.1	34.4	Horde	1800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6624	vendor	Soolie Berryfizz	5178	Ironforge	66.6	54.4	Alliance	1800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+6624	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance	1800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7179	trainer						Both	450	Alchemy 90	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 7183	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7255	vendor	Hula'mahi	3490	The Barrens	51.4	30.2	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7255	vendor	Kzixx	3134	Duskwood	81.8	19.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7255	vendor	Xandar Goodbeard	1685	Loch Modan	82.6	63.2	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7256	vendor	Christoph Jeffcoat	2393	Hillsbrad Foothills	62.3	19.1	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7256	vendor	Harklan Moongrove	3956	Ashenvale	50.8	67.0	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7257	vendor	Jeeda	4083	Stonetalon Mountains	47.6	61.6	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7257	vendor	Nandar Branson	2380	Hillsbrad Foothills	50.9	57.1	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7258	vendor	Drovnar Strongbrew	2812	Arathi Highlands	46.4	47.0	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7258	vendor	Glyx Brewright	2848	Stranglethorn Vale	28.1	78.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7259	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7259	vendor	Glyx Brewright	2848	Stranglethorn Vale	28.1	78.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7259	vendor	Logannas	8157	Feralas	32.6	44.0	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+7255	vendor	Hula'mahi	3490	The Barrens	51.4	30.2	Horde	800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7255	vendor	Kzixx	3134	Duskwood	81.8	19.9	Both	800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7255	vendor	Xandar Goodbeard	1685	Loch Modan	82.6	63.2	Alliance	800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7256	vendor	Christoph Jeffcoat	2393	Hillsbrad Foothills	62.3	19.1	Horde	900		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7256	vendor	Harklan Moongrove	3956	Ashenvale	50.8	67.0	Alliance	900		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7257	vendor	Jeeda	4083	Stonetalon Mountains	47.6	61.6	Horde	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7257	vendor	Nandar Branson	2380	Hillsbrad Foothills	50.9	57.1	Alliance	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7258	vendor	Drovnar Strongbrew	2812	Arathi Highlands	46.4	47.0	Alliance	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7258	vendor	Glyx Brewright	2848	Stranglethorn Vale	28.1	78.0	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7259	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7259	vendor	Glyx Brewright	2848	Stranglethorn Vale	28.1	78.0	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+7259	vendor	Logannas	8157	Feralas	32.6	44.0	Alliance	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7836	trainer						Both	250	Alchemy 80	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 7837	trainer						Both	1000	Alchemy 130	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 7841	trainer						Both	1000	Alchemy 100	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 7845	trainer						Both	3000	Alchemy 140	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 8240	drop	Stormhide	3238	The Barrens	47.1	77.2	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+11447	object	Fishing Bobber	35591	Stranglethorn Vale	29.4	27.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 11448	trainer						Both	9000	Alchemy 205	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11449	trainer						Both	6500	Alchemy 185	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11450	trainer						Both	7500	Alchemy 195	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11451	trainer						Both	8000	Alchemy 205	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11453	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 11458	drop	Vilebranch Scalper	4466	The Hinterlands	65.8	47.2	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 11458	drop	Vilebranch Soothsayer	4467	The Hinterlands	48.4	65.8	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-11459	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11459	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	8000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 11460	trainer						Both	5000	Alchemy 230	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11461	trainer						Both	10000	Alchemy 235	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11464	drop	Saturated Ooze	5228	Sunken Temple			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 11464	drop	Twilight Mauler	260968	Riverglades	75.6	27.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 11465	trainer						Both	12000	Alchemy 235	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11466	drop	Skeletal Flayer	1783	Western Plaguelands	49.0	77.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+11466	drop	Slavering Ghoul	1791	Western Plaguelands	49.4	77.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 11467	trainer						Both	12000	Alchemy 240	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11468	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 11472	drop	Sandfury Blood Drinker	5649	Zul'Farrak			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-11473	vendor	Bronk	8158	Feralas	76.0	43.4	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11473	vendor	Logannas	8157	Feralas	32.6	44.0	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11476	vendor	Algernon	4610	Undercity	51.7	74.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11476	vendor	Maria Lumere	1313	Stormwind City	55.6	85.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11477	vendor	Nina Lightbrew	8178	Blasted Lands	66.8	18.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11477	vendor	Rartar	8177	Swamp of Sorrows	45.4	57.0	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11473	vendor	Bronk	8158	Feralas	76.0	43.4	Horde	9000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11473	vendor	Logannas	8157	Feralas	32.6	44.0	Alliance	9000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11476	vendor	Algernon	4610	Undercity	51.7	74.7	Horde	10000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11476	vendor	Maria Lumere	1313	Stormwind City	55.6	85.6	Alliance	10000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11477	vendor	Nina Lightbrew	8178	Blasted Lands	66.8	18.6	Alliance	10000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11477	vendor	Rartar	8177	Swamp of Sorrows	45.4	57.0	Horde	10000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 11478	trainer						Both	14000	Alchemy 250	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11479	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-11480	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11479	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	8000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+11480	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	8000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 12609	trainer						Both	8000	Alchemy 200	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 15833	trainer						Both	10000	Alchemy 230	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17187	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+17187	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	50000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 17551	trainer						Both	15000	Alchemy 250	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17553	vendor	Algernon	4610	Undercity	51.7	74.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17553	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17554	vendor	Kor'geld	3348	Orgrimmar	56.1	34.4	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17554	vendor	Soolie Berryfizz	5178	Ironforge	66.6	54.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17559	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17559	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-17559	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+17552	drop	Blackrock Slayer	7027	Burning Steppes	43.0	53.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17553	vendor	Algernon	4610	Undercity	51.7	74.7	Horde	12000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17553	vendor	Ulthir	4226	Darnassus	55.8	24.7	Alliance	12000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17554	vendor	Kor'geld	3348	Orgrimmar	56.1	34.4	Horde	13000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17554	vendor	Soolie Berryfizz	5178	Ironforge	66.6	54.4	Alliance	13000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17555	drop	Scarlet Archmage	9451	Eastern Plaguelands	77.0	73.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17555	drop	Scarlet Cleric	9449	Eastern Plaguelands	71.0	69.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17555	drop	Scarlet Curate	9450	Eastern Plaguelands	77.0	73.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17555	drop	Scarlet Enchanter	9452	Eastern Plaguelands	73.0	69.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17555	drop	Scarlet Inquisitor	15162	Eastern Plaguelands	71.0	73.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17557	quest	Dadanga is Hungry!	5150	Un'Goro Crater	43.6	7.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+17559	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both	15000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17559	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Both	15000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17559	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both	15000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 17560	drop	Hurley Blackbreath	9537	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-17561	vendor	Meilosh	11557	Felwood	65.6	2.8	Both		Timbermaw Hold - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-17562	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+17561	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	15000	Timbermaw Hold - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17562	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both	15000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+17563	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+17564	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+17565	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+17566	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 17570	drop	Gorishi Wasp	6551	Un'Goro Crater	50.1	82.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 17570	drop	Tar Lord	6519	Un'Goro Crater	46.5	19.3	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+17571	drop	Jadefire Rogue	7106	Felwood	37.0	67.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17571	drop	Legashi Rogue	6201	Azshara	59.0	19.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17572	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+17573	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 17574	drop			Lower Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+17575	drop	Frostmaul Giant	7428	Winterspring	61.9	68.5	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17576	drop	Decaying Horror	1813	Western Plaguelands	62.4	35.5	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17576	drop	Rotting Behemoth	1812	Western Plaguelands	63.6	36.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17577	drop	Cobalt Mageweaver	7437	Winterspring	57.0	51.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17578	drop	Dark Adept	8546	Eastern Plaguelands	36.1	39.4	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+17578	drop	Shadowmage	8550	Eastern Plaguelands	36.1	39.4	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 17580	drop	Darkmaster Gandling	1853	Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-17580	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+17580	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both	30000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 17632	vendor	Dala Fairmaw	256629	Mount Hyjal	21.0	78.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+17634	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 17635	drop	General Drakkisath	10363	Upper Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 17636	drop	Balnazzar	10813	Stratholme (Main Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 17637	drop	Ras Frostwhisper	10508	Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 17638	drop	Gyth	10339	Upper Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+21923	drop	Frenzied Plaguehound	8598	Eastern Plaguelands	44.5	28.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+21923	quest	A Ticking Present	8769	Ironforge	33.8	66.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+22732	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 22808	trainer						Both	10000	Alchemy 215	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+24365	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+24366	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+24367	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+24368	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+25146	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	120000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+26277	drop	Dark Iron Slaver	5844	Searing Gorge	43.0	41.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+26277	drop	Dark Iron Taskmaster	5846	Searing Gorge	42.8	40.6	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+26277	drop	Dark Iron Watchman	8637	Searing Gorge	63.0	59.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1230564	trainer						Both	100	Alchemy 20	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1244421	quest	Running Firewater	86927				Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1244421	quest	Running Firewater	86927	Azshara	57.7	21.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1245246	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1245250	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1249630	trainer						Both	150	Alchemy 40	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1249631	trainer						Both	1500	Alchemy 120	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1249632	trainer						Both	10000	Alchemy 215	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1249633	trainer						Both	150	Alchemy 40	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250776	drop	Nether Sorceress	4684	Desolace	51.0	83.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250777	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250777	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250778	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250778	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250779	drop	Murloc Forager	46	Elwynn Forest	78.1	59.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1250779	drop	Vile Fin Attacker	250283	Tirisfal Glades	16.9	55.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1250779	drop	Vile Fin Muckdweller	1545	Tirisfal Glades	67.0	29.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250780	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250780	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250781	drop	Xavian Hellcaller	3757	Ashenvale	78.4	45.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250782	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250782	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250783	drop	Kolkar Centaur	4632	Desolace	69.3	44.5	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250784	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250784	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250785	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -124,6 +172,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1250786	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250787	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250787	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250788	drop	Venture Co. Hireling	2975	Mulgore	51.7	68.5	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1250788	drop	Young Wendigo	1134	Dun Morogh	42.1	54.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250789	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250789	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250790	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -140,29 +190,43 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1250796	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250797	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250797	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250798	drop	Shadethicket Oracle	3931	Ashenvale	66.7	82.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1250799	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250799	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250800	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250800	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250801	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1250801	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1250802	drop	Galak Mauler	4095	Thousand Needles	23.0	25.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251729	drop	Dustwind Harpy	3115	Durotar	47.7	30.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251729	drop	Kobold Geomancer	476	Elwynn Forest	62.2	55.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251730	drop	Blackwood Totemic	2169	Darkshore	49.0	35.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251730	drop	Witchwing Windcaller	3280	The Barrens	38.9	14.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251731	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251731	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251732	quest	A New Need for Shadow Protection	92754	Desolace	70.5	70.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1251732	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1251732	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1251733	drop	Spitelash Screamer	6193	Azshara	31.0	55.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251734	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251734	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251735	drop	Windfury Wind Witch	2963	Mulgore	34.8	48.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1251736	drop	Raging Rot Hide	1943	Silverpine Forest	65.7	23.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251737	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251737	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251738	quest	A New Need for Shadow Protection	92754	Desolace	70.5	70.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1251738	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1251738	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1251739	drop	Northspring Roguefeather	5363	Feralas	39.1	13.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251740	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251740	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1251741	drop	Gnarlpine Mystic	7235	Teldrassil	68.7	52.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251741	drop	Tirisfal Farmer	1934	Tirisfal Glades	37.0	51.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251742	drop	Stormscale Siren	2180	Darkshore	55.2	34.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1251742	drop	Theramore Preserver	3386	The Barrens	61.8	54.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251743	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251743	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1251745	drop	Vilebranch Witch Doctor	2640	The Hinterlands	67.0	69.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251747	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251747	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251748	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -177,3 +241,9 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1251753	quest	Gettin' Buzzed	91608	Azshara	21.9	52.1	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1263005	drop	Rath'mael	250657	Ruins of Lordaeron			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263078	drop	Ras Frostwhisper	10508	Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1293559	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1293560	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1293561	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1293562	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1317279	drop	Felguard Sentinel	249229	Mount Hyjal	56.6	35.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1317279	drop	Mazzogore	252457	Mount Hyjal	50.2	39.5	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31

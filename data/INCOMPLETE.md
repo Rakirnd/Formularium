@@ -4,19 +4,19 @@ Written by `tools/list-incomplete.py`. Do not edit: solve an entry with `/add-so
 
 ## First Aid
 
-30 recipes in the addon, 25 with a source. 25 of 33 sources have not been checked in game.
+30 recipes in the addon, 30 with a source. 30 of 38 sources have not been checked in game.
 
-### No source (5)
+### Faction assumed (5)
 
-The addon says that the source is unknown.
+In the addon for both factions, because the real one is not known.
 
-- Superior Healing Potion (1244435), taught by Manual: Superior Healing Potion
-- Clever Poultice (1259343), taught by Manual: Clever Poultice
-- Superior Poultice (1259344), taught by Manual: Superior Poultice
-- Leather Tourniquet (1259348), taught by Manual: Leather Tourniquet
-- Surgical Tourniquet (1259349), taught by Manual: Surgical Tourniquet
+- Superior Healing Potion (1244435): drop Gordunni Shaman
+- Clever Poultice (1259343): drop Defias Enchanter
+- Superior Poultice (1259344): drop Syndicate Sentry
+- Leather Tourniquet (1259348): drop Shadowforge Tunneler
+- Surgical Tourniquet (1259349): drop Scarlet Trainee
 
-### Missing details (17)
+### Missing details (11)
 
 In the addon, but something about the source is not known.
 
@@ -24,23 +24,17 @@ In the addon, but something about the source is not known.
 - Wool Bandage (3277): trainer names and places
 - Heavy Wool Bandage (3278): trainer names and places
 - Silk Bandage (7928): trainer names and places
-- Heavy Silk Bandage (7929): price (Balai Lok'Wein, Deneb Walker)
 - Anti-Venom (7934): trainer names and places
-- Heavy Mageweave Bandage (10841): zone and coordinates (Doctor Gregory Victor, Doctor Gustaf VanHowzen)
-- Runecloth Bandage (18629): zone and coordinates (Doctor Gregory Victor, Doctor Gustaf VanHowzen)
-- Heavy Runecloth Bandage (18630): zone and coordinates (Doctor Gregory Victor, Doctor Gustaf VanHowzen)
-- Powerful Anti-Venom (23787): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
 - First Aid Kit (1230117): trainer names and places
 - Minor Healing Potion (1244431): trainer names and places
 - Lesser Healing Potion (1244432): trainer names and places
 - Healing Potion (1244433): trainer names and places
-- Major Healing Potion (1244436): price (Pexmit)
 - Simple Poultice (1259342): trainer names and places
 - Woolen Tourniquet (1259347): trainer names and places
 
 ## Cooking
 
-124 recipes in the addon, 102 with a source. 186 of 187 sources have not been checked in game.
+124 recipes in the addon, 121 with a source. 208 of 209 sources have not been checked in game.
 
 ### Not confirmed to exist (1)
 
@@ -48,34 +42,15 @@ In the addon, but the game files suggest that they may be unused.
 
 - Herb Baked Egg (8604): teaching item looks unused, but has a source
 
-### No source (22)
+### No source (3)
 
 The addon says that the source is unknown.
 
-- Goldthorn Tea (13028)
-- Dragonbreath Chili (15906), taught by Recipe: Dragonbreath Chili
 - Smoked Desert Dumplings (24801)
-- Dirge's Kickin' Chimaerok Chops (25659), taught by Recipe: Dirge's Kickin' Chimaerok Chops
 - Spinefin Halibut (1247741)
-- Peace Tea (1249957), taught by Recipe: Peace Tea
-- Royal Tea (1249958), taught by Recipe: Royal Tea
-- Triage Tea (1249960), taught by Recipe: Triage Tea
-- Sunny Tea (1249961), taught by Recipe: Sunny Tea
-- Sage's Tea (1249962), taught by Recipe: Sage's Tea
 - Soaring Pamplona (1250143), taught by Recipe: Soaring Pamplona
-- Savory Turtle Stew (1250145), taught by Recipe: Savory Turtle Stew
-- Flank au Poivre (1250146), taught by Recipe: Flank au Poivre
-- Bear Bruscitti (1250147), taught by Recipe: Bear Bruscitti
-- Swiftstrike Steak (1250149), taught by Recipe: Swiftstrike Steak
-- Raging Raptor Ribs (1250150), taught by Recipe: Raging Raptor Ribs
-- Prehistoric Pulled Raptor (1250152), taught by Recipe: Prehistoric Pulled Raptor
-- Raptor Rouladen (1250153), taught by Recipe: Raptor Rouladen
-- Giant Scrambled Eggs (1250155), taught by Recipe: Giant Scrambled Eggs
-- Clam Linguine (1250158), taught by Recipe: Clam Linguine
-- Savory Whimsyfin Delight (1252566), taught by Recipe: Savory Whimsyfin Delight
-- Plated Armorfish (1319313), taught by Recipe: Plated Armorfish
 
-### Faction assumed (21)
+### Faction assumed (36)
 
 In the addon for both factions, because the real one is not known.
 
@@ -84,14 +59,28 @@ In the addon for both factions, because the real one is not known.
 - Barbecued Buzzard Wing (4094): quest Barbecued Buzzard Wings
 - Savory Deviate Delight (8238): drop Southsea Brigand
 - Savory Deviate Delight (8238): drop Sunscale Scytheclaw
+- Dragonbreath Chili (15906): drop Searing Hatchling
 - Runn Tum Tuber Surprise (22761): drop Pusillin
+- Peace Tea (1249957): drop Frostmane Seer
+- Royal Tea (1249958): drop Windshear Geomancer
 - Root Tea (1249959): drop Torn Fin Oracle
+- Triage Tea (1249960): drop Woodpaw Mystic
+- Sunny Tea (1249961): drop Marsh Oracle
+- Sage's Tea (1249962): drop Deadwind Ogre Mage
 - Bat Hachee (1250144): drop Monstrous Plaguebat
+- Savory Turtle Stew (1250145): drop Child of Tortolla
+- Flank au Poivre (1250146): drop Ghostfang Alpha
+- Bear Bruscitti (1250147): drop Rabid Shardtooth
+- Swiftstrike Steak (1250149): drop Frostsaber Pride Watcher
+- Raging Raptor Ribs (1250150): drop Venomhide Ravasaur
 - Bear Brisket (1250151): drop Ashenvale Bear
+- Raptor Rouladen (1250153): drop Bloodfen Lashtail
 - Twice-Spiced Raptor Slice (1250154): drop Young Stranglethorn Raptor
+- Giant Scrambled Eggs (1250155): drop Lost One Cook
 - Tasty Raptor Bites (1250156): drop Mottled Raptor
 - Tasty Raptor Bites (1250156): drop Sunscale Screecher
 - Breakfast Omelette (1250157): drop Dire Condor
+- Clam Linguine (1250158): drop Spitelash Enchantress
 - Cookie's Feast (1262978): drop Cookie
 - Iron Oven (1263067): drop Quartermaster Zigris
 - Skywall Souffle (1270633): quest Restocking the Larders
@@ -100,6 +89,7 @@ In the addon for both factions, because the real one is not known.
 - Expert Campfire (1291341): drop Slavecrusher Grox
 - Sweetpaw Jam (1294014): vendor Dala Fairmaw
 - Briny Seafood Stew (1295805): quest A Taste of the Sea
+- Plated Armorfish (1319313): object Recipe: Raw Plated Armorfish
 
 ### Source for one faction only (24)
 
@@ -130,78 +120,18 @@ May be right, or the other faction's source is missing.
 - Crispy Bat Wing (15935): Horde only
 - Heavy Crocolisk Stew (24418): Horde only
 
-### Missing details (78)
+### Missing details (15)
 
 In the addon, but something about the source is not known.
 
 - Spiced Wolf Meat (2539): trainer names and places
 - Coyote Steak (2541): trainer names and places
-- Goretusk Liver Pie (2542): price (Kendor Kabonka)
-- Westfall Stew (2543): price (Kendor Kabonka)
 - Crab Cake (2544): trainer names and places
-- Cooked Crab Claw (2545): price (Kendor Kabonka)
 - Dry Pork Ribs (2546): trainer names and places
-- Redridge Goulash (2547): price (Kendor Kabonka)
-- Succulent Pork Ribs (2548): price (Kendor Kabonka)
-- Seasoned Wolf Kabob (2549): price (Kendor Kabonka)
-- Beer Basted Boar Ribs (2795): price (Kendor Kabonka)
-- Crocolisk Steak (3370): price (Kendor Kabonka)
-- Blood Sausage (3371): price (Kendor Kabonka)
-- Murloc Fin Soup (3372): price (Kendor Kabonka)
-- Crocolisk Gumbo (3373): price (Kendor Kabonka)
-- Curiously Tasty Omelet (3376): price (Keena, Kendor Kabonka, Nerrist)
-- Gooey Spider Cake (3377): price (Kendor Kabonka)
-- Big Bear Steak (3397): price (Super-Seller 680, Ulthaan)
-- Hot Lion Chops (3398): price (Vendor-Tron 1000, Zargh)
-- Barbecued Buzzard Wing (4094): trainer names and places; price (Narj Deepslice, Super-Seller 680)
-- Scorpid Surprise (6413): price (Grimtak, Naluk)
-- Roasted Kodo Meat (6414): price (Wunna Darkmane)
-- Fillet of Frenzy (6415): price (Laird)
-- Strider Stew (6416): price (Tari'qa)
-- Crispy Lizard Tail (6418): price (Tari'qa)
-- Lean Venison (6419): price (Ulthaan, Vendor-Tron 1000)
+- Barbecued Buzzard Wing (4094): trainer names and places
 - Boiled Clams (6499): trainer names and places
 - Goblin Deviled Clams (6500): trainer names and places
-- Clam Chowder (6501): price (Heldan Galesong, Kriggon Talsone)
-- Giant Clam Scorcho (7213): price (Kelsey Yance)
-- Brilliant Smallfish (7751): price (Khara Deepwater, Sewa Mistrunner, Tharynn Bouden)
-- Slitherskin Mackerel (7752): price (Kriggon Talsone, Martine Tramblay, Tansy Puddlefizz)
-- Longjaw Mud Snapper (7753): price (Khara Deepwater, Naal Mistrunner, Tharynn Bouden)
-- Loch Frenzy Delight (7754): price (Khara Deepwater)
-- Bristle Whisker Catfish (7755): price (Derak Nightfall, Naal Mistrunner, Sewa Mistrunner)
-- Rainbow Fin Albacore (7827): price (Kilxx, Shankys, Stuart Fleming)
-- Rockscale Cod (7828): price (Kelsey Yance, Lindea Rabonne, Stuart Fleming)
-- Smoked Bear Meat (8607): price (Andrew Hilbert, Drac Roughcut)
-- Thistle Tea (9513): zone and coordinates (Klaven's Tower); price (Smudge Thunderwood)
-- Lean Wolf Steak (15853): price (Super-Seller 680)
-- Roast Raptor (15855): price (Corporal Bluth, Hammon Karwn, Nerrist)
-- Hot Wolf Ribs (15856): price (Sheendra Tallgrass, Super-Seller 680, Vivianna)
-- Jungle Stew (15861): price (Corporal Bluth, Nerrist, Vendor-Tron 1000)
-- Carrion Surprise (15863): price (Banalash, Kireena, Ogg'marr)
-- Mystery Stew (15865): price (Helenia Olden, Janet Hommers, Super-Seller 680)
-- Heavy Kodo Stew (15910): price (Janet Hommers, Kireena, Vendor-Tron 1000)
-- Spiced Chili Crab (15915): price (Banalash, Kriggon Talsone, Uthok)
-- Monster Omelet (15933): price (Bale, Himmik, Malygen)
-- Crispy Bat Wing (15935): price (Abigail Shiel)
-- Spotted Yellowtail (18238): price (Gikkix)
-- Cooked Glossy Mightfish (18239): price (Kelsey Yance)
-- Grilled Squid (18240): price (Gikkix)
-- Filet of Redgill (18241): price (Kelsey Yance)
-- Hot Smoked Bass (18242): price (Kelsey Yance)
-- Nightfin Soup (18243): price (Gikkix)
-- Poached Sunscale Salmon (18244): price (Gikkix)
-- Lobster Stew (18245): price (Sheendra Tallgrass, Vivianna)
-- Mightfish Steak (18246): price (Sheendra Tallgrass, Vivianna)
-- Baked Salmon (18247): price (Sheendra Tallgrass, Vivianna)
-- Undermine Clam Chowder (20626): price (Grizzek, Jabbey)
-- Mithril Headed Trout (20916): price (Kelsey Yance, Lindea Rabonne, Stuart Fleming)
-- Gingerbread Cookie (21143): price (Khole Jinglepocket, Penney Copperpinch, Wulmort Jinglepocket)
-- Egg Nog (21144): price (Khole Jinglepocket, Penney Copperpinch, Wulmort Jinglepocket)
 - Spider Sausage (21175): trainer names and places
-- Tender Wolf Steak (22480): price (Dirge Quikcleave, Innkeeper Fizzgrimble, Truk Wildbeard)
-- Heavy Crocolisk Stew (24418): price (Ogg'marr)
-- Smoked Sagefish (25704): price (Derak Nightfall, Kelsey Yance, Micha Yance)
-- Sagefish Delight (25954): price (Derak Nightfall, Kelsey Yance, Micha Yance)
 - Basic Campfire (1229737): trainer names and places
 - Venomous Smoothie (1249963): price (Aza'bek, Kalsey Sanden)
 - Slimy Smoothie (1249964): price (Aza'bek, Kalsey Sanden)
@@ -209,102 +139,52 @@ In the addon, but something about the source is not known.
 - Calcified Smoothie (1249966): price (Aza'bek, Kalsey Sanden)
 - Spicy Smoothie (1249967): price (Aza'bek, Kalsey Sanden)
 - Wicked Smoothie (1249968): price (Aza'bek, Kalsey Sanden)
-- Savory Stag Sliders (1250142): price (Qia)
-- Sweetpaw Jam (1294014): price (Dala Fairmaw)
-- Plain Ol' Paletusk (1295834): price (Martha Wellsworth)
 
 ## Fishing
 
-3 recipes in the addon, 0 with a source. 0 of 0 sources have not been checked in game.
+3 recipes in the addon, 3 with a source. 3 of 3 sources have not been checked in game.
 
-### No source (3)
+### Faction assumed (2)
 
-The addon says that the source is unknown.
+In the addon for both factions, because the real one is not known.
 
-- Fish Bowl (1229745)
-- Fishing Rack (1262990), taught by Blueprint: Fishing Rack
-- Fishing Hut (1262998), taught by Blueprint: Fishing Hut
+- Fishing Rack (1262990): drop Gelihast
+- Fishing Hut (1262998): drop Jammal'an the Prophet
+
+### Source for one faction only (1)
+
+May be right, or the other faction's source is missing.
+
+- Fish Bowl (1229745): Horde only
 
 ## Alchemy
 
-180 recipes in the addon, 117 with a source. 178 of 178 sources have not been checked in game.
+179 recipes in the addon, 168 with a source. 248 of 248 sources have not been checked in game.
 
 ### Not confirmed to exist (2)
 
 In the addon, but the game files suggest that they may be unused.
 
 - Elixir of Minor Fortitude (2334): teaching item looks unused, but has a source
-- Draught of Water Walking (11447): teaching item looks unused
+- Draught of Water Walking (11447): teaching item looks unused, but has a source
 
-### No source (63)
+### No source (11)
 
 The addon says that the source is unknown.
 
-- Potion of Poison Cleansing (3174), taught by Recipe: Potion of Poison Cleansing
-- Elixir of Minor Agility (3230), taught by Recipe: Elixir of Minor Agility
-- Troll's Blood Elixir (3451), taught by Recipe: Troll's Blood Elixir
-- Draught of Detect Lesser Invisibility (3453), taught by Recipe: Elixir of Detect Lesser Invisibility
-- Draught of Water Walking (11447)
-- Restorative Potion (11452)
-- Magic Resistance Potion (11453), taught by Recipe: Magic Resistance Potion
 - Goblin Rocket Fuel (11456), taught by Recipe: Goblin Rocket Fuel
-- Gift of Arthas (11466), taught by Recipe: Gift of Arthas
-- Draught of Dream Vision (11468), taught by Recipe: Draught of Dream Vision
-- Mighty Rage Potion (17552), taught by Recipe: Mighty Rage Potion
-- Elixir of the Sages (17555), taught by Recipe: Elixir of the Sages
-- Elixir of Brute Force (17557), taught by Recipe: Elixir of Brute Force
-- Transmute: Undeath to Water (17563), taught by Recipe: Transmute Undeath to Water
-- Transmute: Water to Undeath (17564), taught by Recipe: Transmute Water to Undeath
-- Transmute: Life to Earth (17565), taught by Recipe: Transmute Life to Earth
-- Transmute: Earth to Life (17566), taught by Recipe: Transmute Earth to Life
-- Elixir of the Mongoose (17571), taught by Recipe: Elixir of the Mongoose
-- Purification Potion (17572), taught by Recipe: Purification Potion
-- Greater Arcane Elixir (17573), taught by Recipe: Greater Arcane Elixir
-- Greater Frost Protection Potion (17575), taught by Recipe: Greater Frost Protection Potion
-- Greater Nature Protection Potion (17576), taught by Recipe: Greater Nature Protection Potion
-- Greater Arcane Protection Potion (17577), taught by Recipe: Greater Arcane Protection Potion
-- Greater Shadow Protection Potion (17578), taught by Recipe: Greater Shadow Protection Potion
 - Greater Holy Protection Potion (17579), taught by Recipe: Greater Holy Protection Potion
-- Flask of Petrification (17634), taught by Recipe: Flask of Petrification
-- Elixir of Frost Power (21923), taught by Recipe: Elixir of Frost Power
 - Refined Scale of Onyxia (22430)
-- Major Rejuvenation Potion (22732), taught by Recipe: Major Rejuvenation Potion
 - Gurubashi Mojo Madness (24266)
-- Mageblood Elixir (24365), taught by Recipe: Mageblood Elixir
-- Greater Dreamless Sleep Potion (24366), taught by Recipe: Greater Dreamless Sleep
-- Living Action Potion (24367), taught by Recipe: Living Action Potion
-- Major Troll's Blood Elixir (24368), taught by Recipe: Major Troll's Blood Elixir
-- Transmute: Elemental Fire (25146), taught by Recipe: Transmute Elemental Fire
-- Elixir of Holy Power (26277), taught by Recipe: Elixir of Holy Power
 - Major Discolored Healing Potion (1231583), taught by Recipe: Major Discolored Healing Potion
 - Lesser Discolored Healing Potion (1244645)
 - Discolored Healing Potion (1244646)
 - Greater Discolored Healing Potion (1244647)
 - Superior Discolored Healing Potion (1244648)
-- Potion of Predatory Senses (1250776), taught by Recipe: Potion of Predatory Senses
-- Minor Cleric's Elixir (1250779), taught by Recipe: Minor Cleric's Elixir
-- Cleric's Elixir (1250781), taught by Recipe: Cleric's Elixir
-- Elixir of Fortitude (1250783), taught by Recipe: Elixir of Fortitude
-- Minor Mageblood Elixir (1250788), taught by Recipe: Minor Mageblood Elixir
-- Elixir of Strength (1250798), taught by Recipe: Elixir of Strength
-- Elixir of Intellect (1250802), taught by Recipe: Elixir of Intellect
-- Minor Spellblasting Potion (1251729), taught by Recipe: Minor Spellblasting Potion
-- Lesser Spellblasting Potion (1251730), taught by Recipe: Lesser Spellblasting Potion
-- Superior Spellblasting Potion (1251733), taught by Recipe: Superior Spellblasting Potion
-- Lesser Frenzy Potion (1251736), taught by Recipe: Lesser Frenzy Potion
-- Superior Frenzy Potion (1251739), taught by Recipe: Superior Frenzy Potion
-- Minor Mender's Potion (1251741), taught by Recipe: Minor Mender's Potion
-- Lesser Mender's Potion (1251742), taught by Recipe: Lesser Mender's Potion
 - Greater Mender's Potion (1251744), taught by Recipe: Greater Mender's Potion
-- Superior Mender's Potion (1251745), taught by Recipe: Superior Mender's Potion
 - Blessed Moonwell Water (1277779), taught by Recipe: Blessed Moonwell Water
-- Flask of Natural Accuracy (1293559), taught by Recipe: Flask of Natural Accuracy
-- Flask of Natural Aggression (1293560), taught by Recipe: Flask of Natural Aggression
-- Flask of Natural Precision (1293561), taught by Recipe: Flask of Natural Precision
-- Flask of Natural Swiftness (1293562), taught by Recipe: Flask of Natural Swiftness
-- Transmute: Legionite (1317279), taught by Recipe: Transmute Legionite
 
-### Faction assumed (34)
+### Faction assumed (80)
 
 In the addon for both factions, because the real one is not known.
 
@@ -316,34 +196,80 @@ In the addon for both factions, because the real one is not known.
 - Elixir of Ogre Strength (3188): drop Defias Inmate
 - Lesser Stoneshield Potion (4942): quest Liquid Stone
 - Elixir of Giant Growth (8240): drop Stormhide
+- Draught of Water Walking (11447): object Fishing Bobber
 - Wildvine Potion (11458): drop Vilebranch Scalper
 - Wildvine Potion (11458): drop Vilebranch Soothsayer
 - Invisibility Potion (11464): drop Saturated Ooze
 - Invisibility Potion (11464): drop Twilight Mauler
+- Gift of Arthas (11466): drop Skeletal Flayer
+- Gift of Arthas (11466): drop Slavering Ghoul
 - Elixir of Greater Strength (11472): drop Sandfury Blood Drinker
+- Mighty Rage Potion (17552): drop Blackrock Slayer
+- Elixir of the Sages (17555): drop Scarlet Archmage
+- Elixir of the Sages (17555): drop Scarlet Cleric
+- Elixir of the Sages (17555): drop Scarlet Curate
+- Elixir of the Sages (17555): drop Scarlet Enchanter
+- Elixir of the Sages (17555): drop Scarlet Inquisitor
 - Transmute: Fire to Earth (17560): drop Hurley Blackbreath
 - Transmute: Earth to Water (17561): vendor Meilosh
 - Greater Stoneshield Potion (17570): drop Gorishi Wasp
 - Greater Stoneshield Potion (17570): drop Tar Lord
+- Elixir of the Mongoose (17571): drop Jadefire Rogue
+- Elixir of the Mongoose (17571): drop Legashi Rogue
 - Greater Fire Protection Potion (17574): drop Lower Blackrock Spire
+- Greater Frost Protection Potion (17575): drop Frostmaul Giant
+- Greater Nature Protection Potion (17576): drop Decaying Horror
+- Greater Nature Protection Potion (17576): drop Rotting Behemoth
+- Greater Arcane Protection Potion (17577): drop Cobalt Mageweaver
+- Greater Shadow Protection Potion (17578): drop Dark Adept
+- Greater Shadow Protection Potion (17578): drop Shadowmage
 - Major Mana Potion (17580): drop Darkmaster Gandling
 - Alchemist's Stone (17632): vendor Dala Fairmaw
 - Flask of the Titans (17635): drop General Drakkisath
 - Flask of Distilled Wisdom (17636): drop Balnazzar
 - Flask of Supreme Power (17637): drop Ras Frostwhisper
 - Flask of Chromatic Resistance (17638): drop Gyth
+- Elixir of Frost Power (21923): drop Frenzied Plaguehound
+- Elixir of Frost Power (21923): quest A Ticking Present
+- Elixir of Holy Power (26277): drop Dark Iron Slaver
+- Elixir of Holy Power (26277): drop Dark Iron Taskmaster
+- Elixir of Holy Power (26277): drop Dark Iron Watchman
 - Distilled Firewater (1244421): quest Running Firewater
+- Potion of Predatory Senses (1250776): drop Nether Sorceress
+- Minor Cleric's Elixir (1250779): drop Murloc Forager
+- Minor Cleric's Elixir (1250779): drop Vile Fin Attacker
+- Minor Cleric's Elixir (1250779): drop Vile Fin Muckdweller
+- Cleric's Elixir (1250781): drop Xavian Hellcaller
+- Elixir of Fortitude (1250783): drop Kolkar Centaur
+- Minor Mageblood Elixir (1250788): drop Venture Co. Hireling
+- Minor Mageblood Elixir (1250788): drop Young Wendigo
 - Elixir of Minor Spirit (1250793): drop Kul Tiras Sailor
 - Elixir of Spirit (1250795): drop Bloodfury Harpy
+- Elixir of Strength (1250798): drop Shadethicket Oracle
+- Elixir of Intellect (1250802): drop Galak Mauler
+- Minor Spellblasting Potion (1251729): drop Dustwind Harpy
+- Minor Spellblasting Potion (1251729): drop Kobold Geomancer
+- Lesser Spellblasting Potion (1251730): drop Blackwood Totemic
+- Lesser Spellblasting Potion (1251730): drop Witchwing Windcaller
 - Greater Spellblasting Potion (1251732): quest A New Need for Shadow Protection
 - Greater Spellblasting Potion (1251732): vendor Gorhak
+- Superior Spellblasting Potion (1251733): drop Spitelash Screamer
 - Minor Frenzy Potion (1251735): drop Windfury Wind Witch
+- Lesser Frenzy Potion (1251736): drop Raging Rot Hide
 - Greater Frenzy Potion (1251738): quest A New Need for Shadow Protection
 - Greater Frenzy Potion (1251738): vendor Gorhak
+- Superior Frenzy Potion (1251739): drop Northspring Roguefeather
+- Minor Mender's Potion (1251741): drop Gnarlpine Mystic
+- Minor Mender's Potion (1251741): drop Tirisfal Farmer
+- Lesser Mender's Potion (1251742): drop Stormscale Siren
+- Lesser Mender's Potion (1251742): drop Theramore Preserver
+- Superior Mender's Potion (1251745): drop Vilebranch Witch Doctor
 - Fermenter (1263005): drop Rath'mael
 - Alchemy Laboratory (1263078): drop Ras Frostwhisper
+- Transmute: Legionite (1317279): drop Felguard Sentinel
+- Transmute: Legionite (1317279): drop Mazzogore
 
-### Missing details (90)
+### Missing details (67)
 
 In the addon, but something about the source is not known.
 
@@ -357,19 +283,9 @@ In the addon, but something about the source is not known.
 - Lesser Troll's Blood Elixir (3176): trainer names and places
 - Elixir of Lesser Defense (3177): trainer names and places
 - Lesser Invisibility Potion (3448): trainer names and places
-- Shadow Oil (3449): price (Bliztik, Montarr, Vendor-Tron 1000)
 - Elixir of Lesser Fortitude (3450): trainer names and places
 - Mana Potion (3452): trainer names and places
-- Frost Oil (3454): price (Bro'kin)
-- Rage Potion (6617): price (Defias Profiteer, Hagrus, Xandar Goodbeard)
-- Great Rage Potion (6618): price (Hagrus, Ulthir, Vendor-Tron 1000)
-- Free Action Potion (6624): price (Kor'geld, Soolie Berryfizz, Ulthir)
 - Draught of Water Breathing (7179): trainer names and places
-- Holy Protection Potion (7255): price (Hula'mahi, Kzixx, Xandar Goodbeard)
-- Shadow Protection Potion (7256): price (Christoph Jeffcoat, Harklan Moongrove)
-- Fire Protection Potion (7257): price (Jeeda, Nandar Branson)
-- Frost Protection Potion (7258): price (Drovnar Strongbrew, Glyx Brewright)
-- Nature Protection Potion (7259): price (Alchemist Pestlezugg, Glyx Brewright, Logannas)
 - Blackmouth Oil (7836): trainer names and places
 - Fire Oil (7837): trainer names and places
 - Swim Speed Potion (7841): trainer names and places
@@ -378,31 +294,18 @@ In the addon, but something about the source is not known.
 - Elixir of Agility (11449): trainer names and places
 - Elixir of Defense (11450): trainer names and places
 - Oil of Immolation (11451): trainer names and places
-- Philosopher's Stone (11459): price (Alchemist Pestlezugg)
 - Draught of Detect Undead (11460): trainer names and places
 - Arcane Elixir (11461): trainer names and places
 - Elixir of Greater Intellect (11465): trainer names and places
 - Elixir of Greater Agility (11467): trainer names and places
-- Ghost Dye (11473): price (Bronk, Logannas)
-- Elixir of Shadow Power (11476): price (Algernon, Maria Lumere)
-- Potion of Demon Slaying (11477): price (Nina Lightbrew, Rartar)
 - Draught of Detect Demon (11478): trainer names and places
-- Transmute: Iron to Gold (11479): price (Alchemist Pestlezugg)
-- Transmute: Mithril to Truesilver (11480): price (Alchemist Pestlezugg)
 - Catseye Draught (12609): trainer names and places
 - Dreamless Sleep Potion (15833): trainer names and places
-- Transmute: Arcanite (17187): price (Alchemist Pestlezugg)
 - Stonescale Oil (17551): trainer names and places
-- Superior Mana Potion (17553): price (Algernon, Ulthir)
-- Elixir of Greater Defense (17554): price (Kor'geld, Soolie Berryfizz)
-- Transmute: Air to Fire (17559): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Transmute: Earth to Water (17561): price (Meilosh)
-- Transmute: Water to Air (17562): price (Magnus Frostwake)
-- Major Mana Potion (17580): price (Magnus Frostwake)
 - Alchemist's Stone (17632): price (Dala Fairmaw)
 - Draught of Greater Water Breathing (22808): trainer names and places
+- Transmute: Elemental Fire (25146): coordinates (Lokhtos Darkbargainer)
 - Mana Well (1230564): trainer names and places
-- Distilled Firewater (1244421): zone and coordinates (Running Firewater)
 - Cerulean Dye (1249630): trainer names and places
 - Magenta Dye (1249631): trainer names and places
 - Viridian Dye (1249632): trainer names and places
@@ -440,7 +343,7 @@ In the addon, but something about the source is not known.
 
 ## Blacksmithing
 
-438 recipes in the addon, 304 with a source. 427 of 427 sources have not been checked in game.
+438 recipes in the addon, 417 with a source. 561 of 561 sources have not been checked in game.
 
 ### Not confirmed to exist (14)
 
@@ -458,149 +361,36 @@ In the addon, but the game files suggest that they may be unused.
 - Inlaid Thorium Hammer (16967): teaching item looks unused
 - Blood Talon (16986): teaching item looks unused
 - Darkspear (16987): teaching item looks unused
-- Heavy Obsidian Belt (27585): teaching item looks unused
-- Light Obsidian Belt (27588): teaching item looks unused
+- Heavy Obsidian Belt (27585): teaching item looks unused, but has a source
+- Light Obsidian Belt (27588): teaching item looks unused, but has a source
 
-### No source (134)
+### No source (21)
 
 The addon says that the source is unknown.
 
-- Runed Copper Breastplate (2667), taught by Plans: Runed Copper Breastplate
 - Rough Bronze Bracers (2671)
-- Deadly Bronze Poniard (3295), taught by Plans: Deadly Bronze Poniard
-- Mighty Iron Hammer (3297), taught by Plans: Mighty Iron Hammer
-- Silvered Bronze Shoulders (3330), taught by Plans: Silvered Bronze Shoulders
-- Frost Tiger Blade (3497), taught by Plans: Frost Tiger Blade
-- Green Iron Shoulders (3504), taught by Plans: Green Iron Shoulders
-- Golden Scale Cuirass (3511), taught by Plans: Golden Scale Cuirass
-- Golden Scale Boots (3515), taught by Plans: Golden Scale Boots
-- Iridescent Hammer (6518), taught by Plans: Iridescent Hammer
-- Iron Counterweight (7222), taught by Plans: Iron Counterweight
 - Ironforge Chain (8366)
 - Ironforge Gauntlets (8368)
-- Heavy Mithril Pants (9933), taught by Plans: Heavy Mithril Pants
-- Mithril Shield Spike (9939), taught by Plans: Mithril Shield Spike
 - Mithril Plate Gloves (9942)
-- Truesilver Gauntlets (9954)
-- Heavy Mithril Helm (9970), taught by Plans: Heavy Mithril Helm
 - Ornate Mithril Breastplate (9972)
-- Truesilver Breastplate (9974)
 - Ornate Mithril Boots (9979)
 - Ornate Mithril Helm (9980)
-- Blue Glittering Axe (9995), taught by Plans: Blue Glittering Axe
-- Wicked Mithril Blade (9997), taught by Plans: Wicked Mithril Blade
-- Dazzling Mithril Rapier (10005), taught by Plans: Dazzling Mithril Rapier
-- Runed Mithril Hammer (10009), taught by Plans: Runed Mithril Hammer
 - Inlaid Mithril Cylinder (11454), taught by Plans: Inlaid Mithril Cylinder
-- Silvered Bronze Leggings (12259), taught by Plans: Silvered Bronze Leggings
-- Searing Golden Blade (15973), taught by Plans: Searing Golden Blade
-- Thorium Belt (16643), taught by Plans: Thorium Belt
-- Radiant Belt (16645), taught by Plans: Radiant Belt
-- Radiant Breastplate (16648), taught by Plans: Radiant Breastplate
-- Thorium Shield Spike (16651), taught by Plans: Thorium Shield Spike
-- Thorium Helm (16653), taught by Plans: Thorium Helm
-- Radiant Gloves (16654), taught by Plans: Radiant Gloves
-- Radiant Boots (16656), taught by Plans: Radiant Boots
-- Radiant Circlet (16659), taught by Plans: Radiant Circlet
-- Dawnbringer Shoulders (16660), taught by Plans: Dawnbringer Shoulders
-- Thorium Leggings (16662), taught by Plans: Thorium Leggings
-- Runic Plate Shoulders (16664), taught by Plans: Runic Plate Shoulders
-- Runic Plate Boots (16665), taught by Plans: Runic Plate Boots
-- Whitesoul Helm (16724), taught by Plans: Whitesoul Helm
-- Runic Plate Helm (16726), taught by Plans: Runic Plate Helm
-- Lionheart Helm (16729), taught by Plans: Lionheart Helm
-- Runic Breastplate (16731), taught by Plans: Runic Breastplate
-- Runic Plate Leggings (16732), taught by Plans: Runic Plate Leggings
-- Stronghold Gauntlets (16741), taught by Plans: Stronghold Gauntlets; Plans: Stronger-hold Gauntlets
 - Thorium Greatsword (16960)
 - Bleakwood Hew (16965)
 - Inlaid Thorium Hammer (16967)
-- Volcanic Hammer (16984), taught by Plans: Volcanic Hammer
 - Blood Talon (16986)
 - Darkspear (16987)
-- Frostguard (16992), taught by Plans: Frostguard
-- Fiery Chain Girdle (20872), taught by Plans: Fiery Chain Girdle
-- Fiery Chain Shoulders (20873), taught by Plans: Fiery Chain Shoulders
-- Dark Iron Bracers (20874), taught by Plans: Dark Iron Bracers
-- Dark Iron Leggings (20876), taught by Plans: Dark Iron Leggings
-- Dark Iron Reaver (20890), taught by Plans: Dark Iron Reaver
-- Dark Iron Destroyer (20897), taught by Plans: Dark Iron Destroyer
-- Edge of Winter (21913), taught by Plans: Edge of Winter
-- Elemental Sharpening Stone (22757), taught by Plans: Elemental Sharpening Stone
-- Dark Iron Helm (23636), taught by Plans: Dark Iron Helm
-- Dark Iron Gauntlets (23637), taught by Plans: Dark Iron Gauntlets
-- Black Amnesty (23638), taught by Plans: Black Amnesty
-- Blackfury (23639), taught by Plans: Blackfury
-- Ebon Hand (23650), taught by Plans: Ebon Hand
-- Blackguard (23652), taught by Plans: Blackguard
-- Nightfall (23653), taught by Plans: Nightfall
-- Bloodsoul Breastplate (24136), taught by Plans: Bloodsoul Breastplate
-- Bloodsoul Shoulders (24137), taught by Plans: Bloodsoul Shoulders
-- Bloodsoul Gauntlets (24138), taught by Plans: Bloodsoul Gauntlets
-- Darksoul Breastplate (24139), taught by Plans: Darksoul Breastplate
-- Darksoul Leggings (24140), taught by Plans: Darksoul Leggings
-- Darksoul Shoulders (24141), taught by Plans: Darksoul Shoulders
-- Dark Iron Boots (24399), taught by Plans: Dark Iron Boots
 - Darkrune Gauntlets (24912), taught by Plans: Darkrune Gauntlets
 - Darkrune Helm (24913), taught by Plans: Darkrune Helm
 - Darkrune Breastplate (24914), taught by Plans: Darkrune Breastplate
-- Heavy Obsidian Belt (27585)
-- Jagged Obsidian Shield (27586), taught by Plans: Jagged Obsidian Shield
-- Thick Obsidian Breastplate (27587), taught by Plans: Thick Obsidian Breastplate
-- Light Obsidian Belt (27588)
-- Black Grasp of the Destroyer (27589), taught by Plans: Black Grasp of the Destroyer
-- Obsidian Mail Tunic (27590), taught by Plans: Obsidian Mail Tunic
-- Titanic Leggings (27829), taught by Plans: Titanic Leggings
-- Persuader (27830), taught by Plans: Persuader
-- Sageblade (27832), taught by Plans: Sageblade
 - Icebane Breastplate (28242), taught by Plans: Icebane Breastplate
 - Icebane Gauntlets (28243), taught by Plans: Icebane Gauntlets
 - Icebane Bracers (28244), taught by Plans: Icebane Bracers
-- Sterling Silver Gauntlet (1252234), taught by Plans: Sterling Silver Gauntlet
-- Sterling Silver Breastplate (1252236), taught by Plans: Sterling Silver Breastplate
-- Protector's Chain Shirt (1252239), taught by Plans: Protector's Chain Shirt
-- Guard's Chain Helm (1252248), taught by Plans: Guard's Chain Helm
-- Crusader's Chain Helm (1252251), taught by Plans: Crusader's Chain Helm
-- Hard Gold Cuirass (1252282), taught by Plans: Hard Gold Cuirass
-- Hard Gold Bracers (1252284), taught by Plans: Hard Gold Bracers
-- Hard Gold Leggings (1252285), taught by Plans: Hard Gold Leggings
-- Hard Gold Coif (1252286), taught by Plans: Hard Gold Coif
-- Hard Gold Pauldrons (1252288), taught by Plans: Hard Gold Pauldrons
-- Shining Mithril Pauldrons (1252290), taught by Plans: Shining Mithril Pauldrons
-- Shining Mithril Pants (1252293), taught by Plans: Shining Mithril Pants
-- Sentinel's Boots (1252296), taught by Plans: Sentinel's Boots
-- Warder's Boots (1252297), taught by Plans: Warder's Boots
-- Warder's Gloves (1252302), taught by Plans: Warder's Gloves
-- Justicar's Gloves (1252304), taught by Plans: Justicar's Gloves
-- Blessed Plate Pauldrons (1252335), taught by Plans: Blessed Plate Pauldrons
-- Blessed Plate Boots (1252336), taught by Plans: Blessed Plate Boots
-- Blessed Plate Gauntlet (1252337), taught by Plans: Blessed Plate Gauntlet
-- Blessed Plate Bracers (1252339), taught by Plans: Blessed Plate Bracers
-- Blessed Plate Leggings (1252340), taught by Plans: Blessed Plate Leggings
-- Blessed Plate Belt (1252341), taught by Plans: Blessed Plate Belt
-- Blessed Plate Helm (1252342), taught by Plans: Blessed Plate Helm
-- Blessed Plate Chest (1252343), taught by Plans: Blessed Plate Chest
 - Champion's Legplates (1252347), taught by Plans: Champion's Legplates
-- Stalwart Helm (1252348), taught by Plans: Stalwart Helm
-- Martyr's Legplates (1252349), taught by Plans: Martyr's Legplates
-- Brass Knuckles (1252351), taught by Plans: Brass Knuckles
-- Bronze Dory (1252352), taught by Plans: Bronze Dory
-- Iron Fists (1252353), taught by Plans: Iron Fists
-- Mithril Shortsword (1252356), taught by Plans: Mithril Shortsword
-- Mithril Claws (1252358), taught by Plans: Mithril Claws
-- Mithril Claymore (1252359), taught by Plans: Mithril Claymore
-- Mithril Stiletto (1252360), taught by Plans: Mithril Stiletto
-- Charged Mithril Battleaxe (1252361), taught by Plans: Charged Mithril Battleaxe
 - Dark Iron Brazier (1277780), taught by Plans: Dark Iron Brazier
-- Ironwood Blade (1306533), taught by Plans: Ironwood Blade
-- Forest Defender's Axe (1306534), taught by Plans: Forest Defender's Axe
-- Greenhammer (1306535), taught by Plans: Greenhammer
-- Evergreen Shield (1306536), taught by Plans: Evergreen Shield
-- Depleted Thorium Sabatons (1306537), taught by Plans: Depleted Thorium Sabatons
-- Heavy Thorium Gauntlets (1306538), taught by Plans: Heavy Thorium Gauntlets
-- Azerothium Legplates (1306539), taught by Plans: Azerothium Legplates
 
-### Faction assumed (130)
+### Faction assumed (188)
 
 In the addon for both factions, because the real one is not known.
 
@@ -617,6 +407,7 @@ In the addon for both factions, because the real one is not known.
 - Golden Scale Shoulders (3505): drop Razorfen Battleguard
 - Golden Scale Leggings (3507): drop Dark Iron Tunneler
 - Polished Steel Boots (3513): drop Witherbark Headhunter
+- Golden Scale Boots (3515): object Half-Buried Bottle
 - Iron Shield Spike (7221): drop Snapjaw
 - Steel Weapon Chain (7224): drop Bladetooth Frenzy
 - Ornate Mithril Pants (9945): quest Smelt On, Smelt Off
@@ -629,6 +420,7 @@ In the addon for both factions, because the real one is not known.
 - Dark Iron Sunderer (15294): drop Blackrock Depths
 - Dark Iron Shoulders (15295): drop Blackrock Depths
 - Dark Iron Plate (15296): drop Ribbly Screwspigot
+- Searing Golden Blade (15973): object Half-Buried Bottle
 - Thorium Armor (16642): drop Unliving Atal'ai
 - Thorium Bracers (16644): drop Defias Bounty Hunter
 - Imperial Plate Shoulders (16646): quest Imperial Plate Shoulders
@@ -639,13 +431,19 @@ In the addon for both factions, because the real one is not known.
 - Imperial Plate Boots (16657): quest Imperial Plate Boots
 - Imperial Plate Helm (16658): quest Imperial Plate Helm
 - Imperial Plate Chest (16663): quest Imperial Plate Chest
+- Runic Plate Shoulders (16664): drop Strashaz Serpent Guard
+- Runic Plate Boots (16665): drop Scarlet Cavalier
 - Demon Forged Breastplate (16667): drop Goraluk Anvilcrack
 - Demon Forged Breastplate (16667): quest The Demon Forge
 - Radiant Leggings (16725): drop Blackhand Elite
 - Radiant Leggings (16725): drop Smolderthorn Axe Thrower
 - Radiant Leggings (16725): drop Smolderthorn Berserker
 - Radiant Leggings (16725): world
+- Runic Plate Helm (16726): drop Strashaz Warrior
 - Imperial Plate Leggings (16730): quest Imperial Plate Leggings
+- Runic Breastplate (16731): drop Strashaz Myrmidon
+- Runic Breastplate (16731): drop Tidelord Rrurgaz
+- Runic Plate Leggings (16732): drop Scarlet Smith
 - Enchanted Thorium Helm (16742): quest Enchanted Thorium Platemail: Volume III
 - Enchanted Thorium Leggings (16744): quest Enchanted Thorium Platemail: Volume II
 - Enchanted Thorium Breastplate (16745): quest Enchanted Thorium Platemail: Volume I
@@ -653,17 +451,25 @@ In the addon for both factions, because the real one is not known.
 - Enchanted Battlehammer (16973): quest Sweet Serenity
 - Blazing Rapier (16978): quest Corruption
 - Serenity (16983): drop Crimson Hammersmith
+- Volcanic Hammer (16984): drop Volchan
 - Corruption (16985): drop Black Guard Swordsmith
 - Hammer of the Titans (16988): drop Maleki the Pallid
 - Arcanite Champion (16990): drop Goraluk Anvilcrack
 - Annihilator (16991): drop Quartermaster Zigris
+- Frostguard (16992): drop Foreman Marcrid
 - Masterwork Stormhammer (16993): drop Goraluk Anvilcrack
 - Arcanite Reaper (16994): drop Bannok Grimaxe
 - Heartseeker (16995): drop Cannon Master Willey
 - Sulfuron Hammer (21161): drop Hurley Blackbreath
+- Edge of Winter (21913): drop Redridge Alpha
+- Edge of Winter (21913): quest A Ticking Present
+- Thick Obsidian Breastplate (27587): drop The Prophet Skeram
+- Black Grasp of the Destroyer (27589): drop Moam
 - Sterling Silver Boots (1252232): drop Syndicate Watchman
 - Sterling Silver Leggings (1252233): drop Skeletal Warrior
+- Sterling Silver Gauntlet (1252234): drop Wrathtail Myrmidon
 - Sterling Silver Shoulders (1252235): drop Shadowhide Gnoll
+- Sterling Silver Breastplate (1252236): drop Grimtotem Bandit
 - Veteran's Chain Shirt (1252237): drop Rhahk'Zor
 - Guard's Chain Shirt (1252238): drop Lady Anacondra
 - Acolyte's Chain Shirt (1252240): drop Shadowfang Keep
@@ -709,12 +515,19 @@ In the addon for both factions, because the real one is not known.
 - Protector's Silvered Chain Helm (1252279): drop Blackfathom Deeps
 - Protector's Silvered Chain Helm (1252279): drop Targorr the Dread
 - Acolyte's Silvered Chain Helm (1252280): drop Lady Sarevess
+- Hard Gold Cuirass (1252282): drop Screeching Roguefeather
 - Hard Gold Boots (1252283): drop Syndicate Smuggler
+- Hard Gold Bracers (1252284): drop Slitherblade Naga
+- Hard Gold Leggings (1252285): drop Kurzen Jungle Fighter
+- Hard Gold Coif (1252286): drop Dustbelcher Warrior
 - Hard Gold Gauntlet (1252287): quest Big, No, MASSIVE Iron Axes
 - Hard Gold Gauntlet (1252287): vendor Gorhak
+- Hard Gold Pauldrons (1252288): drop Crushridge Ogre
 - Shining Mithril Breastplate (1252289): drop Outcast Necromancer
+- Shining Mithril Pauldrons (1252290): drop Daggerspine Sorceress
 - Shining Mithril Boots (1252291): drop Stonevault Shaman
 - Shining Mithril Helm (1252292): drop Naga Explorer
+- Shining Mithril Pants (1252293): drop Witherbark Sadist
 - Shining Mithril Gauntlet (1252294): drop Southsea Pirate
 - Officer's Boots (1252295): drop Obsidian Sentinel
 - Prefect's Boots (1252298): drop Amnennar the Coldbringer
@@ -724,11 +537,46 @@ In the addon for both factions, because the real one is not known.
 - Officer's Gloves (1252300): drop Razorlash
 - Sentinel's Gloves (1252301): drop High Interrogator Gerstahn
 - Prefect's Gloves (1252303): drop Dreamscythe
+- Blessed Plate Pauldrons (1252335): drop Highborne Apparition
+- Blessed Plate Pauldrons (1252335): drop Highborne Lichling
+- Blessed Plate Boots (1252336): drop Dark Iron Lookout
+- Blessed Plate Boots (1252336): drop Dark Iron Sentry
+- Blessed Plate Boots (1252336): drop Dark Iron Taskmaster
+- Blessed Plate Gauntlet (1252337): drop Deadwood Gardener
+- Blessed Plate Gauntlet (1252337): drop Deadwood Pathfinder
+- Blessed Plate Gauntlet (1252337): drop Deadwood Warrior
 - Imperial Plate Gauntlets (1252338): drop Blood Elf Reclaimer
+- Blessed Plate Bracers (1252339): drop Jadefire Betrayer
+- Blessed Plate Bracers (1252339): drop Jadefire Trickster
+- Blessed Plate Leggings (1252340): drop Berserk Owlbeast
+- Blessed Plate Leggings (1252340): drop Crazed Owlbeast
+- Blessed Plate Leggings (1252340): drop Moontouched Owlbeast
+- Blessed Plate Leggings (1252340): drop Raging Owlbeast
+- Blessed Plate Belt (1252341): drop Noxious Plaguebat
+- Blessed Plate Belt (1252341): drop Plaguebat
+- Blessed Plate Belt (1252341): drop Plaguehound
+- Blessed Plate Belt (1252341): drop Plaguehound Runt
+- Blessed Plate Helm (1252342): drop Scarlet Paladin
+- Blessed Plate Helm (1252342): drop Scarlet Priest
+- Blessed Plate Helm (1252342): drop Scarlet Sentinel
+- Blessed Plate Chest (1252343): drop Wormwing Ambusher
+- Blessed Plate Chest (1252343): drop Wormwing Harpy
+- Blessed Plate Chest (1252343): drop Wormwing Windwitch
+- Blessed Plate Chest (1252343): drop Zarrat Wormwing
+- Stalwart Helm (1252348): drop Bloodaxe Veteran
+- Martyr's Legplates (1252349): drop Gordok Brute
 - Breastplate of Salvation (1252350): drop Blackmaw Hold
+- Brass Knuckles (1252351): drop Gogger Rock Keeper
+- Bronze Dory (1252352): drop Dark Strand Enforcer
+- Iron Fists (1252353): drop Bleakheart Hellcaller
 - Steel Spear (1252354): drop Saltstone Crystalhide
 - Iron Morningstar (1252355): quest Big, No, MASSIVE Iron Axes
 - Iron Morningstar (1252355): vendor Gorhak
+- Mithril Shortsword (1252356): drop Mirefin Coastrunner
+- Mithril Claws (1252358): drop Stonevault Bonesnapper
+- Mithril Claymore (1252359): drop Woodpaw Mongrel
+- Mithril Stiletto (1252360): drop Lost One Hunter
+- Charged Mithril Battleaxe (1252361): drop Gordunni Brute
 - Thorium Poleaxe (1252364): drop Blackrock Depths
 - Stormcarver (1252366): vendor Meilosh
 - Bagh Nakh (1252367): vendor Meilosh
@@ -753,7 +601,7 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-### Missing details (216)
+### Missing details (193)
 
 In the addon, but something about the source is not known.
 
@@ -789,13 +637,8 @@ In the addon, but something about the source is not known.
 - Silvered Bronze Gauntlets (3333): trainer names and places
 - Heavy Grinding Stone (3337): trainer names and places
 - Big Bronze Knife (3491): trainer names and places
-- Hardened Iron Shortsword (3492): price (Jutak, Kaita Deepforge, Sumi)
-- Solid Iron Maul (3494): price (Jannos Ironwill, Jazzrik, Muuran)
-- Moonsteel Broadsword (3496): price (Zarena Cromwind)
-- Massive Iron Axe (3498): price (Jaquilina Dramet, Vharr)
 - Green Iron Bracers (3501): trainer names and places
 - Green Iron Helm (3502): trainer names and places
-- Golden Scale Coif (3503): price (Krinkle Goodsteel)
 - Green Iron Leggings (3506): trainer names and places
 - Green Iron Hauberk (3508): trainer names and places
 - Pearl-handled Dagger (6517): trainer names and places
@@ -813,11 +656,11 @@ In the addon, but something about the source is not known.
 - Heavy Mithril Gauntlet (9928): trainer names and places
 - Mithril Plate Pants (9931): trainer names and places
 - Steel Plate Helm (9935): trainer names and places
-- Mithril Plate Bracers (9937): price (Gharash, Harggan)
+- Truesilver Gauntlets (9954): trainer names and places
 - Heavy Mithril Breastplate (9959): trainer names and places
 - Mithril Coif (9961): trainer names and places
-- Mithril Plate Shoulders (9966): zone and coordinates (Onyxia)
 - Heavy Mithril Boots (9968): trainer names and places
+- Truesilver Breastplate (9974): trainer names and places
 - Copper Claymore (9983): trainer names and places
 - Bronze Warhammer (9985): trainer names and places
 - Bronze Greatsword (9986): trainer names and places
@@ -827,7 +670,6 @@ In the addon, but something about the source is not known.
 - The Shatterer (10003): trainer names and places
 - Phantom Blade (10007): trainer names and places
 - Blight (10011): trainer names and places
-- Ebon Shiv (10013): price (Magnus Frostwake)
 - Truesilver Champion (10015): trainer names and places
 - Golden Rod (14379): trainer names and places
 - Truesilver Rod (14380): trainer names and places
@@ -835,26 +677,36 @@ In the addon, but something about the source is not known.
 - Dense Grinding Stone (16639): trainer names and places
 - Dense Weightstone (16640): trainer names and places
 - Dense Sharpening Stone (16641): trainer names and places
-- Enchanted Thorium Helm (16742): zone and coordinates (Enchanted Thorium Platemail: Volume III)
-- Enchanted Thorium Leggings (16744): zone and coordinates (Enchanted Thorium Platemail: Volume II)
-- Enchanted Thorium Breastplate (16745): zone and coordinates (Enchanted Thorium Platemail: Volume I)
-- Ornate Thorium Handaxe (16969): price (Magnus Frostwake)
-- Huge Thorium Battleaxe (16971): price (Magnus Frostwake)
+- Enchanted Thorium Helm (16742): coordinates (Enchanted Thorium Platemail: Volume III)
+- Enchanted Thorium Leggings (16744): coordinates (Enchanted Thorium Platemail: Volume II)
+- Enchanted Thorium Breastplate (16745): coordinates (Enchanted Thorium Platemail: Volume I)
 - Silver Skeleton Key (19666): trainer names and places
 - Golden Skeleton Key (19667): trainer names and places
 - Truesilver Skeleton Key (19668): trainer names and places
 - Arcanite Skeleton Key (19669): trainer names and places
 - Arcanite Rod (20201): trainer names and places
-- Girdle of the Dawn (23632): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Gloves of the Dawn (23633): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
+- Fiery Chain Girdle (20872): coordinates (Lokhtos Darkbargainer)
+- Fiery Chain Shoulders (20873): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Bracers (20874): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Leggings (20876): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Reaver (20890): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Destroyer (20897): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Helm (23636): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Gauntlets (23637): coordinates (Lokhtos Darkbargainer)
+- Black Amnesty (23638): coordinates (Lokhtos Darkbargainer)
+- Blackfury (23639): coordinates (Lokhtos Darkbargainer)
+- Ebon Hand (23650): coordinates (Lokhtos Darkbargainer)
+- Blackguard (23652): coordinates (Lokhtos Darkbargainer)
+- Nightfall (23653): coordinates (Lokhtos Darkbargainer)
+- Dark Iron Boots (24399): coordinates (Lokhtos Darkbargainer)
+- Jagged Obsidian Shield (27586): zone and coordinates (Lieutenant General Andorov)
+- Thick Obsidian Breastplate (27587): zone and coordinates (The Prophet Skeram)
+- Black Grasp of the Destroyer (27589): zone and coordinates (Moam)
+- Obsidian Mail Tunic (27590): zone and coordinates (Lieutenant General Andorov)
 - Sharpening Wheel (1230171): trainer names and places
 - Gemmed Copper Boots (1252229): trainer names and places
 - Strange Copper Boots (1252230): trainer names and places
 - Glowing Copper Boots (1252231): trainer names and places
-- Acolyte's Chain Shirt (1252240): zone and coordinates (Rethilgore)
-- Crusader's Chain Shirt (1252241): zone and coordinates (Kresh)
-- Veteran's Chain Leggings (1252242): zone and coordinates (Verdan the Everliving)
-- Crusader's Chain Leggings (1252246): zone and coordinates (Archmage Arugal, Skum)
 - Veteran's Boots (1252252): price (Gor'mak, Stondry Darkhammer)
 - Guard's Boots (1252253): price (Gor'mak, Stondry Darkhammer)
 - Protector's Boots (1252254): price (Gor'mak, Stondry Darkhammer)
@@ -886,7 +738,6 @@ In the addon, but something about the source is not known.
 - Acolyte's Silvered Chain Helm (1252280): price (Gor'mak, Stondry Darkhammer)
 - Crusader's Silvered Chain Helm (1252281): price (Gor'mak, Stondry Darkhammer)
 - Hard Gold Gauntlet (1252287): price (Gorhak, Molkar)
-- Officer's Gloves (1252300): zone and coordinates (Razorlash)
 - Officer's Belt (1252305): trainer names and places
 - Sentinel's Belt (1252306): trainer names and places
 - Warder's Belt (1252307): trainer names and places
@@ -921,12 +772,8 @@ In the addon, but something about the source is not known.
 - Enriched Thorium Leggings (1252345): price (Gor'mak, Stondry Darkhammer)
 - Enriched Thorium Helm (1252346): price (Gor'mak, Stondry Darkhammer)
 - Iron Morningstar (1252355): price (Gorhak, Molkar)
-- Mithril Warhammer (1252357): price (Martha Wellsworth)
 - Thorium Greatmace (1252362): price (Gor'mak, Stondry Darkhammer)
 - Thorium Cestus (1252363): price (Gor'mak, Stondry Darkhammer)
-- Bold Dirk (1252365): price (Pexmit)
-- Stormcarver (1252366): price (Meilosh)
-- Bagh Nakh (1252367): price (Meilosh)
 - Legionite Glaive (1252368): price (Gor'mak, Stondry Darkhammer)
 - Justice Leggings (1292945): price (Aisarra Nightmeadow)
 - Justice Gauntlets (1292946): price (Aisarra Nightmeadow)
@@ -948,112 +795,21 @@ In the addon, but something about the source is not known.
 - Handguards of Glory (1292986): price (Aisarra Nightmeadow)
 - Pauldrons of Glory (1292987): price (Aisarra Nightmeadow)
 - Sabatons of Glory (1292988): price (Aisarra Nightmeadow)
-- Goregasher Grips (1297138): price (Vargus)
-- Goregasher Support (1297139): price (Vargus)
-- Goregasher Stompers (1297140): price (Vargus)
-- Clutchlord's Grips (1297141): price (Vargus)
-- Clutchlord's Support (1297142): price (Vargus)
-- Clutchlord's Stompers (1297143): price (Vargus)
-- Cloudy Skyforged Chainmail (1301421): price (Vayn Moongaze)
-- Cloudy Skyforged Wristguards (1301422): price (Vayn Moongaze)
-- Cloudy Skyforged Gauntlets (1301423): price (Vayn Moongaze)
-- Cloudy Skyforged Chain (1301424): price (Vayn Moongaze)
-- Cloudy Skyforged Legguards (1301425): price (Vayn Moongaze)
-- Cloudy Skyforged Greaves (1301426): price (Vayn Moongaze)
-- Azure Skyforged Chainmail (1301445): price (Vayn Moongaze)
-- Azure Skyforged Wristguards (1301446): price (Vayn Moongaze)
-- Azure Skyforged Gauntlets (1301447): price (Vayn Moongaze)
-- Azure Skyforged Chain (1301448): price (Vayn Moongaze)
-- Azure Skyforged Legguards (1301449): price (Vayn Moongaze)
-- Azure Skyforged Greaves (1301450): price (Vayn Moongaze)
-- Cloudy Skyforged Helm (1301526): price (Sutara Plainstalker)
-- Cloudy Skyforged Pauldrons (1301527): price (Sutara Plainstalker)
-- Azure Skyforged Helm (1301534): price (Archmage Alvareaux)
-- Azure Skyforged Pauldrons (1301535): price (Archmage Alvareaux)
 - Cracked Blacksmith Hammer (1317962): price (Gor'mak, Stondry Darkhammer)
 - Mithril Blacksmith Hammer (1317963): price (Gor'mak, Stondry Darkhammer)
 - Arcanite Blacksmith Hammer (1317964): price (Gor'mak, Stondry Darkhammer)
 
 ## Enchanting
 
-226 recipes in the addon, 156 with a source. 237 of 237 sources have not been checked in game.
+226 recipes in the addon, 225 with a source. 333 of 333 sources have not been checked in game.
 
-### No source (70)
+### No source (1)
 
 The addon says that the source is unknown.
 
-- Enchant 2H Weapon - Lesser Spirit (13380), taught by Formula: Enchant 2H Weapon - Lesser Spirit
-- Enchant Gloves - Mining (13612), taught by Formula: Enchant Gloves - Mining
-- Enchant Gloves - Herbalism (13617), taught by Formula: Enchant Gloves - Herbalism
-- Enchant Boots - Lesser Spirit (13687), taught by Formula: Enchant Boots - Lesser Spirit
-- Enchant Shield - Lesser Block (13689), taught by Formula: Enchant Shield - Lesser Block
-- Enchant Gloves - Skinning (13698), taught by Formula: Enchant Gloves - Skinning
-- Enchant Gloves - Advanced Herbalism (13868), taught by Formula: Enchant Gloves - Advanced Herbalism
-- Enchant Cloak - Lesser Agility (13882), taught by Formula: Enchant Cloak - Lesser Agility
-- Enchant Shield - Greater Spirit (13905)
-- Enchant Weapon - Demonslaying (13915), taught by Formula: Enchant Weapon - Demonslaying
-- Enchant Chest - Superior Intellect (13917)
-- Enchant Shield - Frost Resistance (13933), taught by Formula: Enchant Shield - Frost Resistance
-- Enchant Boots - Agility (13935)
-- Enchant 2H Weapon - Greater Impact (13937)
-- Enchant Bracer - Greater Strength (13939)
-- Enchant Chest - Stats (13941)
-- Enchant Weapon - Greater Striking (13943)
-- Enchant Gloves - Riding Skill (13947), taught by Formula: Enchant Gloves - Riding Skill
-- Enchant Gloves - Minor Haste (13948)
-- Enchanted Thorium (17180)
-- Enchanted Leather (17181)
-- Enchant Bracer - Greater Intellect (20008), taught by Formula: Enchant Bracer - Greater Intellect
-- Enchant Bracer - Superior Spirit (20009), taught by Formula: Enchant Bracer - Superior Spirit
-- Enchant Bracer - Superior Strength (20010), taught by Formula: Enchant Bracer - Superior Strength
-- Enchant Gloves - Greater Agility (20012), taught by Formula: Enchant Gloves - Greater Agility
-- Enchant Shield - Superior Spirit (20016), taught by Formula: Enchant Shield - Superior Spirit
-- Enchant Boots - Greater Stamina (20020), taught by Formula: Enchant Boots - Greater Stamina
-- Enchant Boots - Spirit (20024), taught by Formula: Enchant Boots - Spirit
-- Enchant Chest - Greater Stats (20025), taught by Formula: Enchant Chest - Greater Stats
-- Enchant Chest - Major Intellect (20028), taught by Formula: Enchant Chest - Major Intellect
-- Enchant Weapon - Icy Chill (20029), taught by Formula: Enchant Weapon - Icy Chill
-- Enchant Weapon - Crusader (20034), taught by Formula: Enchant Weapon - Crusader
-- Enchant Weapon - Winter's Might (21931), taught by Formula: Enchant Weapon - Winter's Might
-- Enchant Weapon - Spell Power (22749), taught by Formula: Enchant Weapon - Spell Power
-- Enchant Weapon - Healing Power (22750), taught by Formula: Enchant Weapon - Healing Power
-- Enchant Weapon - Strength (23799), taught by Formula: Enchant Weapon - Strength
-- Enchant Weapon - Mighty Spirit (23803), taught by Formula: Enchant Weapon - Mighty Spirit
-- Enchant Weapon - Mighty Intellect (23804), taught by Formula: Enchant Weapon - Mighty Intellect
-- Enchant Gloves - Threat (25072), taught by Formula: Enchant Gloves - Threat
-- Enchant Gloves - Shadow Power (25073), taught by Formula: Enchant Gloves - Shadow Power
-- Enchant Gloves - Frost Power (25074), taught by Formula: Enchant Gloves - Frost Power
-- Enchant Gloves - Fire Power (25078), taught by Formula: Enchant Gloves - Fire Power
-- Enchant Gloves - Healing Power (25079), taught by Formula: Enchant Gloves - Healing Power
-- Enchant Gloves - Superior Agility (25080), taught by Formula: Enchant Gloves - Superior Agility
-- Enchant Cloak - Stealth (25083), taught by Formula: Enchant Cloak - Stealth
-- Enchant Cloak - Subtlety (25084), taught by Formula: Enchant Cloak - Subtlety
-- Enchant Cloak - Dodge (25086), taught by Formula: Enchant Cloak - Dodge
-- Brilliant Wizard Oil (25129), taught by Formula: Brilliant Wizard Oil
-- Brilliant Mana Oil (25130), taught by Formula: Brilliant Mana Oil
-- Enchant Off-Hand - Superior Intellect (1219577), taught by Formula: Enchant Off Hand - Superior Intellect
-- Enchant Off-Hand - Excellent Spirit (1219578), taught by Formula: Enchant Off Hand - Excellent Spirit
-- Enchant Shield - Excellent Stamina (1219581), taught by Formula: Enchant Shield - Excellent Stamina
-- Enchant Shield - Critical Strike (1220623), taught by Formula: Enchant Shield - Critical Strike
-- Enchant Bracer - Minor Intellect (1248458), taught by Formula: Enchant Bracer - Minor Intellect
-- Enchant Bracer - Minor Healing Power (1248459), taught by Formula: Enchant Bracer - Minor Healing Power
-- Twisted Nether Wand (1248461), taught by Formula: Twisted Nether Wand
-- Enchant Bracer - Agility (1248497), taught by Formula: Enchant Bracer - Agility
-- Enchant Bracer - Greater Agility (1248500), taught by Formula: Enchant Bracer - Greater Agility
-- Lesser Eternal Wand (1248505), taught by Formula: Lesser Eternal Wand
-- Dreambough Wand (1248509), taught by Formula: Dreambough Wand
-- Enchant 2H Weapon - Lesser Agility (1248510), taught by Formula: Enchant 2H Weapon - Lesser Agility
-- Enchant 2H Weapon - Lesser Strength (1248511), taught by Formula: Enchant 2H Weapon - Lesser Strength
-- Greater Eternal Wand (1248515), taught by Formula: Greater Eternal Wand
-- Enchant Gloves - Advanced Skinning (1248528), taught by Formula: Enchant Gloves - Advanced Skinning
 - Wisplight Lantern (1277781), taught by Formula: Wisplight Lantern
-- Torch of Light (1306520), taught by Formula: Torch of Light
-- Steadfast Libram (1306521), taught by Formula: Steadfast Libram
-- Totem of Urgency (1306523), taught by Formula: Totem of Urgency
-- Idol of Swiftness (1306524), taught by Formula: Idol of Swiftness
-- Idol of the Ursine Twins (1306525), taught by Formula: Idol of the Ursine Twins
 
-### Faction assumed (54)
+### Faction assumed (109)
 
 In the addon for both factions, because the real one is not known.
 
@@ -1068,37 +824,83 @@ In the addon for both factions, because the real one is not known.
 - Enchant Cloak - Minor Agility (13419): drop Stormsnout
 - Enchant Shield - Lesser Protection (13464): drop Venture Co. Enforcer
 - Enchant Cloak - Lesser Shadow Resistance (13522): drop Agam'ar
+- Enchant Gloves - Mining (13612): drop Balgaras the Foul
+- Enchant Gloves - Mining (13612): drop Dark Iron Demolitionist
+- Enchant Gloves - Mining (13612): drop Dark Iron Dwarf
+- Enchant Gloves - Mining (13612): drop Dark Iron Saboteur
+- Enchant Gloves - Mining (13612): drop Dark Iron Tunneler
+- Enchant Gloves - Herbalism (13617): drop Blackened Ancient
+- Enchant Gloves - Herbalism (13617): drop Charred Ancient
+- Enchant Gloves - Herbalism (13617): drop Crazed Ancient
+- Enchant Gloves - Herbalism (13617): drop Vengeful Ancient
+- Enchant Gloves - Herbalism (13617): drop Withered Ancient
 - Enchant Gloves - Fishing (13620): drop Torn Fin Oracle
 - Enchant Weapon - Lesser Beastslayer (13653): drop Skeletal Warder
 - Enchant Weapon - Lesser Beastslayer (13653): drop Thistlefur Den Watcher
 - Enchant Weapon - Lesser Elemental Slayer (13655): drop Caverndeep Burrower
+- Enchant Gloves - Skinning (13698): drop Nimar the Slayer
+- Enchant Gloves - Skinning (13698): drop Witherbark Berserker
+- Enchant Gloves - Skinning (13698): drop Witherbark Headhunter
+- Enchant Gloves - Skinning (13698): drop Witherbark Shadow Hunter
+- Enchant Gloves - Skinning (13698): drop Zalas Witherbark
 - Enchant Shield - Stamina (13817): drop Syndicate Pathstalker
 - Enchant Gloves - Advanced Mining (13841): drop Venture Co. Strip Miner
 - Enchant Bracer - Greater Spirit (13846): drop Stonevault Bonesnapper
+- Enchant Gloves - Advanced Herbalism (13868): drop Mire Lord
+- Enchant Gloves - Advanced Herbalism (13868): drop Molt Thorn
+- Enchant Gloves - Advanced Herbalism (13868): drop Swampwalker
+- Enchant Gloves - Advanced Herbalism (13868): drop Swampwalker Elder
+- Enchant Gloves - Advanced Herbalism (13868): drop Tangled Horror
+- Enchant Cloak - Lesser Agility (13882): drop Syndicate Assassin
+- Enchant Cloak - Lesser Agility (13882): drop Wastewander Assassin
+- Enchant Cloak - Lesser Agility (13882): drop Wastewander Scofflaw
 - Enchant Weapon - Fiery Weapon (13898): drop Pyromancer Loregrain
 - Enchant Bracer - Greater Stamina (13945): drop Greater Rock Elemental
 - Enchant Bracer - Greater Stamina (13945): drop Woodpaw Mystic
 - Smoking Heart of the Mountain (15596): drop Lord Roccor
+- Enchant Bracer - Greater Intellect (20008): drop Vilebranch Shadowcaster
+- Enchant Bracer - Superior Strength (20010): drop Deadwind Warlock
 - Enchant Bracer - Superior Stamina (20011): drop Crimson Defender
 - Enchant Bracer - Superior Stamina (20011): drop Crimson Gallant
 - Enchant Bracer - Superior Stamina (20011): drop Seeping Slime
 - Enchant Bracer - Superior Stamina (20011): world
+- Enchant Gloves - Greater Agility (20012): drop Legashi Rogue
 - Enchant Gloves - Greater Strength (20013): drop Lower Blackrock Spire
 - Enchant Cloak - Greater Resistance (20014): drop Atal'ai Witch Doctor
+- Enchant Shield - Superior Spirit (20016): drop Scarlet Warder
 - Enchant Boots - Greater Agility (20023): drop Blackmaw Thrall
+- Enchant Chest - Major Intellect (20028): drop Scarlet Enchanter
+- Enchant Weapon - Icy Chill (20029): drop Anguished Highborne
 - Enchant 2H Weapon - Superior Impact (20030): drop Upper Blackrock Spire
 - Enchant 2H Weapon - Superior Impact (20030): drop Blackhand Elite
 - Enchant Weapon - Superior Striking (20031): drop Lower Blackrock Spire
 - Enchant Weapon - Lifestealing (20032): drop Scholomance
 - Enchant Weapon - Unholy Weapon (20033): drop Stratholme (Main Gate)
 - Enchant Weapon - Unholy Weapon (20033): drop Stratholme (Service Gate)
+- Enchant Weapon - Crusader (20034): drop Scarlet Archmage
+- Enchant Weapon - Crusader (20034): drop Scarlet Spellbinder
 - Enchant 2H Weapon - Major Spirit (20035): drop Scholomance
 - Enchant 2H Weapon - Major Intellect (20036): drop Stratholme (Main Gate)
 - Enchant 2H Weapon - Major Intellect (20036): drop Stratholme (Service Gate)
+- Enchant Weapon - Winter's Might (21931): quest A Ticking Present
 - Enchant Weapon - Agility (23800): vendor Meilosh
+- Enchant Gloves - Threat (25072): drop Emperor Vek'nilash
+- Enchant Cloak - Subtlety (25084): drop Emperor Vek'lor
 - Enchant 2H Weapon - Agility (27837): vendor Meilosh
+- Enchant Bracer - Minor Intellect (1248458): drop Coastal Frenzy
+- Enchant Bracer - Minor Intellect (1248458): drop Vile Fin Tidehunter
+- Enchant Bracer - Minor Healing Power (1248459): drop Dark Strand Cultist
 - Enchant Bracer - Lesser Agility (1248460): vendor Gorhak
+- Twisted Nether Wand (1248461): drop Boulderfist Magus
+- Enchant Bracer - Agility (1248497): drop Mage Hunter
 - Enchant Bracer - Lesser Healing Power (1248498): vendor Gorhak
+- Enchant Bracer - Greater Agility (1248500): drop Deadwood Gardener
+- Lesser Eternal Wand (1248505): drop Muculent Ooze
+- Dreambough Wand (1248509): drop Dustbelcher Ogre Mage
+- Enchant 2H Weapon - Lesser Agility (1248510): drop Firemane Scout
+- Enchant 2H Weapon - Lesser Strength (1248511): drop Hatecrest Sorceress
+- Greater Eternal Wand (1248515): drop Flamekin Torcher
+- Enchant Gloves - Advanced Skinning (1248528): drop Spitelash Myrmidon
 - Enchant Bracer - Superior Agility (1248599): drop Stratholme (Main Gate)
 - Enchant Bracer - Superior Agility (1248599): drop Thuzadin Acolyte
 - Enchant 2H Weapon - Strength (1248668): drop Scholomance
@@ -1110,7 +912,16 @@ In the addon for both factions, because the real one is not known.
 - Arcane Salvager (1263056): drop Charlga Razorflank
 - Arcane Forge (1263082): drop Nanaya
 - Enchant Gloves - Lotus Claw (1294054): vendor Dala Fairmaw
+- Steadfast Libram (1306521): drop Blackmaw Augur
+- Steadfast Libram (1306521): drop Blackmaw Warrior
+- Steadfast Libram (1306521): drop Druid of the Talon
+- Steadfast Libram (1306521): drop Frost Elemental
+- Steadfast Libram (1306521): drop Frostsaber
 - Libram of Infusion (1306522): drop Elder Nightsaber
+- Totem of Urgency (1306523): drop Deathvenom Crawler
+- Totem of Urgency (1306523): drop Druid of the Talon
+- Totem of Urgency (1306523): drop Frost Elemental
+- Totem of Urgency (1306523): drop Frostsaber
 
 ### Source for one faction only (1)
 
@@ -1118,36 +929,29 @@ May be right, or the other faction's source is missing.
 
 - Enchant Chest - Lesser Intellect (7776): Horde only
 
-### Missing details (119)
+### Missing details (101)
 
 In the addon, but something about the source is not known.
 
 - Enchant Chest - Inferior Stamina (7420): trainer names and places
 - Enchant Chest - Minor Absorption (7426): trainer names and places
-- Enchant Chest - Minor Intellect (7443): price (Jessara Cordell, Kithas, Nata Dawnstrider)
 - Enchant Cloak - Minor Resistance (7454): trainer names and places
 - Enchant Bracer - Minor Stamina (7457): trainer names and places
 - Enchant 2H Weapon - Minor Impact (7745): trainer names and places
 - Enchant Chest - Lesser Stamina (7748): trainer names and places
 - Enchant Cloak - Minor Protection (7771): trainer names and places
-- Enchant Chest - Lesser Intellect (7776): price (Kithas, Lilly)
 - Enchant Bracer - Minor Agility (7779): trainer names and places
 - Enchant Weapon - Minor Striking (7788): trainer names and places
-- Enchant 2H Weapon - Lesser Intellect (7793): price (Kithas, Nata Dawnstrider, Tilli Thistlefuzz)
 - Runed Silver Rod (7795): trainer names and places
 - Enchant Chest - Stamina (7857): trainer names and places
-- Enchant Bracer - Lesser Spirit (7859): zone and coordinates (Solid Chest)
 - Enchant Cloak - Lesser Fire Resistance (7861): trainer names and places
 - Enchant Boots - Minor Stamina (7863): trainer names and places
-- Enchant Boots - Minor Agility (7867): price (Nata Dawnstrider, Zixil)
 - Enchant Shield - Minor Stamina (13378): trainer names and places
-- Enchant Cloak - Minor Agility (13419): price (Dalria, Kulwia)
 - Enchant Cloak - Lesser Protection (13421): trainer names and places
 - Enchant Shield - Lesser Spirit (13485): trainer names and places
 - Enchant Bracer - Lesser Stamina (13501): trainer names and places
 - Enchant Weapon - Lesser Striking (13503): trainer names and places
 - Enchant 2H Weapon - Lesser Impact (13529): trainer names and places
-- Enchant Bracer - Lesser Strength (13536): price (Dalria, Kulwia)
 - Enchant Chest - Lesser Absorption (13538): trainer names and places
 - Enchant Chest - Intellect (13607): trainer names and places
 - Enchant Bracer - Lesser Intellect (13622): trainer names and places
@@ -1159,7 +963,6 @@ In the addon, but something about the source is not known.
 - Enchant Chest - Greater Stamina (13640): trainer names and places
 - Enchant Bracer - Spirit (13642): trainer names and places
 - Enchant Boots - Lesser Stamina (13644): trainer names and places
-- Enchant Bracer - Lesser Deflection (13646): price (Keena, Micha Yance)
 - Enchant Bracer - Stamina (13648): trainer names and places
 - Enchant Cloak - Fire Resistance (13657): trainer names and places
 - Enchant Shield - Spirit (13659): trainer names and places
@@ -1177,26 +980,15 @@ In the addon, but something about the source is not known.
 - Enchant Chest - Superior Stamina (13858): trainer names and places
 - Enchant Gloves - Strength (13887): trainer names and places
 - Enchant Boots - Minor Speed (13890): trainer names and places
-- Enchant Bracer - Deflection (13931): price (Banalash, Mythrin'dir)
 - Lesser Magic Wand (14293): trainer names and places
 - Greater Magic Wand (14807): trainer names and places
 - Lesser Mystic Wand (14809): trainer names and places
 - Greater Mystic Wand (14810): trainer names and places
-- Enchant Cloak - Superior Defense (20015): price (Lorelae Wintersong)
-- Enchant Shield - Greater Stamina (20017): price (Daniel Bartlett, Mythrin'dir)
-- Enchant Chest - Major Stamina (20026): price (Qia)
-- Runed Arcanite Rod (20051): price (Lorelae Wintersong)
-- Enchant Weapon - Agility (23800): price (Meilosh)
-- Enchant Bracer - Mana Regeneration (23801): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Enchant Bracer - Healing Power (23802): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Enchant Cloak - Greater Fire Resistance (25081): price (Kania)
-- Enchant Cloak - Greater Nature Resistance (25082): price (Kania)
-- Minor Wizard Oil (25124): price (Jessara Cordell, Kithas, Nata Dawnstrider)
-- Minor Mana Oil (25125): price (Jessara Cordell, Kithas, Nata Dawnstrider)
-- Lesser Wizard Oil (25126): price (Jessara Cordell, Kithas, Nata Dawnstrider)
-- Lesser Mana Oil (25127): price (Kania)
-- Wizard Oil (25128): price (Kania)
-- Enchant 2H Weapon - Agility (27837): price (Meilosh)
+- Enchant Weapon - Strength (23799): coordinates (Lokhtos Darkbargainer)
+- Enchant Weapon - Mighty Spirit (23803): coordinates (Lokhtos Darkbargainer)
+- Enchant Weapon - Mighty Intellect (23804): coordinates (Lokhtos Darkbargainer)
+- Enchant Gloves - Threat (25072): zone and coordinates (Emperor Vek'nilash)
+- Enchant Cloak - Subtlety (25084): zone and coordinates (Emperor Vek'lor)
 - Enchant Gloves - Holy Power (1213622): price (Alynsia, Beneris)
 - Enchant Gloves - Arcane Power (1213626): price (Alynsia, Beneris)
 - Enchant Off-Hand - Wisdom (1219579): price (Alynsia, Beneris)
@@ -1239,118 +1031,54 @@ In the addon, but something about the source is not known.
 - Idol of the Dream (1249128): price (Alynsia, Beneris)
 - Libram of Holy Alacrity (1249152): price (Alynsia, Beneris)
 - Totem of Thunder (1249154): price (Alynsia, Beneris)
-- Enchant Gloves - Lotus Claw (1294054): price (Dala Fairmaw)
+- Steadfast Libram (1306521): zone and coordinates (Blackmaw Augur, Blackmaw Warrior, Frost Elemental)
+- Totem of Urgency (1306523): zone and coordinates (Deathvenom Crawler, Frost Elemental)
 - Enchant Boots - Speed (1328948): price (Alynsia, Beneris)
 
 ## Engineering
 
-248 recipes in the addon, 155 with a source. 218 of 218 sources have not been checked in game.
+248 recipes in the addon, 220 with a source. 302 of 302 sources have not been checked in game.
 
 ### Not confirmed to exist (15)
 
 In the addon, but the game files suggest that they may be unused.
 
-- Goblin Construction Helmet (12718): teaching item looks unused
-- The Big One (12754): teaching item looks unused
-- Goblin Bomb Dispenser (12755): teaching item looks unused
-- Goblin Rocket Helmet (12758): teaching item looks unused
-- Gnomish Death Ray (12759): teaching item looks unused
-- Goblin Sapper Charge (12760): teaching item looks unused
-- Gnomish Goggles (12897): teaching item looks unused
-- Gnomish Shrink Ray (12899): teaching item looks unused
-- Gnomish Net-o-Matic Projector (12902): teaching item looks unused
-- Gnomish Harm Prevention Belt (12903): teaching item looks unused
-- Gnomish Rocket Boots (12905): teaching item looks unused
-- Gnomish Battle Chicken (12906): teaching item looks unused
-- Gnomish Mind Control Cap (12907): teaching item looks unused
-- Goblin Dragon Gun (12908): teaching item looks unused
+- Goblin Construction Helmet (12718): teaching item looks unused, but has a source
+- The Big One (12754): teaching item looks unused, but has a source
+- Goblin Bomb Dispenser (12755): teaching item looks unused, but has a source
+- Goblin Rocket Helmet (12758): teaching item looks unused, but has a source
+- Gnomish Death Ray (12759): teaching item looks unused, but has a source
+- Goblin Sapper Charge (12760): teaching item looks unused, but has a source
+- Gnomish Goggles (12897): teaching item looks unused, but has a source
+- Gnomish Shrink Ray (12899): teaching item looks unused, but has a source
+- Gnomish Net-o-Matic Projector (12902): teaching item looks unused, but has a source
+- Gnomish Harm Prevention Belt (12903): teaching item looks unused, but has a source
+- Gnomish Rocket Boots (12905): teaching item looks unused, but has a source
+- Gnomish Battle Chicken (12906): teaching item looks unused, but has a source
+- Gnomish Mind Control Cap (12907): teaching item looks unused, but has a source
+- Goblin Dragon Gun (12908): teaching item looks unused, but has a source
 - 9-60 Battery Pack (1293088): teaching item looks unused, but has a source
 
-### No source (93)
+### No source (28)
 
 The addon says that the source is unknown.
 
-- Bright-Eye Goggles (12587), taught by Schematic: Bright-Eye Goggles
-- Catseye Ultra Goggles (12607), taught by Schematic: Catseye Ultra Goggles
-- Spellpower Goggles Xtreme (12615), taught by Schematic: Spellpower Goggles Xtreme
-- Sniper Scope (12620), taught by Schematic: Sniper Scope
-- Goblin Rocket Fuel Recipe (12715)
 - Goblin Mortar (12716)
-- Goblin Mining Helmet (12717), taught by Schematic: Goblin Mining Helmet
-- Goblin Construction Helmet (12718)
 - Explosive Arrow (12719)
 - Goblin "Boom" Box (12720)
 - Goblin Radio (12722)
-- The Big One (12754)
-- Goblin Bomb Dispenser (12755)
-- Goblin Rocket Helmet (12758)
-- Gnomish Death Ray (12759)
-- Goblin Sapper Charge (12760)
-- Inlaid Mithril Cylinder Plans (12895)
-- Gnomish Goggles (12897)
-- Gnomish Shrink Ray (12899)
 - Mobile Alarm (12900)
-- Gnomish Net-o-Matic Projector (12902)
-- Gnomish Harm Prevention Belt (12903)
 - Gnomish Ham Radio (12904)
-- Gnomish Rocket Boots (12905)
-- Gnomish Battle Chicken (12906)
-- Gnomish Mind Control Cap (12907)
-- Goblin Dragon Gun (12908)
-- The Mortar: Reloaded (13240)
-- Lifelike Mechanical Toad (19793), taught by Schematic: Lifelike Mechanical Toad
-- Spellpower Goggles Xtreme Plus (19794), taught by Schematic: Spellpower Goggles Xtreme Plus
-- Arcanite Dragonling (19830), taught by Schematic: Arcanite Dragonling
-- Arcane Bomb (19831), taught by Schematic: Arcane Bomb
-- Flawless Arcanite Rifle (19833), taught by Schematic: Flawless Arcanite Rifle
-- Snowmaster 9000 (21940), taught by Schematic: Snowmaster 9000
 - Field Repair Bot 74A (22704), taught by Schematic: Field Repair Bot 74A
-- Biznicks 247x128 Accurascope (22793), taught by Schematic: Biznicks 247x128 Accurascope
-- Core Marksman Rifle (22795), taught by Schematic: Core Marksman Rifle
 - Dimensional Ripper - Everlook (23486)
 - Ultrasafe Transporter - Gadgetzan (23489)
-- Bloodvine Goggles (24356), taught by Schematic: Bloodvine Goggles
-- Bloodvine Lens (24357), taught by Schematic: Bloodvine Lens
 - Tranquil Mechanical Yeti (26011)
-- Small Blue Rocket (26416), taught by Schematic: Small Blue Rocket
-- Small Green Rocket (26417), taught by Schematic: Small Green Rocket
-- Small Red Rocket (26418), taught by Schematic: Small Red Rocket
-- Large Blue Rocket (26420), taught by Schematic: Large Blue Rocket
-- Large Green Rocket (26421), taught by Schematic: Large Green Rocket
-- Large Red Rocket (26422), taught by Schematic: Large Red Rocket
-- Blue Rocket Cluster (26423), taught by Schematic: Blue Rocket Cluster
-- Green Rocket Cluster (26424), taught by Schematic: Green Rocket Cluster
-- Red Rocket Cluster (26425), taught by Schematic: Red Rocket Cluster
-- Large Blue Rocket Cluster (26426), taught by Schematic: Large Blue Rocket Cluster
-- Large Green Rocket Cluster (26427), taught by Schematic: Large Green Rocket Cluster
-- Large Red Rocket Cluster (26428), taught by Schematic: Large Red Rocket Cluster
-- Shredder Autosalvage Unit (424641), taught by Schematic: Shredder Autosalvage Unit
-- SAF-T Bronze Bomb (1266910), taught by Schematic: SAF-T Bronze Bomb
-- SAF-T Jumbo Dynamite (1266911), taught by Schematic: SAF-T Jumbo Dynamite
-- Shafety Sheep (1266913), taught by Schematic: Shafety Sheep
-- EZ-Thro Bronze Mortar (1266915), taught by Schematic: EZ-Thro Bronze Mortar
-- EZ-Thro Grenade (1266916), taught by Schematic: EZ-Thro Grenade
-- SAF-T Casing (1266917), taught by Schematic: SAF-T Casing
-- EZ-Thro Tru-Trigger (1266921), taught by Schematic: EZ-Thro Tru-Trigger
-- Tru-Trigger Frag Bomb (1266922), taught by Schematic: Tru-Trigger Frag Bomb
-- SAF-T Tube (1266926), taught by Schematic: SAF-T Tube
-- SAF-T Clever Dynamite (1266927), taught by Schematic: SAF-T Clever Dynamite
-- EZ-Thro Shell (1266928), taught by Schematic: EZ-Thro Shell
-- EZ-Thro Thorium Grenade (1266929), taught by Schematic: EZ-Thro Thorium Grenade
-- EZ-Thro Dark Bomb (1266930), taught by Schematic: EZ-Thro Dark Bomb
-- EZ-Thro Mana Bomb (1266931), taught by Schematic: EZ-Thro Mana Bomb
-- SAF-T Emergency Ripper: Everlook (1266933), taught by Schematic: SAF-T Emergency Ripper: Everlook
 - Gnomish Weather Machine (1266939), taught by Schematic: Gnomish Weather Machine
 - SAF-T Nitro Boosts (1266941), taught by Schematic: SAF-T Nitro Boosts
 - EZ-Thro Magnetic Displacer (1266942), taught by Schematic: EZ-Thro Magnetic Displacer
 - SAF-T Teleport (1266943), taught by Schematic: SAF-T Teleport
 - Moongazer's Lens (1277782), taught by Schematic: Moongazer's Lens
-- Swiftfeather Arrow (1293849), taught by Schematic: Swiftfeather Arrow
-- Swiftstrike Shot (1293850), taught by Schematic: Swiftstrike Shot
-- SAF-T Ultra Precision Scope (1306546), taught by Schematic: SAF-T Ultra Precision Scope
-- Hyper Deluxe Sniper Rifle Mk XVII (1306547), taught by Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 - Serrated Strap (1308182), taught by Schematic: Serrated Strap
-- Unsanctified Grenade (1317270), taught by Schematic: Unsanctified Grenade
 - Small Purple Rocket (1319154), taught by Schematic: Small Purple Rocket
 - Small White Rocket (1319155), taught by Schematic: Small White Rocket
 - Small Yellow Rocket (1319156), taught by Schematic: Small Yellow Rocket
@@ -1364,7 +1092,7 @@ The addon says that the source is unknown.
 - Large White Rocket Cluster (1319164), taught by Schematic: Large White Rocket Cluster
 - Large Yellow Rocket Cluster (1319165), taught by Schematic: Large Yellow Rocket Cluster
 
-### Faction assumed (58)
+### Faction assumed (81)
 
 In the addon for both factions, because the real one is not known.
 
@@ -1399,12 +1127,18 @@ In the addon for both factions, because the real one is not known.
 - Pet Bombling (15628): drop Mekgineer Thermaplugg
 - Lil' Smoky (15633): drop Gnomeregan
 - Thorium Rifle (19792): drop Krol'dok Brute
+- Lifelike Mechanical Toad (19793): object Large Mithril Bound Chest
+- Lifelike Mechanical Toad (19793): object Large Solid Chest
+- Spellpower Goggles Xtreme Plus (19794): drop Spitelash Siren
 - Dark Iron Rifle (19796): drop Blackrock Depths
 - Dark Iron Bomb (19799): drop Weapon Technician
 - Thorium Shells (19800): drop Bloated Grizzly
 - Voice Amplification Modulator (19819): drop Stratholme (Main Gate)
 - Voice Amplification Modulator (19819): drop Stratholme (Service Gate)
 - Master Engineer's Goggles (19825): drop Blackrock Depths
+- Arcanite Dragonling (19830): drop Cobalt Mageweaver
+- Flawless Arcanite Rifle (19833): drop Mossflayer Shadowhunter
+- Snowmaster 9000 (21940): quest A Ticking Present
 - Force Reactive Disk (22797): drop The Barrow Deeps
 - Goblin Jumper Cables XL (23078): drop Plugger Spazzring
 - Major Recombobulator (23079): object Gordok Tribute
@@ -1415,10 +1149,26 @@ In the addon for both factions, because the real one is not known.
 - World Enlarger (23129): drop Weapon Technician
 - Firework Launcher (26442): quest Firework Launcher
 - Firework Cluster Launcher (26443): quest Cluster Launcher
+- Shredder Autosalvage Unit (424641): drop Sneed
 - Repair Bot (1263034): drop Sneed
 - Anarchist's Workbench (1263083): drop Ezra Grimm
+- SAF-T Bronze Bomb (1266910): drop Scarlet Scout
+- SAF-T Jumbo Dynamite (1266911): drop Dark Iron Demolitionist
+- Shafety Sheep (1266913): drop Venture Co. Miner
+- EZ-Thro Bronze Mortar (1266915): drop Boulderfist Shaman
+- EZ-Thro Grenade (1266916): drop Shadowforge Geologist
+- SAF-T Casing (1266917): drop Dark Iron Geologist
 - SAF-T Bomb (1266918): drop Wastewander Thief
+- EZ-Thro Tru-Trigger (1266921): drop Jade Ooze
+- Tru-Trigger Frag Bomb (1266922): drop Dunemaul Brute
+- SAF-T Tube (1266926): drop Thaurissan Firewalker
+- SAF-T Clever Dynamite (1266927): drop Firegut Ogre
+- EZ-Thro Shell (1266928): drop Deadwind Warlock
+- EZ-Thro Thorium Grenade (1266929): drop Scourge Guard
+- EZ-Thro Dark Bomb (1266930): drop Abomination
+- EZ-Thro Mana Bomb (1266931): drop Jaedenar Legionnaire
 - EZ-Thro Field Transporter: Gadgetzan (1266932): drop Spectral Tutor
+- SAF-T Emergency Ripper: Everlook (1266933): drop Crimson Inquisitor
 - EZ and SAF Field Transporter: Mt. Hyjal (1266934): drop Blackmaw Hold
 - EZ and SAF Field Transporter: Mt. Hyjal (1266934): drop Blackmaw Headhunter
 - Centaur Banner Deployment Device (1286792): quest Gizmo for Warug
@@ -1426,6 +1176,7 @@ In the addon for both factions, because the real one is not known.
 - Hoof-Shaped Foot Pedal (1286796): quest Gizmo for Warug
 - Hoof-Shaped Foot Pedal (1286796): vendor Gorhak
 - 9-60 Battery Pack (1293088): drop Crowd Pummeler 9-60
+- Unsanctified Grenade (1317270): drop Crushridge Warmonger
 
 ### Source for one faction only (4)
 
@@ -1436,7 +1187,7 @@ May be right, or the other faction's source is missing.
 - Blue Firework (23067): Alliance only
 - Harvester Override Signalcaster (1302161): Alliance only
 
-### Missing details (115)
+### Missing details (89)
 
 In the addon, but something about the source is not known.
 
@@ -1453,7 +1204,6 @@ In the addon, but something about the source is not known.
 - Deadly Blunderbuss (3936): trainer names and places
 - Large Copper Bomb (3937): trainer names and places
 - Bronze Tube (3938): trainer names and places
-- Lovingly Crafted Boomstick (3939): price (Fradd Swiftgear, Jinky Twizzlefixxit)
 - Small Bronze Bomb (3941): trainer names and places
 - Whirring Bronze Gizmo (3942): trainer names and places
 - Heavy Blasting Powder (3945): trainer names and places
@@ -1461,29 +1211,22 @@ In the addon, but something about the source is not known.
 - Crafted Solid Shot (3947): trainer names and places
 - Silver-plated Shotgun (3949): trainer names and places
 - Big Bronze Bomb (3950): trainer names and places
-- Minor Recombobulator (3952): price (Fradd Swiftgear)
 - Bronze Framework (3953): trainer names and places
 - Explosive Sheep (3955): trainer names and places
 - Green Tinted Goggles (3956): trainer names and places
-- Ice Deflector (3957): price (Rizz Loosebolt, Super-Seller 680)
 - Iron Strut (3958): trainer names and places
 - Gyrochronatom (3961): trainer names and places
 - Iron Grenade (3962): trainer names and places
 - Compact Harvest Reaper Kit (3963): trainer names and places
 - Advanced Target Dummy (3965): trainer names and places
 - Big Iron Bomb (3967): trainer names and places
-- Mechanical Dragonling (3969): name, price, zone and coordinates (vendor 2687)
-- Gnomish Cloaking Device (3971): price (Zan Shivsproket)
 - Silver Contact (3973): trainer names and places
 - Crude Scope (3977): trainer names and places
 - Standard Scope (3978): trainer names and places
-- Accurate Scope (3979): price (Mazk Snipeshot, Super-Seller 680)
 - Ornate Spyglass (6458): trainer names and places
 - Arclight Spanner (7430): trainer names and places
 - Practice Lock (8334): trainer names and places
-- Gnomish Universal Remote (9269): price (Gearcutter Cogspinner, Jinky Twizzlefixxit)
 - Aquadynamic Fish Attractor (9271): trainer names and places
-- Goblin Jumper Cables (9273): price (Kzixx, Veenix, Zixil)
 - Gold Power Core (12584): trainer names and places
 - Solid Blasting Powder (12585): trainer names and places
 - Solid Dynamite (12586): trainer names and places
@@ -1493,34 +1236,19 @@ In the addon, but something about the source is not known.
 - Fire Goggles (12594): trainer names and places
 - Mithril Blunderbuss (12595): trainer names and places
 - Hi-Impact Mithril Slugs (12596): trainer names and places
-- Deadly Scope (12597): name, price, zone and coordinates (vendor 8679); price (Yuka Screwspigot)
 - Mithril Casing (12599): trainer names and places
 - Mithril Frag Bomb (12603): trainer names and places
-- Deepdive Helmet (12617): name, price, zone and coordinates (vendor 8678)
 - Rose Colored Goggles (12618): trainer names and places
 - Hi-Explosive Bomb (12619): trainer names and places
 - Mithril Gyro-Shot (12621): trainer names and places
 - Green Lens (12622): trainer names and places
-- Mithril Mechanical Dragonling (12624): price (Ruppo Zipcoil)
+- Goblin Mining Helmet (12717): price (Maximillian "The Greaser")
+- Inlaid Mithril Cylinder Plans (12895): trainer names and places
 - Mechanical Repair Kit (15255): trainer names and places
 - Salt Shaker (19567): trainer names and places
 - Dense Blasting Powder (19788): trainer names and places
-- Thorium Grenade (19790): price (Gearcutter Cogspinner, Sovik)
-- Thorium Widget (19791): price (Gearcutter Cogspinner, Sovik)
-- Thorium Tube (19795): price (Kor'gar, Xizzer Fizzbolt)
-- Masterwork Target Dummy (19814): price (Kor'gar, Xizzer Fizzbolt)
-- Delicate Arcanite Converter (19815): price (Xizzer Fizzbolt)
-- Red Firework (23066): price (Sovik)
-- Blue Firework (23067): price (Darian Singh, Gearcutter Cogspinner)
-- Green Firework (23068): price (Crazk Sparks, Gagsprocket)
-- EZ-Thro Dynamite II (23069): price (Blizrik Buckshot, Fizzix Boomshot)
+- Lifelike Mechanical Toad (19793): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Dense Dynamite (23070): trainer names and places
-- Truesilver Transformer (23071): price (Mazk Snipeshot)
-- Gyrofreeze Ice Reflector (23077): price (Xizzer Fizzbolt)
-- Powerful Seaforium Charge (23080): price (Xizzer Fizzbolt)
-- Snake Burst Firework (23507): price (Zorbin Fandazzle)
-- Firework Launcher (26442): zone and coordinates (Firework Launcher)
-- Firework Cluster Launcher (26443): zone and coordinates (Cluster Launcher)
 - Steam Tonk Controller (28327): price (Gelvas Grimegate)
 - Reagent Bot (1230656): trainer names and places
 - Sandpaper (1249634): trainer names and places
@@ -1535,10 +1263,7 @@ In the addon, but something about the source is not known.
 - Emergency Field Cloak (1266919): price (Fizzlefuse, Fritz Fizzle)
 - Compact Critter Carrier (1266920): price (Fizzlefuse, Fritz Fizzle)
 - SAF-T Disposable Parachute (1266923): price (Fizzlefuse, Fritz Fizzle)
-- Gnomish Army Knife (1266924): price (Fizzlefuse, Fritz Fizzle)
-- Loot-A-Rang (1266925): price (Fizzlefuse, Fritz Fizzle)
 - Ultrasafe Rechargeable Battery (1266935): price (Fizzlefuse, Fritz Fizzle)
-- Dimensional Transporter - Mt. Hyjal (1266936): price (Pexmit)
 - Gnomish Poultryizer (1266937): price (Fizzlefuse, Fritz Fizzle)
 - Ultralight Goblin Glider (1266938): price (Fizzlefuse, Fritz Fizzle)
 - Stealthman 52 (1266940): price (Fizzlefuse, Fritz Fizzle)
@@ -1558,19 +1283,24 @@ In the addon, but something about the source is not known.
 
 ## Herbalism
 
-3 recipes in the addon, 0 with a source. 0 of 0 sources have not been checked in game.
+3 recipes in the addon, 3 with a source. 3 of 3 sources have not been checked in game.
 
-### No source (3)
+### Faction assumed (2)
 
-The addon says that the source is unknown.
+In the addon for both factions, because the real one is not known.
 
-- Incense Candle (1229705)
-- Greenhouse (1262980), taught by Blueprint: Greenhouse
-- Seed Hybridizer (1263070), taught by Blueprint: Seed Hybridizer
+- Greenhouse (1262980): drop Shadetooth
+- Seed Hybridizer (1263070): drop Tendris Warpwood
+
+### Source for one faction only (1)
+
+May be right, or the other faction's source is missing.
+
+- Incense Candle (1229705): Horde only
 
 ## Leatherworking
 
-514 recipes in the addon, 385 with a source. 582 of 582 sources have not been checked in game.
+514 recipes in the addon, 504 with a source. 724 of 724 sources have not been checked in game.
 
 ### Not confirmed to exist (18)
 
@@ -1578,158 +1308,39 @@ In the addon, but the game files suggest that they may be unused.
 
 - Onyxia Scale Cloak (19093): teaching item looks unused
 - Onyxia Scale Breastplate (19106): teaching item looks unused
-- Dreamscale Breastplate (24703): teaching item looks unused
-- Spitfire Bracers (24846): teaching item looks unused
-- Spitfire Gauntlets (24847): teaching item looks unused
-- Spitfire Breastplate (24848): teaching item looks unused
-- Sandstalker Bracers (24849): teaching item looks unused
-- Sandstalker Gauntlets (24850): teaching item looks unused
-- Sandstalker Breastplate (24851): teaching item looks unused
+- Dreamscale Breastplate (24703): teaching item looks unused, but has a source
+- Spitfire Bracers (24846): teaching item looks unused, but has a source
+- Spitfire Gauntlets (24847): teaching item looks unused, but has a source
+- Spitfire Breastplate (24848): teaching item looks unused, but has a source
+- Sandstalker Bracers (24849): teaching item looks unused, but has a source
+- Sandstalker Gauntlets (24850): teaching item looks unused, but has a source
+- Sandstalker Breastplate (24851): teaching item looks unused, but has a source
 - Polar Tunic (28219): teaching item looks unused
 - Polar Gloves (28220): teaching item looks unused
 - Polar Bracers (28221): teaching item looks unused
 - Icy Scale Breastplate (28222): teaching item looks unused
 - Icy Scale Gauntlets (28223): teaching item looks unused
 - Icy Scale Bracers (28224): teaching item looks unused
-- Bramblewood Helm (28472): teaching item looks unused
-- Bramblewood Boots (28473): teaching item looks unused
-- Bramblewood Belt (28474): teaching item looks unused
+- Bramblewood Helm (28472): teaching item looks unused, but has a source
+- Bramblewood Boots (28473): teaching item looks unused, but has a source
+- Bramblewood Belt (28474): teaching item looks unused, but has a source
 
-### No source (129)
+### No source (10)
 
 The addon says that the source is unknown.
 
-- White Leather Jerkin (2163), taught by Pattern: White Leather Jerkin
-- Dark Leather Gloves (3765), taught by Pattern: Dark Leather Gloves
-- Guardian Belt (3775), taught by Pattern: Guardian Belt
-- Barbaric Belt (3779), taught by Pattern: Barbaric Belt
-- Rugged Leather Pants (9064), taught by Pattern: Rugged Leather Pants
-- Herbalist's Gloves (9146), taught by Pattern: Herbalist's Gloves
-- Pilferer's Gloves (9148), taught by Pattern: Pilferer's Gloves
-- Green Whelp Armor (9197), taught by Pattern: Green Whelp Armor
-- Dusky Boots (9207), taught by Pattern: Dusky Boots
-- Comfortable Leather Hat (10490), taught by Pattern: Comfortable Leather Hat
-- Big Voodoo Robe (10520), taught by Pattern: Big Voodoo Robe
-- Big Voodoo Pants (10560), taught by Pattern: Big Voodoo Pants
-- Dragonscale Gauntlets (10619)
-- Wolfshead Helm (10621)
-- Gauntlets of the Sea (10630)
-- Helm of Fire (10632)
-- Feathered Breastplate (10647)
-- Dragonscale Breastplate (10650)
-- Wildthorn Mail (16650), taught by Pattern: Wildthorn Mail
-- Helm of the Great Chief (16728), taught by Pattern: Helm of the Great Chief
-- Heavy Scorpid Vest (19051), taught by Pattern: Heavy Scorpid Vest
-- Wicked Leather Bracers (19052), taught by Pattern: Wicked Leather Bracers
-- Runic Leather Gauntlets (19055), taught by Pattern: Runic Leather Gauntlets
-- Volcanic Leggings (19059), taught by Pattern: Volcanic Leggings
-- Chimeric Boots (19063), taught by Pattern: Chimeric Boots
-- Heavy Scorpid Gauntlets (19064), taught by Pattern: Heavy Scorpid Gauntlets
-- Runic Leather Bracers (19065), taught by Pattern: Runic Leather Bracers
-- Heavy Scorpid Belt (19070), taught by Pattern: Heavy Scorpid Belt
-- Wicked Leather Headband (19071), taught by Pattern: Wicked Leather Headband
-- Heavy Scorpid Leggings (19075), taught by Pattern: Heavy Scorpid Leggings
-- Living Leggings (19078), taught by Pattern: Living Leggings
-- Stormshroud Armor (19079), taught by Pattern: Stormshroud Armor
-- Chimeric Vest (19081), taught by Pattern: Chimeric Vest
-- Blue Dragonscale Shoulders (19089), taught by Pattern: Blue Dragonscale Shoulders
-- Stormshroud Shoulders (19090), taught by Pattern: Stormshroud Shoulders
 - Onyxia Scale Cloak (19093)
-- Living Breastplate (19095), taught by Pattern: Living Breastplate
-- Devilsaur Leggings (19097), taught by Pattern: Devilsaur Leggings
-- Heavy Scorpid Shoulders (19100), taught by Pattern: Heavy Scorpid Shoulders
 - Onyxia Scale Breastplate (19106)
-- Corehound Boots (20853), taught by Pattern: Corehound Boots
-- Molten Helm (20854), taught by Pattern: Molten Helm
-- Black Dragonscale Boots (20855), taught by Pattern: Black Dragonscale Boots
-- Gloves of the Greatfather (21943), taught by Pattern: Gloves of the Greatfather
-- Core Armor Kit (22727), taught by Pattern: Core Armor Kit
 - Gordok Ogre Suit (22815)
-- Lava Belt (23707), taught by Pattern: Lava Belt
-- Chromatic Gauntlets (23708), taught by Pattern: Chromatic Gauntlets
-- Corehound Belt (23709), taught by Pattern: Corehound Belt
-- Molten Belt (23710), taught by Pattern: Molten Belt
-- Primal Batskin Jerkin (24121), taught by Pattern: Primal Batskin Jerkin
-- Primal Batskin Gloves (24122), taught by Pattern: Primal Batskin Gloves
-- Primal Batskin Bracers (24123), taught by Pattern: Primal Batskin Bracers
-- Blood Tiger Breastplate (24124), taught by Pattern: Blood Tiger Breastplate
-- Blood Tiger Shoulders (24125), taught by Pattern: Blood Tiger Shoulders
-- Blue Dragonscale Leggings (24654)
-- Green Dragonscale Gauntlets (24655)
-- Dreamscale Breastplate (24703)
-- Spitfire Bracers (24846)
-- Spitfire Gauntlets (24847)
-- Spitfire Breastplate (24848)
-- Sandstalker Bracers (24849)
-- Sandstalker Gauntlets (24850)
-- Sandstalker Breastplate (24851)
-- Stormshroud Gloves (26279), taught by Pattern: Stormshroud Gloves
 - Polar Tunic (28219)
 - Polar Gloves (28220)
 - Polar Bracers (28221)
 - Icy Scale Breastplate (28222)
 - Icy Scale Gauntlets (28223)
 - Icy Scale Bracers (28224)
-- Bramblewood Helm (28472)
-- Bramblewood Boots (28473)
-- Bramblewood Belt (28474)
-- Blue Dragonscale Helm (1254969), taught by Pattern: Blue Dragonscale Helm
-- Charged Scorpid Boots (1254971), taught by Pattern: Charged Scorpid Boots
-- Supple Scorpid Sabatons (1254972), taught by Pattern: Supple Scorpid Sabatons
-- Charged Scorpid Leggings (1254973), taught by Pattern: Charged Scorpid Leggings
-- Charged Scorpid Vest (1254975), taught by Pattern: Charged Scorpid Vest
-- Supple Scorpid Helm (1254976), taught by Pattern: Supple Scorpid Helm
-- Charged Scorpid Gauntlets (1254977), taught by Pattern: Charged Scorpid Gauntlets
-- Supple Scorpid Belt (1254978), taught by Pattern: Supple Scorpid Belt
-- Heavy Scorpid Boots (1254979), taught by Pattern: Heavy Scorpid Boots
-- Supple Scorpid Shoulders (1254981), taught by Pattern: Supple Scorpid Shoulders
-- Skycaller's Mail Gauntlets (1254988), taught by Pattern: Skycaller's Mail Gauntlets
-- Charged Scorpid Shoulders (1254990), taught by Pattern: Charged Scorpid Shoulders
-- Supple Scorpid Bracers (1254991), taught by Pattern: Supple Scorpid Bracers
-- Charged Scorpid Helm (1254992), taught by Pattern: Charged Scorpid Helm
-- Supple Scorpid Leggings (1254993), taught by Pattern: Supple Scorpid Leggings
-- Mender's Mail Boots (1255008), taught by Pattern: Mender's Mail Boots
-- Skycaller's Mail Boots (1255010), taught by Pattern: Skycaller's Mail Boots
-- Stalker's Mail Boots (1255011), taught by Pattern: Stalker's Mail Boots
-- Ironfeather Leggings (1255012), taught by Pattern: Ironfeather Leggings
-- Warbear Helm (1255013), taught by Pattern: Warbear Helm
-- Dawn Armor (1255015), taught by Pattern: Dawn Armor
-- Living Crown (1255016), taught by Pattern: Living Crown
-- Tooled Leather Pants (1255018), taught by Pattern: Tooled Leather Pants
-- Blue Suede Bracers (1255019), taught by Pattern: Blue Suede Bracers
-- Tooled Leather Epaulets (1255020), taught by Pattern: Tooled Leather Epaulets
-- Blue Suede Belt (1255021), taught by Pattern: Blue Suede Belt
-- Tooled Leather Bracers (1255022), taught by Pattern: Tooled Leather Bracers
-- Wicked Leather Shoulders (1255023), taught by Pattern: Wicked Leather Shoulders
-- Tooled Leather Crown (1255025), taught by Pattern: Tooled Leather Crown
-- Blue Suede Shoulders (1255026), taught by Pattern: Blue Suede Shoulders
-- Tooled Leather Gauntlets (1255027), taught by Pattern: Tooled Leather Gauntlets
-- Wicked Leather Boots (1255028), taught by Pattern: Wicked Leather Boots
-- Blue Suede Pants (1255029), taught by Pattern: Blue Suede Pants
-- Mender's Leather Gauntlets (1255036), taught by Pattern: Mender's Leather Gauntlets
-- Prowler's Leather Gauntlets (1255040), taught by Pattern: Prowler's Leather Gauntlets
-- Tooled Leather Boots (1255042), taught by Pattern: Tooled Leather Boots
-- Blue Suede Shoes (1255048), taught by Pattern: Blue Suede Shoes
-- Tooled Leather Belt (1255049), taught by Pattern: Tooled Leather Belt
-- Skulker's Leather Shoes (1255063), taught by Pattern: Skulker's Leather Shoes
-- Wisdom's Leather Helm (1255088), taught by Pattern: Wisdom's Leather Helm
-- Stormrider's Leather Helm (1255089), taught by Pattern: Stormrider's Leather Helm
-- Totemic Leather Helm (1255090), taught by Pattern: Totemic Leather Helm
-- Defender's Leather Helm (1255091), taught by Pattern: Defender's Leather Helm
-- Brawler's Leather Helm (1255093), taught by Pattern: Brawler's Leather Helm
-- Hillman's Leather Boots (1255103), taught by Pattern: Hillman's Leather Boots
-- Wisdom's Leather Pants (1255110), taught by Pattern: Wisdom's Leather Pants
-- Stormrider's Leather Pants (1255111), taught by Pattern: Stormrider's Leather Pants
-- Defender's Leather Pants (1255113), taught by Pattern: Defender's Leather Pants
 - Drums of Glory (1277783), taught by Pattern: Drums of Glory
-- Outlaw's Collar (1306527), taught by Pattern: Outlaw's Collar
-- Elderwild Pants (1306528), taught by Pattern: Elderwild Pants
-- Eternity Pauldrons (1306529), taught by Pattern: Eternity Pauldrons
-- Tranquil Wristguards (1306530), taught by Pattern: Tranquil Wristguards
-- Mourning Handguards (1306531), taught by Pattern: Mourning Handguards
-- Wild Leather Armor Kit (1306532), taught by Pattern: Wild Leather Armor Kit
 
-### Faction assumed (151)
+### Faction assumed (216)
 
 In the addon for both factions, because the real one is not known.
 
@@ -1758,9 +1369,11 @@ In the addon for both factions, because the real one is not known.
 - Guardian Cloak (7153): drop Withered Quilguard
 - Deviate Scale Belt (7955): quest Deviate Eradication
 - Black Whelp Cloak (9070): drop Redridge Mongrel
+- Herbalist's Gloves (9146): drop Shadethicket Raincaller
 - Heavy Earthen Gloves (9149): drop Baron Silverlaine
 - Dusky Leather Leggings (9195): drop Stranglethorn Tiger
 - Swift Boots (9208): drop Eric "The Swift"
+- Comfortable Leather Hat (10490): object Half-Buried Bottle
 - Tough Scorpid Breastplate (10525): drop Wastewander Bandit
 - Big Voodoo Mask (10531): drop Rog'mar Trainee
 - Tough Scorpid Bracers (10533): drop Wastewander Shadow Mage
@@ -1774,18 +1387,30 @@ In the addon for both factions, because the real one is not known.
 - Tough Scorpid Helm (10570): drop Wastewander Assassin
 - Invulnerable Mail (16746): drop Goraluk Anvilcrack
 - Green Dragonscale Breastplate (19050): drop Atal'ai Witch Doctor
+- Heavy Scorpid Vest (19051): drop Portal Seeker
+- Heavy Scorpid Vest (19051): drop Shadowsworn Thug
+- Wicked Leather Bracers (19052): drop Legashi Rogue
 - Red Dragonscale Breastplate (19054): drop General Drakkisath
+- Volcanic Leggings (19059): drop Firegut Brute
 - Green Dragonscale Leggings (19060): drop Sunken Temple
+- Heavy Scorpid Gauntlets (19064): drop Blackrock Soldier
+- Runic Leather Bracers (19065): drop Jaedenar Cultist
 - Warbear Harness (19068): vendor Meilosh
+- Wicked Leather Headband (19071): drop Jadefire Trickster
 - Runic Leather Belt (19072): drop Vilebranch Berserker
 - Chimeric Leggings (19073): drop Spire Spiderling
 - Frostsaber Leggings (19074): drop Winterfall Den Watcher
+- Heavy Scorpid Leggings (19075): drop Blackrock Slayer
 - Volcanic Breastplate (19076): drop Lower Blackrock Spire
+- Living Leggings (19078): drop Deadwood Shaman
+- Stormshroud Armor (19079): drop Arkkoran Oracle
 - Warbear Woolies (19080): vendor Meilosh
 - Wicked Leather Pants (19083): drop Wailing Banshee
 - Black Dragonscale Breastplate (19085): drop Hurley Blackbreath
 - Ironfeather Breastplate (19086): drop Vilebranch Hideskinner
 - Frostsaber Gloves (19087): drop Winterfall Totemic
+- Blue Dragonscale Shoulders (19089): drop Cliff Breaker
+- Stormshroud Shoulders (19090): drop Son of Arkkoroc
 - Runic Leather Pants (19091): drop Frost Elemental
 - Runic Leather Pants (19091): drop Shardtooth Mauler
 - Runic Leather Pants (19091): drop War Master Voone
@@ -1793,13 +1418,21 @@ In the addon for both factions, because the real one is not known.
 - Wicked Leather Belt (19092): drop Stratholme (Main Gate)
 - Wicked Leather Belt (19092): drop Stratholme (Service Gate)
 - Black Dragonscale Shoulders (19094): drop Blackrock Depths
+- Living Breastplate (19095): drop Decaying Horror
+- Devilsaur Leggings (19097): drop Cloned Ooze
+- Devilsaur Leggings (19097): drop Glutinous Ooze
+- Devilsaur Leggings (19097): drop Muculent Ooze
+- Devilsaur Leggings (19097): drop Primal Ooze
 - Wicked Leather Armor (19098): drop Scholomance
+- Heavy Scorpid Shoulders (19100): drop Blackrock Battlemaster
 - Volcanic Shoulders (19101): drop Lower Blackrock Spire
 - Runic Leather Armor (19102): drop Scholomance
 - Runic Leather Shoulders (19103): drop Stratholme (Main Gate)
 - Runic Leather Shoulders (19103): drop Stratholme (Service Gate)
 - Frostsaber Tunic (19104): drop Winterfall Ursa
 - Black Dragonscale Leggings (19107): drop Blackrock Depths
+- Gloves of the Greatfather (21943): drop Southsea Freebooter
+- Gloves of the Greatfather (21943): quest A Ticking Present
 - Girdle of Insight (22921): drop Knot Thimblejack
 - Mongoose Boots (22922): drop Knot Thimblejack
 - Swift Flight Bracers (22923): drop Knot Thimblejack
@@ -1811,28 +1444,63 @@ In the addon for both factions, because the real one is not known.
 - Might of the Timbermaw (23703): vendor Meilosh
 - Timbermaw Brawlers (23704): vendor Meilosh
 - Black Whelp Tunic (24940): drop Black Dragon Whelp
+- Stormshroud Gloves (26279): drop Princess Tempestria
+- Stormshroud Gloves (26279): drop The Windreaver
 - Pristine Scorpid Leggings (1254967): drop Scholomance
 - Black Dragonscale Helm (1254968): drop Upper Blackrock Spire
 - Red Dragonscale Leggings (1254970): drop Stratholme (Main Gate)
 - Red Dragonscale Leggings (1254970): drop Stratholme (Service Gate)
+- Charged Scorpid Boots (1254971): drop Deadwind Ogre Mage
+- Supple Scorpid Sabatons (1254972): drop Plaguehound
+- Charged Scorpid Leggings (1254973): drop Unliving Mossflayer
+- Charged Scorpid Vest (1254975): drop Spitelash Siren
+- Supple Scorpid Helm (1254976): drop Shadowsworn Adept
+- Charged Scorpid Gauntlets (1254977): drop Skeletal Sorcerer
+- Supple Scorpid Belt (1254978): drop Blood Elf Defender
+- Supple Scorpid Belt (1254978): drop Blood Elf Reclaimer
+- Supple Scorpid Belt (1254978): drop Blood Elf Surveyor
+- Heavy Scorpid Boots (1254979): drop Shadowsworn Cultist
 - Charged Scorpid Bracers (1254980): drop Tar Creeper
+- Supple Scorpid Shoulders (1254981): drop Jaedenar Adept
 - Mender's Mail Gauntlets (1254986): drop Gahz'rilla
 - Skirmisher's Mail Gauntlets (1254987): drop Archaedas
 - Stalker's Mail Gauntlets (1254989): drop Uldaman
 - Stalker's Mail Gauntlets (1254989): drop Ribbly Screwspigot
+- Charged Scorpid Shoulders (1254990): drop Swamp Talker
+- Supple Scorpid Bracers (1254991): drop Groddoc Thunderer
+- Charged Scorpid Helm (1254992): drop Incendosaur
+- Supple Scorpid Leggings (1254993): drop Ravasaur
 - Charged Scorpid Belt (1254998): drop Rage Scar Yeti
 - Supple Scorpid Boots (1254999): drop Dunemaul Ogre
 - Skirmisher's Mail Boots (1255009): drop Mordresh Fire Eye
+- Ironfeather Leggings (1255012): drop Firebrand Invoker
+- Warbear Helm (1255013): drop Eldreth Seether
 - Timbermaw Tunic (1255014): drop Blackmaw Hold
+- Dawn Armor (1255015): drop Gordok Ogre-Mage
+- Living Crown (1255016): drop Warpwood Treant
 - Blue Suede Hat (1255017): drop Winterfall Den Watcher
+- Tooled Leather Pants (1255018): drop Sky Shadow
+- Blue Suede Bracers (1255019): drop Blackrock Soldier
+- Tooled Leather Epaulets (1255020): drop Flamekin Sprite
+- Blue Suede Belt (1255021): drop Spitelash Battlemaster
+- Tooled Leather Bracers (1255022): drop Putrid Gargoyle
+- Wicked Leather Shoulders (1255023): drop Scourge Soldier
 - Blue Suede Armor (1255024): drop Shadowsworn Thug
 - Blue Suede Armor (1255024): quest Leather Technique
+- Tooled Leather Crown (1255025): drop Scorching Elemental
+- Blue Suede Shoulders (1255026): drop Scarlet Hunter
+- Tooled Leather Gauntlets (1255027): drop Carrion Vulture
+- Wicked Leather Boots (1255028): drop Entropic Beast
+- Blue Suede Pants (1255029): drop Primal Ooze
 - Skycaller's Leather Gauntlets (1255037): drop Maraudon
 - Skycaller's Leather Gauntlets (1255037): drop Zul'Farrak
 - Skycaller's Leather Gauntlets (1255037): drop Noxxion
 - Warden's Leather Gauntlets (1255038): drop Atal'alarion
 - Skulker's Leather Gauntlets (1255039): drop Shade of Eranikus
 - Blue Suede Gloves (1255041): drop Deadwood Warrior
+- Tooled Leather Boots (1255042): drop Deadwood Shaman
+- Blue Suede Shoes (1255048): drop Dark Iron Taskmaster
+- Tooled Leather Belt (1255049): drop Highborne Apparition
 - Mender's Leather Shoes (1255060): drop High Inquisitor Fairbanks
 - Skycaller's Leather Shoes (1255061): drop High Inquisitor Whitemane
 - Warden's Leather Shoes (1255062): drop Scarlet Monastery - Cathedral
@@ -1855,6 +1523,7 @@ In the addon for both factions, because the real one is not known.
 - Brawler's Leather Legguards (1255087): drop Aggem Thorncurse
 - Brawler's Leather Legguards (1255087): drop Dextren Ward
 - Trapper's Leather Helm (1255092): drop Aku'mai
+- Hillman's Leather Boots (1255103): drop Shadowhorn Stag
 - Wisdom's Leather Hood (1255104): drop Edwin VanCleef
 - Totemic Leather Hood (1255106): drop Edwin VanCleef
 - Totemic Leather Hood (1255106): drop Ghamoo-ra
@@ -1884,6 +1553,13 @@ In the addon for both factions, because the real one is not known.
 - Sewing Machine (1263079): drop Vectus
 - Centaur Hoofwarmers (1294289): vendor Gorhak
 - Elderwild Waistcord (1306526): drop Fel Imp
+- Outlaw's Collar (1306527): drop Deepscar Brute
+- Outlaw's Collar (1306527): drop Druid of the Talon
+- Outlaw's Collar (1306527): drop Frost Elemental
+- Tranquil Wristguards (1306530): drop Blackmaw Augur
+- Tranquil Wristguards (1306530): drop Blackmaw Shaman
+- Tranquil Wristguards (1306530): drop Frost Elemental
+- Tranquil Wristguards (1306530): drop Fungal Abomination
 
 ### Source for one faction only (13)
 
@@ -1903,7 +1579,7 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-### Missing details (294)
+### Missing details (201)
 
 In the addon, but something about the source is not known.
 
@@ -1925,56 +1601,35 @@ In the addon, but something about the source is not known.
 - Hillman's Leather Gloves (3764): trainer names and places
 - Dark Leather Belt (3766): trainer names and places
 - Hillman's Shoulders (3768): trainer names and places
-- Dark Leather Shoulders (3769): zone and coordinates (Large Iron Bound Chest, Large Solid Chest)
 - Toughened Leather Gloves (3770): trainer names and places
-- Green Leather Armor (3772): price (George Candarte, Vendor-Tron 1000, Wenna Silkbeard)
-- Guardian Armor (3773): zone and coordinates (Solid Chest)
 - Green Leather Belt (3774): trainer names and places
 - Green Leather Bracers (3776): trainer names and places
-- Gem-studded Leather Belt (3778): price (Rikqiz)
 - Heavy Armor Kit (3780): trainer names and places
 - Cured Light Hide (3816): trainer names and places
 - Cured Medium Hide (3817): trainer names and places
 - Cured Heavy Hide (3818): trainer names and places
-- Raptor Hide Harness (4096): price (Tunkk)
-- Raptor Hide Belt (4097): price (Androd Fadran)
 - Barbaric Harness (6661): trainer names and places
-- Murloc Scale Belt (6702): price (Andrew Hilbert, Gina MacGregor, Mavralyn)
-- Murloc Scale Breastplate (6703): price (Andrew Hilbert, Gina MacGregor, Mavralyn)
-- Thick Murloc Armor (6704): price (Blixrez Goodstitch, Christoph Jeffcoat, Micha Yance)
-- Murloc Scale Bracers (6705): price (Blixrez Goodstitch, Helenia Olden)
 - Dark Leather Pants (7135): trainer names and places
 - Guardian Pants (7147): trainer names and places
-- Barbaric Leggings (7149): price (Hammon Karwn, Keena, Lardan)
 - Barbaric Shoulders (7151): trainer names and places
 - Guardian Gloves (7156): trainer names and places
-- Deviate Scale Cloak (7953): price (Kalldan Felmoon)
-- Deviate Scale Gloves (7954): price (Kalldan Felmoon)
 - Light Leather Quiver (9060): trainer names and places
 - Small Leather Ammo Pouch (9062): trainer names and places
 - Light Leather Bracers (9065): trainer names and places
 - Light Leather Pants (9068): trainer names and places
-- Black Whelp Cloak (9070): price (Clyde Ranthal)
-- Red Whelp Gloves (9072): price (Wenna Silkbeard)
 - Nimble Leather Gloves (9074): trainer names and places
 - Fletcher's Gloves (9145): trainer names and places
-- Earthen Leather Shoulders (9147): price (Zixil)
-- Heavy Earthen Gloves (9149): zone and coordinates (Baron Silverlaine)
 - Heavy Quiver (9193): trainer names and places
 - Heavy Leather Ammo Pouch (9194): trainer names and places
 - Dusky Leather Armor (9196): trainer names and places
 - Frost Leather Cloak (9198): trainer names and places
 - Dusky Bracers (9201): trainer names and places
-- Green Whelp Bracers (9202): price (Joseph Moore, Pratt McGrubben, Saenorion)
 - Dusky Belt (9206): trainer names and places
-- Swift Boots (9208): zone and coordinates (Eric "The Swift")
 - Cured Thick Hide (10482): trainer names and places
 - Thick Armor Kit (10487): trainer names and places
 - Nightscape Tunic (10499): trainer names and places
 - Nightscape Headband (10507): trainer names and places
-- Turtle Scale Gloves (10509): price (Jangdor Swiftstrider, Pratt McGrubben)
 - Turtle Scale Breastplate (10511): trainer names and places
-- Nightscape Shoulders (10516): price (Jangdor Swiftstrider, Nioma)
 - Turtle Scale Bracers (10518): trainer names and places
 - Nightscape Pants (10548): trainer names and places
 - Turtle Scale Helm (10552): trainer names and places
@@ -1982,44 +1637,22 @@ In the addon, but something about the source is not known.
 - Nightscape Boots (10558): trainer names and places
 - Quickdraw Quiver (14930): trainer names and places
 - Thick Leather Ammo Pouch (14932): trainer names and places
-- Storm Gauntlets (16661): price (Magnus Frostwake)
 - Cured Rugged Hide (19047): trainer names and places
-- Heavy Scorpid Bracers (19048): price (Zannok Hidepiercer)
-- Wicked Leather Gauntlets (19049): price (Leonard Porter, Werg Thickblade)
-- Green Dragonscale Breastplate (19050): price (Masat T'andr)
-- Chimeric Gloves (19053): name, price, zone and coordinates (vendor 12957)
 - Rugged Armor Kit (19058): trainer names and places
-- Living Shoulders (19061): price (Jangdor Swiftstrider, Pratt McGrubben)
-- Ironfeather Shoulders (19062): price (Gigget Zipcoil)
-- Frostsaber Boots (19066): price (Qia)
-- Stormshroud Pants (19067): price (Leonard Porter, Werg Thickblade)
-- Warbear Harness (19068): price (Meilosh)
-- Blue Dragonscale Breastplate (19077): name, price, zone and coordinates (vendor 12957)
-- Warbear Woolies (19080): price (Meilosh)
-- Runic Leather Headband (19082): price (Jase Farlane)
-- Devilsaur Gauntlets (19084): price (Nergal)
-- Black Dragonscale Breastplate (19085): price, coordinates (Plugger Spazzring)
-- Heavy Scorpid Helm (19088): price (Zannok Hidepiercer)
-- Runic Leather Pants (19091): zone and coordinates (War Master Voone)
+- Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
 - Medium Leather (20648): trainer names and places
 - Heavy Leather (20649): trainer names and places
 - Thick Leather (20650): trainer names and places
+- Corehound Boots (20853): coordinates (Lokhtos Darkbargainer)
+- Molten Helm (20854): coordinates (Lokhtos Darkbargainer)
+- Black Dragonscale Boots (20855): coordinates (Lokhtos Darkbargainer)
 - Rugged Leather (22331): trainer names and places
-- Shadowskin Gloves (22711): price (Rikqiz)
-- Heavy Leather Ball (23190): price (Bombus Finespindle, Tamar)
-- Barbaric Bracers (23399): price (Joseph Moore, Saenorion)
-- Heavy Timbermaw Belt (23628): price (Meilosh)
-- Heavy Timbermaw Boots (23629): price (Meilosh)
-- Might of the Timbermaw (23703): price (Meilosh)
-- Timbermaw Brawlers (23704): price (Meilosh)
-- Dawn Treaders (23705): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Golden Mantle of the Dawn (23706): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Black Whelp Tunic (24940): price (Amy Davenport)
-- Winter Boots (44953): price (Khole Jinglepocket, Penney Copperpinch, Wulmort Jinglepocket)
+- Lava Belt (23707): coordinates (Lokhtos Darkbargainer)
+- Chromatic Gauntlets (23708): coordinates (Lokhtos Darkbargainer)
+- Corehound Belt (23709): coordinates (Lokhtos Darkbargainer)
+- Molten Belt (23710): coordinates (Lokhtos Darkbargainer)
 - Camp Tent (1229432): trainer names and places
-- Forceful Rugged Armor Kit (1254965): price (Jangdor Swiftstrider, Nioma)
 - Mystic Rugged Armor Kit (1254966): price (Daniel Stitchsong, Pawani)
-- Supple Scorpid Vest (1254974): price (Pexmit)
 - Mender's Mail Belt (1254982): price (Daniel Stitchsong, Pawani)
 - Skirmisher's Mail Belt (1254983): price (Daniel Stitchsong, Pawani)
 - Skycaller's Mail Belt (1254984): price (Daniel Stitchsong, Pawani)
@@ -2036,13 +1669,11 @@ In the addon, but something about the source is not known.
 - Skirmisher's Mail Shoulders (1255005): price (Daniel Stitchsong, Pawani)
 - Skycaller's Mail Shoulders (1255006): price (Daniel Stitchsong, Pawani)
 - Stalker's Mail Shoulders (1255007): price (Daniel Stitchsong, Pawani)
-- Tooled Leather Armor (1255030): price (Pexmit)
 - Mender's Leather Waistguard (1255031): price (Daniel Stitchsong, Pawani)
 - Skycaller's Leather Waistguard (1255032): price (Daniel Stitchsong, Pawani)
 - Warden's Leather Waistguard (1255033): price (Daniel Stitchsong, Pawani)
 - Skulker's Leather Waistguard (1255034): price (Daniel Stitchsong, Pawani)
 - Prowler's Leather Waistguard (1255035): price (Daniel Stitchsong, Pawani)
-- Skycaller's Leather Gauntlets (1255037): zone and coordinates (Noxxion)
 - Mender's Leather Boots (1255043): price (Daniel Stitchsong, Pawani)
 - Skycaller's Leather Boots (1255044): price (Daniel Stitchsong, Pawani)
 - Warden's Leather Boots (1255045): price (Daniel Stitchsong, Pawani)
@@ -2058,7 +1689,6 @@ In the addon, but something about the source is not known.
 - Warden's Leather Shoulders (1255057): price (Daniel Stitchsong, Pawani)
 - Skulker's Leather Shoulders (1255058): price (Daniel Stitchsong, Pawani)
 - Prowler's Leather Shoulders (1255059): price (Daniel Stitchsong, Pawani)
-- Warden's Leather Shoes (1255062): zone and coordinates (Eric "The Swift")
 - Mender's Leather Gloves (1255065): price (Daniel Stitchsong, Pawani)
 - Skycaller's Leather Gloves (1255066): price (Daniel Stitchsong, Pawani)
 - Skirmisher's Leather Gloves (1255067): price (Daniel Stitchsong, Pawani)
@@ -2068,21 +1698,19 @@ In the addon, but something about the source is not known.
 - Prowler's Leather Gloves (1255071): price (Daniel Stitchsong, Pawani)
 - Forceful Thick Armor Kit (1255073): price (Daniel Stitchsong, Pawani)
 - Mystic Thick Armor Kit (1255074): price (Gorhak, Molkar)
-- Mender's Leather Belt (1255075): trainer names and places; price (Granny Finespindle)
-- Skycaller's Leather Belt (1255076): trainer names and places; price (Granny Finespindle)
-- Skirmisher's Leather Belt (1255077): trainer names and places; price (Granny Finespindle)
-- Warden's Leather Belt (1255078): trainer names and places; price (Granny Finespindle)
-- Stalker's Leather Belt (1255079): trainer names and places; price (Granny Finespindle)
-- Skulker's Leather Belt (1255080): trainer names and places; price (Granny Finespindle)
-- Prowler's Leather Belt (1255081): trainer names and places; price (Granny Finespindle)
+- Mender's Leather Belt (1255075): trainer names and places
+- Skycaller's Leather Belt (1255076): trainer names and places
+- Skirmisher's Leather Belt (1255077): trainer names and places
+- Warden's Leather Belt (1255078): trainer names and places
+- Stalker's Leather Belt (1255079): trainer names and places
+- Skulker's Leather Belt (1255080): trainer names and places
+- Prowler's Leather Belt (1255081): trainer names and places
 - Wisdom's Leather Leggings (1255082): price (Daniel Stitchsong, Pawani)
 - Stormrider's Leather Kilt (1255083): price (Daniel Stitchsong, Pawani)
 - Totemic Leather Leggings (1255084): price (Daniel Stitchsong, Pawani)
 - Defender's Leather Kilt (1255085): price (Daniel Stitchsong, Pawani)
 - Trapper's Leather Legguards (1255086): price (Daniel Stitchsong, Pawani)
 - Brawler's Leather Legguards (1255087): price (Daniel Stitchsong, Pawani)
-- Forceful Heavy Armor Kit (1255095): price (Jangdor Swiftstrider, Mahu, Saenorion)
-- Mystic Heavy Armor Kit (1255096): price (Jangdor Swiftstrider, Mahu, Saenorion)
 - Wisdom's Leather Tunic (1255097): price (Daniel Stitchsong, Pawani)
 - Stormrider's Leather Tunic (1255098): price (Daniel Stitchsong, Pawani)
 - Totemic Leather Tunic (1255099): price (Daniel Stitchsong, Pawani)
@@ -2101,8 +1729,6 @@ In the addon, but something about the source is not known.
 - Defender's Leather Boots (1255119): price (Daniel Stitchsong, Pawani)
 - Trapper's Leather Boots (1255120): price (Daniel Stitchsong, Pawani)
 - Brawler's Leather Boots (1255121): price (Daniel Stitchsong, Pawani)
-- Forceful Medium Armor Kit (1255123): price (Mahu, Saenorion, Tamar)
-- Mystic Medium Armor Kit (1255124): price (Mahu, Saenorion, Tamar)
 - Wisdom's Leather Gloves (1255125): price (Daniel Stitchsong, Pawani)
 - Stormrider's Leather Gloves (1255126): price (Daniel Stitchsong, Pawani)
 - Totemic Leather Gloves (1255127): price (Daniel Stitchsong, Pawani)
@@ -2115,10 +1741,10 @@ In the addon, but something about the source is not known.
 - Defender's Leather Belt (1255140): price (Daniel Stitchsong, Pawani)
 - Trapper's Leather Belt (1255141): price (Daniel Stitchsong, Pawani)
 - Brawler's Leather Belt (1255142): price (Daniel Stitchsong, Pawani)
-- Moonglow Boots (1255143): trainer names and places; price (Granny Finespindle)
-- Murloc Scale Shoes (1255144): trainer names and places; price (Granny Finespindle)
-- Dark Leather Boots (1255145): trainer names and places; price (Granny Finespindle)
-- Black Whelp Slippers (1255146): trainer names and places; price (Granny Finespindle)
+- Moonglow Boots (1255143): trainer names and places
+- Murloc Scale Shoes (1255144): trainer names and places
+- Dark Leather Boots (1255145): trainer names and places
+- Black Whelp Slippers (1255146): trainer names and places
 - Grovekeeper Trousers (1292920): price (Aisarra Nightmeadow)
 - Grovekeeper Grips (1292921): price (Aisarra Nightmeadow)
 - Grovekeeper Shoulderpads (1292923): price (Aisarra Nightmeadow)
@@ -2152,55 +1778,12 @@ In the addon, but something about the source is not known.
 - Spiritcaller Epaulets (1292975): price (Aisarra Nightmeadow)
 - Spiritcaller Greaves (1292976): price (Aisarra Nightmeadow)
 - Centaur Hoofwarmers (1294289): price (Gorhak, Molkar)
-- Bileblister Claws (1297126): price (Aendel Windspear)
-- Bileblister Girdle (1297127): price (Aendel Windspear)
-- Bileblister Boots (1297128): price (Aendel Windspear)
-- Hivethrasher's Claws (1297129): price (Aendel Windspear)
-- Hivethrasher's Girdle (1297130): price (Aendel Windspear)
-- Hivethrasher's Boots (1297131): price (Aendel Windspear)
-- Scalegut Clenchers (1297132): price (Aendel Windspear)
-- Scalegut Belt (1297133): price (Aendel Windspear)
-- Scalegut Treaders (1297134): price (Aendel Windspear)
-- Broodwatcher's Clenchers (1297135): price (Aendel Windspear)
-- Broodwatcher's Belt (1297136): price (Aendel Windspear)
-- Broodwatcher's Treaders (1297137): price (Aendel Windspear)
 - Spiritcaller Kilt (1299914): price (Aisarra Nightmeadow)
 - Spiritcaller Gloves (1299915): price (Aisarra Nightmeadow)
 - Spiritcaller Mantle (1299916): price (Aisarra Nightmeadow)
 - Spiritcaller Boots (1299917): price (Aisarra Nightmeadow)
-- Cloudy Gustwoven Harness (1301427): price (Vayn Moongaze)
-- Cloudy Gustwoven Bracers (1301428): price (Vayn Moongaze)
-- Cloudy Gustwoven Gloves (1301429): price (Vayn Moongaze)
-- Cloudy Gustwoven Belt (1301430): price (Vayn Moongaze)
-- Cloudy Gustwoven Trousers (1301431): price (Vayn Moongaze)
-- Cloudy Gustwoven Boots (1301432): price (Vayn Moongaze)
-- Cloudy Windraveled Jerkin (1301433): price (Vayn Moongaze)
-- Cloudy Windraveled Armguards (1301434): price (Vayn Moongaze)
-- Cloudy Windraveled Mitts (1301435): price (Vayn Moongaze)
-- Cloudy Windraveled Strap (1301436): price (Vayn Moongaze)
-- Cloudy Windraveled Pants (1301437): price (Vayn Moongaze)
-- Cloudy Windraveled Footwraps (1301438): price (Vayn Moongaze)
-- Azure Gustwoven Harness (1301451): price (Vayn Moongaze)
-- Azure Gustwoven Bracers (1301452): price (Vayn Moongaze)
-- Azure Gustwoven Gloves (1301453): price (Vayn Moongaze)
-- Azure Gustwoven Belt (1301454): price (Vayn Moongaze)
-- Azure Gustwoven Trousers (1301455): price (Vayn Moongaze)
-- Azure Gustwoven Boots (1301456): price (Vayn Moongaze)
-- Azure Windraveled Jerkin (1301457): price (Vayn Moongaze)
-- Azure Windraveled Armguards (1301458): price (Vayn Moongaze)
-- Azure Windraveled Mitts (1301459): price (Vayn Moongaze)
-- Azure Windraveled Strap (1301460): price (Vayn Moongaze)
-- Azure Windraveled Pants (1301461): price (Vayn Moongaze)
-- Azure Windraveled Footwraps (1301462): price (Vayn Moongaze)
-- Cloudy Gustwoven Hood (1301528): price (Sutara Plainstalker)
-- Cloudy Gustwoven Spaulders (1301529): price (Sutara Plainstalker)
-- Cloudy Windraveled Cover (1301530): price (Sutara Plainstalker)
-- Cloudy Windraveled Drapes (1301531): price (Sutara Plainstalker)
-- Azure Gustwoven Hood (1301536): price (Archmage Alvareaux)
-- Azure Gustwoven Spaulders (1301537): price (Archmage Alvareaux)
-- Azure Windraveled Cover (1301538): price (Archmage Alvareaux)
-- Azure Windraveled Drapes (1301539): price (Archmage Alvareaux)
-- Light Leather Reagent Bag (1302604): price (Saenorion)
+- Outlaw's Collar (1306527): zone and coordinates (Deepscar Brute, Frost Elemental)
+- Tranquil Wristguards (1306530): zone and coordinates (Blackmaw Augur, Blackmaw Shaman, Frost Elemental, Fungal Abomination)
 
 ## Mining
 
@@ -2239,19 +1822,25 @@ In the addon, but something about the source is not known.
 
 ## Skinning
 
-3 recipes in the addon, 0 with a source. 0 of 0 sources have not been checked in game.
+3 recipes in the addon, 3 with a source. 4 of 4 sources have not been checked in game.
 
-### No source (3)
+### Faction assumed (3)
 
-The addon says that the source is unknown.
+In the addon for both factions, because the real one is not known.
 
-- Camp Chair (1229517)
-- Trapper's Workbench (1262982), taught by Blueprint: Trapper's Workbench
-- Field Guide (1262985), taught by Blueprint: Field Guide
+- Trapper's Workbench (1262982): drop Houndmaster Loksey
+- Trapper's Workbench (1262982): drop The Beast
+- Field Guide (1262985): drop Lady Anacondra
+
+### Source for one faction only (1)
+
+May be right, or the other faction's source is missing.
+
+- Camp Chair (1229517): Horde only
 
 ## Tailoring
 
-418 recipes in the addon, 310 with a source. 460 of 460 sources have not been checked in game.
+418 recipes in the addon, 405 with a source. 570 of 570 sources have not been checked in game.
 
 ### Not confirmed to exist (7)
 
@@ -2265,120 +1854,25 @@ In the addon, but the game files suggest that they may be unused.
 - Glacial Cloak (28208): teaching item looks unused
 - Glacial Wrists (28209): teaching item looks unused
 
-### No source (108)
+### No source (13)
 
 The addon says that the source is unknown.
 
-- Gray Woolen Robe (2403), taught by Pattern: Gray Woolen Robe
-- Green Woolen Bag (3758), taught by Pattern: Green Woolen Bag
-- Reinforced Woolen Shoulders (3849), taught by Pattern: Reinforced Woolen Shoulders
-- Spider Silk Slippers (3856), taught by Pattern: Spider Silk Slippers
-- Shadow Hood (3858), taught by Pattern: Shadow Hood
-- Spider Belt (3863), taught by Pattern: Spider Belt
-- Star Belt (3864), taught by Pattern: Star Belt
-- Phoenix Gloves (3868), taught by Pattern: Phoenix Gloves
-- Rich Purple Silk Shirt (3872), taught by Pattern: Rich Purple Silk Shirt
 - Green Woolen Robe (7636)
-- Stylish Blue Shirt (7892), taught by Pattern: Stylish Blue Shirt
 - Boots of Darkness (8778)
-- Truefaith Gloves (8782), taught by Pattern: Truefaith Gloves
-- Azure Shoulders (8795), taught by Pattern: Azure Shoulders
-- Colorful Kilt (12047), taught by Pattern: Colorful Kilt
-- Shadoweave Pants (12052)
-- Shadoweave Robe (12055)
-- Stormcloth Pants (12062), taught by Pattern: Stormcloth Pants
 - Stormcloth Vest (12068), taught by Pattern: Stormcloth Vest
-- Shadoweave Gloves (12071)
-- Shadoweave Shoulders (12076)
-- Red Mageweave Shoulders (12078), taught by Pattern: Red Mageweave Shoulders
-- Shadoweave Boots (12082)
-- Stormcloth Headband (12083), taught by Pattern: Stormcloth Headband
-- Red Mageweave Headband (12084), taught by Pattern: Red Mageweave Headband
-- Stormcloth Shoulders (12087), taught by Pattern: Stormcloth Shoulders
-- Stormcloth Boots (12090), taught by Pattern: Stormcloth Boots
-- Frostweave Robe (18404), taught by Pattern: Frostweave Robe
-- Runecloth Tunic (18407), taught by Pattern: Runecloth Tunic
-- Cindercloth Vest (18408), taught by Pattern: Cindercloth Vest
-- Ghostweave Belt (18410), taught by Pattern: Ghostweave Belt
-- Frostweave Gloves (18411), taught by Pattern: Frostweave Gloves
-- Cindercloth Gloves (18412), taught by Pattern: Cindercloth Gloves
-- Ghostweave Gloves (18413), taught by Pattern: Ghostweave Gloves
-- Brightcloth Robe (18414), taught by Pattern: Brightcloth Robe
-- Brightcloth Gloves (18415), taught by Pattern: Brightcloth Gloves
-- Ghostweave Vest (18416), taught by Pattern: Ghostweave Vest
-- Cindercloth Cloak (18418), taught by Pattern: Cindercloth Cloak
-- Brightcloth Cloak (18420), taught by Pattern: Brightcloth Cloak
-- Wizardweave Leggings (18421), taught by Pattern: Wizardweave Leggings
-- Cloak of Fire (18422), taught by Pattern: Cloak of Fire
-- Frostweave Pants (18424), taught by Pattern: Frostweave Pants
-- Cindercloth Pants (18434), taught by Pattern: Cindercloth Pants
-- Robe of Winter Night (18436), taught by Pattern: Robe of Winter Night
-- Felcloth Boots (18437), taught by Pattern: Felcloth Boots
-- Mooncloth Leggings (18440), taught by Pattern: Mooncloth Leggings
-- Felcloth Hood (18442), taught by Pattern: Felcloth Hood
-- Wizardweave Robe (18446), taught by Pattern: Wizardweave Robe
-- Mooncloth Vest (18447), taught by Pattern: Mooncloth Vest
-- Mooncloth Shoulders (18448), taught by Pattern: Mooncloth Shoulders
-- Wizardweave Turban (18450), taught by Pattern: Wizardweave Turban
-- Mooncloth Circlet (18452), taught by Pattern: Mooncloth Circlet
-- Gloves of Spell Mastery (18454), taught by Pattern: Gloves of Spell Mastery
-- Bottomless Bag (18455), taught by Pattern: Bottomless Bag
 - Mooncloth Boots (19435)
-- Flarecore Mantle (20848), taught by Pattern: Flarecore Mantle
-- Flarecore Gloves (20849), taught by Pattern: Flarecore Gloves
-- Green Holiday Shirt (21945), taught by Pattern: Green Holiday Shirt
-- Flarecore Wraps (22759), taught by Pattern: Flarecore Wraps
 - Gordok Ogre Suit (22813)
-- Flarecore Robe (23666), taught by Pattern: Flarecore Robe
-- Flarecore Leggings (23667), taught by Pattern: Flarecore Leggings
-- Bloodvine Vest (24091), taught by Pattern: Bloodvine Vest
-- Bloodvine Leggings (24092), taught by Pattern: Bloodvine Leggings
-- Bloodvine Boots (24093), taught by Pattern: Bloodvine Boots
-- Runed Stygian Leggings (24901), taught by Pattern: Runed Stygian Leggings
 - Runed Stygian Belt (24902), taught by Pattern: Runed Stygian Belt
 - Runed Stygian Boots (24903), taught by Pattern: Runed Stygian Boots
 - Felcloth Bag (26086)
-- Core Felcloth Bag (26087), taught by Pattern: Core Felcloth Bag
-- Cenarion Herb Bag (27724), taught by Pattern: Cenarion Herb Bag
-- Satchel of Cenarius (27725), taught by Pattern: Satchel of Cenarius
 - Glacial Gloves (28205)
 - Glacial Vest (28207)
 - Glacial Cloak (28208), taught by 
 - Glacial Wrists (28209)
-- Gaea's Embrace (28210), taught by Pattern: Gaea's Embrace
-- Sylvan Vest (28480), taught by Pattern: Sylvan Vest
-- Sylvan Crown (28481), taught by Pattern: Sylvan Crown
-- Sylvan Shoulders (28482), taught by Pattern: Sylvan Shoulders
-- Phoenix Bindings (428424), taught by Pattern: Phoenix Bindings
-- Filigreed Pearly Leggings (1257398), taught by Pattern: Filigreed Pearly Leggings
-- Earthen Leggings (1257425), taught by Pattern: Earthen Leggings
-- Earthen Silk Slippers (1257432), taught by Pattern: Earthen Silk Slippers
-- Earthen Silk Hood (1257433), taught by Pattern: Earthen Silk Hood
-- Earthen Silk Cuffs (1257435), taught by Pattern: Earthen Silk Cuffs
-- Gilded Handwraps (1257436), taught by Pattern: Gilded Handwraps
-- Earthen Silk Shoulders (1257442), taught by Pattern: Earthen Silk Shoulders
-- Black Cord (1257447), taught by Pattern: Black Cord
-- Ghostweave Cord (1257462), taught by Pattern: Ghostweave Cord
-- Earthenweave Gloves (1257463), taught by Pattern: Earthenweave Gloves
-- Earthenweave Boots (1257472), taught by Pattern: Earthenweave Boots
-- Radiant Gloves (1257478), taught by Pattern: Radiant Gloves
-- Earthenweave Mantle (1257485), taught by Pattern: Earthenweave Mantle
-- Earthenweave Vest (1257486), taught by Pattern: Earthenweave Vest
-- Earthenweave Leggings (1257488), taught by Pattern: Earthenweave Leggings
-- Ghostweave Mantle (1257489), taught by Pattern: Ghostweave Mantle
-- Ghostweave Boots (1257490), taught by Pattern: Ghostweave Boots
-- Earthenweave Cuffs (1257491), taught by Pattern: Earthenweave Cuffs
-- Ghostweave Hood (1257493), taught by Pattern: Ghostweave Hood
-- Earthenweave Crown (1257494), taught by Pattern: Earthenweave Crown
 - Shroud of Stars (1277784), taught by Pattern: Shroud of Stars
-- Robes of Fiery Devastation (1306540), taught by Pattern: Robes of Fiery Devastation
-- Mana-infused Cord (1306541), taught by Pattern: Mana-infused Cord
-- Rime-encrusted Boots (1306542), taught by Pattern: Rime-encrusted Boots
-- Fel Cape (1306543), taught by Pattern: Fel Cape
-- Cloak of Earth and Sky (1306544), taught by Pattern: Cloak of Earth and Sky
-- Felblood Soul Bag (1306545), taught by Pattern: Felblood Soul Bag
 
-### Faction assumed (115)
+### Faction assumed (161)
 
 In the addon for both factions, because the real one is not known.
 
@@ -2394,6 +1888,10 @@ In the addon for both factions, because the real one is not known.
 - Boots of the Enchanter (3860): drop Plague Spreader
 - Boots of the Enchanter (3860): world
 - Icy Cloak (3862): drop Shadowforge Surveyor
+- Star Belt (3864): object Half-Buried Bottle
+- Rich Purple Silk Shirt (3872): object Half-Buried Bottle
+- Rich Purple Silk Shirt (3872): object Large Mithril Bound Chest
+- Rich Purple Silk Shirt (3872): object Large Solid Chest
 - Robes of Arcana (6692): drop Defias Enchanter
 - Green Silk Pack (6693): drop Saltstone Gazer
 - Green Silk Pack (6693): drop Screeching Windcaller
@@ -2409,12 +1907,27 @@ In the addon for both factions, because the real one is not known.
 - Red Mageweave Vest (12056): drop Jungle Stalker
 - White Bandit Mask (12059): drop Withered Quilguard
 - Red Mageweave Pants (12060): drop Steeljaw Snapper
+- Stormcloth Pants (12062): drop Maraudine Stormer
 - Stormcloth Gloves (12063): quest I Need a Tailor
 - Stormcloth Gloves (12063): vendor Gorhak
 - Red Mageweave Gloves (12066): drop Scarlet Myrmidon
+- Stormcloth Headband (12083): drop Firemane Flamecaller
 - Shadoweave Mask (12086): quest The Undermarket
+- Stormcloth Shoulders (12087): drop Glassweb Spider
+- Stormcloth Boots (12090): drop Hatecrest Serpent Guard
 - Frostweave Tunic (18403): drop Onyxia
 - Runecloth Bag (18405): drop Ice Thistle Yeti
+- Cindercloth Vest (18408): drop Twilight Fire Guard
+- Ghostweave Belt (18410): drop Lingering Highborne
+- Cindercloth Gloves (18412): drop Twilight Fire Guard
+- Ghostweave Gloves (18413): drop Lingering Highborne
+- Ghostweave Gloves (18413): drop Unseen Servant
+- Ghostweave Vest (18416): drop Unseen Servant
+- Cindercloth Cloak (18418): drop Thaurissan Firewalker
+- Wizardweave Leggings (18421): drop Dark Summoner
+- Cloak of Fire (18422): drop Overmaster Pyron
+- Cindercloth Pants (18434): drop Thaurissan Firewalker
+- Robe of Winter Night (18436): drop Cobalt Mageweaver
 - Runecloth Pants (18438): drop Risen Protector
 - Brightcloth Pants (18439): drop Anvilrage Soldier
 - Brightcloth Pants (18439): drop Blackmaw Champion
@@ -2423,10 +1936,17 @@ In the addon for both factions, because the real one is not known.
 - Ghostweave Pants (18441): drop Stratholme (Service Gate)
 - Runecloth Headband (18444): drop Thuzadin Shadowcaster
 - Mooncloth Bag (18445): drop Wildspawn Rogue
+- Wizardweave Robe (18446): drop Dark Caster
+- Mooncloth Shoulders (18448): object Fel Iron Chest
+- Mooncloth Shoulders (18448): object Large Mithril Bound Chest
+- Mooncloth Shoulders (18448): object Large Solid Chest
+- Mooncloth Shoulders (18448): object Mithril Bound Chest
+- Mooncloth Shoulders (18448): object Solid Chest
 - Runecloth Shoulders (18449): drop Halycon
 - Runecloth Shoulders (18449): drop Spirestone Mystic
 - Runecloth Shoulders (18449): drop Warbringer Construct
 - Runecloth Shoulders (18449): world
+- Wizardweave Turban (18450): drop Dark Caster
 - Felcloth Robe (18451): drop Spirestone Ogre Magus
 - Felcloth Shoulders (18453): drop Blackhand Elite
 - Felcloth Shoulders (18453): drop Skeletal Guardian
@@ -2436,6 +1956,7 @@ In the addon for both factions, because the real one is not known.
 - Truefaith Vestments (18456): drop Grand Crusader Dathrohan
 - Robe of the Archmage (18457): drop Firebrand Pyromancer
 - Robe of the Void (18458): drop Darkmaster Gandling
+- Green Holiday Shirt (21945): quest A Ticking Present
 - Belt of the Archmage (22866): drop Knot Thimblejack
 - Felcloth Gloves (22867): drop Knot Thimblejack
 - Inferno Gloves (22868): drop Knot Thimblejack
@@ -2443,9 +1964,11 @@ In the addon for both factions, because the real one is not known.
 - Cloak of Warding (22870): drop Knot Thimblejack
 - Wisdom of the Timbermaw (23662): vendor Meilosh
 - Mantle of the Timbermaw (23663): vendor Meilosh
+- Runed Stygian Leggings (24901): drop Twilight Geolord
 - Festival Dress (26403): quest Festive Recipes
 - Festival Suit (26407): quest Festive Recipes
 - Big Bag of Enchantment (27660): drop Magister Kalendris
+- Phoenix Bindings (428424): drop Burning Blade Augur
 - Filigreed Pristine Gown (1257376): drop Sneed
 - Filigreed Silky Gown (1257377): drop Gilnid
 - Filigreed Flame Gown (1257378): drop Deadmines
@@ -2476,7 +1999,13 @@ In the addon for both factions, because the real one is not known.
 - Filigreed Shadow Circlet (1257416): drop Grubbis
 - Filigreed Pearly Circlet (1257417): drop Aku'mai
 - Filigreed Shining Circlet (1257418): drop Bazil Thredd
+- Earthen Leggings (1257425): drop Gravelsnout Surveyor
+- Earthen Silk Slippers (1257432): drop Witherbark Troll
+- Earthen Silk Hood (1257433): drop Slitherblade Sea Witch
 - Earthen Silk Gloves (1257434): drop Bloodscalp Mystic
+- Earthen Silk Cuffs (1257435): drop Mirefin Murloc
+- Gilded Handwraps (1257436): drop Saltscale Oracle
+- Earthen Silk Shoulders (1257442): drop Dustbelcher Mystic
 - Gilded Cord (1257444): drop Zerillis
 - Frothing Cord (1257445): drop Razorfen Downs
 - Fiery Cord (1257446): drop Razorfen Downs
@@ -2486,13 +2015,24 @@ In the addon for both factions, because the real one is not known.
 - Golden Cord (1257448): drop Uldaman
 - Golden Cord (1257448): drop Revelosh
 - Radiant Cord (1257449): drop High Inquisitor Whitemane
+- Ghostweave Cord (1257462): drop Haldarr Trickster
+- Earthenweave Gloves (1257463): drop Inferno Elemental
 - Earthenweave Cord (1257464): drop Vilebranch Soothsayer
+- Earthenweave Boots (1257472): drop Elder Rage Scar
 - Gilded Gloves (1257473): drop Hurley Blackbreath
 - Frothing Gloves (1257474): drop Meshlok the Harvester
 - Fiery Gloves (1257475): drop Pyromancer Loregrain
 - Black Gloves (1257476): drop Fineous Darkvire
 - Golden Gloves (1257477): drop Nekrum Gutchewer
+- Earthenweave Mantle (1257485): drop Skeletal Terror
+- Earthenweave Vest (1257486): drop Suffering Highborne
+- Earthenweave Leggings (1257488): drop Irontree Stomper
+- Ghostweave Mantle (1257489): drop Dreadmaul Warlock
+- Ghostweave Boots (1257490): drop Plague Ravager
+- Earthenweave Cuffs (1257491): drop Tortured Druid
 - Mooncloth Reagent Bag (1257492): vendor Dala Fairmaw
+- Ghostweave Hood (1257493): drop Withered Protector
+- Earthenweave Crown (1257494): drop Searing Ghoul
 - Bottomless Reagent Bag (1257495): drop Stratholme (Main Gate)
 - Bottomless Reagent Bag (1257495): drop Venom Belcher
 - Spinning Wheel (1263032): drop Unstable Sentinel
@@ -2514,13 +2054,12 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-### Missing details (246)
+### Missing details (175)
 
 In the addon, but something about the source is not known.
 
 - Brown Linen Vest (2385): trainer names and places
 - Linen Boots (2386): trainer names and places
-- Red Linen Robe (2389): zone and coordinates (Battered Chest)
 - Red Linen Shirt (2392): trainer names and places
 - White Linen Shirt (2393): trainer names and places
 - Blue Linen Shirt (2394): trainer names and places
@@ -2543,32 +2082,19 @@ In the addon, but something about the source is not known.
 - Soft-soled Linen Boots (3845): trainer names and places
 - Double-stitched Woolen Shoulders (3848): trainer names and places
 - Heavy Woolen Pants (3850): trainer names and places
-- Phoenix Pants (3851): zone and coordinates (Solid Chest)
 - Gloves of Meditation (3852): trainer names and places
-- Azure Silk Gloves (3854): price (Kireena, Wenna Silkbeard)
 - Spidersilk Boots (3855): trainer names and places
-- Enchanter's Cowl (3857): price (Super-Seller 680, Xizk Goodstitch)
 - Azure Silk Vest (3859): trainer names and places
 - Long Silken Cloak (3861): trainer names and places
-- Icy Cloak (3862): price (Ghok'kah, Micha Yance)
 - Bolt of Mageweave (3865): trainer names and places
 - Stylish Red Shirt (3866): trainer names and places
-- Bright Yellow Shirt (3869): price (Danielle Zipstitch)
-- Dark Silk Shirt (3870): price (Mallen Swain, Sheri Zipstitch, Super-Seller 680)
 - Formal White Shirt (3871): trainer names and places
-- Black Swashbuckler's Shirt (3873): price (Narkk)
+- Rich Purple Silk Shirt (3872): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Brown Linen Pants (3914): trainer names and places
 - Pearl-clasped Cloak (6521): trainer names and places
-- Red Linen Bag (6686): price (Andrew Hilbert, Gina MacGregor, Mahu)
-- Red Woolen Bag (6688): price (Amy Davenport, Jennabink Powerseam, Rann Flamespinner)
 - Lesser Wizard's Robe (6690): trainer names and places
 - Brown Linen Robe (7623): trainer names and places
 - White Linen Robe (7624): trainer names and places
-- Blue Linen Vest (7630): price (Borya, Tharynn Bouden, Wrahk)
-- Blue Linen Robe (7633): price (Drake Lindgren, Ranik, Wrahk)
-- Blue Overalls (7639): price (Alexandra Bolero, Gina MacGregor, Mallen Swain)
-- Greater Adept's Robe (7643): price (Jennabink Powerseam, Rann Flamespinner, Sheri Zipstitch)
-- Stylish Green Shirt (7893): zone and coordinates (Large Battered Chest)
 - Simple Dress (8465): trainer names and places
 - White Woolen Dress (8467): trainer names and places
 - White Swashbuckler's Shirt (8483): trainer names and places
@@ -2582,11 +2108,8 @@ In the addon, but something about the source is not known.
 - Crimson Silk Belt (8772): trainer names and places
 - Green Silken Shoulders (8774): trainer names and places
 - Linen Belt (8776): trainer names and places
-- Azure Silk Cloak (8786): price (Brienna Starglow, Jun'ha)
-- Crimson Silk Cloak (8789): price (Super-Seller 680, Xizk Goodstitch)
 - Crimson Silk Vest (8791): trainer names and places
 - Crimson Silk Pantaloons (8799): trainer names and places
-- Crimson Silk Robe (8802): price (Vizzklick)
 - Crimson Silk Gloves (8804): trainer names and places
 - Simple Linen Boots (12045): trainer names and places
 - Simple Kilt (12046): trainer names and places
@@ -2596,7 +2119,6 @@ In the addon, but something about the source is not known.
 - Black Mageweave Gloves (12053): trainer names and places
 - Orange Mageweave Shirt (12061): trainer names and places
 - Stormcloth Gloves (12063): price (Gorhak, Molkar)
-- Orange Martial Shirt (12064): price (Elynna, Mahu)
 - Mageweave Bag (12065): trainer names and places
 - Dreamweave Gloves (12067): trainer names and places
 - Cindercloth Robe (12069): trainer names and places
@@ -2604,46 +2126,19 @@ In the addon, but something about the source is not known.
 - Black Mageweave Headband (12072): trainer names and places
 - Black Mageweave Boots (12073): trainer names and places
 - Black Mageweave Shoulders (12074): trainer names and places
-- Lavender Mageweave Shirt (12075): price (Borya, Outfitter Eric)
 - Simple Black Dress (12077): trainer names and places
 - Red Mageweave Bag (12079): trainer names and places
-- Pink Mageweave Shirt (12080): price (Borya, Outfitter Eric)
-- Admiral's Hat (12081): price (Cowardly Crosby)
-- Tuxedo Shirt (12085): price (Millie Gregorian, Outfitter Eric)
 - Cindercloth Boots (12088): trainer names and places
-- Tuxedo Pants (12089): price (Millie Gregorian, Outfitter Eric)
-- White Wedding Dress (12091): price (Alexandra Bolero, Mahu)
 - Dreamweave Circlet (12092): trainer names and places
-- Tuxedo Jacket (12093): price (Millie Gregorian, Outfitter Eric)
 - Bolt of Runecloth (18401): trainer names and places
 - Runecloth Belt (18402): trainer names and places
-- Frostweave Tunic (18403): zone and coordinates (Onyxia)
-- Runecloth Bag (18405): price (Qia)
-- Runecloth Robe (18406): price (Darnall)
-- Runecloth Cloak (18409): price (Darnall)
-- Runecloth Gloves (18417): price (Qia)
-- Felcloth Pants (18419): price (Lorelae Wintersong)
-- Runecloth Boots (18423): price (Darnall)
-- Mooncloth Bag (18445): zone and coordinates (Wildspawn Rogue)
-- Runecloth Shoulders (18449): zone and coordinates (Halycon)
-- Mooncloth (18560): price (Qia)
-- Mooncloth Robe (22902): price, zone and coordinates (Shen'dralar Provisioner)
-- Wisdom of the Timbermaw (23662): price (Meilosh)
-- Mantle of the Timbermaw (23663): price (Meilosh)
-- Argent Boots (23664): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Argent Shoulders (23665): price (Argent Quartermaster Hasana, Argent Quartermaster Lightspark, Quartermaster Miranda Breechlock)
-- Soul Pouch (26085): price (Vizzklick)
-- Festival Dress (26403): zone and coordinates (Festive Recipes)
-- Festival Suit (26407): zone and coordinates (Festive Recipes)
-- Enchanted Mageweave Pouch (27658): price (Jessara Cordell, Kithas, Nata Dawnstrider)
-- Enchanted Runecloth Bag (27659): price (Kania)
-- Green Winter Clothes (44950): price (Nardstrum Copperpinch, Penney Copperpinch, Seersa Copperpinch)
-- Red Winter Clothes (44958): price (Khole Jinglepocket, Wulmort Jinglepocket)
-- Invoker's Cord (435841): price (Borya, Elynna)
-- Invoker's Mantle (435848): price (Borya, Elynna)
+- Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
+- Flarecore Mantle (20848): coordinates (Lokhtos Darkbargainer)
+- Flarecore Gloves (20849): coordinates (Lokhtos Darkbargainer)
+- Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
+- Flarecore Robe (23666): coordinates (Lokhtos Darkbargainer)
+- Flarecore Leggings (23667): coordinates (Lokhtos Darkbargainer)
 - Faction Banner (1229504): trainer names and places
-- Linen Reagent Bag (1257013): price (Alexandra Bolero, Jennabink Powerseam, Lohgan Eva)
-- Woolen Reagent Bag (1257017): price (Alexandra Bolero, Jennabink Powerseam, Lohgan Eva)
 - Novice Arcanist's Sash (1257368): trainer names and places
 - Novice Ardent's Sash (1257369): trainer names and places
 - Pristine Boots (1257370): price (Jim'bek, Mivin Shadowweave)
@@ -2652,7 +2147,6 @@ In the addon, but something about the source is not known.
 - Shadow Boots (1257373): price (Jim'bek, Mivin Shadowweave)
 - Pearly Boots (1257374): price (Jim'bek, Mivin Shadowweave)
 - Shining Boots (1257375): price (Jim'bek, Mivin Shadowweave)
-- Filigreed Shining Gown (1257381): zone and coordinates (Rethilgore)
 - Pristine Gloves (1257382): price (Jim'bek, Mivin Shadowweave)
 - Silky Gloves (1257383): price (Jim'bek, Mivin Shadowweave)
 - Flame Gloves (1257384): price (Jim'bek, Mivin Shadowweave)
@@ -2696,8 +2190,6 @@ In the addon, but something about the source is not known.
 - Golden Handwraps (1257440): price (Jim'bek, Mivin Shadowweave)
 - Radiant Handwraps (1257441): price (Jim'bek, Mivin Shadowweave)
 - Mageweave Reagent Bag (1257443): price (Jim'bek, Mivin Shadowweave)
-- Fiery Cord (1257446): zone and coordinates (Scarlet Commander Mograine)
-- Golden Cord (1257448): zone and coordinates (Revelosh)
 - Nethergeld Shoulders (1257450): price (Jim'bek, Mivin Shadowweave)
 - Netherfroth Shoulders (1257451): price (Jim'bek, Mivin Shadowweave)
 - Netherflame Shoulders (1257452): price (Jim'bek, Mivin Shadowweave)
@@ -2723,7 +2215,6 @@ In the addon, but something about the source is not known.
 - Black Sandals (1257482): price (Jim'bek, Mivin Shadowweave)
 - Golden Sandals (1257483): price (Jim'bek, Mivin Shadowweave)
 - Radiant Sandals (1257484): price (Jim'bek, Mivin Shadowweave)
-- Runecloth Cuffs (1257487): price (Pexmit)
 - Mooncloth Reagent Bag (1257492): price (Dala Fairmaw)
 - Faction Banner (1263425): trainer names and places
 - Manaflare Pants (1292941): price (Aisarra Nightmeadow)
@@ -2742,25 +2233,3 @@ In the addon, but something about the source is not known.
 - Demonheart Gloves (1292978): price (Aisarra Nightmeadow)
 - Demonheart Spaulders (1292979): price (Aisarra Nightmeadow)
 - Demonheart Boots (1292980): price (Aisarra Nightmeadow)
-- Venomspew Gloves (1297120): price (Mishta)
-- Venomspew Cord (1297121): price (Mishta)
-- Venomspew Footpads (1297122): price (Mishta)
-- Swarmtender's Gloves (1297123): price (Mishta)
-- Swarmtender's Cord (1297124): price (Mishta)
-- Swarmtender's Footpads (1297125): price (Mishta)
-- Cloudy Stormsewn Vest (1301439): price (Vayn Moongaze)
-- Cloudy Stormsewn Cuffs (1301440): price (Vayn Moongaze)
-- Cloudy Stormsewn Handwraps (1301441): price (Vayn Moongaze)
-- Cloudy Stormsewn Cord (1301442): price (Vayn Moongaze)
-- Cloudy Stormsewn Leggings (1301443): price (Vayn Moongaze)
-- Cloudy Stormsewn Shoes (1301444): price (Vayn Moongaze)
-- Azure Stormsewn Vest (1301463): price (Vayn Moongaze)
-- Azure Stormsewn Cuffs (1301464): price (Vayn Moongaze)
-- Azure Stormsewn Handwraps (1301465): price (Vayn Moongaze)
-- Azure Stormsewn Cord (1301466): price (Vayn Moongaze)
-- Azure Stormsewn Leggings (1301468): price (Vayn Moongaze)
-- Azure Stormsewn Shoes (1301469): price (Vayn Moongaze)
-- Cloudy Stormsewn Cowl (1301532): price (Sutara Plainstalker)
-- Cloudy Stormsewn Epaulets (1301533): price (Sutara Plainstalker)
-- Azure Stormsewn Cowl (1301540): price (Archmage Alvareaux)
-- Azure Stormsewn Epaulets (1301541): price (Archmage Alvareaux)

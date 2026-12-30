@@ -8,7 +8,19 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[186] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Excavation Site: Wetlands"] = { 1437, 47.8, 56.2 }, -- Wetlands
+    },
+
+    recipes = {
 
     ---------- Camping ----------
 

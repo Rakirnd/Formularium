@@ -27,12 +27,26 @@ Its authors ask for this credit:
 
 ### ForeverDB
 
-For many vendors, the faction they serve comes from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. Its other data was only used for comparing.
+Recipe sources, prices and places that were missing, the entrances of WoW Forever's new dungeons and a few others, the list of trainers, and the factions of many vendors come from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. In the data files, their origin says "ForeverDB". Changed here: only what we lacked was taken, many creatures that drop the same recipe were combined into one entry, one place was chosen for each creature, and drop chances were left out.
 
-The MIT license, under which Danpiel's data and AllTheThings are shared:
+ForeverDB itself is built from the work of many others, who deserve the credit for it:
+
+- [QuestieDB](https://github.com/Questie/QuestieDB) by the Questie team, GPL version 3.
+- [VMaNGOS](https://github.com/vmangos/core), GPL version 2 or later, and [cMaNGOS classic-db](https://github.com/cmangos/classic-db), GPL version 3.
+- [AllTheThings](https://github.com/ATTWoWAddon/AllTheThings), MIT license, Copyright (c) 2026 AllTheThings WoW Addon.
+- [pfQuest](https://github.com/shagu/pfQuest), MIT license, Copyright (c) 2017-2021 Eric Mauser (Shagu).
+- [LegacyForever](https://github.com/cjber/legacy-forever) and [Shortest Path Forever](https://github.com/cjber/shortest-path-forever) by cjber, GPL version 3 or later.
+- Drop Tables contributors, https://github.com/valcheffnet/DropTables, data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), changed by ForeverDB and here. It includes counts from Blackthornes Farmer (MIT license, Copyright (c) 2026 Blackthornes), data from [Efficient Games](https://efficient.games) (CC BY 4.0) and data from [Everloot](https://everloot.app) (CC BY-SA 4.0).
+- [Kovarel](https://kovarel.com/wow-forever/factions), whose reputation reference ForeverDB uses with permission.
+- [OpenMap](https://github.com/openmap-world/openmap) contributors, whose way of reading the terrain ForeverDB follows for its zone borders.
+- The WoW Forever players who recorded what they saw in game.
+
+The MIT license, under which Danpiel's data, AllTheThings, pfQuest and Blackthornes Farmer are shared:
 
     Copyright (c) 2026 Danpiel
     Copyright (c) 2026 AllTheThings WoW Addon
+    Copyright (c) 2017-2021 Eric Mauser (Shagu)
+    Copyright (c) 2026 Blackthornes
 
     Permission is hereby granted, free of charge, to any person obtaining a copy
     of this software and associated documentation files (the "Software"), to deal

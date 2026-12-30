@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Writes data/INCOMPLETE.md: everything in the knowledge base that is still to be solved.
+"""Writes data/INCOMPLETE.md: everything in the knowledge base that is still to be solved,
+and data/HIDDEN.md: every recipe that is hidden from the addon, and why.
 
-Usage: list-incomplete.py [--check]     (--check only says whether the file is up to date)
+Usage: list-incomplete.py [--check]     (--check only says whether the files are up to date)
 """
 import csv
 import os
@@ -93,6 +94,28 @@ def profession(slug, name, decisions, reasons):
     return lines
 
 
+def hidden(review):
+    """The recipes that the addon leaves out, by profession and reason"""
+    total = sum(row["decision"] == "exclude" for row in review)
+    lines = ["# Hidden recipes", "",
+             "Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, "
+             "then run the script again.", "",
+             f"{total} recipes are in the game files, but not in the addon.", ""]
+    for profession in read_tsv(DATA / "professions.tsv"):
+        slug = profession["slug"]
+        names = {row["recipe_id"]: row["name"] for row in read_tsv(DATA / "recipes" / f"{slug}.tsv")}
+        reasons = {}
+        for row in review:
+            if row["profession"] == slug and row["decision"] == "exclude":
+                name = names.get(row["recipe_id"], "no longer in the game files") or "unnamed"
+                reasons.setdefault(row["reason"], []).append(f"- {name} ({row['recipe_id']}), {row['date']}")
+        if reasons:
+            lines += [f"## {profession['name']}", ""]
+            for reason, recipes in sorted(reasons.items()):
+                lines += [f"### {reason} ({len(recipes)})", "", *sorted(recipes), ""]
+    return lines
+
+
 def main():
     review = read_tsv(DATA / "review.tsv")
     decisions = {(row["profession"], row["recipe_id"]): row["decision"] for row in review}
@@ -102,15 +125,16 @@ def main():
              "`review-recipe.sh`, then run the script again.", ""]
     for row in read_tsv(DATA / "professions.tsv"):
         lines += profession(row["slug"], row["name"], decisions, reasons)
-    text = "\n".join(lines).rstrip() + "\n"
-    target = DATA / "INCOMPLETE.md"
-    if "--check" in sys.argv[1:]:
-        if not target.exists() or target.read_text(encoding="utf-8") != text:
-            sys.exit("ERROR: data/INCOMPLETE.md is out of date. Run tools/list-incomplete.py.")
-        return
-    with open(target, "w", encoding="utf-8", newline="\n") as file:
-        file.write(text)
-    print(f"Wrote {target}")
+    for name, content in (("INCOMPLETE.md", lines), ("HIDDEN.md", hidden(review))):
+        text = "\n".join(content).rstrip() + "\n"
+        target = DATA / name
+        if "--check" in sys.argv[1:]:
+            if not target.exists() or target.read_text(encoding="utf-8") != text:
+                sys.exit(f"ERROR: data/{name} is out of date. Run tools/list-incomplete.py.")
+            continue
+        with open(target, "w", encoding="utf-8", newline="\n") as file:
+            file.write(text)
+        print(f"Wrote {target}")
 
 
 if __name__ == "__main__":

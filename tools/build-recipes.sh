@@ -27,6 +27,15 @@ for slug in $professions; do
     } > "$WORK/$slug.tsv" || die "building '$slug' failed. Nothing was changed."
 done
 
+# Map IDs by zone name. Maps of other systems (1 and up) repeat the names of the normal world.
+{
+    printf 'zone\tmap_id\n'
+    gawk -v tables="$TOOLS/tables.tsv" -f "$LIB/csv.awk" -e '
+        col("System") == 0 && col("Name_lang") != "" { print clean(col("Name_lang")) "\t" col("ID") }
+        END { if (failed) exit 1 }' "$dir/UiMap.csv" | sort -t$'\t' -k1,1 -k2,2n
+} > "$WORK/maps" || die "reading the maps failed. Nothing was changed."
+install_file "$WORK/maps" "$ROOT/data/maps.tsv"
+
 [ -f "$ROOT/data/review.tsv" ] || { printf '%s\n' "$REVIEW_HEADER" > "$WORK/review"; install_file "$WORK/review" "$ROOT/data/review.tsv"; }
 
 for slug in $professions; do

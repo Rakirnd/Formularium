@@ -2,7 +2,7 @@
 ## Title: Formularium
 ## Notes: A codex for professions: which recipes exist and where to get them.
 ## Author: Yearberry
-## Version: 0.3.0
+## Version: 0.4.0
 ## Category: Professions
 ## X-License: GPL-3.0-or-later
 ## IconTexture: Interface\Icons\INV_Scroll_04

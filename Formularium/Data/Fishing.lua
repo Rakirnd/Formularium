@@ -8,14 +8,29 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[356] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Orgrimmar"] = 1454,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
+        ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
+    },
+
+    recipes = {
 
     ---------- Camping ----------
 
     -- Fish Bowl
     -- Reagents: 1 Raw Brilliant Smallfish, 1 Empty Vial. Skill thresholds: 20 to 20.
     [1229745] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Lumak", id = 3332, zone = "Orgrimmar", x = 69.7, y = 29.2, faction = "Horde", price = 90, requires = "Fishing 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Fishing Rack
@@ -24,7 +39,9 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273141, 140 }, -- Blueprint: Fishing Rack (needs skill 140)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Gelihast", id = 6243, zone = "Blackfathom Deeps", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Fishing Hut
@@ -33,6 +50,8 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273119, 300 }, -- Blueprint: Fishing Hut (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Jammal'an the Prophet", id = 5710, zone = "Sunken Temple", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 } } end

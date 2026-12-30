@@ -10,8 +10,8 @@ Run everything from the repository root in Git Bash.
 1. **Collect the facts from the user.** Needed: the recipe, the type, the faction (who can use it: Alliance, Horde or Both), and where they saw it. Useful: NPC or creature name and ID, zone, coordinates, price, required reputation or skill.
    - Do **not** fetch Wowhead or WoWDB, by any tool: they do not allow it. If the user sends a link, ask them for the facts on the page.
    - Never fill a gap from memory or by guessing. Leave out what is not known.
-   - **Always ask for coordinates** if they are missing: a planned map button needs them. If the user does not have them, record the source without.
-   - Write the zone exactly as the game's map names it (for example "Arathi Highlands"), because the map ID is looked up by that name.
+   - **Always ask for coordinates** if they are missing: the map pin needs them. If the user does not have them, record the source without.
+   - Write the zone exactly as the game's map names it (for example "Arathi Highlands"), because the map ID is looked up by that name in `data/maps.tsv`. `generate-lua.sh` stops if a zone with coordinates is not there.
    - If the faction is not known, use Both and add "faction unknown, assumed Both" to the origin. On Wowhead, a green letter under "React" means friendly to that faction.
    - Screenshots may be read from `D:\Games\World of Warcraft\_forever_\Screenshots`.
 2. **Find the recipe ID** by name. If several match, ask.
@@ -25,6 +25,7 @@ Run everything from the repository root in Git Bash.
    ```
    - Types: `trainer`, `vendor`, `drop` (a creature, or a dungeon as the zone), `world` (many creatures, no name), `object` (such as a chest), `quest`, `automatic` (known without learning it), `other`.
    - Price is in copper: 1 gold = 10000, 1 silver = 100.
+   - Never replace a record that came from the user because another source disagrees. Ask them first. The origin of what they tell you must contain "user": the scripts protect it by that word.
    - `--origin` says how we know, for example "Seen in game by the user" or "Wowhead, looked up by the user". No personal or character names.
    - Add one entry per place. A recipe can have several.
 4. **If it is rejected,** nothing was saved. Fix the cause, and ask the user if a fact is missing.

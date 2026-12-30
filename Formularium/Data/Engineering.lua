@@ -8,7 +8,69 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Alterac Mountains"] = 1416,
+        ["Arathi Highlands"] = 1417,
+        ["Azshara"] = 1447,
+        ["Badlands"] = 1418,
+        ["Burning Steppes"] = 1428,
+        ["Deadwind Pass"] = 1430,
+        ["Desolace"] = 1443,
+        ["Durotar"] = 1411,
+        ["Duskwood"] = 1431,
+        ["Eastern Plaguelands"] = 1423,
+        ["Elwynn Forest"] = 1429,
+        ["Felwood"] = 1448,
+        ["Feralas"] = 1444,
+        ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
+        ["Kalimdor"] = 1414,
+        ["Moonglade"] = 1450,
+        ["Mount Hyjal"] = 2482,
+        ["Mulgore"] = 1412,
+        ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Riverglades"] = 2548,
+        ["Searing Gorge"] = 1427,
+        ["Stonetalon Mountains"] = 1442,
+        ["Stormwind City"] = 1453,
+        ["Stranglethorn Vale"] = 1434,
+        ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
+        ["The Barrens"] = 1413,
+        ["The Hinterlands"] = 1425,
+        ["Thousand Needles"] = 1441,
+        ["Tirisfal Glades"] = 1420,
+        ["Westfall"] = 1436,
+        ["Wetlands"] = 1437,
+        ["Winterspring"] = 1452,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Blackmaw Hold"] = { 1447, 38.6, 33.2 }, -- Azshara
+        ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
+        ["Dire Maul (North)"] = { 1444, 59.2, 45.1 }, -- Feralas
+        ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
+        ["Krol'dok Stronghold"] = { 2548, 37.4, 37.3 }, -- Riverglades
+        ["Ragefire Chasm"] = { 1454, 53.0, 48.9 }, -- Orgrimmar
+        ["Ruins of Lordaeron"] = { 1458, 72.4, 11.4 }, -- Undercity
+        ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
+        ["Shadowfang Keep"] = { 1421, 44.7, 67.8 }, -- Silverpine Forest
+        ["Stratholme"] = { 1423, 26.5, 10.4 }, -- Eastern Plaguelands
+        ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
+        ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
+        ["The Barrow Deeps"] = { 1452, 49.8, 47.1 }, -- Winterspring
+        ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
+        ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    recipes = {
 
     ---------- Ammunition ----------
 
@@ -75,7 +137,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274389, 300 }, -- Schematic: Swiftfeather Arrow (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Choice Ammunition", id = 96414, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Swiftstrike Shot
@@ -84,7 +148,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274390, 300 }, -- Schematic: Swiftstrike Shot (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Choice Ammunition", id = 96414, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Camping ----------
@@ -157,7 +223,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 10601, 175 }, -- Schematic: Bright-Eye Goggles (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Craftsman's Monocle
@@ -197,7 +265,11 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221336, 205 }, -- Schematic: Goblin Mining Helmet (needs skill 205)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Maximillian \"The Greaser\"", id = 222261, zone = "Thousand Needles", x = 79.8, y = 77.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Goblin Construction Helmet
@@ -206,7 +278,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221335 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Gnomish Goggles
@@ -215,7 +290,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221328 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Catseye Ultra Goggles
@@ -224,7 +302,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 10603, 220 }, -- Schematic: Catseye Ultra Goggles (needs skill 220)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Spellpower Goggles Xtreme
@@ -233,7 +313,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 10605, 225 }, -- Schematic: Spellpower Goggles Xtreme (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Deepdive Helmet
@@ -243,7 +325,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 10607, 230 }, -- Schematic: Deepdive Helmet (needs skill 230)
         },
         sources = {
-            { type = "vendor", id = 8678, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jubie Gadgetspring", id = 8678, zone = "Azshara", x = 45.3, y = 91.0, faction = "Both", price = 3600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price and place and name from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -261,7 +343,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221333 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Green Lens
@@ -278,7 +363,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221343 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Spellpower Goggles Xtreme Plus
@@ -287,7 +375,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16045, 270 }, -- Schematic: Spellpower Goggles Xtreme Plus (needs skill 270)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Spitelash Siren", id = 6195, zone = "Azshara", x = 44.4, y = 53.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Master Engineer's Goggles
@@ -307,7 +397,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20000, 300 }, -- Schematic: Bloodvine Goggles (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 120000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Bloodvine Lens
@@ -316,7 +408,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20001, 300 }, -- Schematic: Bloodvine Lens (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Consumable Devices ----------
@@ -414,7 +508,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264230, 300 }, -- Schematic: SAF-T Emergency Ripper: Everlook (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Crimson Inquisitor", id = 10426, zone = "Stratholme", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- EZ and SAF Field Transporter: Mt. Hyjal
@@ -476,7 +572,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 210178, 135 }, -- Schematic: Shredder Autosalvage Unit (needs skill 135)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Sneed", id = 643, zone = "Deadmines", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Goblin Jumper Cables
@@ -486,9 +584,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 7561, 165 }, -- Schematic: Goblin Jumper Cables (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Kzixx", id = 3134, zone = "Duskwood", x = 81.8, y = 19.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Veenix", id = 4086, zone = "Stonetalon Mountains", x = 58.2, y = 51.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Zixil", id = 3537, zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kzixx", id = 3134, zone = "Duskwood", x = 81.8, y = 19.9, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Veenix", id = 4086, zone = "Stonetalon Mountains", x = 58.2, y = 51.6, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Zixil", id = 3537, zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -498,7 +596,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 17720, 190 }, -- Schematic: Snowmaster 9000 (needs skill 190)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Centaur Banner Deployment Device
@@ -545,8 +645,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 264221, 250 }, -- Schematic: Gnomish Army Knife (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 6250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 6250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -576,8 +676,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 264222, 275 }, -- Schematic: Loot-A-Rang (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 6875 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 6875 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -588,7 +688,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18652, 260 }, -- Schematic: Gyrofreeze Ice Reflector (needs skill 260)
         },
         sources = {
-            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -680,7 +780,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Itching for a Fixing", id = 91564, zone = "Mount Hyjal", x = 15.6, y = 50.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -698,7 +798,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
     -- The Mortar: Reloaded
     -- Reagents: 1 Goblin Mortar, 1 Mithril Bar, 3 Solid Blasting Powder. Skill thresholds: 0 to 0.
     [13240] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- SAF-T Dynamite
@@ -826,7 +928,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264207, 145 }, -- Schematic: SAF-T Bronze Bomb (needs skill 145)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Scarlet Scout", id = 4281, zone = "Tirisfal Glades", x = 82.9, y = 33.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- SAF-T Jumbo Dynamite
@@ -835,7 +939,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264208, 150 }, -- Schematic: SAF-T Jumbo Dynamite (needs skill 150)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Dark Iron Demolitionist", id = 1054, zone = "Wetlands", x = 61.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Explosive Sheep
@@ -911,8 +1017,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18650, 200 }, -- Schematic: EZ-Thro Dynamite II (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Blizrik Buckshot", id = 8131, zone = "Tanaris", x = 50.8, y = 27.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fizzix Boomshot", id = 260566, zone = "Riverglades", x = 78.6, y = 53.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Blizrik Buckshot", id = 8131, zone = "Tanaris", x = 50.8, y = 27.6, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Fizzix Boomshot", id = 260566, zone = "Riverglades", x = 78.6, y = 53.6, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -922,7 +1028,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264210, 175 }, -- Schematic: Shafety Sheep (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Venture Co. Miner", id = 1094, zone = "Stranglethorn Vale", x = 28.9, y = 7.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- EZ-Thro Grenade
@@ -931,7 +1039,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264213, 200 }, -- Schematic: EZ-Thro Grenade (needs skill 200)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Shadowforge Geologist", id = 7030, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Goblin Sapper Charge
@@ -940,7 +1050,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221338 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- EZ-Thro Bronze Mortar
@@ -949,7 +1062,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264212, 190 }, -- Schematic: EZ-Thro Bronze Mortar (needs skill 190)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Boulderfist Shaman", id = 2570, zone = "Arathi Highlands", x = 20.0, y = 67.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Goblin Land Mine
@@ -994,7 +1109,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221340 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Hi-Explosive Bomb
@@ -1011,7 +1129,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221341 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Tru-Trigger Frag Bomb
@@ -1020,7 +1141,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264219, 240 }, -- Schematic: Tru-Trigger Frag Bomb (needs skill 240)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Dunemaul Brute", id = 5474, zone = "Tanaris", x = 40.8, y = 56.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Dense Dynamite
@@ -1038,7 +1161,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18656, 275 }, -- Schematic: Powerful Seaforium Charge (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1048,7 +1171,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264224, 275 }, -- Schematic: SAF-T Clever Dynamite (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Firegut Ogre", id = 7033, zone = "Burning Steppes", x = 79.0, y = 45.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Thorium Grenade
@@ -1058,8 +1183,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 16041, 260 }, -- Schematic: Thorium Grenade (needs skill 260)
         },
         sources = {
-            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1069,7 +1194,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 284870, 260 }, -- Schematic: Unsanctified Grenade (needs skill 260)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Crushridge Warmonger", id = 2287, zone = "Alterac Mountains", x = 37.0, y = 53.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- EZ-Thro Thorium Grenade
@@ -1078,7 +1205,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264226, 285 }, -- Schematic: EZ-Thro Thorium Grenade (needs skill 285)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Scourge Guard", id = 8527, zone = "Eastern Plaguelands", x = 57.8, y = 31.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Dark Iron Bomb
@@ -1098,7 +1227,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16055, 300 }, -- Schematic: Arcane Bomb (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- EZ-Thro Dark Bomb
@@ -1107,7 +1238,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264227, 300 }, -- Schematic: EZ-Thro Dark Bomb (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Abomination", id = 8545, zone = "Eastern Plaguelands", x = 31.7, y = 47.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- EZ-Thro Mana Bomb
@@ -1116,7 +1249,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264228, 300 }, -- Schematic: EZ-Thro Mana Bomb (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Jaedenar Legionnaire", id = 9862, zone = "Felwood", x = 37.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     ---------- Fireworks ----------
@@ -1127,7 +1262,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21724, 125 }, -- Schematic: Small Blue Rocket (needs skill 125)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Small Green Rocket
@@ -1136,7 +1273,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21725, 125 }, -- Schematic: Small Green Rocket (needs skill 125)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Small Red Rocket
@@ -1145,7 +1284,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21726, 125 }, -- Schematic: Small Red Rocket (needs skill 125)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Small Purple Rocket
@@ -1182,7 +1323,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18647, 150 }, -- Schematic: Red Firework (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1193,8 +1334,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18649, 150 }, -- Schematic: Blue Firework (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Darian Singh", id = 1304, zone = "Stormwind City", x = 42.7, y = 77.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Darian Singh", id = 1304, zone = "Stormwind City", x = 42.7, y = 77.0, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1205,8 +1346,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18648, 150 }, -- Schematic: Green Firework (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Crazk Sparks", id = 2838, zone = "Stranglethorn Vale", x = 28.2, y = 76.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gagsprocket", id = 3495, zone = "The Barrens", x = 62.6, y = 36.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Crazk Sparks", id = 2838, zone = "Stranglethorn Vale", x = 28.2, y = 76.6, faction = "Both", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Gagsprocket", id = 3495, zone = "The Barrens", x = 62.6, y = 36.3, faction = "Both", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1216,7 +1357,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21727, 175 }, -- Schematic: Large Blue Rocket (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Green Rocket
@@ -1225,7 +1368,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21728, 175 }, -- Schematic: Large Green Rocket (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Red Rocket
@@ -1234,7 +1379,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21729, 175 }, -- Schematic: Large Red Rocket (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Purple Rocket
@@ -1270,7 +1417,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21730, 225 }, -- Schematic: Blue Rocket Cluster (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Green Rocket Cluster
@@ -1279,7 +1428,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21731, 225 }, -- Schematic: Green Rocket Cluster (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Red Rocket Cluster
@@ -1288,7 +1439,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21732, 225 }, -- Schematic: Red Rocket Cluster (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Purple Rocket Cluster
@@ -1325,7 +1478,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 21738, 225 }, -- Schematic: Firework Launcher (needs skill 225)
         },
         sources = {
-            { type = "quest", name = "Firework Launcher", id = 8877, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "quest", name = "Firework Launcher", id = 8877, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1336,7 +1489,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 19027, 250 }, -- Schematic: Snake Burst Firework (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Zorbin Fandazzle", id = 14637, zone = "Feralas", x = 44.8, y = 43.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Zorbin Fandazzle", id = 14637, zone = "Feralas", x = 44.8, y = 43.4, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1346,7 +1499,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21733, 275 }, -- Schematic: Large Blue Rocket Cluster (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Green Rocket Cluster
@@ -1355,7 +1510,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21734, 275 }, -- Schematic: Large Green Rocket Cluster (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Red Rocket Cluster
@@ -1364,7 +1521,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21735, 275 }, -- Schematic: Large Red Rocket Cluster (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Large Purple Rocket Cluster
@@ -1401,7 +1560,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 21737, 275 }, -- Schematic: Cluster Launcher (needs skill 275)
         },
         sources = {
-            { type = "quest", name = "Cluster Launcher", id = 8882, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "quest", name = "Cluster Launcher", id = 8882, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1425,8 +1584,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 7560, 125 }, -- Schematic: Gnomish Universal Remote (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Jinky Twizzlefixxit", id = 6730, zone = "Thousand Needles", x = 77.7, y = 77.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jinky Twizzlefixxit", id = 6730, zone = "Thousand Needles", x = 77.7, y = 77.8, faction = "Both", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1437,7 +1596,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 14639, 140 }, -- Schematic: Minor Recombobulator (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Fradd Swiftgear", id = 2682, zone = "Wetlands", x = 26.4, y = 25.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fradd Swiftgear", id = 2682, zone = "Wetlands", x = 26.4, y = 25.8, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1448,8 +1607,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 13308, 155 }, -- Schematic: Ice Deflector (needs skill 155)
         },
         sources = {
-            { type = "vendor", name = "Rizz Loosebolt", id = 2684, zone = "Alterac Mountains", x = 47.3, y = 35.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Rizz Loosebolt", id = 2684, zone = "Alterac Mountains", x = 47.3, y = 35.2, faction = "Both", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1517,7 +1676,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Zan Shivsproket", id = 6777, zone = "Alterac Mountains", x = 86.0, y = 80.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Zan Shivsproket", id = 6777, zone = "Alterac Mountains", x = 86.0, y = 80.0, faction = "Both", price = 2400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1527,7 +1686,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221327 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Gnomish Net-o-Matic Projector
@@ -1536,7 +1698,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221329 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Gnomish Harm Prevention Belt
@@ -1545,7 +1710,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221330 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Gnomish Ham Radio
@@ -1584,7 +1752,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221331 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Emergency Field Cloak
@@ -1605,7 +1776,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221332 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Gnomish Death Ray
@@ -1614,7 +1788,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221334 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Goblin Dragon Gun
@@ -1623,7 +1800,10 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 221342 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- SAF-T Disposable Parachute
@@ -1930,13 +2110,18 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
     -- Goblin Rocket Fuel Recipe
     -- Reagents: 1 Blank Parchment, 1 Engineer's Ink. Skill thresholds: 205 to 205.
     [12715] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Nixx Sprocketspring", id = 8126, zone = "Tanaris", x = 52.5, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Vazario Linkgrease", id = 8738, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Inlaid Mithril Cylinder Plans
     -- Reagents: 1 Blank Parchment, 1 Engineer's Ink. Skill thresholds: 205 to 205.
     [12895] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Mithril Casing
@@ -1953,7 +2138,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264214, 215 }, -- Schematic: SAF-T Casing (needs skill 215)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Dark Iron Geologist", id = 5839, zone = "Searing Gorge", x = 63.0, y = 59.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- EZ-Thro Tru-Trigger
@@ -1962,7 +2149,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264218, 240 }, -- Schematic: EZ-Thro Tru-Trigger (needs skill 240)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Jade Ooze", id = 2656, zone = "The Hinterlands", x = 57.0, y = 43.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Dense Blasting Powder
@@ -1980,7 +2169,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 18651, 260 }, -- Schematic: Truesilver Transformer (needs skill 260)
         },
         sources = {
-            { type = "vendor", name = "Mazk Snipeshot", id = 2685, zone = "Stranglethorn Vale", x = 28.4, y = 75.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mazk Snipeshot", id = 2685, zone = "Stranglethorn Vale", x = 28.4, y = 75.1, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1990,7 +2179,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264223, 275 }, -- Schematic: SAF-T Tube (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Thaurissan Firewalker", id = 7037, zone = "Burning Steppes", x = 65.0, y = 39.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Thorium Widget
@@ -2000,8 +2191,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 16042, 260 }, -- Schematic: Thorium Widget (needs skill 260)
         },
         sources = {
-            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gearcutter Cogspinner", id = 5175, zone = "Ironforge", x = 67.9, y = 43.3, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sovik", id = 3413, zone = "Orgrimmar", x = 75.6, y = 25.2, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2011,7 +2202,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 264225, 285 }, -- Schematic: EZ-Thro Shell (needs skill 285)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Deadwind Warlock", id = 7372, zone = "Deadwind Pass", x = 61.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Thorium Tube
@@ -2021,8 +2214,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 16047, 275 }, -- Schematic: Thorium Tube (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Kor'gar", id = 260565, zone = "Riverglades", x = 77.6, y = 50.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kor'gar", id = 260565, zone = "Riverglades", x = 77.6, y = 50.9, faction = "Alliance", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2033,7 +2226,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 16050, 285 }, -- Schematic: Delicate Arcanite Converter (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2113,7 +2306,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 13311, 200 }, -- Schematic: Mechanical Dragonling (needs skill 200)
         },
         sources = {
-            { type = "vendor", id = 2687, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gnaz Blunderflame", id = 2687, zone = "Stranglethorn Vale", x = 51.0, y = 35.2, faction = "Both", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price and place and name from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2124,7 +2317,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 10609, 250 }, -- Schematic: Mithril Mechanical Dragonling (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Ruppo Zipcoil", id = 2688, zone = "The Hinterlands", x = 34.2, y = 37.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Ruppo Zipcoil", id = 2688, zone = "The Hinterlands", x = 34.2, y = 37.8, faction = "Both", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2145,7 +2338,11 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16044, 265 }, -- Schematic: Lifelike Mechanical Toad (needs skill 265)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Large Mithril Bound Chest", id = 153465, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Large Solid Chest", id = 153462, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Masterwork Target Dummy
@@ -2155,8 +2352,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 16046, 275 }, -- Schematic: Masterwork Target Dummy (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Kor'gar", id = 260565, zone = "Riverglades", x = 77.6, y = 50.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kor'gar", id = 260565, zone = "Riverglades", x = 77.6, y = 50.9, faction = "Alliance", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xizzer Fizzbolt", id = 11185, zone = "Winterspring", x = 60.8, y = 38.6, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2166,7 +2363,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16054, 300 }, -- Schematic: Arcanite Dragonling (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Cobalt Mageweaver", id = 7437, zone = "Winterspring", x = 57.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Tranquil Mechanical Yeti
@@ -2226,8 +2425,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 13309, 120 }, -- Schematic: Lovingly Crafted Boomstick (needs skill 120)
         },
         sources = {
-            { type = "vendor", name = "Fradd Swiftgear", id = 2682, zone = "Wetlands", x = 26.4, y = 25.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Jinky Twizzlefixxit", id = 6730, zone = "Thousand Needles", x = 77.7, y = 77.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fradd Swiftgear", id = 2682, zone = "Wetlands", x = 26.4, y = 25.8, faction = "Alliance", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jinky Twizzlefixxit", id = 6730, zone = "Thousand Needles", x = 77.7, y = 77.8, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2333,7 +2532,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279322, 300 }, -- Schematic: Hyper Deluxe Sniper Rifle Mk XVII (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Flawless Arcanite Rifle
@@ -2342,7 +2543,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16056, 300 }, -- Schematic: Flawless Arcanite Rifle (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Mossflayer Shadowhunter", id = 8561, zone = "Eastern Plaguelands", x = 61.0, y = 11.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Core Marksman Rifle
@@ -2351,7 +2554,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 18292, 300 }, -- Schematic: Core Marksman Rifle (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Scopes ----------
@@ -2387,8 +2592,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 13310, 180 }, -- Schematic: Accurate Scope (needs skill 180)
         },
         sources = {
-            { type = "vendor", name = "Mazk Snipeshot", id = 2685, zone = "Stranglethorn Vale", x = 28.4, y = 75.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mazk Snipeshot", id = 2685, zone = "Stranglethorn Vale", x = 28.4, y = 75.1, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2399,8 +2604,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
             { 10602, 210 }, -- Schematic: Deadly Scope (needs skill 210)
         },
         sources = {
-            { type = "vendor", id = 8679, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Yuka Screwspigot", id = 9544, zone = "Burning Steppes", x = 66.0, y = 22.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Knaz Blunderflame", id = 8679, zone = "Stranglethorn Vale", x = 51.1, y = 35.2, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price and place and name from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Yuka Screwspigot", id = 9544, zone = "Burning Steppes", x = 66.0, y = 22.1, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2410,7 +2615,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 10608, 240 }, -- Schematic: Sniper Scope (needs skill 240)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- SAF-T Ultra Precision Scope
@@ -2419,7 +2626,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279321, 300 }, -- Schematic: SAF-T Ultra Precision Scope (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Biznicks 247x128 Accurascope
@@ -2428,6 +2637,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 18290, 300 }, -- Schematic: Biznicks 247x128 Accurascope (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 } } end

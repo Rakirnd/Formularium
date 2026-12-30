@@ -1,1 +1,4 @@
 recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
+1229745	trainer	Lumak	3332	Orgrimmar	69.7	29.2	Horde	90	Fishing 20	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1262990	drop	Gelihast	6243	Blackfathom Deeps			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1262998	drop	Jammal'an the Prophet	5710	Sunken Temple			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31

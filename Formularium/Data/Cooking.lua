@@ -8,7 +8,63 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Alterac Mountains"] = 1416,
+        ["Arathi Highlands"] = 1417,
+        ["Ashenvale"] = 1440,
+        ["Azshara"] = 1447,
+        ["Badlands"] = 1418,
+        ["Darkshore"] = 1439,
+        ["Deadwind Pass"] = 1430,
+        ["Desolace"] = 1443,
+        ["Dun Morogh"] = 1426,
+        ["Durotar"] = 1411,
+        ["Duskwood"] = 1431,
+        ["Dustwallow Marsh"] = 1445,
+        ["Eastern Plaguelands"] = 1423,
+        ["Elwynn Forest"] = 1429,
+        ["Felwood"] = 1448,
+        ["Feralas"] = 1444,
+        ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
+        ["Loch Modan"] = 1432,
+        ["Mount Hyjal"] = 2482,
+        ["Mulgore"] = 1412,
+        ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Riverglades"] = 2548,
+        ["Silverpine Forest"] = 1421,
+        ["Stonetalon Mountains"] = 1442,
+        ["Stormwind City"] = 1453,
+        ["Stranglethorn Vale"] = 1434,
+        ["Swamp of Sorrows"] = 1435,
+        ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
+        ["The Barrens"] = 1413,
+        ["The Hinterlands"] = 1425,
+        ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
+        ["Un'Goro Crater"] = 1449,
+        ["Westfall"] = 1436,
+        ["Wetlands"] = 1437,
+        ["Winterspring"] = 1452,
+        ["Zephras Isle"] = 2521,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
+        ["Dire Maul (East)"] = { 1444, 59.2, 45.1 }, -- Feralas
+        ["Krol'dok Stronghold"] = { 2548, 37.4, 37.3 }, -- Riverglades
+        ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
+        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    recipes = {
 
     -- Basic Campfire
     -- Reagents: 1 Simple Wood. Skill thresholds: 25 to 75.
@@ -44,7 +100,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Crocolisk Hunting", id = 385, zone = "Loch Modan", x = 81.8, y = 61.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -56,7 +112,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Seasoned Wolf Kabobs", id = 90, zone = "Duskwood", x = 73.8, y = 43.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -68,7 +124,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Apprentice's Duties", id = 471, zone = "Wetlands", x = 8.5, y = 55.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -79,7 +135,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 20075, 150 }, -- Recipe: Heavy Crocolisk Stew (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.6, y = 31.0, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.6, y = 31.0, faction = "Horde", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -90,7 +146,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12227, 125 }, -- Recipe: Lean Wolf Steak (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -102,8 +158,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Elixir of Pain", id = 501, zone = "Hillsbrad Foothills", x = 61.5, y = 19.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Zargh", id = 3489, zone = "The Barrens", x = 52.6, y = 29.9, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Zargh", id = 3489, zone = "The Barrens", x = 52.6, y = 29.9, faction = "Horde", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -125,9 +181,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12229, 175 }, -- Recipe: Hot Wolf Ribs (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -138,9 +194,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12231, 175 }, -- Recipe: Jungle Stew (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Corporal Bluth", id = 734, zone = "Stranglethorn Vale", x = 38.0, y = 3.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Corporal Bluth", id = 734, zone = "Stranglethorn Vale", x = 38.0, y = 3.0, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -151,9 +207,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 18046, 225 }, -- Recipe: Tender Wolf Steak (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Dirge Quikcleave", id = 8125, zone = "Tanaris", x = 52.6, y = 28.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Innkeeper Fizzgrimble", id = 7733, zone = "Tanaris", x = 52.5, y = 28.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Truk Wildbeard", id = 4782, zone = "The Hinterlands", x = 14.4, y = 42.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Dirge Quikcleave", id = 8125, zone = "Tanaris", x = 52.6, y = 28.1, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Innkeeper Fizzgrimble", id = 7733, zone = "Tanaris", x = 52.5, y = 28.0, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Truk Wildbeard", id = 4782, zone = "The Hinterlands", x = 14.4, y = 42.3, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -163,7 +219,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250180, 275 }, -- Recipe: Swiftstrike Steak (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Frostsaber Pride Watcher", id = 7434, zone = "Winterspring", x = 51.0, y = 9.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Flank au Poivre
@@ -172,7 +230,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250177, 275 }, -- Recipe: Flank au Poivre (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Ghostfang Alpha", id = 249225, zone = "Mount Hyjal", x = 27.2, y = 43.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     ---------- Armor Food ----------
@@ -183,7 +243,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 286153, 225 }, -- Recipe: Plated Armorfish (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Recipe: Raw Plated Armorfish", id = 694054, zone = "Deadwind Pass", x = 52.4, y = 34.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     ---------- Attack Power Food ----------
@@ -195,9 +257,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6325, 1 }, -- Recipe: Brilliant Smallfish (needs skill 1)
         },
         sources = {
-            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Sewa Mistrunner", id = 3029, zone = "Thunder Bluff", x = 55.9, y = 47.3, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Tharynn Bouden", id = 66, zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sewa Mistrunner", id = 3029, zone = "Thunder Bluff", x = 55.9, y = 47.3, faction = "Horde", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tharynn Bouden", id = 66, zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -208,9 +270,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6326, 1 }, -- Recipe: Slitherskin Mackerel (needs skill 1)
         },
         sources = {
-            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Martine Tramblay", id = 3550, zone = "Tirisfal Glades", x = 65.8, y = 59.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Tansy Puddlefizz", id = 5162, zone = "Ironforge", x = 47.8, y = 6.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Martine Tramblay", id = 3550, zone = "Tirisfal Glades", x = 65.8, y = 59.7, faction = "Horde", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tansy Puddlefizz", id = 5162, zone = "Ironforge", x = 47.8, y = 6.6, faction = "Alliance", price = 40 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -221,9 +283,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6328, 50 }, -- Recipe: Longjaw Mud Snapper (needs skill 50)
         },
         sources = {
-            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Naal Mistrunner", id = 3027, zone = "Thunder Bluff", x = 51.1, y = 52.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Tharynn Bouden", id = 66, zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Naal Mistrunner", id = 3027, zone = "Thunder Bluff", x = 51.1, y = 52.4, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tharynn Bouden", id = 66, zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -234,9 +296,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 17062, 175 }, -- Recipe: Mithril Head Trout (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Lindea Rabonne", id = 2383, zone = "Hillsbrad Foothills", x = 50.6, y = 61.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lindea Rabonne", id = 2383, zone = "Hillsbrad Foothills", x = 50.6, y = 61.0, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -247,7 +309,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13940, 225 }, -- Recipe: Cooked Glossy Mightfish (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -258,7 +320,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13946, 250 }, -- Recipe: Poached Sunscale Salmon (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -269,8 +331,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13948, 275 }, -- Recipe: Mightfish Steak (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -337,7 +399,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13942, 240 }, -- Recipe: Grilled Squid (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -348,7 +410,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13943, 240 }, -- Recipe: Hot Smoked Bass (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -477,9 +539,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12232, 175 }, -- Recipe: Carrion Surprise (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kireena", id = 9636, zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.6, y = 31.0, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kireena", id = 9636, zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.6, y = 31.0, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -490,9 +552,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12233, 175 }, -- Recipe: Mystery Stew (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Helenia Olden", id = 4897, zone = "Dustwallow Marsh", x = 66.4, y = 51.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Janet Hommers", id = 8150, zone = "Desolace", x = 66.2, y = 6.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Helenia Olden", id = 4897, zone = "Dustwallow Marsh", x = 66.4, y = 51.4, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Janet Hommers", id = 8150, zone = "Desolace", x = 66.2, y = 6.6, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -502,7 +564,12 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 12239, 200 }, -- Recipe: Dragonbreath Chili (needs skill 200)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Searing Hatchling", id = 4323, zone = "Dustwallow Marsh", x = 45.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "vendor", name = "Helenia Olden", id = 4897, zone = "Dustwallow Marsh", x = 66.4, y = 51.5, faction = "Alliance", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.7, y = 31.0, faction = "Horde", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.5, y = 79.4, faction = "Both", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Spider Sausage
@@ -522,7 +589,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5485, 50 }, -- Recipe: Fillet of Frenzy (needs skill 50)
         },
         sources = {
-            { type = "vendor", name = "Laird", id = 4200, zone = "Darkshore", x = 36.8, y = 44.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Laird", id = 4200, zone = "Darkshore", x = 36.8, y = 44.4, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -533,7 +600,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6329, 50 }, -- Recipe: Loch Frenzy Delight (needs skill 50)
         },
         sources = {
-            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Khara Deepwater", id = 1684, zone = "Loch Modan", x = 40.3, y = 39.4, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -544,9 +611,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6330, 100 }, -- Recipe: Bristle Whisker Catfish (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Naal Mistrunner", id = 3027, zone = "Thunder Bluff", x = 51.1, y = 52.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Sewa Mistrunner", id = 3029, zone = "Thunder Bluff", x = 55.9, y = 47.3, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Naal Mistrunner", id = 3027, zone = "Thunder Bluff", x = 51.1, y = 52.4, faction = "Horde", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sewa Mistrunner", id = 3029, zone = "Thunder Bluff", x = 55.9, y = 47.3, faction = "Horde", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -557,9 +624,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6369, 175 }, -- Recipe: Rockscale Cod (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Lindea Rabonne", id = 2383, zone = "Hillsbrad Foothills", x = 50.6, y = 61.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lindea Rabonne", id = 2383, zone = "Hillsbrad Foothills", x = 50.6, y = 61.0, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -576,7 +643,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13941, 225 }, -- Recipe: Filet of Redgill (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -601,7 +668,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12226, 1 }, -- Recipe: Crispy Bat Wing (needs skill 1)
         },
         sources = {
-            { type = "vendor", name = "Abigail Shiel", id = 2118, zone = "Tirisfal Glades", x = 61.0, y = 52.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Abigail Shiel", id = 2118, zone = "Tirisfal Glades", x = 61.0, y = 52.5, faction = "Horde", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -613,7 +680,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Easy Strider Living", id = 2178, zone = "Darkshore", x = 37.7, y = 40.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Tari'qa", id = 3482, zone = "The Barrens", x = 51.7, y = 30.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Tari'qa", id = 3482, zone = "The Barrens", x = 51.7, y = 30.1, faction = "Horde", price = 440 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -646,7 +713,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         sources = {
             { type = "drop", name = "Harvest Watcher", id = 114, zone = "Westfall", x = 44.3, y = 36.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Young Goretusk", id = 454, zone = "Westfall", x = 53.5, y = 41.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -658,7 +725,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Redridge Goulash", id = 92, zone = "Redridge Mountains", x = 17.6, y = 43.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -671,8 +738,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         sources = {
             { type = "quest", name = "Barbecued Buzzard Wings", id = 703, zone = "Badlands", x = 42.4, y = 53.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "trainer", faction = "Both", price = 450, requires = "Cooking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Narj Deepslice", id = 2814, zone = "Arathi Highlands", x = 45.6, y = 47.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Narj Deepslice", id = 2814, zone = "Arathi Highlands", x = 45.6, y = 47.4, faction = "Alliance", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -683,9 +750,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12228, 175 }, -- Recipe: Roast Raptor (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Corporal Bluth", id = 734, zone = "Stranglethorn Vale", x = 38.0, y = 3.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Hammon Karwn", id = 2810, zone = "Arathi Highlands", x = 46.4, y = 47.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Corporal Bluth", id = 734, zone = "Stranglethorn Vale", x = 38.0, y = 3.0, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Hammon Karwn", id = 2810, zone = "Arathi Highlands", x = 46.4, y = 47.4, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -695,7 +762,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250184, 225 }, -- Recipe: Raptor Rouladen (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Bloodfen Lashtail", id = 4357, zone = "Dustwallow Marsh", x = 35.0, y = 67.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Spiced Chili Crab
@@ -705,9 +774,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 16111, 225 }, -- Recipe: Spiced Chili Crab (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Uthok", id = 1149, zone = "Stranglethorn Vale", x = 31.6, y = 28.0, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Uthok", id = 1149, zone = "Stranglethorn Vale", x = 31.6, y = 28.0, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -737,7 +806,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250181, 180 }, -- Recipe: Raging Raptor Ribs (needs skill 180)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Venomhide Ravasaur", id = 6508, zone = "Un'Goro Crater", x = 67.5, y = 52.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Prehistoric Pulled Raptor
@@ -746,7 +817,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250183, 275 }, -- Recipe: Prehistoric Pulled Raptor (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Runn Tum Tuber Surprise
@@ -780,8 +853,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5483, 20 }, -- Recipe: Scorpid Surprise (needs skill 20)
         },
         sources = {
-            { type = "vendor", name = "Grimtak", id = 3881, zone = "Durotar", x = 51.2, y = 42.6, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Naluk", id = 261313, zone = "Riverglades", x = 57.9, y = 45.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Grimtak", id = 3881, zone = "Durotar", x = 51.2, y = 42.6, faction = "Horde", price = 140 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Naluk", id = 261313, zone = "Riverglades", x = 57.9, y = 45.8, faction = "Horde", price = 140 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -793,9 +866,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 18160, 60 }, -- Recipe: Thistle Tea (needs skill 60)
         },
         sources = {
-            { type = "quest", name = "Klaven's Tower", id = 2359, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Klaven's Tower", id = 2359, zone = "Westfall", x = 68.4, y = 70.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; place from ForeverDB, commit 818581c, 2026-12-30
             { type = "quest", name = "Mission: Possible But Not Probable", id = 2478, zone = "The Barrens", x = 55.4, y = 5.6, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Smudge Thunderwood", id = 6779, zone = "Alterac Mountains", x = 86.0, y = 79.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Smudge Thunderwood", id = 6779, zone = "Alterac Mountains", x = 86.0, y = 79.6, faction = "Both", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -807,7 +880,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Westfall Stew", id = 38, zone = "Westfall", x = 56.4, y = 30.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -829,13 +902,17 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 251526, 85 }, -- Recipe: Savory Whimsyfin Delight (needs skill 85)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Goldthorn Tea
     -- Reagents: 1 Goldthorn, 1 Refreshing Spring Water. Skill thresholds: 215 to 255.
     [13028] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Henry Stern", id = 8696, zone = "Razorfen Downs", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Sweetpaw Jam
@@ -845,7 +922,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 274415, 275 }, -- Recipe: Sweetpaw Jam (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -855,7 +932,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 21025, 300 }, -- Recipe: Dirge's Kickin' Chimaerok Chops (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Dirge's Kickin' Chimaerok Chops", id = 8586, zone = "Tanaris", x = 52.6, y = 28.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Soothing Drinks ----------
@@ -866,7 +945,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249879, 25 }, -- Recipe: Peace Tea (needs skill 25)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Frostmane Seer", id = 1397, zone = "Dun Morogh", x = 42.3, y = 36.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Royal Tea
@@ -875,7 +956,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249880, 100 }, -- Recipe: Royal Tea (needs skill 100)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Windshear Geomancer", id = 4003, zone = "Stonetalon Mountains", x = 73.7, y = 59.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Root Tea
@@ -895,7 +978,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249882, 180 }, -- Recipe: Triage Tea (needs skill 180)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Woodpaw Mystic", id = 5254, zone = "Feralas", x = 71.4, y = 55.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Sunny Tea
@@ -904,7 +989,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249883, 200 }, -- Recipe: Sunny Tea (needs skill 200)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Marsh Oracle", id = 752, zone = "Swamp of Sorrows", x = 88.1, y = 78.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Sage's Tea
@@ -913,7 +1000,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249884, 250 }, -- Recipe: Sage's Tea (needs skill 250)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Deadwind Ogre Mage", id = 7379, zone = "Deadwind Pass", x = 57.0, y = 65.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     ---------- Spell Damage Food ----------
@@ -925,9 +1014,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6368, 50 }, -- Recipe: Rainbow Fin Albacore (needs skill 50)
         },
         sources = {
-            { type = "vendor", name = "Kilxx", id = 3497, zone = "The Barrens", x = 62.8, y = 38.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Shankys", id = 3333, zone = "Orgrimmar", x = 69.9, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kilxx", id = 3497, zone = "The Barrens", x = 62.8, y = 38.2, faction = "Both", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Shankys", id = 3333, zone = "Orgrimmar", x = 69.9, y = 29.8, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Stuart Fleming", id = 3178, zone = "Wetlands", x = 8.1, y = 58.4, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -938,9 +1027,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 21099, 80 }, -- Recipe: Smoked Sagefish (needs skill 80)
         },
         sources = {
-            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -951,9 +1040,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 21219, 175 }, -- Recipe: Sagefish Delight (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Derak Nightfall", id = 2397, zone = "Hillsbrad Foothills", x = 63.1, y = 19.5, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -975,7 +1064,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13939, 225 }, -- Recipe: Spotted Yellowtail (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -986,7 +1075,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13945, 250 }, -- Recipe: Nightfin Soup (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gikkix", id = 8137, zone = "Tanaris", x = 66.6, y = 22.2, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -997,8 +1086,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13947, 275 }, -- Recipe: Lobster Stew (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1009,8 +1098,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 13949, 275 }, -- Recipe: Baked Salmon (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Sheendra Tallgrass", id = 8145, zone = "Feralas", x = 74.5, y = 42.8, faction = "Horde", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vivianna", id = 7947, zone = "Feralas", x = 31.2, y = 43.4, faction = "Alliance", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1045,7 +1134,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5484, 35 }, -- Recipe: Roasted Kodo Meat (needs skill 35)
         },
         sources = {
-            { type = "vendor", name = "Wunna Darkmane", id = 3081, zone = "Mulgore", x = 45.5, y = 61.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Wunna Darkmane", id = 3081, zone = "Mulgore", x = 45.5, y = 61.8, faction = "Horde", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1076,7 +1165,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Selling Fish", id = 127, zone = "Redridge Mountains", x = 22.7, y = 47.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1087,8 +1176,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5528, 90 }, -- Recipe: Clam Chowder (needs skill 90)
         },
         sources = {
-            { type = "vendor", name = "Heldan Galesong", id = 4307, zone = "Darkshore", x = 37.0, y = 56.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Heldan Galesong", id = 4307, zone = "Darkshore", x = 37.0, y = 56.4, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kriggon Talsone", id = 4305, zone = "Westfall", x = 36.2, y = 90.0, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1099,7 +1188,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5488, 100 }, -- Recipe: Crispy Lizard Tail (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Tari'qa", id = 3482, zone = "The Barrens", x = 51.7, y = 30.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Tari'qa", id = 3482, zone = "The Barrens", x = 51.7, y = 30.1, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1111,7 +1200,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Dusky Crab Cakes", id = 93, zone = "Duskwood", x = 73.8, y = 43.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1131,9 +1220,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Ormer's Revenge", id = 296, zone = "Wetlands", x = 38.1, y = 51.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Keena", id = 2821, zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Keena", id = 2821, zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nerrist", id = 1148, zone = "Stranglethorn Vale", x = 32.7, y = 29.2, faction = "Horde", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1143,7 +1232,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250186, 175 }, -- Recipe: Giant Scrambled Eggs (needs skill 175)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Lost One Cook", id = 1106, zone = "Swamp of Sorrows", x = 62.5, y = 23.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Giant Clam Scorcho
@@ -1153,7 +1244,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6039, 175 }, -- Recipe: Giant Clam Scorcho (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kelsey Yance", id = 2664, zone = "Stranglethorn Vale", x = 28.2, y = 74.4, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1164,9 +1255,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 12240, 200 }, -- Recipe: Heavy Kodo Stew (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Janet Hommers", id = 8150, zone = "Desolace", x = 66.2, y = 6.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kireena", id = 9636, zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Janet Hommers", id = 8150, zone = "Desolace", x = 66.2, y = 6.6, faction = "Alliance", price = 7000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kireena", id = 9636, zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde", price = 7000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 7000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1177,9 +1268,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 16110, 225 }, -- Recipe: Monster Omelet (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Bale", id = 2806, zone = "Felwood", x = 34.8, y = 53.2, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Himmik", id = 11187, zone = "Winterspring", x = 61.3, y = 39.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Malygen", id = 2803, zone = "Felwood", x = 62.2, y = 25.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Bale", id = 2806, zone = "Felwood", x = 34.8, y = 53.2, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Himmik", id = 11187, zone = "Winterspring", x = 61.3, y = 39.1, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Malygen", id = 2803, zone = "Felwood", x = 62.2, y = 25.6, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1190,8 +1281,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 16767, 225 }, -- Recipe: Undermine Clam Chowder (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Grizzek", id = 255895, zone = "Riverglades", x = 76.7, y = 53.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Jabbey", id = 8139, zone = "Tanaris", x = 67.0, y = 22.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Grizzek", id = 255895, zone = "Riverglades", x = 76.7, y = 53.1, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jabbey", id = 8139, zone = "Tanaris", x = 67.0, y = 22.1, faction = "Both", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1201,7 +1292,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250176, 275 }, -- Recipe: Savory Turtle Stew (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Child of Tortolla", id = 249224, zone = "Mount Hyjal", x = 34.2, y = 44.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Clam Linguine
@@ -1210,7 +1303,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250189, 275 }, -- Recipe: Clam Linguine (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Spitelash Enchantress", id = 7886, zone = "Azshara", x = 69.0, y = 85.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     ---------- Strength Food ----------
@@ -1231,7 +1326,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Beer Basted Boar Ribs", id = 384, zone = "Dun Morogh", x = 46.8, y = 52.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1242,8 +1337,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 6892, 40 }, -- Recipe: Smoked Bear Meat (needs skill 40)
         },
         sources = {
-            { type = "vendor", name = "Andrew Hilbert", id = 3556, zone = "Silverpine Forest", x = 43.2, y = 40.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Drac Roughcut", id = 1465, zone = "Loch Modan", x = 35.6, y = 48.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Andrew Hilbert", id = 3556, zone = "Silverpine Forest", x = 43.2, y = 40.8, faction = "Horde", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Drac Roughcut", id = 1465, zone = "Loch Modan", x = 35.6, y = 48.9, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1255,7 +1350,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Goretusk Liver Pie", id = 22, zone = "Westfall", x = 56.4, y = 30.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1267,7 +1362,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Thelsamar Blood Sausages", id = 418, zone = "Loch Modan", x = 34.9, y = 49.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1286,7 +1381,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 2700, 110 }, -- Recipe: Succulent Pork Ribs (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1298,8 +1393,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "The Rescue", id = 498, zone = "Hillsbrad Foothills", x = 63.2, y = 20.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Ulthaan", id = 3960, zone = "Ashenvale", x = 50.0, y = 66.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ulthaan", id = 3960, zone = "Ashenvale", x = 50.0, y = 66.6, faction = "Alliance", price = 1600 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1310,8 +1405,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 5489, 110 }, -- Recipe: Lean Venison (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Ulthaan", id = 3960, zone = "Ashenvale", x = 50.0, y = 66.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Ulthaan", id = 3960, zone = "Ashenvale", x = 50.0, y = 66.6, faction = "Alliance", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1334,7 +1429,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         },
         sources = {
             { type = "quest", name = "Paletusk Harvesting", id = 95162, zone = "Riverglades", x = 70.7, y = 28.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Martha Wellsworth", id = 259860, zone = "Riverglades", x = 64.2, y = 84.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Martha Wellsworth", id = 259860, zone = "Riverglades", x = 64.2, y = 84.1, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1345,7 +1440,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 250173, 225 }, -- Recipe: Savory Stag Sliders (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1355,7 +1450,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 250178, 275 }, -- Recipe: Bear Bruscitti (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Rabid Shardtooth", id = 7446, zone = "Winterspring", x = 59.0, y = 71.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Steaming Stag Steak
@@ -1385,9 +1482,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 17200, 1 }, -- Recipe: Gingerbread Cookie (needs skill 1)
         },
         sources = {
-            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1398,9 +1495,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619", recipes = {
             { 17201, 35 }, -- Recipe: Egg Nog (needs skill 35)
         },
         sources = {
-            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 } } end

@@ -1,0 +1,450 @@
+#!/usr/bin/env python3
+"""Fills gaps in the knowledge base from ForeverDB. Never replaces a fact that is already there.
+
+Usage:
+  fill-gaps.py             Shows what would be added, and compares ForeverDB with what we have
+  fill-gaps.py --record    Adds it to data/: sources of recipes that have none, missing details of
+                           sources (price, place), dungeon entrances and the places of trainers
+
+Records that come from the user are never changed. Where ForeverDB says otherwise, a line that
+starts with "ask" shows both, for the user to decide.
+
+Everything added says "ForeverDB" in its origin, and that nobody has checked it in game.
+The user approved this on 2026-12-31. Run generate-lua.sh and list-incomplete.py afterwards.
+"""
+import argparse
+import collections
+import datetime
+import importlib.util
+import re
+import sys
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("import_sources", TOOLS / "import-sources.py")
+sources_tool = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(sources_tool)
+ROOT, CACHE, read_tsv, stop = sources_tool.ROOT, sources_tool.CACHE, sources_tool.read_tsv, sources_tool.stop
+
+COMMIT = sources_tool.CHECK_COMMIT
+ORIGIN = f"ForeverDB, commit {COMMIT[:7]}, {sources_tool.IN_BULK}"
+ASSUMED = sources_tool.ASSUMED
+UNDERGROUND = {0: ("1455", "1458")}  # by continent: Ironforge, Undercity
+# Dungeons that our other sources name differently, by instance map ID
+RENAMED = {34: "Stormwind Stockades", 36: "Deadmines", 109: "Sunken Temple", 3065: "Hall of Thanes"}
+MANY = 5  # with more creatures than this, a drop is recorded as "widespread"
+TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "drop", "odrop", "rew", "iprice",
+          "nfac", "spm", "spw", "zbord", "umaa", "inst", "recipe", "trainer"}
+SOURCE_FIELDS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price_copper", "requires",
+                 "origin", "build", "date"]
+TRAINER_FIELDS = ["profession", "id", "name", "zone", "x", "y", "faction", "origin", "build", "date"]
+TOKEN = re.compile(r'\s*(?:"((?:[^"\\]|\\.)*)"|(-?\d+(?:\.\d+)?(?:e-?\d+)?)|(\w+)|(.))')
+
+
+def parse(text):
+    """Reads one Lua value, made of tables, texts, numbers, booleans and nil. Runs nothing."""
+    tokens = [match.groups() for match in TOKEN.finditer(text)]
+    at = 0
+
+    def value():
+        nonlocal at
+        string, number, word, sign = tokens[at]
+        at += 1
+        if string is not None:
+            return re.sub(r"\\(.)", r"\1", string)
+        if number is not None:
+            return float(number) if "." in number or "e" in number else int(number)
+        if word is not None:
+            return {"true": True, "false": False}.get(word)
+        if sign != "{":
+            raise ValueError(f"unexpected {sign!r} in {text[:80]!r}")
+        table, position = {}, 0
+        while tokens[at][3] != "}":
+            if tokens[at][3] == "[":
+                at += 1
+                key = value()
+                at += 2  # ] and =
+            elif tokens[at][2] and tokens[at + 1][3] == "=":
+                key = tokens[at][2]
+                at += 2
+            else:
+                position += 1
+                key = position
+            table[key] = value()
+            if tokens[at][3] == ",":
+                at += 1
+        at += 1
+        return table
+
+    return value()
+
+
+def values(table):
+    """The list part of a table"""
+    return [table[i] for i in range(1, len(table) + 1) if i in table] if isinstance(table, dict) else []
+
+
+class ForeverDB:
+    def __init__(self):
+        self.raw, self.parsed = {name: {} for name in TABLES}, {}
+        table = None
+        for name in sources_tool.CHECK_FILES:
+            path = sources_tool.download(sources_tool.CHECK_URL.format(COMMIT, name), CACHE / COMMIT / name)
+            with open(path, encoding="utf-8") as file:
+                for line in file:
+                    start = re.search(r"\bD\.(\w+)\b", line[:80])
+                    if start:
+                        table = start[1]
+                    if table in self.raw:
+                        entry = re.match(r't\["?(\w+)"?\]=(.*)', line)
+                        if entry:
+                            self.raw[table][entry[1]] = entry[2]
+        self.zones = {row["map_id"]: row["zone"] for row in read_tsv(ROOT / "data/maps.tsv")}
+        # Zones by their real borders: the maps overlap, so a rectangle is not enough
+        self.borders = collections.defaultdict(list)
+        for key in self.raw["zbord"]:
+            border = self.get("zbord", key)
+            if str(border.get("ui")) in self.zones:
+                self.borders[border["c"]].append((str(border["ui"]), border))
+        # Placement of each zone's map in the world: left, right, top, bottom
+        self.regions = {}
+        for key in self.raw["umaa"]:
+            row = self.get("umaa", key)
+            self.regions[str(row[1])] = row[12], row[9], row[11], row[8]
+        self.instances = {int(key): self.get("inst", key) for key in self.raw["inst"]}
+        for key, name in RENAMED.items():
+            if key in self.instances:
+                self.instances[key]["n"] = name
+        self.bosses = {npc: instance["n"] for instance in self.instances.values()
+                       for boss in values(instance.get("b")) for npc in values(boss.get("n"))}
+
+    def get(self, table, key):
+        key = str(key)
+        if (table, key) not in self.parsed:
+            text = self.raw[table].get(key)
+            self.parsed[table, key] = parse(text) if text else None
+        return self.parsed[table, key]
+
+    def name(self, table, key):
+        return (self.get(table, key) or {}).get(1) or ""
+
+    def place(self, key):
+        """Dungeon, or zone and coordinates, of "c<creature>" or "o<object>"."""
+        spots = self.get("spm", key) or {}
+        points = {str(zone): list(zip(values(flat)[::2], values(flat)[1::2])) for zone, flat in spots.items()
+                  if str(zone) in self.zones}
+        spawns = values(self.get("spw", key))
+        for spawn in spawns:
+            if spawn[1] in self.instances:
+                return {"zone": self.instances[spawn[1]]["n"]}
+        if key[0] == "c" and int(key[1:]) in self.bosses:
+            return {"zone": self.bosses[int(key[1:])]}
+        for spawn in spawns:
+            flat = values(spawn)
+            for x, y in zip(flat[1::2], flat[2::2]):
+                found = self.locate(flat[0], x, y)
+                if found:
+                    points.setdefault(found[0], []).append(found[1:])
+        if not points:
+            return {}
+        zone = max(points, key=lambda z: (len(points[z]), z))
+        # The recorded spot that is closest to all the others
+        x, y = min(points[zone], key=lambda p: sum(abs(p[0] - q[0]) + abs(p[1] - q[1]) for q in points[zone]))
+        return {"zone": self.zones[zone], "x": f"{x / 10:.1f}", "y": f"{y / 10:.1f}"}
+
+    def locate(self, continent, x, y):
+        # These cities lie under another zone, and have no borders of their own
+        for zone in UNDERGROUND.get(continent, ()):
+            if zone in self.regions:
+                spot = self.to_map(zone, x, y)
+                if 0 <= min(spot) and max(spot) <= 1000:
+                    return (zone, *spot)
+        for zone, border in self.borders[continent]:
+            inside = False
+            for polygon in values(border.get("w")):
+                flat = values(polygon)
+                corners = list(zip(flat[::2], flat[1::2]))
+                for (ax, ay), (bx, by) in zip(corners, corners[1:] + corners[:1]):
+                    if (ay > y) != (by > y) and x < (bx - ax) * (y - ay) / (by - ay) + ax:
+                        inside = not inside
+            if inside:
+                return (zone, *self.to_map(zone, x, y))
+        return None
+
+    def to_map(self, zone, x, y):
+        left, right, top, bottom = self.regions[zone]
+        return (left - y) / (left - right) * 1000, (top - x) / (top - bottom) * 1000
+
+    def side(self, npc):
+        return {"A": "Alliance", "H": "Horde", "AH": "Both"}.get(self.get("nfac", npc), "")
+
+    def price(self, item, npc):
+        """The normal price. Prices seen by players can hold a discount for reputation, and 0 means
+        that the vendor wants something else than money."""
+        seen = (self.get("vp", npc) or {}).get(item)
+        listed = self.get("iprice", item) or {}
+        return str(listed[1]) if listed.get(1) and not (seen and seen[1] == 0) else ""
+
+
+def assume(faction, origin=ORIGIN):
+    return (faction, origin) if faction else ("Both", f"{origin}, {ASSUMED}")
+
+
+def find_sources(db, recipe):
+    """Every source ForeverDB has for a recipe, as rows without date"""
+    key, found = recipe["recipe_id"], []
+
+    def add(kind, faction, **facts):
+        faction, origin = assume(faction)
+        found.append({"recipe_id": key, "type": kind, "faction": faction, "origin": origin, **facts})
+
+    def add_drops(kind, prefix, table, keys):
+        named = [(k, db.name(table, k)) for k in keys]
+        named = [(k, name) for k, name in named if name]
+        if len(named) <= MANY:
+            for k, name in named:
+                add(kind, "", id=str(k), name=name, **db.place(f"{prefix}{k}"))
+            return
+        zones = {db.place(f"{prefix}{k}").get("zone", "") for k, _ in named}
+        dungeons = {instance["n"] for instance in db.instances.values()}
+        if len(zones) == 1 and zones <= dungeons:
+            add("drop", "", zone=zones.pop())
+        else:
+            add("world", "Both")
+
+    for item in [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]:
+        vendors = values(db.get("vend", item))
+        for npc in vendors:
+            if db.name("npc", npc):
+                place = db.place(f"c{npc}")
+                side = db.side(npc)
+                if side in ("", "Both"):
+                    side = sources_tool.CAPITALS.get(place.get("zone"), side)
+                add("vendor", side, id=str(npc), name=db.name("npc", npc), price=db.price(item, npc), **place)
+        for quest in values(db.get("rew", item)):
+            title = db.name("quest", quest)
+            if not title or db.get("qgone", quest):
+                continue
+            flags = db.get("qflag", quest) or ""
+            givers = [giver for giver in values(db.get("qg", quest))]
+            side = "Alliance" if "A" in flags else "Horde" if "H" in flags else ""
+            sides = {db.side(giver[1:]) for giver in givers if giver[0] == "c"}
+            side = side or (sides.pop() if len(sides) == 1 else "")
+            add("quest", side, id=str(quest), name=title, **(db.place(givers[0]) if givers else {}))
+        add_drops("drop", "c", "npc", [n for n in values(db.get("drop", item))[::2] if n not in vendors])
+        add_drops("object", "o", "obj", values(db.get("odrop", item))[::2])
+
+    trainers = values((db.get("recipe", key) or {}).get("t"))
+    trainers = [npc for npc in trainers if db.name("npc", npc)]
+    lessons = [(npc, (db.get("trainer", npc) or {}).get("s", {}).get(int(key))) for npc in trainers]
+    if trainers:
+        lesson = next((entry for _, entry in lessons if entry), {})
+        facts = {"price": str(lesson.get(1) or ""),
+                 "requires": f"{recipe['profession_name']} {lesson[3]}" if lesson.get(3) else ""}
+        if len(trainers) <= 2:
+            for npc in trainers:
+                add("trainer", db.side(npc), id=str(npc), name=db.name("npc", npc), **facts, **db.place(f"c{npc}"))
+        else:
+            add("trainer", "Both", **facts)
+    # The same creature or quest can be listed under two teaching items
+    unique = {}
+    for row in found:
+        unique.setdefault((row["type"], row.get("id", ""), row.get("zone", "")), row)
+    return list(unique.values())
+
+
+def complete(db, row, items):
+    """Adds the price and place that a recorded source lacks. Returns what was added."""
+    added = []
+    if row["type"] == "vendor" and row["id"] and not row["price_copper"]:
+        selling = [item for item in items if int(row["id"]) in values(db.get("vend", item))] or items[:1]
+        price = db.price(selling[0], row["id"]) if selling else ""
+        if price:
+            row["price_copper"] = price
+            added.append("price")
+    if row["id"] and not row["zone"] and row["type"] in ("vendor", "drop", "object", "quest"):
+        givers = values(db.get("qg", row["id"])) if row["type"] == "quest" else []
+        key = (givers[0] if givers else "") if row["type"] == "quest" else ("o" if row["type"] == "object" else "c") + row["id"]
+        place = db.place(key) if key else {}
+        if place:
+            row.update(place)
+            added.append("place")
+    if row["id"] and not row["name"] and row["type"] == "vendor" and db.name("npc", row["id"]):
+        row["name"] = db.name("npc", row["id"])
+        added.append("name")
+    if added:
+        row["origin"] += f"; {' and '.join(added)} from ForeverDB, commit {COMMIT[:7]}"
+    return added
+
+
+def ask(label, conflict):
+    if conflict:
+        print(f"ask      {label}, the user's record / ForeverDB:", "; ".join(conflict))
+
+
+def check_user_source(db, row, items, name):
+    """Shows where ForeverDB disagrees with a source that comes from the user"""
+    if row["type"] not in ("vendor", "trainer", "drop", "object"):
+        return
+    if not row["id"] and row["name"]:
+        # Without an ID, look for the name among all creatures or objects
+        table = "obj" if row["type"] == "object" else "npc"
+        start = '{"' + row["name"].replace('"', '\\"') + '"'
+        same = [key for key, text in db.raw[table].items() if text.startswith(start)]
+        row = {**row, "id": same[0] if len(same) == 1 else ""}
+    if not row["id"]:
+        return
+    kind = "o" if row["type"] == "object" else "c"
+    theirs = db.place(kind + row["id"])
+    if kind == "c" and row["type"] != "drop":
+        theirs["faction"] = db.side(row["id"])
+    if row["type"] == "vendor":
+        prices = [db.price(item, row["id"]) for item in items if int(row["id"]) in values(db.get("vend", item))]
+        theirs["price_copper"] = prices[0] if prices else ""
+    ask(f"{row['recipe_id']} {name}: {row['type']} {row['name']}", sources_tool.differences(row, theirs))
+
+
+def compare(db, rows):
+    """How often ForeverDB agrees with the facts that we have from elsewhere"""
+    result = collections.Counter()
+    for row in rows:
+        if "ForeverDB" in row["origin"] or not row["id"] or row["type"] not in ("vendor", "drop"):
+            continue
+        theirs = db.place(f"c{row['id']}")
+        if row["x"] and theirs.get("x"):
+            near = abs(float(row["x"]) - float(theirs["x"])) + abs(float(row["y"]) - float(theirs["y"])) < 6
+            same = row["zone"] == theirs["zone"]
+            result["same place" if same and near else "same zone, elsewhere" if same else "other zone"] += 1
+            if not same:
+                print(f"differs  {row['type']} {row['name']}: {row['zone']} / {theirs['zone']}")
+        if row["zone"] and theirs and not row["x"]:
+            result["dungeon: " + ("same" if theirs["zone"].split(" (")[0] in row["zone"] or row["zone"] in theirs["zone"] else "other name")] += 1
+    return result
+
+
+def entrances(db, build, today):
+    """Entrances of all dungeons. The places where one walks in replace the game's own points, which
+    are the portals inside a mountain or city."""
+    path = ROOT / "data/entrances.tsv"
+    rows = {row["dungeon"]: row for row in read_tsv(path)}
+    zone_ids = {row["map_id"]: row["zone"] for row in read_tsv(ROOT / "data/maps.tsv")}
+    count = 0
+    for key, instance in sorted(db.instances.items()):
+        spot = values(instance.get("x"))
+        spot = spot[3:] if key in SECOND else spot
+        if not spot:
+            continue
+        # With several, one of them. Our names can have a wing: "Scarlet Monastery - Library"
+        zone, x, y = zone_ids.get(str(spot[0])), spot[1] / 10, spot[2] / 10
+        if not zone:
+            continue
+        names = {instance["n"]} | OUR_NAMES.get(key, set())
+        for name in names:
+            if name in rows and sources_tool.from_user(rows[name]["origin"]):
+                ask(f"entrance of {name}", sources_tool.differences(
+                    rows[name], {"zone": zone, "x": f"{x:.1f}", "y": f"{y:.1f}"}))
+                continue
+            if name in rows and (key not in WALK_IN or "ForeverDB" in rows[name]["origin"]):
+                continue
+            rows[name] = {"dungeon": name, "zone": zone, "x": f"{x:.1f}", "y": f"{y:.1f}", "origin": ORIGIN,
+                          "build": build, "date": today}
+            print(f"entrance {name}: {zone} {x:.1f}, {y:.1f}")
+            count += 1
+    return path, [rows[name] for name in sorted(rows)], count
+
+
+# Parts of a dungeon that our other sources name on their own, by instance map ID
+OUR_NAMES = {229: {"Lower Blackrock Spire", "Upper Blackrock Spire"},
+             429: {"Dire Maul (East)", "Dire Maul (North)", "Dire Maul (West)"}}
+# Take the second entrance: Burning Steppes, not Searing Gorge; Winterspring, not Mount Hyjal
+SECOND = {229, 230, 3052}
+# The game's point is inside: Blackrock Mountain, Gnomeregan, Dire Maul
+WALK_IN = {90, 229, 230, 429}
+
+
+def trainers(db, profession, line, build, today):
+    """Every trainer of a profession, with place and faction"""
+    recipes = {npc for key in db.raw["recipe"] if f"s={line}," in db.raw["recipe"][key]
+               for npc in values(db.get("recipe", key).get("t"))}
+    rows = []
+    for npc in sorted(recipes):
+        if db.name("npc", npc):
+            place = db.place(f"c{npc}")
+            side = db.side(npc)
+            if side in ("", "Both"):
+                side = sources_tool.CAPITALS.get(place.get("zone"), side)
+            faction, origin = assume(side)
+            rows.append({"profession": profession, "id": str(npc), "name": db.name("npc", npc), **place,
+                         "faction": faction, "origin": origin, "build": build, "date": today})
+    return rows
+
+
+def write(path, fields, rows):
+    lines = ["\t".join(fields)]
+    for row in rows:
+        cells = [str(row.get(field, "")) for field in fields]
+        if any(re.search(r"[\t\r\n]", cell) for cell in cells):
+            stop(f"a tab or line break in {cells}. Nothing was changed.")
+        lines.append("\t".join(cells))
+    part = path.with_name(path.name + ".part")
+    part.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    return part, path
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Fills gaps in the knowledge base from ForeverDB.")
+    parser.add_argument("--record", action="store_true")
+    args = parser.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    db = ForeverDB()
+    today = datetime.date.today().isoformat()
+    review = {(row["profession"], row["recipe_id"]): row["decision"] for row in read_tsv(ROOT / "data/review.tsv")}
+    writes, everyone, before, build = [], [], [], ""
+    for profession in read_tsv(ROOT / "data/professions.tsv"):
+        slug = profession["slug"]
+        catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
+        path = ROOT / "data/sources" / f"{slug}.tsv"
+        if not catalogue.exists():
+            continue
+        build = catalogue.read_text(encoding="utf-8").split("\n", 1)[0].removeprefix("# build ")
+        recipes = {row["recipe_id"]: {**row, "profession_name": profession["name"]} for row in read_tsv(catalogue)}
+        rows = read_tsv(path)
+        before += [dict(row) for row in rows]
+        known, count = {row["recipe_id"] for row in rows}, collections.Counter()
+        for row in rows:
+            items = [int(part.split(":")[0]) for part in recipes[row["recipe_id"]]["teach_items"].split(",") if part]
+            if sources_tool.from_user(row["origin"]):
+                check_user_source(db, row, items, recipes[row["recipe_id"]]["name"])
+            else:
+                count.update(complete(db, row, items))
+        new = []
+        for key, recipe in recipes.items():
+            decision = review.get((slug, key), "" if recipe["flag"] else "include")
+            if decision != "include" or key in known:
+                continue
+            found = find_sources(db, recipe)
+            count["recipes with a new source"] += bool(found)
+            count["recipes still without"] += not found
+            new += [{**row, "price_copper": row.get("price", ""), "build": build, "date": today} for row in found]
+        rows += new
+        rows.sort(key=lambda row: (int(row["recipe_id"]),
+                                   "\t".join(row.get(field, "") for field in SOURCE_FIELDS[1:]).encode()))
+        print(f"{slug}: {len(new)} new sources, " + ", ".join(f"{n} {what}" for what, n in sorted(count.items())))
+        writes.append((path, SOURCE_FIELDS, rows))
+        everyone += trainers(db, slug, profession["skill_line"], build, today)
+    print("compared", dict(compare(db, before)))
+    path, rows, count = entrances(db, build, today)
+    writes += [(path, ["dungeon", "zone", "x", "y", "origin", "build", "date"], rows),
+               (ROOT / "data/trainers.tsv", TRAINER_FIELDS, everyone)]
+    print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place")
+    if not args.record:
+        print("Nothing was changed. Use --record to add this.")
+        return
+    # First write everything beside its target, so that an error changes nothing
+    for part, target in [write(*entry) for entry in writes]:
+        part.replace(target)
+    print("Recorded.")
+
+
+if __name__ == "__main__":
+    main()

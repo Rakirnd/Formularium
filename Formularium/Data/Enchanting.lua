@@ -8,7 +8,71 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Alterac Mountains"] = 1416,
+        ["Arathi Highlands"] = 1417,
+        ["Ashenvale"] = 1440,
+        ["Azshara"] = 1447,
+        ["Badlands"] = 1418,
+        ["Burning Steppes"] = 1428,
+        ["Darkshore"] = 1439,
+        ["Darnassus"] = 1457,
+        ["Deadwind Pass"] = 1430,
+        ["Desolace"] = 1443,
+        ["Duskwood"] = 1431,
+        ["Dustwallow Marsh"] = 1445,
+        ["Eastern Plaguelands"] = 1423,
+        ["Felwood"] = 1448,
+        ["Feralas"] = 1444,
+        ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
+        ["Loch Modan"] = 1432,
+        ["Moonglade"] = 1450,
+        ["Mount Hyjal"] = 2482,
+        ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Silithus"] = 1451,
+        ["Silverpine Forest"] = 1421,
+        ["Stonetalon Mountains"] = 1442,
+        ["Stormwind City"] = 1453,
+        ["Stranglethorn Vale"] = 1434,
+        ["Swamp of Sorrows"] = 1435,
+        ["Tanaris"] = 1446,
+        ["The Barrens"] = 1413,
+        ["The Hinterlands"] = 1425,
+        ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
+        ["Un'Goro Crater"] = 1449,
+        ["Undercity"] = 1458,
+        ["Western Plaguelands"] = 1422,
+        ["Wetlands"] = 1437,
+        ["Winterspring"] = 1452,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["City of Dalaran"] = { 1416, 8.5, 59.2 }, -- Alterac Mountains
+        ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
+        ["Hall of Thanes"] = { 1455, 27.6, 47.8 }, -- Ironforge
+        ["Hyjal Summit"] = { 2482, 89.7, 32.6 }, -- Mount Hyjal
+        ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Razorfen Kraul"] = { 1413, 42.3, 89.9 }, -- The Barrens
+        ["Ruins of Lordaeron"] = { 1458, 72.4, 11.4 }, -- Undercity
+        ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
+        ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
+        ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
+        ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
+        ["The Shaper's Terrace"] = { 1449, 48.0, 6.0 }, -- Un'Goro Crater
+        ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
+        ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    recipes = {
 
     ---------- Amulet Enchants ----------
 
@@ -92,8 +156,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 6377, 125 }, -- Formula: Enchant Boots - Minor Agility (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Zixil", id = 3537, zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Zixil", id = 3537, zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -119,7 +183,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11167, 190 }, -- Formula: Enchant Boots - Lesser Spirit (needs skill 190)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Boots - Stamina
@@ -141,7 +207,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
     -- Enchant Boots - Agility
     -- Reagents: 1 Greater Nether Essence. Skill thresholds: 255 to 295.
     [13935] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Boots - Greater Stamina
@@ -150,7 +218,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16215, 260 }, -- Formula: Enchant Boots - Greater Stamina (needs skill 260)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Boots - Speed
@@ -171,7 +241,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16220, 275 }, -- Formula: Enchant Boots - Spirit (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Boots - Greater Agility
@@ -229,7 +301,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249474, 70 }, -- Formula: Enchant Bracer - Minor Intellect (needs skill 70)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Coastal Frenzy", id = 2174, zone = "Darkshore", x = 33.8, y = 61.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vile Fin Tidehunter", id = 1768, zone = "Silverpine Forest", x = 59.1, y = 18.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Minor Agility
@@ -258,7 +333,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249475, 90 }, -- Formula: Enchant Bracer - Minor Healing Power (needs skill 90)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Dark Strand Cultist", id = 3725, zone = "Ashenvale", x = 31.1, y = 30.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Lesser Spirit
@@ -268,7 +345,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 6375, 120 }, -- Formula: Enchant Bracer - Lesser Spirit (needs skill 120)
         },
         sources = {
-            { type = "object", name = "Solid Chest", id = 2850, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "object", name = "Solid Chest", id = 2850, zone = "Redridge Mountains", x = 57.8, y = 49.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -287,8 +364,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 11101, 140 }, -- Formula: Enchant Bracer - Lesser Strength (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -328,8 +405,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 11163, 170 }, -- Formula: Enchant Bracer - Lesser Deflection (needs skill 170)
         },
         sources = {
-            { type = "vendor", name = "Keena", id = 2821, zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Keena", id = 2821, zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -355,7 +432,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249488, 190 }, -- Formula: Enchant Bracer - Agility (needs skill 190)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Mage Hunter", id = 4681, zone = "Desolace", x = 56.7, y = 75.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Lesser Healing Power
@@ -397,15 +476,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 11223, 235 }, -- Formula: Enchant Bracer - Deflection (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
     -- Enchant Bracer - Greater Strength
     -- Reagents: 1 Dream Dust, 2 Lesser Nether Essence. Skill thresholds: 260 to 300.
     [13939] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Greater Agility
@@ -414,7 +495,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249514, 240 }, -- Formula: Enchant Bracer - Greater Agility (needs skill 240)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Deadwood Gardener", id = 7154, zone = "Felwood", x = 48.8, y = 90.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Greater Stamina
@@ -435,7 +518,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16214, 255 }, -- Formula: Enchant Bracer - Greater Intellect (needs skill 255)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Vilebranch Shadowcaster", id = 2642, zone = "The Hinterlands", x = 65.0, y = 71.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Superior Spirit
@@ -444,7 +529,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16218, 270 }, -- Formula: Enchant Bracer - Superior Spirit (needs skill 270)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Mana Regeneration
@@ -454,9 +541,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 19446, 290 }, -- Formula: Enchant Bracer - Mana Regeneration (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -466,7 +553,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16246, 295 }, -- Formula: Enchant Bracer - Superior Strength (needs skill 295)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Deadwind Warlock", id = 7372, zone = "Deadwind Pass", x = 61.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Bracer - Superior Agility
@@ -502,9 +591,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 19447, 300 }, -- Formula: Enchant Bracer - Healing (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -595,9 +684,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 6342, 20 }, -- Formula: Enchant Chest - Minor Intellect (needs skill 20)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -624,8 +713,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 6346, 80 }, -- Formula: Enchant Chest - Lesser Intellect (needs skill 80)
         },
         sources = {
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Lilly", id = 5757, zone = "Silverpine Forest", x = 43.1, y = 50.9, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lilly", id = 5757, zone = "Silverpine Forest", x = 43.1, y = 50.9, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -708,13 +797,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
     -- Enchant Chest - Superior Intellect
     -- Reagents: 1 Greater Nether Essence. Skill thresholds: 250 to 290.
     [13917] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Chest - Stats
     -- Reagents: 1 Large Radiant Shard, 1 Dream Dust, 1 Greater Nether Essence. Skill thresholds: 265 to 305.
     [13941] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Chest - Major Stamina
@@ -724,7 +817,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 16221, 275 }, -- Formula: Enchant Chest - Major Stamina (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -734,7 +827,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16242, 290 }, -- Formula: Enchant Chest - Major Intellect (needs skill 290)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Scarlet Enchanter", id = 9452, zone = "Eastern Plaguelands", x = 73.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Chest - Greater Stats
@@ -743,7 +838,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16253, 300 }, -- Formula: Enchant Chest - Greater Stats (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Cloak Enchants ----------
@@ -776,8 +873,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         sources = {
             { type = "drop", name = "Druid of the Fang", id = 3840, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Stormsnout", id = 3240, zone = "The Barrens", x = 46.3, y = 53.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -846,7 +943,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11206, 225 }, -- Formula: Enchant Cloak - Lesser Agility (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Syndicate Assassin", id = 2246, zone = "Alterac Mountains", x = 39.0, y = 17.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Wastewander Assassin", id = 5623, zone = "Tanaris", x = 61.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Wastewander Scofflaw", id = 7805, zone = "Tanaris", x = 66.2, y = 35.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Cloak - Greater Resistance
@@ -867,7 +968,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 16224, 285 }, -- Formula: Enchant Cloak - Superior Defense (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -879,7 +980,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 229008, 300 }, -- Formula: Enchant Cloak - Greater Fire Resistance (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -891,7 +992,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 229009, 300 }, -- Formula: Enchant Cloak - Greater Nature Resistance (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -901,7 +1002,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20734, 300 }, -- Formula: Enchant Cloak - Stealth (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Cloak - Subtlety
@@ -910,7 +1013,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20735, 300 }, -- Formula: Enchant Cloak - Subtlety (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Emperor Vek'lor", id = 15276, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Cloak - Dodge
@@ -919,7 +1024,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20736, 300 }, -- Formula: Enchant Cloak - Dodge (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Cloak - Agility
@@ -988,7 +1095,13 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11150, 145 }, -- Formula: Enchant Gloves - Mining (needs skill 145)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Balgaras the Foul", id = 1364, zone = "Wetlands", x = 61.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Demolitionist", id = 1054, zone = "Wetlands", x = 61.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Dwarf", id = 1051, zone = "Wetlands", x = 51.0, y = 23.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Saboteur", id = 1052, zone = "Wetlands", x = 49.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Tunneler", id = 1053, zone = "Wetlands", x = 51.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Herbalism
@@ -997,7 +1110,13 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11151, 145 }, -- Formula: Enchant Gloves - Herbalism (needs skill 145)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Blackened Ancient", id = 4029, zone = "Stonetalon Mountains", x = 33.0, y = 65.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Charred Ancient", id = 4028, zone = "Stonetalon Mountains", x = 34.2, y = 67.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Crazed Ancient", id = 3834, zone = "Ashenvale", x = 59.0, y = 39.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vengeful Ancient", id = 4030, zone = "Stonetalon Mountains", x = 35.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Withered Ancient", id = 3919, zone = "Ashenvale", x = 59.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Fishing
@@ -1017,7 +1136,13 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11166, 200 }, -- Formula: Enchant Gloves - Skinning (needs skill 200)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Nimar the Slayer", id = 2606, zone = "Arathi Highlands", x = 69.6, y = 66.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Berserker", id = 2558, zone = "Arathi Highlands", x = 24.0, y = 65.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Headhunter", id = 2556, zone = "Arathi Highlands", x = 69.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Shadow Hunter", id = 2557, zone = "Arathi Highlands", x = 67.5, y = 80.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Zalas Witherbark", id = 2605, zone = "Arathi Highlands", x = 66.8, y = 80.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Agility
@@ -1045,7 +1170,13 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11205, 225 }, -- Formula: Enchant Gloves - Advanced Herbalism (needs skill 225)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Mire Lord", id = 1081, zone = "Swamp of Sorrows", x = 7.0, y = 31.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Molt Thorn", id = 14448, zone = "Swamp of Sorrows", x = 34.5, y = 38.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Swampwalker", id = 764, zone = "Swamp of Sorrows", x = 15.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Swampwalker Elder", id = 765, zone = "Swamp of Sorrows", x = 11.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Tangled Horror", id = 766, zone = "Swamp of Sorrows", x = 57.9, y = 35.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Strength
@@ -1062,13 +1193,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11226, 250 }, -- Formula: Enchant Gloves - Riding Skill (needs skill 250)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Minor Haste
     -- Reagents: 1 Large Radiant Shard, 1 Wildvine. Skill thresholds: 270 to 310.
     [13948] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Advanced Skinning
@@ -1077,7 +1212,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249516, 250 }, -- Formula: Enchant Gloves - Advanced Skinning (needs skill 250)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Spitelash Myrmidon", id = 6196, zone = "Azshara", x = 47.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Greater Agility
@@ -1086,7 +1223,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16219, 270 }, -- Formula: Enchant Gloves - Greater Agility (needs skill 270)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Legashi Rogue", id = 6201, zone = "Azshara", x = 59.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Lotus Claw
@@ -1096,7 +1235,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 274424, 295 }, -- Formula: Enchant Gloves - Lotus Claw (needs skill 295)
         },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1117,7 +1256,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20726, 300 }, -- Formula: Enchant Gloves - Threat (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Emperor Vek'nilash", id = 15275, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Shadow Power
@@ -1126,7 +1267,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20727, 300 }, -- Formula: Enchant Gloves - Shadow Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Frost Power
@@ -1135,7 +1278,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20728, 300 }, -- Formula: Enchant Gloves - Frost Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Fire Power
@@ -1144,7 +1289,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20729, 300 }, -- Formula: Enchant Gloves - Fire Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Healing Power
@@ -1153,7 +1300,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20730, 300 }, -- Formula: Enchant Gloves - Healing Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Superior Agility
@@ -1162,7 +1311,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20731, 300 }, -- Formula: Enchant Gloves - Superior Agility (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Gloves - Holy Power
@@ -1224,7 +1375,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274391, 300 }, -- Formula: Enchant Off Hand - Superior Intellect (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Off-Hand - Excellent Spirit
@@ -1233,7 +1386,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274392, 300 }, -- Formula: Enchant Off Hand - Excellent Spirit (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Off-Hand - Wisdom
@@ -1311,13 +1466,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
     -- Enchanted Thorium
     -- Reagents: 1 Thorium Bar, 3 Dream Dust. Skill thresholds: 250 to 260.
     [17180] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchanted Leather
     -- Reagents: 1 Rugged Leather, 1 Lesser Eternal Essence. Skill thresholds: 250 to 260.
     [17181] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Wisplight Lantern
@@ -1409,7 +1568,13 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279296, 300 }, -- Formula: Steadfast Libram (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Blackmaw Augur", id = 267530, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Blackmaw Warrior", id = 267533, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Druid of the Talon", id = 256478, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Frostsaber", id = 256502, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Libram of Infusion
@@ -1429,7 +1594,12 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279298, 300 }, -- Formula: Totem of Urgency (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Deathvenom Crawler", id = 265694, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Druid of the Talon", id = 256478, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Frostsaber", id = 256502, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Idol of Swiftness
@@ -1438,7 +1608,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279299, 300 }, -- Formula: Idol of Swiftness (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Idol of the Ursine Twins
@@ -1447,7 +1619,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279300, 300 }, -- Formula: Idol of the Ursine Twins (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Idol of the Dream
@@ -1527,7 +1701,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 16243, 290 }, -- Formula: Runed Arcanite Rod (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1582,7 +1756,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11168, 195 }, -- Formula: Enchant Shield - Lesser Block (needs skill 195)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Shield - Stamina
@@ -1599,7 +1775,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
     -- Enchant Shield - Greater Spirit
     -- Reagents: 2 Lesser Nether Essence, 1 Dream Dust. Skill thresholds: 250 to 290.
     [13905] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Shield - Frost Resistance
@@ -1608,7 +1786,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11224, 235 }, -- Formula: Enchant Shield - Frost Resistance (needs skill 235)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Shield - Greater Stamina
@@ -1618,8 +1798,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 16217, 265 }, -- Formula: Enchant Shield - Greater Stamina (needs skill 265)
         },
         sources = {
-            { type = "vendor", name = "Daniel Bartlett", id = 4561, zone = "Undercity", x = 64.3, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Bartlett", id = 4561, zone = "Undercity", x = 64.3, y = 37.8, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1629,7 +1809,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16222, 280 }, -- Formula: Enchant Shield - Superior Spirit (needs skill 280)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Scarlet Warder", id = 9447, zone = "Eastern Plaguelands", x = 70.3, y = 69.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Shield - Excellent Stamina
@@ -1638,7 +1820,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274395, 300 }, -- Formula: Enchant Shield - Excellent Stamina (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Shield - Critical Strike
@@ -1647,7 +1831,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 274400, 300 }, -- Formula: Enchant Shield - Critical Strike (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Staves ----------
@@ -1717,9 +1903,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 6349, 100 }, -- Formula: Enchant 2H Weapon - Lesser Intellect (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Tilli Thistlefuzz", id = 5158, zone = "Ironforge", x = 61.5, y = 44.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tilli Thistlefuzz", id = 5158, zone = "Ironforge", x = 61.5, y = 44.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1729,7 +1915,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 11038, 110 }, -- Formula: Enchant 2H Weapon - Lesser Spirit (needs skill 110)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant 2H Weapon - Lesser Impact
@@ -1754,7 +1942,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249511, 210 }, -- Formula: Enchant 2H Weapon - Lesser Agility (needs skill 210)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Firemane Scout", id = 4329, zone = "Dustwallow Marsh", x = 43.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant 2H Weapon - Lesser Strength
@@ -1763,13 +1953,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249513, 220 }, -- Formula: Enchant 2H Weapon - Lesser Strength (needs skill 220)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Hatecrest Sorceress", id = 5336, zone = "Feralas", x = 27.0, y = 68.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant 2H Weapon - Greater Impact
     -- Reagents: 1 Large Radiant Shard, 1 Dream Dust. Skill thresholds: 260 to 300.
     [13937] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant 2H Weapon - Strength
@@ -1790,7 +1984,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 22392, 290 }, -- Formula: Enchant 2H Weapon - Agility (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 25000, requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1913,7 +2107,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249487, 185 }, -- Formula: Twisted Nether Wand (needs skill 185)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Boulderfist Magus", id = 2567, zone = "Arathi Highlands", x = 53.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Dreambough Wand
@@ -1922,7 +2118,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249512, 215 }, -- Formula: Dreambough Wand (needs skill 215)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Dustbelcher Ogre Mage", id = 2720, zone = "Badlands", x = 8.6, y = 88.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Lesser Eternal Wand
@@ -1931,7 +2129,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249515, 245 }, -- Formula: Lesser Eternal Wand (needs skill 245)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Muculent Ooze", id = 6556, zone = "Un'Goro Crater", x = 69.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Greater Eternal Wand
@@ -1940,7 +2140,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 249522, 275 }, -- Formula: Greater Eternal Wand (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Flamekin Torcher", id = 9778, zone = "Burning Steppes", x = 35.6, y = 58.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Torch of Light
@@ -1949,7 +2151,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 279295, 300 }, -- Formula: Torch of Light (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Brilliant Wand
@@ -2059,7 +2263,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 17725, 190 }, -- Formula: Enchant Weapon - Winter's Might (needs skill 190)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Striking
@@ -2077,13 +2283,17 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 11208, 230 }, -- Formula: Enchant Weapon - Demonslaying (needs skill 230)
             { 215140 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Greater Striking
     -- Reagents: 1 Large Radiant Shard, 1 Greater Nether Essence. Skill thresholds: 265 to 305.
     [13943] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Fiery Weapon
@@ -2103,7 +2313,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16223, 285 }, -- Formula: Enchant Weapon - Icy Chill (needs skill 285)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Anguished Highborne", id = 7524, zone = "Winterspring", x = 53.0, y = 43.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Strength
@@ -2112,7 +2324,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 19444, 290 }, -- Formula: Enchant Weapon - Strength (needs skill 290)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 30000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Agility
@@ -2122,7 +2336,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 19445, 290 }, -- Formula: Enchant Weapon - Agility (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", requires = "Timbermaw Hold - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 30000, requires = "Timbermaw Hold - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2166,7 +2380,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16252, 300 }, -- Formula: Enchant Weapon - Crusader (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Scarlet Archmage", id = 9451, zone = "Eastern Plaguelands", x = 77.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Spellbinder", id = 4494, zone = "Western Plaguelands", x = 55.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Spell Power
@@ -2175,7 +2392,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 18259, 300 }, -- Formula: Enchant Weapon - Spell Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Healing Power
@@ -2184,7 +2403,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 18260, 300 }, -- Formula: Enchant Weapon - Healing Power (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Mighty Spirit
@@ -2193,7 +2414,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 19448, 300 }, -- Formula: Enchant Weapon - Mighty Spirit (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 80000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Enchant Weapon - Mighty Intellect
@@ -2202,7 +2425,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 19449, 300 }, -- Formula: Enchant Weapon - Mighty Intellect (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 100000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     ---------- Wizard Oils ----------
@@ -2215,9 +2440,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 20758, 5 }, -- Formula: Minor Wizard Oil (needs skill 5)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2228,9 +2453,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 20752, 150 }, -- Formula: Minor Mana Oil (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2241,9 +2466,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 20753, 200 }, -- Formula: Lesser Wizard Oil (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2254,7 +2479,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 20754, 250 }, -- Formula: Lesser Mana Oil (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2265,7 +2490,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
             { 20755, 275 }, -- Formula: Wizard Oil (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2275,7 +2500,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20756, 300 }, -- Formula: Brilliant Wizard Oil (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 40000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Brilliant Mana Oil
@@ -2284,6 +2511,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 20757, 300 }, -- Formula: Brilliant Mana Oil (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 40000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 } } end

@@ -61,6 +61,22 @@ def stop(message):
     sys.exit(f"ERROR: {message}")
 
 
+def from_user(origin):
+    """Whether a record comes from the user. Those are never changed by a script. Records of a
+    dataset that the user approved are not meant."""
+    return "user" in origin and not origin.startswith((DATASET, "ForeverDB"))
+
+
+def differences(ours, theirs):
+    """What a dataset says otherwise than our record: a list of texts. Both use our column names."""
+    found = [f"{field} {ours[field]} / {theirs[field]}" for field in ("zone", "faction", "price_copper")
+             if ours.get(field) and theirs.get(field) and ours[field] != theirs[field]]
+    if ours.get("x") and theirs.get("x") and ours.get("zone") == theirs.get("zone"):
+        if max(abs(float(ours[axis]) - float(theirs[axis])) for axis in "xy") > 3:
+            found.append(f"place {ours['x']}, {ours['y']} / {theirs['x']}, {theirs['y']}")
+    return found
+
+
 def download(url, target):
     """Reuses an earlier download. The version is part of the path."""
     if not target.exists():
@@ -243,6 +259,11 @@ def propose(args, profession, line):
                 count += 1
                 conflict = [f"{field} {same[0][field]} / {source[field]}" for field in ("zone", "faction")
                             if same[0][field] and source.get(field) and same[0][field] != source[field]]
+                if from_user(same[0]["origin"]):
+                    conflict = differences(same[0], {**source, "price_copper": source.get("price", "")})
+                    if conflict:
+                        print(f"ask      {key} {name}: {label}, the user's record / {DATASET}:", "; ".join(conflict))
+                        continue
                 print(f"{'conflict' if conflict else 'recorded'} {key} {name}: {label}", *conflict)
                 continue
             if check and source["type"] == "vendor":

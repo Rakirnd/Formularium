@@ -12,6 +12,9 @@ local _, ns = ...
 local GROUP = 100
 -- The window remembers collapsed headers by category ID. Real IDs are numbers.
 local HEADER_ID = "Formularium"
+-- Seconds for which the data is kept after closing. Building it for every opening would leave
+-- a lot of garbage behind when the window is opened often.
+local KEEP_TIME = 60
 
 local unlearned    -- recipeInfo of every unlearned recipe of the open profession
 local unlearnedKey -- the profession and skill level it was made for
@@ -303,7 +306,20 @@ EventUtil.ContinueOnAddOnLoaded("Blizzard_Professions", function()
         unlearnedKey = nil -- the game may not count it as learned yet: look again at the next refresh
     end)
 
+    local freeTimer
+    local function Free()
+        freeTimer = nil
+        listener:UnregisterEvent("NEW_RECIPE_LEARNED")
+        unlearned, unlearnedKey = nil, nil
+        ns.FreeData()
+        ns.FreeSearch()
+    end
+
     craftingPage:HookScript("OnShow", function()
+        if freeTimer then
+            freeTimer:Cancel()
+            freeTimer = nil
+        end
         listener:RegisterEvent("NEW_RECIPE_LEARNED")
         -- Blizzard may have built the list before showing it, or kept the old one
         if craftingPage.professionInfo then
@@ -311,12 +327,9 @@ EventUtil.ContinueOnAddOnLoaded("Blizzard_Professions", function()
         end
     end)
     craftingPage:HookScript("OnHide", function()
-        listener:UnregisterEvent("NEW_RECIPE_LEARNED")
         RememberCollapsed()
         RemoveRows(recipeList) -- Blizzard keeps its list while the window is closed
         FreeSection()
-        unlearned, unlearnedKey = nil, nil
-        ns.FreeData()
-        ns.FreeSearch()
+        freeTimer = freeTimer or C_Timer.NewTimer(KEEP_TIME, Free)
     end)
 end)

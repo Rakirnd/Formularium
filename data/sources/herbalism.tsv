@@ -1,1 +1,4 @@
 recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
+1229705	trainer	Martha Alliestar	4614	Undercity	54.1	49.7	Horde	100	Herbalism 20	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1262980	drop	Shadetooth	260325	Excavation Site: Wetlands			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1263070	drop	Tendris Warpwood	11489	Dire Maul			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31

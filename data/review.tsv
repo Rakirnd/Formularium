@@ -2,6 +2,7 @@ profession	recipe_id	decision	reason	date
 alchemy	2334	include	Included at the user's request, not confirmed to exist	2026-12-30
 alchemy	2365	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	11447	include	Included at the user's request, not confirmed to exist	2026-12-30
+alchemy	11452	exclude	Not in the game yet, according to the user	2026-12-31
 alchemy	426607	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 alchemy	435969	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	435971	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30

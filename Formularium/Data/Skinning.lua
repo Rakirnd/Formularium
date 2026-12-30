@@ -8,14 +8,30 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[393] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[393] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Undercity"] = 1458,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["Scarlet Monastery"] = { 1420, 82.6, 33.8 }, -- Tirisfal Glades
+        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    recipes = {
 
     ---------- Camping ----------
 
     -- Camp Chair
     -- Reagents: 3 Light Leather, 2 Simple Wood. Skill thresholds: 20 to 20.
     [1229517] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Killian Hagey", id = 7087, zone = "Undercity", x = 70.3, y = 59.4, faction = "Horde", price = 100, requires = "Skinning 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Field Guide
@@ -24,7 +40,9 @@ ns.DataLoaders[393] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273098, 140 }, -- Blueprint: Field Guide (needs skill 140)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Lady Anacondra", id = 3671, zone = "Wailing Caverns", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Trapper's Workbench
@@ -33,6 +51,9 @@ ns.DataLoaders[393] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273109, 300 }, -- Blueprint: Trapper's Workbench (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Houndmaster Loksey", id = 3974, zone = "Scarlet Monastery", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "The Beast", id = 10430, zone = "Blackrock Spire", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 } } end

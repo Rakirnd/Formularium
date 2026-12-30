@@ -40,11 +40,11 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 - **THEN** the field names that item and its required skill, and says that where to get it is unknown
 
 ### Requirement: Teaching item
-When an item teaches the recipe, the field SHALL name it in the player's language, with the skill it needs.
+When an item teaches the recipe, the field SHALL name it in the player's language, with the skill it needs in brackets on the same line.
 
 #### Scenario: Recipe taught by a manual
 - **WHEN** Mageweave Bandage is shown
-- **THEN** the field names Manual: Mageweave Bandage and skill 210
+- **THEN** the field shows "Manual: Mageweave Bandage (210)"
 
 ### Requirement: Long source lists stay readable
 When a recipe has more sources than fit, the field SHALL show the first ones and say how many more there are, and SHALL list all of them in its tooltip.
@@ -52,3 +52,17 @@ When a recipe has more sources than fit, the field SHALL show the first ones and
 #### Scenario: Many vendors
 - **WHEN** a recipe has six usable sources and three fit
 - **THEN** three are shown with "3 more", and the tooltip lists all six
+
+### Requirement: Icon for sources with a location
+Each shown source with coordinates, or in a dungeon with a known entrance, in a zone that accepts map pins SHALL have a map pin icon. Other sources SHALL have none.
+
+#### Scenario: Trainer
+- **WHEN** a recipe is taught by trainers without a recorded place
+- **THEN** the source is shown without an icon
+
+### Requirement: Sources with a location come first
+The field SHALL list sources with coordinates first, then those in dungeons with a known entrance, then the others.
+
+#### Scenario: Four sources, one with coordinates
+- **WHEN** three dungeon drops come before a vendor with coordinates in the data
+- **THEN** the vendor is shown first, with its icon

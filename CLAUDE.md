@@ -12,10 +12,22 @@ The list, recipe view and search are shared code. Each profession's data is its 
 
 ## Planned for later versions
 
-- **Show on map:** a button next to the Source field that opens the map with a pin on the source.
-  - Needs: zone and coordinates (`zone`, `x`, `y`, 0 to 100, already in the source data) and the zone's map ID, which the build script can look up in the `UiMap` table (Arathi Highlands = 1417, Dustwallow Marsh = 1445). Do not type map IDs by hand.
-  - APIs, tested in game by the user on 2026-12-30 with a pin in Orgrimmar (map 1454), which opened the map and showed the pin: `C_Map.CanSetUserWaypointOnMap`, `C_Map.SetUserWaypoint` with `UiMapPoint.CreateFromCoordinates(mapID, x / 100, y / 100)`, `OpenWorldMap(mapID)`. A new pin replaces the one the player had set.
-  - Without coordinates, only the zone map can be opened.
+- **Trainers on the map:** 420 sources are trainers, without a name or place. `data/trainers.tsv` has all trainers with their places, but the addon does not use it yet. There are many per profession, so this needs its own design (such as the nearest one, or one per city).
+
+## Map pins
+
+- `SourceField.lua` shows a pin next to each source with coordinates. A click sets the game's own map pin and opens the map. APIs, tested in game by the user on 2026-12-30: `C_Map.CanSetUserWaypointOnMap`, `C_Map.SetUserWaypoint`, `UiMapPoint.CreateFromCoordinates` and `OpenWorldMap`. The map is now opened with `C_Map.OpenWorldMap` (tested in game by the user on 2026-12-31, with no errors in the map afterwards): it only sends the `WORLD_MAP_OPEN` event, so that Blizzard's own code opens the map. The global `OpenWorldMap` would run the code of the map, and of every map addon, as ours.
+- Addons cannot open the map in combat (`CheckProtectedFunctionsAllowed` in Blizzard's `UIParentPanelManager.lua`), so a click then only shows the game's message.
+- Map IDs come from `data/maps.tsv`, which `build-recipes.sh` writes from the `UiMap` table. Only maps of `System` 0 count: others repeat zone names. The generated data holds one ID per zone, not per source, to save memory.
+- For a dungeon or raid, the pin shows the entrance; with several, one of them (the user's decision). `data/entrances.tsv` holds them, under the names the sources use. The classic ones were computed on 2026-12-31 from the game tables: `Corpse_0/1` in `Map` (or the landmark in `AreaPOI` where that is closer to the door), turned into map coordinates with `UiMapAssignment`. A dungeon without an entrance there simply gets no pin. The new dungeons come from ForeverDB (Excavation Site: Wetlands from the user), and so do Blackrock Mountain, Gnomeregan and Dire Maul, where the game's point is the portal inside and not the way in.
+
+## ForeverDB
+
+- Compared on 2026-12-31 with places we had from elsewhere: 1393 of 1396 are in the same zone, and 1363 also at the same spot.
+- Prices are the normal ones (`iprice`). The prices players saw (`vp`) can hold a reputation discount, and 0 there means that the vendor wants something else than money: those stay without a price.
+- A recipe that more than 5 creatures drop is recorded as a widespread drop, or as a drop of the dungeon if all are in one.
+- **Never overwrite data that comes from the user** (their rule). When another source says otherwise, show them both and let them decide. Such records have "user" in their origin ("Seen in game by the user", "According to the user"), except those of a dataset that the user only approved. The import scripts leave them alone and print the disagreements as `ask` lines.
+- Rule of the user for all addons: give credit where credit is due. `NOTICE.md` also names the projects that ForeverDB is built from.
 
 ## Decisions
 
@@ -27,6 +39,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
 - Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
 - All twelve professions with recipes are supported. `data/professions.tsv` lists them with their skill lines.
+- **Hidden recipes are listed in `data/HIDDEN.md`** with the reason (the user's rule). The decision itself is `exclude` in `data/review.tsv`. Run `python tools/list-incomplete.py` after hiding or showing a recipe: it writes the file.
 - **Incomplete recipes go into the addon anyway** (the user's decision). What is missing or doubtful is listed in `data/INCOMPLETE.md`, to be solved later. Do not hold a change up for it. The file is written by `tools/list-incomplete.py`: run it after every data change. When a source's faction is unknown, record it as Both, with "faction unknown, assumed Both" in its origin, so that the list names it.
 
 ## Versioning
@@ -63,7 +76,7 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 | wago.tools DB2 exports | Recipes, reagents, skill levels, categories, and which item teaches a recipe | Automated use allowed for `/db2/{table}/csv?build=<full version>` and `/api/`. Read `https://wago.tools/llms.txt` first. Pin the exact build, and reuse downloads. |
 | The running game | Trainers, vendors, prices, loot, as seen by the player | A development-only collector, read from SavedVariables |
 | [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata) | Trainers, vendors, drops and quests, for nine professions | Approved by the user. MIT, partly CC BY 4.0. `tools/import-sources.py`, at a fixed commit |
-| [ForeverDB](https://github.com/foreverfraddons/forever-db) | The same and more, partly from Classic server databases | For comparing (`--cross-check`), and for the factions of vendors. GPL-3.0. Its leads need the user's own check |
+| [ForeverDB](https://github.com/foreverfraddons/forever-db) | The same and more, partly from Classic server databases | For filling gaps (`tools/fill-gaps.py`, approved by the user on 2026-12-31), comparing (`--cross-check`) and the factions of vendors. GPL-3.0. It never replaces a fact we have from elsewhere |
 | Wowhead, WoWDB | Trainers, vendors, drops, quests | **No automated access by Claude**: both sites' `robots.txt` block Anthropic's crawlers. Do not fetch them, and do not get around this with another tool, user agent or script. The user can look things up and supply facts. |
 
 Game files do **not** contain which NPC sells, teaches or drops something. That is server-side.
@@ -79,6 +92,35 @@ Every source entry must record where it came from and for which build. Show unkn
 Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and the .NET 6 SDK are installed. Node.js is not. The existing scripts use Bash and gawk; new ones may use Python where it is clearer. Ask before adding a dependency.
 
 ## Measurements
+
+Always read memory after a forced clean-up, or the number counts garbage too:
+`/run collectgarbage() UpdateAddOnMemoryUsage() print(GetAddOnMemoryUsage("Formularium"))`
+
+### 0.4.0, before the memory fix
+
+Readings by the user on 2026-12-31, without a forced clean-up, so not comparable with the others: 771 KB after login, then 2129 to 2863 KB, then 15,726 KB after opening and closing the window many times. From reading the code: every opening built the data and the list of unlearned recipes again (`UnlearnedList.lua` now keeps them for 60 seconds after closing), and `SourceField.lua` kept the data of the last profession after closing. The pin also opened the map with our code. All three were changed.
+
+### 0.4.0, after the memory fix
+
+Readings by the user on 2026-12-31, each after a forced clean-up:
+
+| After a reload | Opened and closed once | 10 times more | 10 more | After a minute closed | After a map pin |
+|---|---|---|---|---|---|
+| 783 KB | 1551 KB | 1551 KB | 1551 KB | 1551 KB | 1565 KB |
+
+- No growth per opening, and opening the map no longer counts as ours.
+- The 783 KB were most likely read before the data of other professions was dropped, 10 seconds after login. A later reading, more than 15 seconds after a reload, gave **221 KB**, and `/fm` listed only the character's five professions (Alchemy, Herbalism, Cooking, First Aid, Fishing). In 0.3.0 it was 171 to 176 KB, with fewer sources.
+- In a later run the number fell from 2388 to 1857 KB once a minute had passed.
+- **Nothing of ours stays after closing.** A temporary command counted what still existed, held in a weak table (Alchemy, 68 unlearned recipes):
+
+| When | Counted as ours | Our data, lists, recipes, rows |
+|---|---|---|
+| Soon after the reload, before the window was used | 778 KB | 0, 0, 0, 0 |
+| Opened and closed once | 770 KB | 1, 1, 68, 0 |
+| Opened and closed again | 805 KB | 1, 1, 68, 0 |
+| 90 seconds later | **317 KB** | **0, 0, 0, 0** |
+
+- Blizzard's own list was about 397 KB and still counted as Blizzard's in that run. The runs that stayed at 1551 to 1857 KB opened the window more often, or more professions. 0.3.0 showed the same (1783 KB with nothing of ours left), because the game then counts Blizzard's list as ours. That was not measured again here.
 
 ### 0.3.0
 

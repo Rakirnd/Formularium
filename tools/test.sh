@@ -21,6 +21,7 @@ new_root() {
     cp -r "$TOOLS/fixtures/db2" "$C/$B1"
     cp -r "$TOOLS/fixtures/db2" "$C/$B2"
     printf 'slug\tname\tskill_line\tlua_name\tneeds_output\nfirst-aid\tFirst Aid\t129\tFirstAid\t1\n' > "$R/data/professions.tsv"
+    printf 'dungeon\tzone\tx\ty\torigin\tbuild\tdate\nThe Cave\tDurotar\t30.5\t40\ttest\t1\t1\n' > "$R/data/entrances.tsv"
 }
 run() { out="$(bash "$TOOLS/$1" "${@:2}" 2>&1)"; code=$?; }
 ok() { [ "$code" -eq 0 ]; }
@@ -142,10 +143,26 @@ check "holds both sources" grep -Fq '{ type = "drop", name = "Murloc", faction =
 check "holds the teaching item with its name" grep -Fq '{ 800, 40 }, -- Manual: "Best", Bandage (needs skill 40)' "$lua"
 check "names recipes and reagents in comments" grep -Fq -- '-- Reagents: 2 Linen Cloth, 3 item 4338.' "$lua"
 check "says when a source is missing" grep -Fq -- '-- Source: partial' "$lua"
+check "holds the map of the normal world for a zone" is "$(grep -A2 "maps = {" "$lua" | tail -2 | tr -d " \n")" '["Durotar"]=1411,},'
 check "builds data only when called" grep -Fq 'ns.DataLoaders[129] = function() return {' "$lua"
 before="$(snapshot)"
 run generate-lua.sh first-aid
 check "second run is identical" is "$(snapshot)" "$before"
+
+cp "$R/data/sources/first-aid.tsv" "$WORK/sources.kept"
+source_for 200 drop --origin test --name Boss --zone "The Cave"
+source_for 200 drop --origin test --name Boss --zone "Unknown Cave"
+run generate-lua.sh first-aid
+check "holds the entrance of a dungeon, but not of one it does not know" \
+    is "$(grep -A2 "entrances = {" "$lua" | tail -2 | tr -d " \n")" '["TheCave"]={1411,30.5,40},--Durotar},'
+cp "$WORK/sources.kept" "$R/data/sources/first-aid.tsv"
+run generate-lua.sh first-aid
+source_for 200 vendor --origin test --name Ann --zone Durotarr --x 1 --y 2
+before="$(snapshot)"
+run generate-lua.sh first-aid
+check "stops at a zone without a map" says 'the zone "Durotarr" matches 0 maps'
+check "and changes nothing" is "$(snapshot)" "$before"
+cp "$WORK/sources.kept" "$R/data/sources/first-aid.tsv"
 
 echo "-- patches"
 sed -i 's/^\(201,2589,4338.*,2\),3,/\1,4,/' "$C/$B2/SpellReagents.csv"
@@ -252,6 +269,7 @@ check "names a source that was not accepted" grep -q "^- Best Bandage\|^- .*(201
 check "names a recipe without a source" grep -q "^- Plain Bandage (200)" "$incomplete"
 check "names missing details" grep -q "(201): price (.*Ann" "$incomplete"
 check "leaves out excluded recipes there too" [ "$(grep -c "(202)" "$incomplete")" -eq 0 ]
+check "lists hidden recipes with the reason in their own file" is "$(grep -c "(202), " "$R/data/HIDDEN.md")" 1
 list --check
 check "knows that the list is up to date" ok
 echo "extra" >> "$incomplete"
@@ -277,6 +295,32 @@ check "shows a lead for a recipe without a source" says "lead     200 Plain Band
 check "shows disagreement" says "disagree 201"
 check "the cross-check changes nothing" is "$(snapshot)" "$before"
 
+echo "-- fill gaps"
+cp -r "$R/data" "$WORK/data.kept"
+fill() { out="$(python -I "$TOOLS/fill-gaps.py" "$@" 2>&1)"; code=$?; }
+fill
+check "shows what it would add, and changes nothing" is "$(snapshot)" "$before"
+fill --record
+check "records" ok
+check "adds the source of a recipe without one, with its place" grep -q \
+    "^200	trainer	Doctor	77	Durotar	30.0	50.0	Horde	90	First Aid 20	ForeverDB, commit" "$R/data/sources/first-aid.tsv"
+check "keeps every source that was there" is \
+    "$(grep -Fxvcf "$R/data/sources/first-aid.tsv" "$WORK/data.kept/sources/first-aid.tsv")" 0
+check "adds the entrance of a new dungeon" grep -q '^New "Cave"	Durotar	10.5	20.0	ForeverDB' "$R/data/entrances.tsv"
+check "keeps the entrance that was there" grep -q "^The Cave	Durotar	30.5	40	test" "$R/data/entrances.tsv"
+check "lists the trainers" grep -q "^first-aid	77	Doctor	Durotar	30.0	50.0	Horde" "$R/data/trainers.tsv"
+before="$(snapshot)"
+fill --record
+check "a second run changes nothing" is "$(snapshot)" "$before"
+sed -i 's/^New "Cave".*/New "Cave"\tDurotar\t60\t70\tAccording to the user\t1.0.0.1\t2026-01-01/' "$R/data/entrances.tsv"
+sed -i 's/^\(200\ttrainer\tDoctor\t77\tDurotar\t30.0\t50.0\)\tHorde\t90\t\([^\t]*\)\t[^\t]*/\1\tAlliance\t\t\2\tSeen in game by the user/' "$R/data/sources/first-aid.tsv"
+before="$(snapshot)"
+fill --record
+check "never changes the user's records" is "$(snapshot)" "$before"
+check "asks about another entrance" says "entrance of New \"Cave\", the user's record / ForeverDB: place 60, 70 / 10.5, 20.0"
+check "asks about another faction" says "trainer Doctor, the user's record / ForeverDB: faction Alliance / Horde"
+rm -r "$R/data" && mv "$WORK/data.kept" "$R/data"
+
 cp "$dataset" "$WORK/dataset"
 sed -i 's/"id": 129/"id": 130/' "$dataset"
 import --cross-check
@@ -294,7 +338,7 @@ check "stops when a field is missing" says "no field 'npcs'"
 
 echo "-- list of incomplete records"
 out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/list-incomplete.py" --check 2>&1)"; code=$?
-check "data/INCOMPLETE.md is up to date" ok
+check "data/INCOMPLETE.md and data/HIDDEN.md are up to date" ok
 
 echo "-- license"
 for file in LICENSE NOTICE.md; do

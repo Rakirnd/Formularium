@@ -8,14 +8,29 @@
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
-ns.DataLoaders[182] = function() return { build = "1.60.1.71619", recipes = {
+ns.DataLoaders[182] = function() return { build = "1.60.1.71619",
+
+    -- Map ID of each zone where a source has coordinates
+    maps = {
+        ["Undercity"] = 1458,
+    },
+
+    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    entrances = {
+        ["Dire Maul"] = { 1444, 59.2, 45.1 }, -- Feralas
+        ["Excavation Site: Wetlands"] = { 1437, 47.8, 56.2 }, -- Wetlands
+    },
+
+    recipes = {
 
     ---------- Camping ----------
 
     -- Incense Candle
     -- Reagents: 1 Peacebloom, 1 Silverleaf. Skill thresholds: 20 to 20.
     [1229705] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Martha Alliestar", id = 4614, zone = "Undercity", x = 54.1, y = 49.7, faction = "Horde", price = 100, requires = "Herbalism 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+        },
     },
 
     -- Greenhouse
@@ -24,7 +39,9 @@ ns.DataLoaders[182] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273106, 140 }, -- Blueprint: Greenhouse (needs skill 140)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Shadetooth", id = 260325, zone = "Excavation Site: Wetlands", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 
     -- Seed Hybridizer
@@ -33,6 +50,8 @@ ns.DataLoaders[182] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273120, 300 }, -- Blueprint: Seed Hybridizer (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Tendris Warpwood", id = 11489, zone = "Dire Maul", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+        },
     },
 } } end

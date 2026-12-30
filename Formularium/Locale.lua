@@ -6,11 +6,13 @@ ns.L = {
     RELOAD_NEEDED = "%s: type /reload to see the unlearned recipes of %s.",
 
     SOURCE = "Source:",
+    SHOW_ON_MAP = "Show on map",
+    SHOW_ENTRANCE_ON_MAP = "Show the entrance on the map",
     SOURCE_MORE = "%d more",
     SOURCE_UNKNOWN_FOR_FACTION = "No source known for the %s",
     ITEM_SOURCE_UNKNOWN = "Where to get it is unknown",
     -- The game's own tooltip text, already translated
-    REQUIRES_SKILL = ITEM_MIN_SKILL or "Requires %s (%d)",
+    TEACHING_ITEM = "%s (%d)", -- the item and the skill it needs
 
     -- By source type in the data files. "other" has no label.
     SOURCE_TYPES = {
