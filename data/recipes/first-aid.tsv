@@ -1,0 +1,34 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+3275	Linen Bandage	2530	Bandages	1251	Linen Bandage	30	60	2589:1				1 Linen Cloth
+3276	Heavy Linen Bandage	2530	Bandages	2581	Heavy Linen Bandage	50	100	2589:2				2 Linen Cloth
+3277	Wool Bandage	2530	Bandages	3530	Wool Bandage	80	150	2592:1				1 Wool Cloth
+3278	Heavy Wool Bandage	2530	Bandages	3531	Heavy Wool Bandage	115	185	2592:2				2 Wool Cloth
+7928	Silk Bandage	2530	Bandages	6450	Silk Bandage	150	210	4306:1				1 Silk Cloth
+7929	Heavy Silk Bandage	2530	Bandages	6451	Heavy Silk Bandage	180	240	4306:2	16112:180	Manual: Heavy Silk Bandage		2 Silk Cloth
+7934	Anti-Venom	2533	Curatives	6452	Anti-Venom	80	150	1475:1				1 Small Venom Sac
+7935	Strong Anti-Venom	2533	Curatives	6453	Strong Anti-Venom	130	200	1288:1	6454:130	Manual: Strong Anti-Venom		1 Large Venom Sac
+10840	Mageweave Bandage	2530	Bandages	8544	Mageweave Bandage	210	270	4338:1	16113:210	Manual: Mageweave Bandage		1 Mageweave Cloth
+10841	Heavy Mageweave Bandage	2530	Bandages	8545	Heavy Mageweave Bandage	240	300	4338:2				2 Mageweave Cloth
+18629	Runecloth Bandage	2530	Bandages	14529	Runecloth Bandage	260	320	14047:1				1 Runecloth
+18630	Heavy Runecloth Bandage	2530	Bandages	14530	Heavy Runecloth Bandage	290	350	14047:2				2 Runecloth
+23787	Powerful Anti-Venom	2533	Curatives	19440	Powerful Anti-Venom	300	360	19441:1	19442:300	Formula: Powerful Anti-Venom		1 Huge Venom Sac
+30021	Crystal Infused Bandage	2530	Bandages	23684	Crystal Infused Bandage	300	360	23567:1,14047:10	23689:		teaching item looks unused	1 DEPRECATED ITEM, 10 Runecloth
+470349	Dense Runecloth Bandage	2530	Bandages	232433	Dense Runecloth Bandage	315	340	14530:2	232434:300	Manual: Dense Runecloth Bandage		2 Heavy Runecloth Bandage
+1230117	First Aid Kit	2535	Camping	279968	First Aid Kit	20	20	1251:3,159:1				3 Linen Bandage, 1 Refreshing Spring Water
+1244431	Minor Healing Potion	2531	Healing Potions	118	Minor Healing Potion	55	95	3371:1,2678:1,2447:1				1 Empty Vial, 1 Mild Spices, 1 Peacebloom
+1244432	Lesser Healing Potion	2531	Healing Potions	858	Lesser Healing Potion	85	125	3371:1,2678:2,2450:1				1 Empty Vial, 2 Mild Spices, 1 Briarthorn
+1244433	Healing Potion	2531	Healing Potions	929	Healing Potion	135	175	3372:1,2692:1,2453:1				1 Leaded Vial, 1 Hot Spices, 1 Bruiseweed
+1244434	Greater Healing Potion	2531	Healing Potions	1710	Greater Healing Potion	175	215	3372:1,2692:3,3357:1	255723:155	Manual: Greater Healing Potion		1 Leaded Vial, 3 Hot Spices, 1 Liferoot
+1244435	Superior Healing Potion	2531	Healing Potions	3928	Superior Healing Potion	230	270	8925:1,3713:1,8838:1	255725:215	Manual: Superior Healing Potion		1 Crystal Vial, 1 Soothing Spices, 1 Sungrass
+1244436	Major Healing Potion	2531	Healing Potions	13446	Major Healing Potion	290	330	8925:1,3713:3,13464:1	255729:275	Manual: Major Healing Potion		1 Crystal Vial, 3 Soothing Spices, 1 Golden Sansam
+1259341	Potent Anti-Venom	2533	Curatives	255715	Potent Anti-Venom	230	290	255645:1	255728:215	Manual: Potent Anti-Venom		1 Swollen Venom Sac
+1259342	Simple Poultice	2533	Curatives	255716	Simple Poultice	90	160	3174:1,2678:1,2723:1				1 Spider Ichor, 1 Mild Spices, 1 Bottle of Dalaran Noir
+1259343	Clever Poultice	2533	Curatives	255717	Clever Poultice	160	220	1468:1,3713:1,2686:1	255724:140	Manual: Clever Poultice		1 Murloc Fin, 1 Soothing Spices, 1 Thunder Ale
+1259344	Superior Poultice	2533	Curatives	255718	Superior Poultice	225	285	7070:1,2692:1,2596:1	255727:210	Manual: Superior Poultice		1 Elemental Water, 1 Hot Spices, 1 Skin of Dwarven Stout
+1259345	Powerful Poultice	2533	Curatives	255719	Powerful Poultice	295	355	7080:1,2692:1,2594:1	255731:280	Manual: Powerful Poultice		1 Essence of Water, 1 Hot Spices, 1 Flagon of Dwarven Honeymead
+1259347	Woolen Tourniquet	2533	Curatives	255720	Woolen Tourniquet	120	190	2592:2,2321:2				2 Wool Cloth, 2 Fine Thread
+1259348	Leather Tourniquet	2533	Curatives	255721	Leather Tourniquet	220	280	4304:2,4291:2	255726:200	Manual: Leather Tourniquet		2 Thick Leather, 2 Silken Thread
+1259349	Surgical Tourniquet	2533	Curatives	255722	Surgical Tourniquet	280	340	8170:2,14047:2,8343:2	255730:265	Manual: Surgical Tourniquet		2 Rugged Leather, 2 Runecloth, 2 Heavy Silken Thread
+1262996	Toxin Study	2535	Camping	279940	Toxin Study	140	140	6452:1,8544:2,4470:2	273105:140	Blueprint: Toxin Study		1 Anti-Venom, 2 Mageweave Bandage, 2 Simple Wood
+1263001	Plague Doctor's Laboratory	2535	Camping	279951	Plague Doctor's Laboratory	300	300	4470:2,6453:2,14530:5	273118:300	Blueprint: Plague Doctor's Laboratory		2 Simple Wood, 2 Strong Anti-Venom, 5 Heavy Runecloth Bandage

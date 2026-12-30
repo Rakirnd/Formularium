@@ -1,0 +1,8 @@
+ID,Description_lang,Display_lang,RequiredSkill,RequiredSkillRank
+800,"Two lines,
+one record","Manual: ""Best"", Bandage",2942,40
+801,,,129,300
+900,,"Plain Bandage",0,0
+901,,"Best Bandage",0,0
+902,,"Strange Bandage",0,0
+2589,,"Linen Cloth",0,0

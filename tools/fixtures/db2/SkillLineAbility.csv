@@ -1,0 +1,6 @@
+ID,SkillLine,Spell,TrivialSkillLineRankLow,TrivialSkillLineRankHigh,TradeSkillCategoryID
+1,129,100,0,0,0
+2,129,200,30,60,5
+3,129,201,50,100,5
+4,129,202,300,360,5
+5,171,203,10,20,6

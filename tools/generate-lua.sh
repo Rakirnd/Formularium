@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Usage: generate-lua.sh [profession]
+# Writes the addon's data files from the catalogue, review decisions and sources.
+source "$(dirname "${BASH_SOURCE[0]}")/lib/common.sh"
+
+[ $# -le 1 ] || die "usage: generate-lua.sh [profession]"
+if [ $# -eq 1 ]; then professions="$1"; else professions="$(all_professions)"; fi
+for slug in $professions; do
+    line="$(profession_field "$slug" 3)"
+    lua_name="$(profession_field "$slug" 4)"
+    need_catalogue "$slug"
+    gawk -v slug="$slug" -v skill_line="$line" -f "$LIB/status.awk" -f "$LIB/lua.awk" \
+        role=catalogue "$(catalogue "$slug")" role=review "$ROOT/data/review.tsv" role=source "$(sources "$slug")" \
+        > "$WORK/$lua_name.lua" || die "generating '$slug' failed. Nothing was changed."
+    target="$ROOT/Formularium/Data/$lua_name.lua"
+    count="$(grep -c '^    \[' "$WORK/$lua_name.lua" || true)"
+    if [ -f "$target" ] && cmp -s "$WORK/$lua_name.lua" "$target"; then
+        echo "$lua_name.lua: $count recipes, unchanged"
+    else
+        install_file "$WORK/$lua_name.lua" "$target"
+        echo "$lua_name.lua: $count recipes, written"
+    fi
+done
