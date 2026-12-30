@@ -68,6 +68,13 @@ gawk -F, -v OFS=, '{ for (i = NF; i > 1; i--) printf "%s,", $i; print $1 }' "$TO
 run build-recipes.sh $B1 first-aid
 check "reordered columns give the same result" is "$(snapshot)" "$before"
 
+sed 's/^5,"\?[^"]*"\?$/5,"SEASON OF DISCOVERY"/' "$TOOLS/fixtures/db2/TradeSkillCategory.csv" > "$C/$B2/TradeSkillCategory.csv"
+cp "$R/data/recipes/first-aid.tsv" "$WORK/kept.tsv"
+run build-recipes.sh $B2 first-aid
+check "a Season of Discovery recipe is doubtful" says "review   201 Healer's \"Best\", Bandage: in the Season of Discovery group"
+cp "$TOOLS/fixtures/db2/TradeSkillCategory.csv" "$C/$B2/"
+cp "$WORK/kept.tsv" "$R/data/recipes/first-aid.tsv"
+
 echo "-- review"
 run generate-lua.sh first-aid
 check "undecided recipe is not in the addon" is "$(grep -c '\[202\]' "$R/Formularium/Data/FirstAid.lua")" 0
@@ -75,8 +82,19 @@ run review-recipe.sh first-aid 202 maybe "x"
 check "rejects a bad decision" stopped
 run review-recipe.sh first-aid 999 include "x"
 check "rejects an unknown recipe" stopped
+run review-recipe.sh first-aid 202,999 exclude "x"
+check "rejects a list with an unknown recipe" says "not in the first-aid catalogue: 999"
+check "and stores none of it" [ "$(grep -c 202 "$R/data/review.tsv")" -eq 0 ]
+run review-recipe.sh first-aid $'202\r' exclude "x"
+check "rejects an invisible character after an ID" says "must be whole numbers"
 run review-recipe.sh first-aid 202 exclude "Unused"
 check "stores a decision" ok
+kept="$(cat "$R/data/review.tsv")"
+run review-recipe.sh first-aid undecided include "x"
+check "does not change decisions when deciding on the rest" is "$(cat "$R/data/review.tsv")" "$kept"
+sed -i '/202/d' "$R/data/review.tsv"
+run review-recipe.sh first-aid undecided exclude "Unused"
+check "decides on all undecided recipes at once" is "$(cat "$R/data/review.tsv")" "$kept"
 run build-recipes.sh $B1 first-aid
 check "does not ask again" silent_on "review   202"
 run check-coverage.sh first-aid
@@ -208,17 +226,45 @@ check "takes the zone name from the game tables" is "$(proposal Ann 7,8,9)" $'Du
 check "takes the reputation from the game tables" is "$(proposal Ann 13)" "Argent Dawn - Honored"
 check "names the dungeon of a creature" is "$(proposal Boss 7,8)" $'Shadowfang Keep\t'
 check "leaves out excluded recipes" silent_on "202"
+check "names a chest" is "$(proposal Solid 4,5,6)" $'object\tSolid Chest\t9'
+check "knows drops of many creatures" is "$(proposal $'\tworld\t' 4,5)" $'world\t'
+check "names the dungeon when no creature is known" is "$(proposal Stockade 4,5,7)" $'drop\t\tThe Stockade'
+check "but not when one is" is "$(grep -c "Shadowfang Keep" "$R/.cache/import/first-aid.tsv")" 1
 import --record
 check "records nothing without a yes" says "no line says 'yes'"
-sed -i 's/^\(.*\tAnn\t\)/yes\1/' "$R/.cache/import/first-aid.tsv"
+sed -i 's/^\(.*\tAnn.qa\t\)/yes\1/' "$R/.cache/import/first-aid.tsv"
 import --record
 check "does not record without a faction" says "has no faction"
 check "still nothing changed" is "$(snapshot)" "$before"
 sed -i 's/^\(yes.*\t20.5\t\)/\1Horde/' "$R/.cache/import/first-aid.tsv"
 import --record
 check "records a confirmed source" ok
+check "keeps an apostrophe in a name" grep -q "vendor	Ann'qa	2	Durotar" "$R/data/sources/first-aid.tsv"
 check "with its origin" grep -q "Ann.*Horde.*Danpiel's Forever Data, commit test" "$R/data/sources/first-aid.tsv"
 check "and nothing else" is "$(wc -l < "$R/data/sources/first-aid.tsv")" 3
+
+list() { out="$(python -I "$TOOLS/list-incomplete.py" "$@" 2>&1)"; code=$?; }
+check "keeps what was not confirmed" grep -q "Boss.*Shadowfang Keep" "$R/data/open/first-aid.tsv"
+list
+check "lists incomplete records" ok
+incomplete="$R/data/INCOMPLETE.md"
+check "names a source that was not accepted" grep -q "^- Best Bandage\|^- .*(201): drop Boss, Shadowfang Keep" "$incomplete"
+check "names a recipe without a source" grep -q "^- Plain Bandage (200)" "$incomplete"
+check "names missing details" grep -q "(201): price (.*Ann" "$incomplete"
+check "leaves out excluded recipes there too" [ "$(grep -c "(202)" "$incomplete")" -eq 0 ]
+list --check
+check "knows that the list is up to date" ok
+echo "extra" >> "$incomplete"
+list --check
+check "notices an outdated list" says "out of date"
+before="$(snapshot)"
+import
+check "summarises by faction" says "Unknown faction, drop: Boss (Shadowfang Keep)"
+import --accept-hints
+check "accepts every line" says "5 of 5 accepted"
+check "assumes Both without a hint, and says so" grep -q "Boss.*Both.*faction unknown, assumed Both" "$R/.cache/import/first-aid.tsv"
+check "marks it as accepted in bulk" grep -q "^yes.*accepted in bulk" "$R/.cache/import/first-aid.tsv"
+check "accepting changes nothing in data" is "$(snapshot)" "$before"
 
 check_commit="$(sed -n 's/^CHECK_COMMIT = "\(.*\)"/\1/p' "$TOOLS/import-sources.py")"
 mkdir -p "$R/.cache/import/$check_commit"
@@ -231,12 +277,24 @@ check "shows a lead for a recipe without a source" says "lead     200 Plain Band
 check "shows disagreement" says "disagree 201"
 check "the cross-check changes nothing" is "$(snapshot)" "$before"
 
+cp "$dataset" "$WORK/dataset"
+sed -i 's/"id": 129/"id": 130/' "$dataset"
+import --cross-check
+check "says when the dataset lacks the profession" says "The dataset has no First Aid"
+check "still shows leads then" says "lead     200"
+check "but proposes nothing" says "0 new"
+cp "$WORK/dataset" "$dataset"
+
 sed -i 's/"build": "1.0.0.1"/"build": "1.0.0.7"/' "$dataset"
 import
 check "stops at another build and names both" says "is for build 1.0.0.7, but our recipes are for 1.0.0.1"
 sed -i 's/"npcs"/"renamed"/' "$dataset"
 import
 check "stops when a field is missing" says "no field 'npcs'"
+
+echo "-- list of incomplete records"
+out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/list-incomplete.py" --check 2>&1)"; code=$?
+check "data/INCOMPLETE.md is up to date" ok
 
 echo "-- license"
 for file in LICENSE NOTICE.md; do

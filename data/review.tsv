@@ -1,3 +1,356 @@
 profession	recipe_id	decision	reason	date
+alchemy	2334	include	Included at the user's request, not confirmed to exist	2026-12-30
+alchemy	2365	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	11447	include	Included at the user's request, not confirmed to exist	2026-12-30
+alchemy	426607	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+alchemy	435969	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	435971	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	439960	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+alchemy	446226	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	446851	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	448085	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213544	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213546	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213548	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213552	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213559	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213563	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213565	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1213571	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+alchemy	1250775	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	2671	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	8366	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	8368	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	9942	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	9972	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	9979	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	9980	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16960	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16965	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16967	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16980	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	16986	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16987	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	27585	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	27588	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	28461	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	28462	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	28463	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	427061	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	429348	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	430397	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+blacksmithing	435906	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	435908	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	435910	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+blacksmithing	439120	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+blacksmithing	439122	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	439124	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	439126	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	439128	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	439130	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	439132	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	446179	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	446188	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	446191	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	460460	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461647	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461651	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461667	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461669	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461671	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461675	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461712	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461714	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461716	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461718	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461730	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461733	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461735	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461737	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461739	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	461743	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213481	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213484	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213490	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213492	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213498	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213500	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213502	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213504	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213506	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213643	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213709	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213711	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213715	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213746	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1213748	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1214137	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1214257	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1214270	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1214274	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1214309	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1215507	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1223787	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1223789	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1223791	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224631	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224632	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224633	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224635	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224636	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224637	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224638	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+blacksmithing	1224639	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+cooking	818	include	Exists, according to the user: learned together with Cooking	2026-12-30
+cooking	8604	include	Has a source in Danpiel's Forever Data	2026-12-30
+cooking	470359	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	470370	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1225758	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1225759	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1225760	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1225762	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1225763	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+cooking	1255241	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+cooking	1270632	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	430409	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	435481	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	435903	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	439134	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	439156	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	446243	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	448624	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	463866	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	463869	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	463871	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	471400	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1213593	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213595	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213598	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213600	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213603	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213607	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213610	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213616	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1213628	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213633	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1213635	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216005	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216007	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216010	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216014	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216016	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216018	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216020	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216022	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1216024	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	1217189	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1217203	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1231128	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1231139	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1231164	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+enchanting	1232172	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	12718	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12754	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12755	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12758	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12759	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12760	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12897	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12899	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12902	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12903	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12905	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12906	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12907	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12908	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	431362	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	435956	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	435958	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	435960	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	435964	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	435966	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	446236	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	446237	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	446238	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	461710	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213573	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213576	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213578	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213586	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213588	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1213646	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1214145	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1217207	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1221012	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1226206	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1226207	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1226208	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1226209	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1226210	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	1226211	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	1226212	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	1226213	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+engineering	1228088	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+engineering	1293088	include	Included at the user's request, not confirmed to exist	2026-12-30
 first-aid	30021	exclude	Not in the game, according to the user	2026-12-30
 first-aid	470349	exclude	Not in the game, according to the user	2026-12-30
+leatherworking	19093	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	19106	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24703	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24846	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24847	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24848	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24849	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24850	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	24851	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28219	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28220	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28221	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28222	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28223	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28224	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28472	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28473	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28474	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	429354	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	429869	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	435819	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+leatherworking	435904	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	435949	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	435951	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	435953	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439105	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439108	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439110	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439112	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439114	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439116	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	439118	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+leatherworking	446183	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	446185	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	446186	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	446189	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	446190	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	446192	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	451706	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461645	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461649	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461653	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461655	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461657	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461659	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461661	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461663	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461665	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461673	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461677	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461690	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461692	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461706	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461720	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461722	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461724	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	461754	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	462227	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213513	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213519	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213521	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213523	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213525	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213717	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213720	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213723	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213726	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213728	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213731	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213734	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213736	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213738	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1213751	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1214303	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223774	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223776	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223778	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223780	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223782	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1223784	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224615	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224616	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224617	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224618	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224619	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224620	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224621	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224622	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224623	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224624	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224625	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224626	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224627	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224628	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224629	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1224630	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1226689	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+leatherworking	1226690	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+mining	1213638	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	7636	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	8778	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	26086	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	28205	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	28207	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	28208	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	28209	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	429351	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	435610	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	435827	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+tailoring	439085	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439086	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439088	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439091	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439093	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439094	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439097	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439098	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439100	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	439102	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	446193	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	446194	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	446195	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	461692	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	461708	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	461727	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+tailoring	461747	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	461750	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	461752	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	462282	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	463972	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213527	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213530	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213532	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213534	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213536	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213538	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213540	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213740	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213742	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1213744	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1214173	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1214306	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1214307	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223760	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223762	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223764	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223766	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223768	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223770	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1223772	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224607	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224608	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224609	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224610	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224611	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224612	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224613	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1224614	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+tailoring	1227723	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
+tailoring	1227724	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30

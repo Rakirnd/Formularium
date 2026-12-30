@@ -14,7 +14,7 @@ Recipes, reagents, skill levels and names come from the game's own tables, read 
 
 ### Danpiel's Forever Data
 
-Some recipe sources (trainers, vendors, drops and quests) come from [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata), made by [LibForeverProfessions](https://github.com/Danpiel/LibForeverProfessions). In the data files, their origin says "Danpiel's Forever Data". Changed here: only some sources were taken, after review by this project's author, with factions, zone names and requirements added, and drop chances left out.
+Some recipe sources (trainers, vendors, drops, chests and quests) come from [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata), made by [LibForeverProfessions](https://github.com/Danpiel/LibForeverProfessions). In the data files, their origin says "Danpiel's Forever Data". Changed here: only some sources were taken, after review by this project's author, with factions, zone names and requirements added, and drop chances left out.
 
 Its authors ask for this credit:
 
@@ -24,6 +24,10 @@ Its authors ask for this credit:
 - **AllTheThings**: [source](https://github.com/ATTWoWAddon/AllTheThings), MIT license.
 - **Chain Reaction**, a guild whose players recorded what they saw in game: [website](https://cr.danpiel.net), MIT license.
 - Dungeon drops may also build on **AtlasLoot Forever** by Sliccer, which Danpiel's project credits for facts about which creature drops what.
+
+### ForeverDB
+
+For many vendors, the faction they serve comes from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. Its other data was only used for comparing.
 
 The MIT license, under which Danpiel's data and AllTheThings are shared:
 

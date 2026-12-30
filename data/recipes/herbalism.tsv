@@ -1,0 +1,5 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+1229705	Incense Candle	2716	Camping	279962	Incense Candle	20	20	2447:1,765:1				1 Peacebloom, 1 Silverleaf
+1262980	Greenhouse	2716	Camping	279964	Greenhouse	140	140	4470:2,8836:1,8831:1	273106:140	Blueprint: Greenhouse		2 Simple Wood, 1 Arthas' Tears, 1 Purple Lotus
+1263070	Seed Hybridizer	2716	Camping	279947	Seed Hybridizer	300	300	13465:4,8925:1,14047:2	273120:300	Blueprint: Seed Hybridizer		4 Mountain Silversage, 1 Crystal Vial, 2 Runecloth

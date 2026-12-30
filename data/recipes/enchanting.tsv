@@ -1,0 +1,265 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+7418	Enchant Bracer - Inferior Stamina	2496	Bracer Enchants			20	25	247786:1				1 Mote of Magic
+7420	Enchant Chest - Inferior Stamina	2495	Chest Enchants			70	110	10940:1				1 Strange Dust
+7421	Runed Copper Rod	2491	Runed Enchanting Rods	6218	Runed Copper Rod	5	10	6217:1,247786:1				1 Copper Rod, 1 Mote of Magic
+7426	Enchant Chest - Minor Absorption	2495	Chest Enchants			90	130	10938:1				1 Lesser Magic Essence
+7428	Enchant Bracer - Minor Deflect	2496	Bracer Enchants			80	120	10938:1				1 Lesser Magic Essence
+7443	Enchant Chest - Minor Intellect	2495	Chest Enchants			80	120	10938:1	6342:20	Formula: Enchant Chest - Minor Intellect		1 Lesser Magic Essence
+7454	Enchant Cloak - Minor Resistance	2506	Cloak Enchants			95	135	10940:1,10938:1				1 Strange Dust, 1 Lesser Magic Essence
+7457	Enchant Bracer - Minor Stamina	2496	Bracer Enchants			100	140	10940:2				2 Strange Dust
+7745	Enchant 2H Weapon - Minor Impact	2501	Two-Handed Weapon Enchants			130	170	10940:1,10978:1				1 Strange Dust, 1 Small Glimmering Shard
+7748	Enchant Chest - Lesser Stamina	2495	Chest Enchants			105	145	10940:1,10938:1				1 Strange Dust, 1 Lesser Magic Essence
+7766	Enchant Bracer - Minor Spirit	2496	Bracer Enchants			105	145	10938:1	6344:60	Formula: Enchant Bracer - Minor Spirit		1 Lesser Magic Essence
+7771	Enchant Cloak - Minor Protection	2506	Cloak Enchants			110	150	10940:2	6345:90	Formula: Imbue Cloak - Protection		2 Strange Dust
+7776	Enchant Chest - Lesser Intellect	2495	Chest Enchants			115	155	10938:2	6346:80	Formula: Enchant Chest - Lesser Intellect		2 Lesser Magic Essence
+7779	Enchant Bracer - Minor Agility	2496	Bracer Enchants			115	155	10940:1,10938:2				1 Strange Dust, 2 Lesser Magic Essence
+7782	Enchant Bracer - Minor Strength	2496	Bracer Enchants			115	155	10940:3	6347:80	Formula: Enchant Bracer - Minor Strength		3 Strange Dust
+7786	Enchant Weapon - Minor Beastslayer	2502	Weapon Enchants			120	160	10940:2,10939:1	6348:90	Formula: Enchant Weapon - Minor Beastslayer		2 Strange Dust, 1 Greater Magic Essence
+7788	Enchant Weapon - Minor Striking	2502	Weapon Enchants			120	160	10940:1,10938:1,10978:1				1 Strange Dust, 1 Lesser Magic Essence, 1 Small Glimmering Shard
+7793	Enchant 2H Weapon - Lesser Intellect	2501	Two-Handed Weapon Enchants			130	170	10938:4	6349:100	Formula: Enchant 2H Weapon - Lesser Intellect		4 Lesser Magic Essence
+7795	Runed Silver Rod	2491	Runed Enchanting Rods	6339	Runed Silver Rod	130	170	6338:1,10940:3,10938:4,1210:1				1 Silver Rod, 3 Strange Dust, 4 Lesser Magic Essence, 1 Shadowgem
+7857	Enchant Chest - Stamina	2495	Chest Enchants			145	185	10940:2,10998:1				2 Strange Dust, 1 Lesser Astral Essence
+7859	Enchant Bracer - Lesser Spirit	2496	Bracer Enchants			145	185	10998:1	6375:120	Formula: Enchant Bracer - Lesser Spirit		1 Lesser Astral Essence
+7861	Enchant Cloak - Lesser Fire Resistance	2506	Cloak Enchants			150	190	6371:1,10998:1				1 Fire Oil, 1 Lesser Astral Essence
+7863	Enchant Boots - Minor Stamina	2500	Boots Enchants			150	190	10940:4	6376:125	Formula: Enchant Boots - Minor Stamina		4 Strange Dust
+7867	Enchant Boots - Minor Agility	2500	Boots Enchants			150	190	10940:3,10998:1	6377:125	Formula: Enchant Boots - Minor Agility		3 Strange Dust, 1 Lesser Astral Essence
+13378	Enchant Shield - Minor Stamina	2503	Shield Enchants			130	170	10998:1,10940:1				1 Lesser Astral Essence, 1 Strange Dust
+13380	Enchant 2H Weapon - Lesser Spirit	2501	Two-Handed Weapon Enchants			135	175	10998:1,10940:3	11038:110	Formula: Enchant 2H Weapon - Lesser Spirit		1 Lesser Astral Essence, 3 Strange Dust
+13419	Enchant Cloak - Minor Agility	2506	Cloak Enchants			135	175	10998:1	11039:110	Formula: Enchant Cloak - Minor Agility		1 Lesser Astral Essence
+13421	Enchant Cloak - Lesser Protection	2506	Cloak Enchants			140	180	10940:3,10978:1				3 Strange Dust, 1 Small Glimmering Shard
+13464	Enchant Shield - Lesser Protection	2503	Shield Enchants			140	180	10940:1,10978:1	11081:115	Formula: Enchant Shield - Lesser Protection		1 Strange Dust, 1 Small Glimmering Shard
+13485	Enchant Shield - Lesser Spirit	2503	Shield Enchants			155	195	10998:1,10940:2				1 Lesser Astral Essence, 2 Strange Dust
+13501	Enchant Bracer - Lesser Stamina	2496	Bracer Enchants			155	195	11083:1				1 Soul Dust
+13503	Enchant Weapon - Lesser Striking	2502	Weapon Enchants			165	205	11083:1,11084:1				1 Soul Dust, 1 Large Glimmering Shard
+13522	Enchant Cloak - Lesser Shadow Resistance	2506	Cloak Enchants			160	200	10998:1,6048:1	11098:135	Formula: Enchant Cloak - Lesser Shadow Resistance		1 Lesser Astral Essence, 1 Shadow Protection Potion
+13529	Enchant 2H Weapon - Lesser Impact	2501	Two-Handed Weapon Enchants			170	210	11083:1,11084:1				1 Soul Dust, 1 Large Glimmering Shard
+13536	Enchant Bracer - Lesser Strength	2496	Bracer Enchants			165	205	11083:1	11101:140	Formula: Enchant Bracer - Lesser Strength		1 Soul Dust
+13538	Enchant Chest - Lesser Absorption	2495	Chest Enchants			165	205	10940:1,10998:1,11084:1				1 Strange Dust, 1 Lesser Astral Essence, 1 Large Glimmering Shard
+13607	Enchant Chest - Intellect	2495	Chest Enchants			170	210	11082:1				1 Greater Astral Essence
+13612	Enchant Gloves - Mining	2497	Glove Enchants			170	210	11083:1,2772:1	11150:145	Formula: Enchant Gloves - Mining		1 Soul Dust, 1 Iron Ore
+13617	Enchant Gloves - Herbalism	2497	Glove Enchants			170	210	11083:1,3356:1	11151:145	Formula: Enchant Gloves - Herbalism		1 Soul Dust, 1 Kingsblood
+13620	Enchant Gloves - Fishing	2497	Glove Enchants			170	210	11083:1,6370:1	11152:145	Formula: Enchant Gloves - Fishing		1 Soul Dust, 1 Blackmouth Oil
+13622	Enchant Bracer - Lesser Intellect	2496	Bracer Enchants			175	215	11082:1				1 Greater Astral Essence
+13626	Enchant Chest - Minor Stats	2495	Chest Enchants			175	215	10998:1,11083:1,11084:1				1 Lesser Astral Essence, 1 Soul Dust, 1 Large Glimmering Shard
+13628	Runed Golden Rod	2491	Runed Enchanting Rods	11130	Runed Golden Rod	175	215	11128:1,5500:1,11082:1,11083:1				1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust
+13631	Enchant Shield - Lesser Stamina	2503	Shield Enchants			175	215	11134:1				1 Lesser Mystic Essence
+13635	Enchant Cloak - Defense	2506	Cloak Enchants			175	215	11138:1,11083:1				1 Small Glowing Shard, 1 Soul Dust
+13637	Enchant Boots - Lesser Agility	2500	Boots Enchants			180	220	11083:1				1 Soul Dust
+13640	Enchant Chest - Greater Stamina	2495	Chest Enchants			180	220	11083:2				2 Soul Dust
+13642	Enchant Bracer - Spirit	2496	Bracer Enchants			185	225	11134:1				1 Lesser Mystic Essence
+13644	Enchant Boots - Lesser Stamina	2500	Boots Enchants			190	230	11083:2				2 Soul Dust
+13646	Enchant Bracer - Lesser Deflection	2496	Bracer Enchants			190	230	11134:1,11083:1	11163:170	Formula: Enchant Bracer - Lesser Deflection		1 Lesser Mystic Essence, 1 Soul Dust
+13648	Enchant Bracer - Stamina	2496	Bracer Enchants			190	230	11083:3				3 Soul Dust
+13653	Enchant Weapon - Lesser Beastslayer	2502	Weapon Enchants			195	235	5637:1,11138:1	11164:175	Formula: Enchant Weapon - Lesser Beastslayer		1 Large Fang, 1 Small Glowing Shard
+13655	Enchant Weapon - Lesser Elemental Slayer	2502	Weapon Enchants			195	235	7067:1,11138:1	11165:175	Formula: Enchant Weapon - Lesser Elemental Slayer		1 Elemental Earth, 1 Small Glowing Shard
+13657	Enchant Cloak - Fire Resistance	2506	Cloak Enchants			195	235	11134:1,7068:1				1 Lesser Mystic Essence, 1 Elemental Fire
+13659	Enchant Shield - Spirit	2503	Shield Enchants			200	240	11134:1,11137:1				1 Lesser Mystic Essence, 1 Vision Dust
+13661	Enchant Bracer - Strength	2496	Bracer Enchants			200	240	11137:1				1 Vision Dust
+13663	Enchant Chest - Greater Intellect	2495	Chest Enchants			205	245	11134:1				1 Lesser Mystic Essence
+13687	Enchant Boots - Lesser Spirit	2500	Boots Enchants			210	250	11134:2	11167:190	Formula: Enchant Boots - Lesser Spirit		2 Lesser Mystic Essence
+13689	Enchant Shield - Lesser Block	2503	Shield Enchants			215	255	11135:1,11137:1,11139:1	11168:195	Formula: Enchant Shield - Lesser Block		1 Greater Mystic Essence, 1 Vision Dust, 1 Large Glowing Shard
+13693	Enchant Weapon - Striking	2502	Weapon Enchants			215	255	11135:1,11139:1				1 Greater Mystic Essence, 1 Large Glowing Shard
+13695	Enchant 2H Weapon - Impact	2501	Two-Handed Weapon Enchants			220	260	11137:2,11139:1				2 Vision Dust, 1 Large Glowing Shard
+13698	Enchant Gloves - Skinning	2497	Glove Enchants			220	260	11137:1,7392:1	11166:200	Formula: Enchant Gloves - Skinning		1 Vision Dust, 1 Green Whelp Scale
+13700	Enchant Chest - Lesser Stats	2495	Chest Enchants			220	260	11135:1,11137:1,11139:1				1 Greater Mystic Essence, 1 Vision Dust, 1 Large Glowing Shard
+13702	Runed Truesilver Rod	2491	Runed Enchanting Rods	11145	Runed Truesilver Rod	220	260	11144:1,7971:1,11135:1,11137:1				1 Truesilver Rod, 1 Black Pearl, 1 Greater Mystic Essence, 1 Vision Dust
+13746	Enchant Cloak - Greater Defense	2506	Cloak Enchants			225	265	11137:1				1 Vision Dust
+13794	Enchant Cloak - Resistance	2506	Cloak Enchants			225	265	11174:1				1 Lesser Nether Essence
+13815	Enchant Gloves - Agility	2497	Glove Enchants			230	270	11137:1				1 Vision Dust
+13817	Enchant Shield - Stamina	2503	Shield Enchants			230	270	11137:2	11202:210	Formula: Enchant Shield - Stamina		2 Vision Dust
+13822	Enchant Bracer - Intellect	2496	Bracer Enchants			230	270	11174:1				1 Lesser Nether Essence
+13836	Enchant Boots - Stamina	2500	Boots Enchants			235	275	11137:2				2 Vision Dust
+13841	Enchant Gloves - Advanced Mining	2497	Glove Enchants			235	275	11137:2,6037:1	11203:215	Formula: Enchant Gloves - Advanced Mining		2 Vision Dust, 1 Truesilver Bar
+13846	Enchant Bracer - Greater Spirit	2496	Bracer Enchants			240	280	11174:1,11137:1	11204:220	Formula: Enchant Bracer - Greater Spirit		1 Lesser Nether Essence, 1 Vision Dust
+13858	Enchant Chest - Superior Stamina	2495	Chest Enchants			240	280	11137:3				3 Vision Dust
+13868	Enchant Gloves - Advanced Herbalism	2497	Glove Enchants			245	285	11137:2,8838:1	11205:225	Formula: Enchant Gloves - Advanced Herbalism		2 Vision Dust, 1 Sungrass
+13882	Enchant Cloak - Lesser Agility	2506	Cloak Enchants			245	285	11174:1	11206:225	Formula: Enchant Cloak - Lesser Agility		1 Lesser Nether Essence
+13887	Enchant Gloves - Strength	2497	Glove Enchants			245	285	11174:1,11137:2				1 Lesser Nether Essence, 2 Vision Dust
+13890	Enchant Boots - Minor Speed	2500	Boots Enchants			245	285	11177:1,7909:1,11174:1				1 Small Radiant Shard, 1 Aquamarine, 1 Lesser Nether Essence
+13898	Enchant Weapon - Fiery Weapon	2502	Weapon Enchants			285	325	11177:2,7078:1	11207:265	Formula: Enchant Weapon - Fiery Weapon		2 Small Radiant Shard, 1 Essence of Fire
+13905	Enchant Shield - Greater Spirit	2503	Shield Enchants			250	290	11174:2,11176:1				2 Lesser Nether Essence, 1 Dream Dust
+13915	Enchant Weapon - Demonslaying	2502	Weapon Enchants			250	290	11177:1,11176:1,9224:1	11208:230,215140:	Formula: Enchant Weapon - Demonslaying; 		1 Small Radiant Shard, 1 Dream Dust, 1 Potion of Demon Slaying
+13917	Enchant Chest - Superior Intellect	2495	Chest Enchants			250	290	11175:1				1 Greater Nether Essence
+13931	Enchant Bracer - Deflection	2496	Bracer Enchants			255	295	11174:2,11176:1	11223:235	Formula: Enchant Bracer - Deflection		2 Lesser Nether Essence, 1 Dream Dust
+13933	Enchant Shield - Frost Resistance	2503	Shield Enchants			255	295	11178:1,3829:1	11224:235	Formula: Enchant Shield - Frost Resistance		1 Large Radiant Shard, 1 Frost Oil
+13935	Enchant Boots - Agility	2500	Boots Enchants			255	295	11175:1				1 Greater Nether Essence
+13937	Enchant 2H Weapon - Greater Impact	2501	Two-Handed Weapon Enchants			260	300	11178:1,11176:1				1 Large Radiant Shard, 1 Dream Dust
+13939	Enchant Bracer - Greater Strength	2496	Bracer Enchants			260	300	11176:1,11174:2				1 Dream Dust, 2 Lesser Nether Essence
+13941	Enchant Chest - Stats	2495	Chest Enchants			265	305	11178:1,11176:1,11175:1				1 Large Radiant Shard, 1 Dream Dust, 1 Greater Nether Essence
+13943	Enchant Weapon - Greater Striking	2502	Weapon Enchants			265	305	11178:1,11175:1				1 Large Radiant Shard, 1 Greater Nether Essence
+13945	Enchant Bracer - Greater Stamina	2496	Bracer Enchants			265	305	11176:3	11225:245	Formula: Enchant Bracer - Greater Stamina		3 Dream Dust
+13947	Enchant Gloves - Riding Skill	2497	Glove Enchants			270	310	11178:1,11176:2	11226:250	Formula: Enchant Gloves - Riding Skill		1 Large Radiant Shard, 2 Dream Dust
+13948	Enchant Gloves - Minor Haste	2497	Glove Enchants			270	310	11178:1,8153:1				1 Large Radiant Shard, 1 Wildvine
+14293	Lesser Magic Wand	2512	Wands	11287	Lesser Magic Wand	75	115	4470:1,10938:1				1 Simple Wood, 1 Lesser Magic Essence
+14807	Greater Magic Wand	2512	Wands	11288	Greater Magic Wand	110	150	4470:1,10938:2				1 Simple Wood, 2 Lesser Magic Essence
+14809	Lesser Mystic Wand	2512	Wands	11289	Lesser Mystic Wand	175	215	11291:1,11134:1				1 Star Wood, 1 Lesser Mystic Essence
+14810	Greater Mystic Wand	2512	Wands	217287	Greater Mystic Wand	195	235	11291:1,11134:1,11137:1				1 Star Wood, 1 Lesser Mystic Essence, 1 Vision Dust
+15596	Smoking Heart of the Mountain	2510	Curios	11811		285	325	11382:1,7078:1,14343:3	11813:265	Formula: Smoking Heart of the Mountain		1 Blood of the Mountain, 1 Essence of Fire, 3 Small Brilliant Shard
+17180	Enchanted Thorium	2490	Reagents	12655	Enchanted Thorium Bar	250	260	12359:1,11176:3				1 Thorium Bar, 3 Dream Dust
+17181	Enchanted Leather	2490	Reagents	12810	Enchanted Leather	250	260	8170:1,16202:1				1 Rugged Leather, 1 Lesser Eternal Essence
+20008	Enchant Bracer - Greater Intellect	2496	Bracer Enchants			275	315	16202:2	16214:255	Formula: Enchant Bracer - Greater Intellect		2 Lesser Eternal Essence
+20009	Enchant Bracer - Superior Spirit	2496	Bracer Enchants			290	330	16202:2,11176:7	16218:270	Formula: Enchant Bracer - Superior Spirit		2 Lesser Eternal Essence, 7 Dream Dust
+20010	Enchant Bracer - Superior Strength	2496	Bracer Enchants			315	355	16204:6,16203:6	16246:295	Formula: Enchant Bracer - Superior Strength		6 Illusion Dust, 6 Greater Eternal Essence
+20011	Enchant Bracer - Superior Stamina	2496	Bracer Enchants			320	360	16204:15	16251:300	Formula: Enchant Bracer - Superior Stamina		15 Illusion Dust
+20012	Enchant Gloves - Greater Agility	2497	Glove Enchants			290	330	16202:2,16204:2	16219:270	Formula: Enchant Gloves - Greater Agility		2 Lesser Eternal Essence, 2 Illusion Dust
+20013	Enchant Gloves - Greater Strength	2497	Glove Enchants			315	355	16203:4,16204:4	16244:295	Formula: Enchant Gloves - Greater Strength		4 Greater Eternal Essence, 4 Illusion Dust
+20014	Enchant Cloak - Greater Resistance	2506	Cloak Enchants			285	325	16202:1,7077:1,7075:1,7079:1,7081:1,7972:1	16216:265	Formula: Enchant Cloak - Greater Resistance		1 Lesser Eternal Essence, 1 Heart of Fire, 1 Core of Earth, 1 Globe of Water, 1 Breath of Wind, 1 Ichor of Undeath
+20015	Enchant Cloak - Superior Defense	2506	Cloak Enchants			305	345	16204:8	16224:285	Formula: Enchant Cloak - Superior Defense		8 Illusion Dust
+20016	Enchant Shield - Superior Spirit	2503	Shield Enchants			300	340	16203:2,16204:4	16222:280	Formula: Enchant Shield - Superior Spirit		2 Greater Eternal Essence, 4 Illusion Dust
+20017	Enchant Shield - Greater Stamina	2503	Shield Enchants			285	325	11176:6	16217:265	Formula: Enchant Shield - Greater Stamina		6 Dream Dust
+20020	Enchant Boots - Greater Stamina	2500	Boots Enchants			280	320	11176:6	16215:260	Formula: Enchant Boots - Greater Stamina		6 Dream Dust
+20023	Enchant Boots - Greater Agility	2500	Boots Enchants			315	355	16203:8	16245:295	Formula: Enchant Boots - Greater Agility		8 Greater Eternal Essence
+20024	Enchant Boots - Spirit	2500	Boots Enchants			295	335	16203:2,16202:1	16220:275	Formula: Enchant Boots - Spirit		2 Greater Eternal Essence, 1 Lesser Eternal Essence
+20025	Enchant Chest - Greater Stats	2495	Chest Enchants			320	360	14344:4,16204:15,16203:10	16253:300	Formula: Enchant Chest - Greater Stats		4 Large Brilliant Shard, 15 Illusion Dust, 10 Greater Eternal Essence
+20026	Enchant Chest - Major Stamina	2495	Chest Enchants			295	335	16204:6,14343:1	16221:275	Formula: Enchant Chest - Major Stamina		6 Illusion Dust, 1 Small Brilliant Shard
+20028	Enchant Chest - Major Intellect	2495	Chest Enchants			310	350	16203:3,14343:1	16242:290	Formula: Enchant Chest - Major Intellect		3 Greater Eternal Essence, 1 Small Brilliant Shard
+20029	Enchant Weapon - Icy Chill	2502	Weapon Enchants			305	345	14343:4,7080:1,7082:1,13467:1	16223:285	Formula: Enchant Weapon - Icy Chill		4 Small Brilliant Shard, 1 Essence of Water, 1 Essence of Air, 1 Icecap
+20030	Enchant 2H Weapon - Superior Impact	2501	Two-Handed Weapon Enchants			315	355	14344:4,16204:10	16247:295	Formula: Enchant 2H Weapon - Superior Impact		4 Large Brilliant Shard, 10 Illusion Dust
+20031	Enchant Weapon - Superior Striking	2502	Weapon Enchants			320	360	14344:2,16203:10	16250:300	Formula: Enchant Weapon - Superior Striking		2 Large Brilliant Shard, 10 Greater Eternal Essence
+20032	Enchant Weapon - Lifestealing	2502	Weapon Enchants			320	360	14344:6,12808:6,12803:6	16254:300	Formula: Enchant Weapon - Lifestealing		6 Large Brilliant Shard, 6 Essence of Undeath, 6 Living Essence
+20033	Enchant Weapon - Unholy Weapon	2502	Weapon Enchants			315	355	14344:4,12808:4	16248:295	Formula: Enchant Weapon - Unholy Weapon		4 Large Brilliant Shard, 4 Essence of Undeath
+20034	Enchant Weapon - Crusader	2502	Weapon Enchants			320	360	14344:4,12811:2	16252:300	Formula: Enchant Weapon - Crusader		4 Large Brilliant Shard, 2 Righteous Orb
+20035	Enchant 2H Weapon - Major Spirit	2501	Two-Handed Weapon Enchants			320	360	16203:12,14344:2	16255:300	Formula: Enchant 2H Weapon - Major Spirit		12 Greater Eternal Essence, 2 Large Brilliant Shard
+20036	Enchant 2H Weapon - Major Intellect	2501	Two-Handed Weapon Enchants			320	360	16203:12,14344:2	16249:300	Formula: Enchant 2H Weapon - Major Intellect		12 Greater Eternal Essence, 2 Large Brilliant Shard
+20051	Runed Arcanite Rod	2491	Runed Enchanting Rods	16207	Runed Arcanite Rod	310	350	16206:1,13926:1,16204:10,16203:4,14343:4,14344:2	16243:290	Formula: Runed Arcanite Rod		1 Arcanite Rod, 1 Golden Pearl, 10 Illusion Dust, 4 Greater Eternal Essence, 4 Small Brilliant Shard, 2 Large Brilliant Shard
+21931	Enchant Weapon - Winter's Might	2502	Weapon Enchants			210	250	11135:1,11137:1,11139:1,3819:1	17725:190	Formula: Enchant Weapon - Winter's Might		1 Greater Mystic Essence, 1 Vision Dust, 1 Large Glowing Shard, 1 Wintersbite
+22749	Enchant Weapon - Spell Power	2502	Weapon Enchants			320	360	14344:4,16203:12,7078:4,7080:4,7082:4,13926:2	18259:300	Formula: Enchant Weapon - Spell Power		4 Large Brilliant Shard, 12 Greater Eternal Essence, 4 Essence of Fire, 4 Essence of Water, 4 Essence of Air, 2 Golden Pearl
+22750	Enchant Weapon - Healing Power	2502	Weapon Enchants			320	360	14344:4,16203:8,12803:6,7080:6,12811:1	18260:300	Formula: Enchant Weapon - Healing Power		4 Large Brilliant Shard, 8 Greater Eternal Essence, 6 Living Essence, 6 Essence of Water, 1 Righteous Orb
+23799	Enchant Weapon - Strength	2502	Weapon Enchants			310	350	14344:6,16203:6,16204:4,7076:2	19444:290	Formula: Enchant Weapon - Strength		6 Large Brilliant Shard, 6 Greater Eternal Essence, 4 Illusion Dust, 2 Essence of Earth
+23800	Enchant Weapon - Agility	2502	Weapon Enchants			310	350	14344:6,16203:6,16204:4,7082:2	19445:290	Formula: Enchant Weapon - Agility		6 Large Brilliant Shard, 6 Greater Eternal Essence, 4 Illusion Dust, 2 Essence of Air
+23801	Enchant Bracer - Mana Regeneration	2496	Bracer Enchants			310	350	16204:16,16203:4,7080:2	19446:290	Formula: Enchant Bracer - Mana Regeneration		16 Illusion Dust, 4 Greater Eternal Essence, 2 Essence of Water
+23802	Enchant Bracer - Healing Power	2496	Bracer Enchants			320	360	14344:2,16204:20,16203:4,12803:6	19447:300	Formula: Enchant Bracer - Healing		2 Large Brilliant Shard, 20 Illusion Dust, 4 Greater Eternal Essence, 6 Living Essence
+23803	Enchant Weapon - Mighty Spirit	2502	Weapon Enchants			320	360	14344:10,16203:8,16204:15	19448:300	Formula: Enchant Weapon - Mighty Spirit		10 Large Brilliant Shard, 8 Greater Eternal Essence, 15 Illusion Dust
+23804	Enchant Weapon - Mighty Intellect	2502	Weapon Enchants			320	360	14344:15,16203:12,16204:20	19449:300	Formula: Enchant Weapon - Mighty Intellect		15 Large Brilliant Shard, 12 Greater Eternal Essence, 20 Illusion Dust
+25072	Enchant Gloves - Threat	2497	Glove Enchants			320	360	20725:4,14344:6,18512:8	20726:300	Formula: Enchant Gloves - Threat		4 Nexus Crystal, 6 Large Brilliant Shard, 8 Larval Acid
+25073	Enchant Gloves - Shadow Power	2497	Glove Enchants			320	360	20725:3,14344:10,12808:6	20727:300	Formula: Enchant Gloves - Shadow Power		3 Nexus Crystal, 10 Large Brilliant Shard, 6 Essence of Undeath
+25074	Enchant Gloves - Frost Power	2497	Glove Enchants			320	360	20725:3,14344:10,7080:4	20728:300	Formula: Enchant Gloves - Frost Power		3 Nexus Crystal, 10 Large Brilliant Shard, 4 Essence of Water
+25078	Enchant Gloves - Fire Power	2497	Glove Enchants			320	360	20725:2,14344:10,7078:4	20729:300	Formula: Enchant Gloves - Fire Power		2 Nexus Crystal, 10 Large Brilliant Shard, 4 Essence of Fire
+25079	Enchant Gloves - Healing Power	2497	Glove Enchants			320	360	20725:3,14344:8,12811:1	20730:300	Formula: Enchant Gloves - Healing Power		3 Nexus Crystal, 8 Large Brilliant Shard, 1 Righteous Orb
+25080	Enchant Gloves - Superior Agility	2497	Glove Enchants			320	360	20725:3,14344:8,7082:4	20731:300	Formula: Enchant Gloves - Superior Agility		3 Nexus Crystal, 8 Large Brilliant Shard, 4 Essence of Air
+25081	Enchant Cloak - Greater Fire Resistance	2506	Cloak Enchants			320	360	20725:3,14344:8,7078:4	20732:300,229008:300	Formula: Enchant Cloak - Greater Fire Resistance; Formula: Enchant Cloak - Greater Fire Resistance		3 Nexus Crystal, 8 Large Brilliant Shard, 4 Essence of Fire
+25082	Enchant Cloak - Greater Nature Resistance	2506	Cloak Enchants			320	360	20725:2,14344:8,12803:4	20733:300,229009:300	Formula: Enchant Cloak - Greater Nature Resistance; Formula: Enchant Cloak - Greater Nature Resistance		2 Nexus Crystal, 8 Large Brilliant Shard, 4 Living Essence
+25083	Enchant Cloak - Stealth	2506	Cloak Enchants			320	360	20725:3,14344:8,13468:2	20734:300	Formula: Enchant Cloak - Stealth		3 Nexus Crystal, 8 Large Brilliant Shard, 2 Black Lotus
+25084	Enchant Cloak - Subtlety	2506	Cloak Enchants			320	360	20725:4,14344:6,11754:2	20735:300	Formula: Enchant Cloak - Subtlety		4 Nexus Crystal, 6 Large Brilliant Shard, 2 Black Diamond
+25086	Enchant Cloak - Dodge	2506	Cloak Enchants			320	360	20725:3,14344:8,12809:8	20736:300	Formula: Enchant Cloak - Dodge		3 Nexus Crystal, 8 Large Brilliant Shard, 8 Guardian Stone
+25124	Minor Wizard Oil	2492	Wizard Oils	20744	Minor Wizard Oil	30	65	10940:1,17034:1,3371:1	20751:,20758:5	; Formula: Minor Wizard Oil		1 Strange Dust, 1 Maple Seed, 1 Empty Vial
+25125	Minor Mana Oil	2492	Wizard Oils	20745	Minor Mana Oil	160	180	11083:1,17034:2,3372:1	20752:150	Formula: Minor Mana Oil		1 Soul Dust, 2 Maple Seed, 1 Leaded Vial
+25126	Lesser Wizard Oil	2492	Wizard Oils	20746	Lesser Wizard Oil	210	230	11137:1,17035:2,3372:1	20753:200	Formula: Lesser Wizard Oil		1 Vision Dust, 2 Stranglethorn Seed, 1 Leaded Vial
+25127	Lesser Mana Oil	2492	Wizard Oils	20747	Lesser Mana Oil	260	280	11176:1,8831:1,8925:1	20754:250	Formula: Lesser Mana Oil		1 Dream Dust, 1 Purple Lotus, 1 Crystal Vial
+25128	Wizard Oil	2492	Wizard Oils	20750	Wizard Oil	285	305	16204:3,4625:2,8925:1	20755:275	Formula: Wizard Oil		3 Illusion Dust, 2 Firebloom, 1 Crystal Vial
+25129	Brilliant Wizard Oil	2492	Wizard Oils	20749	Brilliant Wizard Oil	310	330	14344:2,4625:3,18256:1	20756:300	Formula: Brilliant Wizard Oil		2 Large Brilliant Shard, 3 Firebloom, 1 Imbued Vial
+25130	Brilliant Mana Oil	2492	Wizard Oils	20748	Brilliant Mana Oil	310	330	14344:2,8831:3,18256:1	20757:300	Formula: Brilliant Mana Oil		2 Large Brilliant Shard, 3 Purple Lotus, 1 Imbued Vial
+27837	Enchant 2H Weapon - Agility	2501	Two-Handed Weapon Enchants			310	350	14344:10,16203:6,16204:14,7082:4	22392:290	Formula: Enchant 2H Weapon - Agility		10 Large Brilliant Shard, 6 Greater Eternal Essence, 14 Illusion Dust, 4 Essence of Air
+430409	Blackfathom Mana Oil	2595	SEASON OF DISCOVERY	211848		100	120	3372:1,10939:1,10940:5	211849:		in the Season of Discovery group; teaching item looks unused	1 Leaded Vial, 1 Greater Magic Essence, 5 Strange Dust
+435481	Enchant Weapon - Dismantle	2595	SEASON OF DISCOVERY			200	235	11174:4,5637:2,11177:2	215129:225	Formula: Enchant Weapon - Dismantle	in the Season of Discovery group	4 Lesser Nether Essence, 2 Large Fang, 2 Small Radiant Shard
+435903	Enchant Chest - Retricutioner	2595	SEASON OF DISCOVERY			200	240	11177:1,11176:2	215138:225	Formula: Enchant Chest - Retricutioner	in the Season of Discovery group	1 Small Radiant Shard, 2 Dream Dust
+439134	Greater Mystic Wand	2595	SEASON OF DISCOVERY	217287	Greater Mystic Wand	195	235	11291:1,11135:1,11137:1			in the Season of Discovery group	1 Star Wood, 1 Greater Mystic Essence, 1 Vision Dust
+439156	Sigil of Innovation	2595	SEASON OF DISCOVERY	217308	Enchanted Sigil: Innovation	225	230	11137:5	215141:225	Enchanted Sigil: Innovation	in the Season of Discovery group	5 Vision Dust
+446243	Sigil of Living Dreams	2595	SEASON OF DISCOVERY	221028		250	260	11176:5			in the Season of Discovery group	5 Dream Dust
+448624	Scroll of Spatial Mending	2595	SEASON OF DISCOVERY	220792	Scroll of Spatial Mending	120	160	4470:1,10940:4	223163:120	Formula: Scroll of Spatial Mending	in the Season of Discovery group	1 Simple Wood, 4 Strange Dust
+463866	Sigil of Flowing Waters	2595	SEASON OF DISCOVERY	228978	Enchanted Sigil: Flowing Waters	305	320	16204:1	228979:290	Enchanted Sigil: Flowing Waters	in the Season of Discovery group	1 Illusion Dust
+463869	Conductive Shield Coating	2595	SEASON OF DISCOVERY	228980	Conductive Shield Coating	285	305	16204:2,4625:1,8925:1	228981:275	Formula: Conductive Shield Coating	in the Season of Discovery group	2 Illusion Dust, 1 Firebloom, 1 Crystal Vial
+463871	Enchant Shield - Law of Nature	2595	SEASON OF DISCOVERY			320	360	14344:4,16203:12,7078:4,7080:4,7076:1,12811:1	228982:300	Formula: Enchant Shield - Law of Nature	in the Season of Discovery group	4 Large Brilliant Shard, 12 Greater Eternal Essence, 4 Essence of Fire, 4 Essence of Water, 1 Essence of Earth, 1 Righteous Orb
+471400	Magnificent Trollshine	2595	SEASON OF DISCOVERY	232611	Magnificent Trollshine	310	330	8151:3,8152:3,14344:2,18256:1	232610:300	Formula: Magnificent Trollshine	in the Season of Discovery group	3 Flask of Mojo, 3 Flask of Big Mojo, 2 Large Brilliant Shard, 1 Imbued Vial
+1213593	Speedstone	2595	SEASON OF DISCOVERY	233990		320	360	234006:10,234010:10,20725:6,234004:6,2452:20	234266:		in the Season of Discovery group; teaching item looks unused	10 item 234006, 10 item 234010, 6 Nexus Crystal, 6 item 234004, 20 Swiftthistle
+1213595	Tear of the Dreamer	2595	SEASON OF DISCOVERY	233991		320	360	234006:10,234010:10,20725:4,234003:10,234012:10	234267:		in the Season of Discovery group; teaching item looks unused	10 item 234006, 10 item 234010, 4 Nexus Crystal, 10 item 234003, 10 Hive Thistle
+1213598	Lodestone of Retaliation	2595	SEASON OF DISCOVERY	233992		320	360	234007:10,234010:5,20725:4,234003:10,234011:10	234268:		in the Season of Discovery group; teaching item looks unused	10 item 234007, 5 item 234010, 4 Nexus Crystal, 10 item 234003, 10 item 234011
+1213600	Enchanted Stopwatch	2595	SEASON OF DISCOVERY	233993		320	360	234003:3,234005:6,14344:4,2459:3	234269:		in the Season of Discovery group; teaching item looks unused	3 item 234003, 6 item 234005, 4 Large Brilliant Shard, 3 Swiftness Potion
+1213603	Ruby-Encrusted Broach	2595	SEASON OF DISCOVERY	233994		320	360	234007:10,234010:5,20725:6,234003:10,234012:10,234011:10	234270:		in the Season of Discovery group; teaching item looks unused	10 item 234007, 5 item 234010, 6 Nexus Crystal, 10 item 234003, 10 Hive Thistle, 10 item 234011
+1213607	Scroll: Wrath of the Swarm	2595	SEASON OF DISCOVERY	233995		320	360	16203:1,14047:1	234271:		in the Season of Discovery group; teaching item looks unused	1 Greater Eternal Essence, 1 Runecloth
+1213610	Enchanted Repellent	2595	SEASON OF DISCOVERY	233996		320	360	234011:3,234012:3,16204:2	234272:		in the Season of Discovery group; teaching item looks unused	3 item 234011, 3 Hive Thistle, 2 Illusion Dust
+1213616	Enchant Chest - Living Stats	2595	SEASON OF DISCOVERY			320	360	20725:2,16204:8,16203:5,13458:10,234011:2,234010:2	233997:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 8 Illusion Dust, 5 Greater Eternal Essence, 10 Greater Nature Protection Potion, 2 item 234011, 2 item 234010
+1213622	Enchant Gloves - Holy Power	2497	Glove Enchants			320	360	20725:2,14344:5,13180:2,12735:1	233998:,249536:300	; Formula: Enchant Gloves - Holy Power		2 Nexus Crystal, 5 Large Brilliant Shard, 2 Stratholme Holy Water, 1 Frayed Abomination Stitching
+1213626	Enchant Gloves - Arcane Power	2497	Glove Enchants			320	360	20725:2,14344:5,12753:1	233999:,249534:300	; Formula: Enchant Gloves - Arcane Power		2 Nexus Crystal, 5 Large Brilliant Shard, 1 Skin of Shadow
+1213628	Enchanted Prayer Tome	2595	SEASON OF DISCOVERY	234000		320	360	20725:3,234008:10,234003:2,12810:4	234275:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 item 234008, 2 item 234003, 4 Enchanted Leather
+1213633	Enchanted Totem	2595	SEASON OF DISCOVERY	234001		320	360	20725:3,234012:10,234003:2,12810:3	234276:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 Hive Thistle, 2 item 234003, 3 Enchanted Leather
+1213635	Enchanted Mushroom	2595	SEASON OF DISCOVERY	234002		320	360	20725:2,234012:20,12810:3,234011:4,234010:4	234277:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 20 Hive Thistle, 3 Enchanted Leather, 4 item 234011, 4 item 234010
+1216005	Libram of Righteousness	2595	SEASON OF DISCOVERY	234477		320	360	20725:3,234008:10,234003:2,12810:4	235133:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 item 234008, 2 item 234003, 4 Enchanted Leather
+1216007	Libram of the Exorcist	2595	SEASON OF DISCOVERY	234475		320	360	20725:3,234008:10,234003:2,12810:4	235134:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 item 234008, 2 item 234003, 4 Enchanted Leather
+1216010	Libram of Sanctity	2595	SEASON OF DISCOVERY	234476		320	360	20725:3,234008:10,234003:2,12810:4	235135:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 item 234008, 2 item 234003, 4 Enchanted Leather
+1216014	Totem of Pyroclastic Thunder	2595	SEASON OF DISCOVERY	234480		320	360	20725:3,234012:10,234003:2,12810:3	235136:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 Hive Thistle, 2 item 234003, 3 Enchanted Leather
+1216016	Totem of Thunderous Strikes	2595	SEASON OF DISCOVERY	234478		320	360	20725:3,234012:10,234003:2,12810:3	235137:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 Hive Thistle, 2 item 234003, 3 Enchanted Leather
+1216018	Totem of Flowing Magma	2595	SEASON OF DISCOVERY	234479		320	360	20725:3,234012:10,234003:2,12810:3	235138:		in the Season of Discovery group; teaching item looks unused	3 Nexus Crystal, 10 Hive Thistle, 2 item 234003, 3 Enchanted Leather
+1216020	Idol of Sidereal Wrath	2595	SEASON OF DISCOVERY	234474		320	360	20725:2,234012:20,12810:3,234011:4,234010:4	235139:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 20 Hive Thistle, 3 Enchanted Leather, 4 item 234011, 4 item 234010
+1216022	Idol of Feline Ferocity	2595	SEASON OF DISCOVERY	234469		320	360	20725:2,234012:20,12810:3,234011:4,234010:4	235140:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 20 Hive Thistle, 3 Enchanted Leather, 4 item 234011, 4 item 234010
+1216024	Idol of Ursin Power	2595	SEASON OF DISCOVERY	234468		320	360	20725:2,234012:20,12810:3,234011:4,234010:4	235141:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 20 Hive Thistle, 3 Enchanted Leather, 4 item 234011, 4 item 234010
+1217189	Enchant Bracer - Spell Power	2595	SEASON OF DISCOVERY			320	360	14344:2,16204:20,16203:4,7080:2,7078:2,7082:2	235526:		in the Season of Discovery group; teaching item looks unused	2 Large Brilliant Shard, 20 Illusion Dust, 4 Greater Eternal Essence, 2 Essence of Water, 2 Essence of Fire, 2 Essence of Air
+1217203	Enchant Bracer - Agility	2595	SEASON OF DISCOVERY			320	360	20725:2,16204:10,16203:2,7082:2	235528:		in the Season of Discovery group; teaching item looks unused	2 Nexus Crystal, 10 Illusion Dust, 2 Greater Eternal Essence, 2 Essence of Air
+1219577	Enchant Off-Hand - Superior Intellect	2504	Off-Hand Enchants			320	360	20725:2,16204:18,7082:2	274391:300	Formula: Enchant Off Hand - Superior Intellect		2 Nexus Crystal, 18 Illusion Dust, 2 Essence of Air
+1219578	Enchant Off-Hand - Excellent Spirit	2504	Off-Hand Enchants			320	360	20725:2,16204:18,7080:2	274392:300	Formula: Enchant Off Hand - Excellent Spirit		2 Nexus Crystal, 18 Illusion Dust, 2 Essence of Water
+1219579	Enchant Off-Hand - Wisdom	2504	Off-Hand Enchants			320	360	14344:6,16204:18,7082:1,7080:1	274393:300	Formula: Enchant Off Hand - Wisdom		6 Large Brilliant Shard, 18 Illusion Dust, 1 Essence of Air, 1 Essence of Water
+1219580	Enchant 2H Weapon - Spellblasting	2501	Two-Handed Weapon Enchants			320	360	20725:3,16204:24,12938:1,8831:6	274394:300	Formula: Enchant 2H Weapon - Spellblasting		3 Nexus Crystal, 24 Illusion Dust, 1 Blood of Heroes, 6 Purple Lotus
+1219581	Enchant Shield - Excellent Stamina	2503	Shield Enchants			320	360	14344:6,16204:18,7076:2	274395:300	Formula: Enchant Shield - Excellent Stamina		6 Large Brilliant Shard, 18 Illusion Dust, 2 Essence of Earth
+1219587	Enchant Cloak - Agility	2506	Cloak Enchants			320	360	16203:3,16204:9,7078:1	274399:300	Formula: Enchant Cloak - Agility		3 Greater Eternal Essence, 9 Illusion Dust, 1 Essence of Fire
+1220623	Enchant Shield - Critical Strike	2503	Shield Enchants			320	360	14344:5,16204:15,12938:1	274400:300	Formula: Enchant Shield - Critical Strike		5 Large Brilliant Shard, 15 Illusion Dust, 1 Blood of Heroes
+1220624	Enchant Bracer - Greater Spellpower	2496	Bracer Enchants			320	360	16203:3,16204:9,12808:12,8831:2	274401:300	Formula: Enchant Bracer - Greater Spellpower		3 Greater Eternal Essence, 9 Illusion Dust, 12 Essence of Undeath, 2 Purple Lotus
+1230643	Enchanted Lute	2514	Camping	279976	Enchanted Lute	20	20	4470:1,10940:1				1 Simple Wood, 1 Strange Dust
+1231128	Enchant Weapon - Grand Crusader	2595	SEASON OF DISCOVERY			305	310	14344:5,12811:2,20725:2,12938:1	241191:280	Formula: Enchant Weapon - Grand Crusader	in the Season of Discovery group	5 Large Brilliant Shard, 2 Righteous Orb, 2 Nexus Crystal, 1 Blood of Heroes
+1231139	Enchant 2H Weapon - Grand Arcanist	2595	SEASON OF DISCOVERY			305	310	14344:10,12811:4,20725:4,12938:1	241195:280	Formula: Enchant 2H Weapon - Grand Arcanist	in the Season of Discovery group	10 Large Brilliant Shard, 4 Righteous Orb, 4 Nexus Crystal, 1 Blood of Heroes
+1231164	Enchant Weapon - Grand Sorcerer	2595	SEASON OF DISCOVERY			305	310	14344:6,12811:3,20725:2,12938:1	241201:280	Formula: Enchant Weapon - Grand Sorcerer	in the Season of Discovery group	6 Large Brilliant Shard, 3 Righteous Orb, 2 Nexus Crystal, 1 Blood of Heroes
+1232172	Enchant 2H Weapon - Grand Inquisitor	2595	SEASON OF DISCOVERY			305	310	14344:10,12811:6,20725:4,12938:1	242361:280	Formula: Enchant 2H Weapon - Grand Inquisitor	in the Season of Discovery group	10 Large Brilliant Shard, 6 Righteous Orb, 4 Nexus Crystal, 1 Blood of Heroes
+1245320	Dust to Motes	2490	Reagents	247786	Mote of Magic	10	15	10940:1				1 Strange Dust
+1245321	Novice's Practice Wand	2512	Wands	247789	Novice's Practice Wand	10	15	4470:1,247786:1				1 Simple Wood, 1 Mote of Magic
+1248458	Enchant Bracer - Minor Intellect	2496	Bracer Enchants			110	150	10938:1	249474:70	Formula: Enchant Bracer - Minor Intellect		1 Lesser Magic Essence
+1248459	Enchant Bracer - Minor Healing Power	2496	Bracer Enchants			120	160	10938:2	249475:90	Formula: Enchant Bracer - Minor Healing Power		2 Lesser Magic Essence
+1248460	Enchant Bracer - Lesser Agility	2496	Bracer Enchants			165	205	11134:1	249486:140	Formula: Enchant Bracer - Lesser Agility		1 Lesser Mystic Essence
+1248461	Twisted Nether Wand	2512	Wands	249144	Twisted Nether Wand	205	245	11174:1,11176:1,11291:1	249487:185	Formula: Twisted Nether Wand		1 Lesser Nether Essence, 1 Dream Dust, 1 Star Wood
+1248497	Enchant Bracer - Agility	2496	Bracer Enchants			225	265	11137:1	249488:190	Formula: Enchant Bracer - Agility		1 Vision Dust
+1248498	Enchant Bracer - Lesser Healing Power	2496	Bracer Enchants			225	265	11134:2	249489:205	Formula: Enchant Bracer - Lesser Healing Power		2 Lesser Mystic Essence
+1248500	Enchant Bracer - Greater Agility	2496	Bracer Enchants			260	300	11176:3,11174:1	249514:240	Formula: Enchant Bracer - Greater Agility		3 Dream Dust, 1 Lesser Nether Essence
+1248505	Lesser Eternal Wand	2512	Wands	249232	Lesser Eternal Wand	265	305	16202:1,11176:1,11291:1	249515:245	Formula: Lesser Eternal Wand		1 Lesser Eternal Essence, 1 Dream Dust, 1 Star Wood
+1248509	Dreambough Wand	2512	Wands	249234	Dreambough Wand	235	275	11174:2,11137:1,11291:1	249512:215	Formula: Dreambough Wand		2 Lesser Nether Essence, 1 Vision Dust, 1 Star Wood
+1248510	Enchant 2H Weapon - Lesser Agility	2501	Two-Handed Weapon Enchants			230	270	11137:2,11139:1,11174:1	249511:210	Formula: Enchant 2H Weapon - Lesser Agility		2 Vision Dust, 1 Large Glowing Shard, 1 Lesser Nether Essence
+1248511	Enchant 2H Weapon - Lesser Strength	2501	Two-Handed Weapon Enchants			240	280	11137:1,11139:1,11174:2	249513:220	Formula: Enchant 2H Weapon - Lesser Strength		1 Vision Dust, 1 Large Glowing Shard, 2 Lesser Nether Essence
+1248515	Greater Eternal Wand	2512	Wands	249237	Greater Eternal Wand	285	305	16203:2,16204:1,11291:1	249522:275	Formula: Greater Eternal Wand		2 Greater Eternal Essence, 1 Illusion Dust, 1 Star Wood
+1248528	Enchant Gloves - Advanced Skinning	2497	Glove Enchants			270	310	11176:2,15407:1	249516:250	Formula: Enchant Gloves - Advanced Skinning		2 Dream Dust, 1 Cured Rugged Hide
+1248599	Enchant Bracer - Superior Agility	2496	Bracer Enchants			315	355	16204:3,16203:3,14344:1	249524:295	Formula: Enchant Bracer - Superior Agility		3 Illusion Dust, 3 Greater Eternal Essence, 1 Large Brilliant Shard
+1248607	Enchant 2H Weapon - Mighty Spell Power	2501	Two-Handed Weapon Enchants			320	360	248819:2,16203:6,7076:4,12808:4,20725:2,248820:2	249525:300	Formula: Enchant 2H Weapon - Mighty Spell Power		2 Fel Crystal, 6 Greater Eternal Essence, 4 Essence of Earth, 4 Essence of Undeath, 2 Nexus Crystal, 2 Torbernite
+1248636	Enchant 2H Weapon - Mighty Healing Power	2501	Two-Handed Weapon Enchants			320	360	248819:4,16203:6,249726:4,249274:4,20725:4,248820:4	249526:300	Formula: Enchant 2H Weapon - Mighty Healing Power		4 Fel Crystal, 6 Greater Eternal Essence, 4 Azerothium Bar, 4 Stranglevine, 4 Nexus Crystal, 4 Torbernite
+1248640	Enchant Gloves - Superior Strength	2497	Glove Enchants			320	360	20725:4,16203:8,7076:2	249533:,274398:300	; Formula: Enchant Gloves - Superior Strength		4 Nexus Crystal, 8 Greater Eternal Essence, 2 Essence of Earth
+1248645	Enchant Gloves - Natural Power	2497	Glove Enchants			320	360	20725:2,14344:5,248822:4	249535:300	Formula: Enchant Gloves - Natural Power		2 Nexus Crystal, 5 Large Brilliant Shard, 4 Death Lotus
+1248650	Brilliant Wand	2512	Wands	249385	Brilliant Wand	320	360	16203:1,16204:3,14344:2,11291:1	249537:275	Formula: Brilliant Wand		1 Greater Eternal Essence, 3 Illusion Dust, 2 Large Brilliant Shard, 1 Star Wood
+1248661	Enchant Bracer - Superior Intellect	2496	Bracer Enchants			320	360	16203:10	249538:300	Formula: Enchant Bracer - Superior Intellect		10 Greater Eternal Essence
+1248665	Enchant Bracer - Superior Deflection	2496	Bracer Enchants			320	360	14344:3	249539:300	Formula: Enchant Bracer - Superior Deflection		3 Large Brilliant Shard
+1248668	Enchant 2H Weapon - Strength	2501	Two-Handed Weapon Enchants			295	300	14344:8,16203:10,16204:8,12363:4	249523:290	Formula: Enchant 2H Weapon - Strength		8 Large Brilliant Shard, 10 Greater Eternal Essence, 8 Illusion Dust, 4 Arcane Crystal
+1248703	Glimmering Staff	2511	Staves	249392	Glimmering Staff	140	180	11084:4,10978:2,11291:4,11082:1,10940:5,249391:3	249482:140	Formula: Glimmering Staff		4 Large Glimmering Shard, 2 Small Glimmering Shard, 4 Star Wood, 1 Greater Astral Essence, 5 Strange Dust, 3 Pyrite
+1248739	Soulstaff	2511	Staves	249393	Soulstaff	140	180	11084:2,10978:1,11291:4,11082:1,11083:6,1210:2	249483:140	Formula: Soulstaff		2 Large Glimmering Shard, 1 Small Glimmering Shard, 4 Star Wood, 1 Greater Astral Essence, 6 Soul Dust, 2 Shadowgem
+1248745	Orb of Mystic Insight	2513	Off-Hands	249394	Orb of Mystic Insight	140	180	10978:2,11082:2,10940:5	249484:140	Formula: Orb of Mystic Insight		2 Small Glimmering Shard, 2 Greater Astral Essence, 5 Strange Dust
+1248748	Orb of Souls	2513	Off-Hands	249395	Orb of Souls	140	180	10978:2,11082:2,11083:2	249485:140	Formula: Orb of Souls		2 Small Glimmering Shard, 2 Greater Astral Essence, 2 Soul Dust
+1248752	Mystic Mushroom	2509	Relics	249396	Mystic Mushroom	140	180	10978:1,10939:2,10940:5,4605:1	249476:130	Formula: Mystic Mushroom		1 Small Glimmering Shard, 2 Greater Magic Essence, 5 Strange Dust, 1 Red-speckled Mushroom
+1248754	Tenets of the Silver Hand	2509	Relics	249397	Tenets of the Silver Hand	140	180	11084:1,10939:1,10940:2,3013:5	249477:130	Formula: Tenets of the Silver Hand		1 Large Glimmering Shard, 1 Greater Magic Essence, 2 Strange Dust, 5 Scroll of Protection
+1248755	Polished Driftwood Icon	2509	Relics	249398	Polished Driftwood Icon	140	180	11084:1,10939:2,10940:3,4470:1	249478:130	Formula: Polished Driftwood Icon		1 Large Glimmering Shard, 2 Greater Magic Essence, 3 Strange Dust, 1 Simple Wood
+1248757	Enchant Weapon - Insight	2502	Weapon Enchants			140	180	10940:10,11084:4,11082:4,249391:4,249399:4	249479:140	Formula: Enchant Weapon - Insight		10 Strange Dust, 4 Large Glimmering Shard, 4 Greater Astral Essence, 4 Pyrite, 4 Frilled Lichen
+1248760	Enchant Weapon - Recovery	2502	Weapon Enchants			140	180	11083:6,11084:4,11082:6,249391:4,2775:4	249480:140	Formula: Enchant Weapon - Recovery		6 Soul Dust, 4 Large Glimmering Shard, 6 Greater Astral Essence, 4 Pyrite, 4 Silver Ore
+1248805	Enchant Weapon - Revelation	2502	Weapon Enchants			140	180	11083:8,11084:6,11082:2,249409:2,249410:4	249481:140	Formula: Enchant Weapon - Revelation		8 Soul Dust, 6 Large Glimmering Shard, 2 Greater Astral Essence, 2 Cerulean Dye, 4 Sulfuric Acid
+1248974	Talons of Wrath	2509	Relics	249441	Talons of Wrath	225	265	11178:2,11175:4,11176:6,249430:2,249409:1,11291:1	249493:210	Formula: Talons of Wrath		2 Large Radiant Shard, 4 Greater Nether Essence, 6 Dream Dust, 2 Magenta Dye, 1 Cerulean Dye, 1 Star Wood
+1249006	Libram of Invocation	2509	Relics	249442	Libram of Invocation	225	265	11178:2,11175:3,11176:4,249430:2,249409:1,2289:4	249494:210	Formula: Libram of Invocation		2 Large Radiant Shard, 3 Greater Nether Essence, 4 Dream Dust, 2 Magenta Dye, 1 Cerulean Dye, 4 Scroll of Strength II
+1249015	Totem of Ancestral Protection	2509	Relics	249443	Totem of Ancestral Protection	225	265	11178:2,11175:2,11176:2,249432:4,249410:2,11291:2	249495:210	Formula: Totem of Ancestral Protection		2 Large Radiant Shard, 2 Greater Nether Essence, 2 Dream Dust, 4 Sandpaper, 2 Sulfuric Acid, 2 Star Wood
+1249019	Enchant Necklace - Strength	2505	Amulet Enchants			225	265	11175:4,11178:2,11176:10,249410:4,249425:4	249496:210	Formula: Enchant Necklace - Strength		4 Greater Nether Essence, 2 Large Radiant Shard, 10 Dream Dust, 4 Sulfuric Acid, 4 Bauxite
+1249057	Enchant Necklace - Spell Power	2505	Amulet Enchants			225	265	11175:5,11178:2,11176:8,249409:2,249430:2	249502:210	Formula: Enchant Necklace - Spell Power		5 Greater Nether Essence, 2 Large Radiant Shard, 8 Dream Dust, 2 Cerulean Dye, 2 Magenta Dye
+1249058	Enchant Necklace - Healing Power	2505	Amulet Enchants			225	265	11175:3,11178:2,11176:4,249391:4,249424:4	249503:210	Formula: Enchant Necklace - Healing Power		3 Greater Nether Essence, 2 Large Radiant Shard, 4 Dream Dust, 4 Pyrite, 4 Rosecap
+1249059	Enchant Necklace - Agility	2505	Amulet Enchants			225	265	11175:2,11178:2,11176:6,249410:4,249430:2	249504:210	Formula: Enchant Necklace - Agility		2 Greater Nether Essence, 2 Large Radiant Shard, 6 Dream Dust, 4 Sulfuric Acid, 2 Magenta Dye
+1249060	Enchant Necklace - Deflection	2505	Amulet Enchants			225	265	11175:8,11178:2,11176:2,249409:2,249430:2	249505:210	Formula: Enchant Necklace - Deflection		8 Greater Nether Essence, 2 Large Radiant Shard, 2 Dream Dust, 2 Cerulean Dye, 2 Magenta Dye
+1249061	Radiant Staff	2511	Staves	249453	Radiant Staff	225	265	11178:4,11177:2,11291:4,11175:4,11176:6,249409:2,249430:2	249506:220	Formula: Radiant Staff		4 Large Radiant Shard, 2 Small Radiant Shard, 4 Star Wood, 4 Greater Nether Essence, 6 Dream Dust, 2 Cerulean Dye, 2 Magenta Dye
+1249064	Dreamstaff	2511	Staves	249454	Dreamstaff	225	265	11178:4,11177:2,11291:4,11175:6,11176:8,249409:2,249430:2	249507:220	Formula: Dreamstaff		4 Large Radiant Shard, 2 Small Radiant Shard, 4 Star Wood, 6 Greater Nether Essence, 8 Dream Dust, 2 Cerulean Dye, 2 Magenta Dye
+1249069	Truesilver Conduit	2513	Off-Hands	249455	Truesilver Conduit	225	265	11178:3,11177:2,11291:2,11175:2,11176:3,249409:1,249430:2	249508:220	Formula: Truesilver Conduit		3 Large Radiant Shard, 2 Small Radiant Shard, 2 Star Wood, 2 Greater Nether Essence, 3 Dream Dust, 1 Cerulean Dye, 2 Magenta Dye
+1249070	Twisting Essence Jar	2513	Off-Hands	249456	Twisting Essence Jar	225	265	6037:4,11175:12,11135:12,249409:1,249430:2	249509:220	Formula: Twisting Essence Jar		4 Truesilver Bar, 12 Greater Nether Essence, 12 Greater Mystic Essence, 1 Cerulean Dye, 2 Magenta Dye
+1249071	Enchant Chest - Absorption	2495	Chest Enchants			225	265	11176:10,11175:4,11178:2	249510:220	Formula: Enchant Chest - Absorption		10 Dream Dust, 4 Greater Nether Essence, 2 Large Radiant Shard
+1249107	Frozen Heart of the Mountain	2510	Curios	249469	Frozen Heart of the Mountain	285	325	11382:1,12808:1,14343:3	249519:265	Formula: Frozen Heart of the Mountain		1 Blood of the Mountain, 1 Essence of Undeath, 3 Small Brilliant Shard
+1249112	Molten Heart of the Mountain	2510	Curios	249470	Molten Heart of the Mountain	285	325	11382:1,7076:1,14343:3	249520:265	Formula: Molten Heart of the Mountain		1 Blood of the Mountain, 1 Essence of Earth, 3 Small Brilliant Shard
+1249114	Dormant Heart of the Mountain	2510	Curios	249473	Dormant Heart of the Mountain	285	325	11382:1,7080:1,14343:3	249521:265	Formula: Dormant Heart of the Mountain		1 Blood of the Mountain, 1 Essence of Water, 3 Small Brilliant Shard
+1249128	Idol of the Dream	2509	Relics	220606	Idol of the Dream	320	360	14344:2,16203:4,16204:6,249431:4,249430:2,249409:2,11291:4	249529:300	Formula: Idol of the Dream		2 Large Brilliant Shard, 4 Greater Eternal Essence, 6 Illusion Dust, 4 Viridian Dye, 2 Magenta Dye, 2 Cerulean Dye, 4 Star Wood
+1249152	Libram of Holy Alacrity	2509	Relics	228175	Libram of Holy Alacrity	320	360	14344:4,16203:3,16204:4,249431:4,249430:2,249409:2,10308:4	249530:300	Formula: Libram of Holy Alacrity		4 Large Brilliant Shard, 3 Greater Eternal Essence, 4 Illusion Dust, 4 Viridian Dye, 2 Magenta Dye, 2 Cerulean Dye, 4 Scroll of Intellect IV
+1249154	Totem of Thunder	2509	Relics	228176	Totem of Thunder	320	360	14344:1,16203:8,16204:10,249431:4,249430:2,249409:2,11291:4	249532:300	Formula: Totem of Thunder		1 Large Brilliant Shard, 8 Greater Eternal Essence, 10 Illusion Dust, 4 Viridian Dye, 2 Magenta Dye, 2 Cerulean Dye, 4 Star Wood
+1263056	Arcane Salvager	2514	Camping	279985	Arcane Salvager	140	140	11137:2,11174:1	273103:140	Blueprint: Arcane Salvager		2 Vision Dust, 1 Lesser Nether Essence
+1263082	Arcane Forge	2514	Camping	279987	Arcane Forge	300	300	273128:1,14344:2,16203:4	273116:300	Blueprint: Arcane Forge		1 Maker's Spark, 2 Large Brilliant Shard, 4 Greater Eternal Essence
+1277781	Wisplight Lantern	2490	Reagents	266146	Wisplight Lantern	315	315	266140:1,20725:12,16203:8	266134:300	Formula: Wisplight Lantern		1 Scholomance Ritual Candle, 12 Nexus Crystal, 8 Greater Eternal Essence
+1294054	Enchant Gloves - Lotus Claw	2497	Glove Enchants			295	300	248822:1,14343:2,16204:12,16202:4	274424:295	Formula: Enchant Gloves - Lotus Claw		1 Death Lotus, 2 Small Brilliant Shard, 12 Illusion Dust, 4 Lesser Eternal Essence
+1306520	Torch of Light	2512	Wands	279246	Torch of Light	310	325	274030:2,20725:1,14344:6,16202:5	279295:300	Formula: Torch of Light		2 Malleable Essence of Nature, 1 Nexus Crystal, 6 Large Brilliant Shard, 5 Lesser Eternal Essence
+1306521	Steadfast Libram	2509	Relics	279247	Steadfast Libram	310	325	274030:1,20725:1,16203:2,16204:12	279296:300	Formula: Steadfast Libram		1 Malleable Essence of Nature, 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust
+1306522	Libram of Infusion	2509	Relics	279248	Libram of Infusion	310	325	274030:1,20725:1,16203:2,16204:12	279297:300	Formula: Libram of Infusion		1 Malleable Essence of Nature, 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust
+1306523	Totem of Urgency	2509	Relics	279249	Totem of Urgency	310	325	274030:1,20725:1,16203:2,16204:12	279298:300	Formula: Totem of Urgency		1 Malleable Essence of Nature, 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust
+1306524	Idol of Swiftness	2509	Relics	279250	Idol of Swiftness	310	325	274030:1,20725:1,16203:2,16204:12	279299:300	Formula: Idol of Swiftness		1 Malleable Essence of Nature, 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust
+1306525	Idol of the Ursine Twins	2509	Relics	279251	Idol of the Ursine Twins	310	325	274030:1,20725:1,16203:2,16204:12	279300:300	Formula: Idol of the Ursine Twins		1 Malleable Essence of Nature, 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust
+1328948	Enchant Boots - Speed	2500	Boots Enchants			280	300	11178:2,11176:8,11175:2,12361:1	289560:280	Formula: Enchant Boots - Speed		2 Large Radiant Shard, 8 Dream Dust, 2 Greater Nether Essence, 1 Blue Sapphire

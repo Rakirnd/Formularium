@@ -1,0 +1,278 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+3918	Rough Blasting Powder	2515	Parts	4357	Rough Blasting Powder	20	40	2835:1				1 Rough Stone
+3919	Rough Dynamite	2516	Explosives	4358	Rough Dynamite	30	60	4357:1,2589:1				1 Rough Blasting Powder, 1 Linen Cloth
+3920	Crafted Light Shot	2528	Ammunition	8067	Crafted Light Shot	30	60	4357:1,2840:1				1 Rough Blasting Powder, 1 Copper Bar
+3922	Handful of Copper Bolts	2515	Parts	4359	Handful of Copper Bolts	45	60	2840:1				1 Copper Bar
+3923	Rough Copper Bomb	2516	Explosives	4360	Rough Copper Bomb	60	90	2840:1,4359:1,4357:2,2589:1				1 Copper Bar, 1 Handful of Copper Bolts, 2 Rough Blasting Powder, 1 Linen Cloth
+3924	Copper Tube	2515	Parts	4361	Copper Tube	80	110	2840:2,2880:1				2 Copper Bar, 1 Weak Flux
+3925	Rough Boomstick	2526	Ranged Weapons	4362	Rough Boomstick	80	110	4361:1,4359:1,4399:1				1 Copper Tube, 1 Handful of Copper Bolts, 1 Wooden Stock
+3926	Copper Modulator	2515	Parts	4363	Copper Modulator	95	125	4359:2,2840:1,2589:2				2 Handful of Copper Bolts, 1 Copper Bar, 2 Linen Cloth
+3928	Mechanical Squirrel	2521	Pets and Guardians	4401	Mechanical Squirrel Box	105	135	4363:1,4359:1,2840:1,774:2	4408:75	Schematic: Mechanical Squirrel		1 Copper Modulator, 1 Handful of Copper Bolts, 1 Copper Bar, 2 Malachite
+3929	Coarse Blasting Powder	2515	Parts	4364	Coarse Blasting Powder	85	95	2836:1				1 Coarse Stone
+3930	Crafted Heavy Shot	2528	Ammunition	8068	Crafted Heavy Shot	85	95	4364:1,2840:1				1 Coarse Blasting Powder, 1 Copper Bar
+3931	Coarse Dynamite	2516	Explosives	4365	Coarse Dynamite	90	105	4364:3,2589:1				3 Coarse Blasting Powder, 1 Linen Cloth
+3932	Target Dummy	2521	Pets and Guardians	4366	Target Dummy	115	145	4363:1,4359:2,2841:1,2592:1				1 Copper Modulator, 2 Handful of Copper Bolts, 1 Bronze Bar, 1 Wool Cloth
+3933	Small Seaforium Charge	2516	Explosives	4367	Small Seaforium Charge	130	160	4364:2,4363:1,2318:1,159:1	4409:100	Schematic: Small Seaforium Charge		2 Coarse Blasting Powder, 1 Copper Modulator, 1 Light Leather, 1 Refreshing Spring Water
+3934	Flying Tiger Goggles	2522	Cloth Headgear	4368	Flying Tiger Goggles	130	160	2318:6,818:2				6 Light Leather, 2 Tigerseye
+3936	Deadly Blunderbuss	2526	Ranged Weapons	4369	Deadly Blunderbuss	130	155	4361:2,4359:4,4399:1,2319:2				2 Copper Tube, 4 Handful of Copper Bolts, 1 Wooden Stock, 2 Medium Leather
+3937	Large Copper Bomb	2516	Explosives	4370	Large Copper Bomb	105	155	2840:3,4364:4,4404:1				3 Copper Bar, 4 Coarse Blasting Powder, 1 Silver Contact
+3938	Bronze Tube	2515	Parts	4371	Bronze Tube	105	155	2841:2,2880:1				2 Bronze Bar, 1 Weak Flux
+3939	Lovingly Crafted Boomstick	2526	Ranged Weapons	4372	Lovingly Crafted Boomstick	145	170	4371:2,4359:2,4400:1,1206:3	13309:120	Schematic: Lovingly Crafted Boomstick		2 Bronze Tube, 2 Handful of Copper Bolts, 1 Heavy Stock, 3 Moss Agate
+3940	Shadow Goggles	2522	Cloth Headgear	4373	Shadow Goggles	145	170	2319:4,1210:2	4410:120	Schematic: Shadow Goggles		4 Medium Leather, 2 Shadowgem
+3941	Small Bronze Bomb	2516	Explosives	4374	Small Bronze Bomb	120	170	4364:4,2841:2,4404:1,2592:1				4 Coarse Blasting Powder, 2 Bronze Bar, 1 Silver Contact, 1 Wool Cloth
+3942	Whirring Bronze Gizmo	2515	Parts	4375	Whirring Bronze Gizmo	125	175	2841:2,2592:1				2 Bronze Bar, 1 Wool Cloth
+3944	Flame Deflector	2520	Gadgets	4376	Flame Deflector	125	175	4375:1,4402:1	4411:125	Schematic: Flame Deflector		1 Whirring Bronze Gizmo, 1 Small Flame Sac
+3945	Heavy Blasting Powder	2515	Parts	4377	Heavy Blasting Powder	125	145	2838:1				1 Heavy Stone
+3946	Heavy Dynamite	2516	Explosives	4378	Heavy Dynamite	125	145	4377:2,2592:1				2 Heavy Blasting Powder, 1 Wool Cloth
+3947	Crafted Solid Shot	2528	Ammunition	8069	Crafted Solid Shot	125	145	4377:1,2841:1				1 Heavy Blasting Powder, 1 Bronze Bar
+3949	Silver-plated Shotgun	2526	Ranged Weapons	4379	Silver-plated Shotgun	155	180	4371:2,4375:2,4400:1,2842:3				2 Bronze Tube, 2 Whirring Bronze Gizmo, 1 Heavy Stock, 3 Silver Bar
+3950	Big Bronze Bomb	2516	Explosives	4380	Big Bronze Bomb	140	190	4377:2,2841:3,4404:1				2 Heavy Blasting Powder, 3 Bronze Bar, 1 Silver Contact
+3952	Minor Recombobulator	2520	Gadgets	4381	Minor Recombobulator	165	190	4371:1,4375:2,2319:2,1206:1	14639:140	Schematic: Minor Recombobulator		1 Bronze Tube, 2 Whirring Bronze Gizmo, 2 Medium Leather, 1 Moss Agate
+3953	Bronze Framework	2515	Parts	4382	Bronze Framework	145	195	2841:2,2319:1,2592:1				2 Bronze Bar, 1 Medium Leather, 1 Wool Cloth
+3954	Moonsight Rifle	2526	Ranged Weapons	4383	Moonsight Rifle	170	195	4371:3,4375:3,4400:1,1705:2	4412:145	Schematic: Moonsight Rifle		3 Bronze Tube, 3 Whirring Bronze Gizmo, 1 Heavy Stock, 2 Lesser Moonstone
+3955	Explosive Sheep	2516	Explosives	4384	Explosive Sheep	175	200	4382:1,4375:1,4377:2,2592:2				1 Bronze Framework, 1 Whirring Bronze Gizmo, 2 Heavy Blasting Powder, 2 Wool Cloth
+3956	Green Tinted Goggles	2522	Cloth Headgear	4385	Green Tinted Goggles	175	200	2319:4,1206:2,4368:1				4 Medium Leather, 2 Moss Agate, 1 Flying Tiger Goggles
+3957	Ice Deflector	2520	Gadgets	4386	Ice Deflector	175	195	4375:1,3829:1	13308:155	Schematic: Ice Deflector		1 Whirring Bronze Gizmo, 1 Frost Oil
+3958	Iron Strut	2515	Parts	4387	Iron Strut	160	180	3575:2				2 Iron Bar
+3959	Discombobulator Ray	2520	Gadgets	4388	Discombobulator Ray	180	200	4375:3,4306:2,1529:1,4371:1	4413:160	Schematic: Discombobulator Ray		3 Whirring Bronze Gizmo, 2 Silk Cloth, 1 Jade, 1 Bronze Tube
+3960	Portable Bronze Mortar	2516	Explosives	4403	Portable Bronze Mortar	185	205	4371:4,4387:1,4377:4,2319:4	4414:165	Schematic: Portable Bronze Mortar		4 Bronze Tube, 1 Iron Strut, 4 Heavy Blasting Powder, 4 Medium Leather
+3961	Gyrochronatom	2515	Parts	4389	Gyrochronatom	170	210	3575:1,10558:1				1 Iron Bar, 1 Gold Power Core
+3962	Iron Grenade	2516	Explosives	4390	Iron Grenade	175	215	3575:1,4377:1,4306:1				1 Iron Bar, 1 Heavy Blasting Powder, 1 Silk Cloth
+3963	Compact Harvest Reaper Kit	2518	Consumable Devices	4391	Compact Harvest Reaper Kit	175	215	4387:2,4382:1,4389:2,4234:4				2 Iron Strut, 1 Bronze Framework, 2 Gyrochronatom, 4 Heavy Leather
+3965	Advanced Target Dummy	2521	Pets and Guardians	4392	Advanced Target Dummy	185	225	4387:1,4382:1,4389:1,4234:4				1 Iron Strut, 1 Bronze Framework, 1 Gyrochronatom, 4 Heavy Leather
+3966	Craftsman's Monocle	2522	Cloth Headgear	4393	Craftsman's Monocle	205	225	4234:6,3864:2	4415:185	Schematic: Craftsman's Monocle		6 Heavy Leather, 2 Citrine
+3967	Big Iron Bomb	2516	Explosives	4394	Big Iron Bomb	190	230	3575:3,4377:3,4404:1				3 Iron Bar, 3 Heavy Blasting Powder, 1 Silver Contact
+3968	Goblin Land Mine	2516	Explosives	4395	Goblin Land Mine	215	235	4377:3,3575:2,4389:1	4416:195	Schematic: Goblin Land Mine		3 Heavy Blasting Powder, 2 Iron Bar, 1 Gyrochronatom
+3969	Mechanical Dragonling	2521	Pets and Guardians	4396	Mechanical Dragonling	220	240	4382:1,4387:4,4389:4,3864:2,7191:1	13311:200	Schematic: Mechanical Dragonling		1 Bronze Framework, 4 Iron Strut, 4 Gyrochronatom, 2 Citrine, 1 Fused Wiring
+3971	Gnomish Cloaking Device	2520	Gadgets	4397	Gnomish Cloaking Device	220	240	4389:4,1529:2,1705:2,3864:2,7191:1	7742:200	Schematic: Gnomish Cloaking Device		4 Gyrochronatom, 2 Jade, 2 Lesser Moonstone, 2 Citrine, 1 Fused Wiring
+3972	Large Seaforium Charge	2516	Explosives	4398	Large Seaforium Charge	200	240	10505:2,4234:2,159:1	4417:200	Schematic: Large Seaforium Charge		2 Solid Blasting Powder, 2 Heavy Leather, 1 Refreshing Spring Water
+3973	Silver Contact	2515	Parts	4404	Silver Contact	110	140	2842:1				1 Silver Bar
+3977	Crude Scope	2527	Scopes	4405	Crude Scope	90	120	4361:1,774:1,4359:1				1 Copper Tube, 1 Malachite, 1 Handful of Copper Bolts
+3978	Standard Scope	2527	Scopes	4406	Standard Scope	135	160	4371:1,1206:1				1 Bronze Tube, 1 Moss Agate
+3979	Accurate Scope	2527	Scopes	4407	Accurate Scope	200	220	4371:1,1529:1,3864:1	13310:180	Schematic: Accurate Scope		1 Bronze Tube, 1 Jade, 1 Citrine
+6458	Ornate Spyglass	2527	Scopes	5507	Ornate Spyglass	160	185	4371:2,4375:2,4363:1,1206:1				2 Bronze Tube, 2 Whirring Bronze Gizmo, 1 Copper Modulator, 1 Moss Agate
+7430	Arclight Spanner	2515	Parts	6219	Arclight Spanner	70	90	2840:6				6 Copper Bar
+8243	Flash Bomb	2516	Explosives	4852	Flash Bomb	185	225	4611:1,4377:1,4306:1	6672:185	Schematic: Flash Bomb		1 Blue Pearl, 1 Heavy Blasting Powder, 1 Silk Cloth
+8334	Practice Lock	2518	Consumable Devices	6712	Practice Lock	115	130	2841:1,4359:2,2880:1				1 Bronze Bar, 2 Handful of Copper Bolts, 1 Weak Flux
+8339	EZ-Thro Dynamite	2516	Explosives	6714	Ez-Thro Dynamite	115	130	4364:3,2589:1,260794:1	6716:100	Schematic: EZ-Thro Dynamite		3 Coarse Blasting Powder, 1 Linen Cloth, 1 EZ-Thro Wrap
+8895	Goblin Rocket Boots	2520	Gadgets	7189	Goblin Rocket Boots	245	265	10026:1,10559:2,4234:4,9061:2,10560:1	7192:130,221339:	Schematic: Goblin Rocket Boots; 		1 Black Mageweave Boots, 2 Mithril Tube, 4 Heavy Leather, 2 Goblin Rocket Fuel, 1 Unstable Trigger
+9269	Gnomish Universal Remote	2520	Gadgets	7506	Gnomish Universal Remote	150	175	2841:6,4375:1,814:2,818:1,774:1	7560:125	Schematic: Gnomish Universal Remote		6 Bronze Bar, 1 Whirring Bronze Gizmo, 2 Flask of Oil, 1 Tigerseye, 1 Malachite
+9271	Aquadynamic Fish Attractor	2518	Consumable Devices	6533	Aquadynamic Fish Attractor	150	170	2841:2,6530:1,4364:1				2 Bronze Bar, 1 Nightcrawlers, 1 Coarse Blasting Powder
+9273	Goblin Jumper Cables	2519	Devices	7148	Goblin Jumper Cables	160	200	3575:6,4375:2,814:2,4306:2,1210:2,7191:1	7561:165	Schematic: Goblin Jumper Cables		6 Iron Bar, 2 Whirring Bronze Gizmo, 2 Flask of Oil, 2 Silk Cloth, 2 Shadowgem, 1 Fused Wiring
+12584	Gold Power Core	2515	Parts	10558	Gold Power Core	150	190	3577:1				1 Gold Bar
+12585	Solid Blasting Powder	2515	Parts	10505	Solid Blasting Powder	175	195	7912:2				2 Solid Stone
+12586	Solid Dynamite	2516	Explosives	10507	Solid Dynamite	175	195	10505:1,4306:1				1 Solid Blasting Powder, 1 Silk Cloth
+12587	Bright-Eye Goggles	2522	Cloth Headgear	10499	Bright-Eye Goggles	195	215	4234:6,3864:2	10601:175	Schematic: Bright-Eye Goggles		6 Heavy Leather, 2 Citrine
+12589	Mithril Tube	2515	Parts	10559	Mithril Tube	195	235	3860:3				3 Mithril Bar
+12590	Gyromatic Micro-Adjustor	2515	Parts	10498	Gyromatic Micro-Adjustor	175	215	3859:4				4 Steel Bar
+12591	Unstable Trigger	2515	Parts	10560	Unstable Trigger	200	240	3860:1,4338:1,10505:1				1 Mithril Bar, 1 Mageweave Cloth, 1 Solid Blasting Powder
+12594	Fire Goggles	2522	Cloth Headgear	10500	Fire Goggles	225	245	4385:1,3864:2,7068:2,4234:4				1 Green Tinted Goggles, 2 Citrine, 2 Elemental Fire, 4 Heavy Leather
+12595	Mithril Blunderbuss	2526	Ranged Weapons	10508	Mithril Blunderbuss	225	245	10559:1,10560:1,4400:1,3860:4,7068:2				1 Mithril Tube, 1 Unstable Trigger, 1 Heavy Stock, 4 Mithril Bar, 2 Elemental Fire
+12596	Hi-Impact Mithril Slugs	2528	Ammunition	10512	Hi-Impact Mithril Slugs	210	250	3860:1,10505:1				1 Mithril Bar, 1 Solid Blasting Powder
+12597	Deadly Scope	2527	Scopes	10546	Deadly Scope	230	250	10559:1,7909:2,4304:2	10602:210	Schematic: Deadly Scope		1 Mithril Tube, 2 Aquamarine, 2 Thick Leather
+12599	Mithril Casing	2515	Parts	10561	Mithril Casing	215	255	3860:3				3 Mithril Bar
+12603	Mithril Frag Bomb	2516	Explosives	10514	Mithril Frag Bomb	215	255	10561:1,10560:1,10505:1				1 Mithril Casing, 1 Unstable Trigger, 1 Solid Blasting Powder
+12607	Catseye Ultra Goggles	2522	Cloth Headgear	10501	Catseye Ultra Goggles	240	260	4304:4,7909:2,10592:1	10603:220	Schematic: Catseye Ultra Goggles		4 Thick Leather, 2 Aquamarine, 1 Catseye Draught
+12614	Mithril Heavy-bore Rifle	2526	Ranged Weapons	10510	Mithril Heavy-bore Rifle	240	260	10559:2,10560:1,4400:1,3860:6,3864:2	10604:220	Schematic: Mithril Heavy-bore Rifle		2 Mithril Tube, 1 Unstable Trigger, 1 Heavy Stock, 6 Mithril Bar, 2 Citrine
+12615	Spellpower Goggles Xtreme	2522	Cloth Headgear	10502	Spellpower Goggles Xtreme	245	265	4304:4,7910:2	10605:225	Schematic: Spellpower Goggles Xtreme		4 Thick Leather, 2 Star Ruby
+12616	Parachute Cloak	2520	Gadgets	10518	Parachute Cloak	245	265	4339:4,10285:2,10560:1,10505:4	10606:225,215157:	Schematic: Parachute Cloak; 		4 Bolt of Mageweave, 2 Shadow Silk, 1 Unstable Trigger, 4 Solid Blasting Powder
+12617	Deepdive Helmet	2522	Cloth Headgear	10506	Deepdive Helmet	250	270	3860:8,10561:1,6037:1,818:4,774:4	10607:230	Schematic: Deepdive Helmet		8 Mithril Bar, 1 Mithril Casing, 1 Truesilver Bar, 4 Tigerseye, 4 Malachite
+12618	Rose Colored Goggles	2522	Cloth Headgear	10503	Rose Colored Goggles	250	270	4304:6,7910:2				6 Thick Leather, 2 Star Ruby
+12619	Hi-Explosive Bomb	2516	Explosives	10562	Hi-Explosive Bomb	235	275	10561:2,10560:1,10505:2				2 Mithril Casing, 1 Unstable Trigger, 2 Solid Blasting Powder
+12620	Sniper Scope	2527	Scopes	10548	Sniper Scope	260	280	10559:1,7910:1,6037:2	10608:240	Schematic: Sniper Scope		1 Mithril Tube, 1 Star Ruby, 2 Truesilver Bar
+12621	Mithril Gyro-Shot	2528	Ammunition	10513	Mithril Gyro-Shot	245	285	3860:2,10505:2				2 Mithril Bar, 2 Solid Blasting Powder
+12622	Green Lens	2522	Cloth Headgear	10504	Green Lens	265	285	4304:8,1529:3,7909:3,10286:2,8153:2				8 Thick Leather, 3 Jade, 3 Aquamarine, 2 Heart of the Wild, 2 Wildvine
+12624	Mithril Mechanical Dragonling	2521	Pets and Guardians	10576	Mithril Mechanical Dragonling	270	290	3860:14,7077:4,6037:4,9060:2,9061:2,7910:2	10609:250	Schematic: Mithril Mechanical Dragonling		14 Mithril Bar, 4 Heart of Fire, 4 Truesilver Bar, 2 Inlaid Mithril Cylinder, 2 Goblin Rocket Fuel, 2 Star Ruby
+12715	Goblin Rocket Fuel Recipe	2515	Parts	10644	Recipe: Goblin Rocket Fuel	205	205	10648:1,10647:1				1 Blank Parchment, 1 Engineer's Ink
+12716	Goblin Mortar	2516	Explosives	10577	Goblin Mortar	225	245	10559:2,3860:4,10505:5,10558:1,7068:1				2 Mithril Tube, 4 Mithril Bar, 5 Solid Blasting Powder, 1 Gold Power Core, 1 Elemental Fire
+12717	Goblin Mining Helmet	2522	Cloth Headgear	10542	Goblin Mining Helmet	225	245	3860:8,3864:1,7067:4	221336:205	Schematic: Goblin Mining Helmet		8 Mithril Bar, 1 Citrine, 4 Elemental Earth
+12718	Goblin Construction Helmet	2522	Cloth Headgear	10543	Goblin Construction Helmet	225	245	3860:8,3864:1,7068:4	221335:		teaching item looks unused	8 Mithril Bar, 1 Citrine, 4 Elemental Fire
+12719	Explosive Arrow	2528	Ammunition	10579	Explosive Arrow	210	250	3030:100,10505:2,3860:2				100 Razor Arrow, 2 Solid Blasting Powder, 2 Mithril Bar
+12720	Goblin "Boom" Box	2519	Devices	10580		235	255	10561:1,10505:2,10558:1,3860:2				1 Mithril Casing, 2 Solid Blasting Powder, 1 Gold Power Core, 2 Mithril Bar
+12722	Goblin Radio	2519	Devices	10585		240	260	10561:1,3860:2,4389:1,10560:1				1 Mithril Casing, 2 Mithril Bar, 1 Gyrochronatom, 1 Unstable Trigger
+12754	The Big One	2516	Explosives	10586	The Big One	235	275	10561:1,9061:1,10507:6,10560:1	221341:		teaching item looks unused	1 Mithril Casing, 1 Goblin Rocket Fuel, 6 Solid Dynamite, 1 Unstable Trigger
+12755	Goblin Bomb Dispenser	2516	Explosives	10587	Goblin Bomb Dispenser	230	270	10561:2,10505:4,6037:6,10560:1,4407:2	221340:		teaching item looks unused	2 Mithril Casing, 4 Solid Blasting Powder, 6 Truesilver Bar, 1 Unstable Trigger, 2 Accurate Scope
+12758	Goblin Rocket Helmet	2522	Cloth Headgear	10588	Goblin Rocket Helmet	265	285	10543:1,9061:4,3860:4,10560:1	221343:		teaching item looks unused	1 Goblin Construction Helmet, 4 Goblin Rocket Fuel, 4 Mithril Bar, 1 Unstable Trigger
+12759	Gnomish Death Ray	2520	Gadgets	10645	Gnomish Death Ray	260	280	10559:2,10560:1,12808:1,7972:4,9060:1	221334:		teaching item looks unused	2 Mithril Tube, 1 Unstable Trigger, 1 Essence of Undeath, 4 Ichor of Undeath, 1 Inlaid Mithril Cylinder
+12760	Goblin Sapper Charge	2516	Explosives	10646	Goblin Sapper Charge	205	245	4338:1,10505:3,10560:1	221338:		teaching item looks unused	1 Mageweave Cloth, 3 Solid Blasting Powder, 1 Unstable Trigger
+12895	Inlaid Mithril Cylinder Plans	2515	Parts	10713	Plans: Inlaid Mithril Cylinder	205	205	10648:1,10647:1				1 Blank Parchment, 1 Engineer's Ink
+12897	Gnomish Goggles	2522	Cloth Headgear	10545	Gnomish Goggles	230	250	10500:1,10559:1,10558:2,8151:2,4234:2	221328:		teaching item looks unused	1 Fire Goggles, 1 Mithril Tube, 2 Gold Power Core, 2 Flask of Mojo, 2 Heavy Leather
+12899	Gnomish Shrink Ray	2520	Gadgets	10716	Gnomish Shrink Ray	225	245	10559:1,10560:1,3860:4,8151:4,1529:2	221327:		teaching item looks unused	1 Mithril Tube, 1 Unstable Trigger, 4 Mithril Bar, 4 Flask of Mojo, 2 Jade
+12900	Mobile Alarm	2521	Pets and Guardians	10719	Mobile Alarm	205	245	10559:1,10560:1,3860:4				1 Mithril Tube, 1 Unstable Trigger, 4 Mithril Bar
+12902	Gnomish Net-o-Matic Projector	2520	Gadgets	10720	Gnomish Net-o-Matic Projector	230	250	10559:1,10285:2,4337:4,10505:2,3860:4	221329:		teaching item looks unused	1 Mithril Tube, 2 Shadow Silk, 4 Thick Spider's Silk, 2 Solid Blasting Powder, 4 Mithril Bar
+12903	Gnomish Harm Prevention Belt	2520	Gadgets	10721	Gnomish Harm Prevention Belt	235	255	7387:1,3860:4,6037:2,10560:1,7909:2	221330:		teaching item looks unused	1 Dusky Belt, 4 Mithril Bar, 2 Truesilver Bar, 1 Unstable Trigger, 2 Aquamarine
+12904	Gnomish Ham Radio	2520	Gadgets	10723		240	260	10561:1,3860:2,4389:1,10560:1				1 Mithril Casing, 2 Mithril Bar, 1 Gyrochronatom, 1 Unstable Trigger
+12905	Gnomish Rocket Boots	2520	Gadgets	10724	Gnomish Rocket Boots	245	265	10026:1,10559:2,4234:4,10505:8,4389:4	221331:		teaching item looks unused	1 Black Mageweave Boots, 2 Mithril Tube, 4 Heavy Leather, 8 Solid Blasting Powder, 4 Gyrochronatom
+12906	Gnomish Battle Chicken	2520	Gadgets	10725	Gnomish Battle Chicken	250	270	10561:1,6037:6,3860:6,9060:2,10558:1,1529:2	221332:		teaching item looks unused	1 Mithril Casing, 6 Truesilver Bar, 6 Mithril Bar, 2 Inlaid Mithril Cylinder, 1 Gold Power Core, 2 Jade
+12907	Gnomish Mind Control Cap	2522	Cloth Headgear	10726	Gnomish Mind Control Cap	255	275	3860:10,6037:4,10558:1,7910:2,4338:4	221333:		teaching item looks unused	10 Mithril Bar, 4 Truesilver Bar, 1 Gold Power Core, 2 Star Ruby, 4 Mageweave Cloth
+12908	Goblin Dragon Gun	2520	Gadgets	10727	Goblin Dragon Gun	260	280	10559:2,9061:4,3860:6,6037:6,10560:1	221342:		teaching item looks unused	2 Mithril Tube, 4 Goblin Rocket Fuel, 6 Mithril Bar, 6 Truesilver Bar, 1 Unstable Trigger
+13240	The Mortar: Reloaded	2516	Explosives	10577	Goblin Mortar	0	0	10577:1,3860:1,10505:3				1 Goblin Mortar, 1 Mithril Bar, 3 Solid Blasting Powder
+15255	Mechanical Repair Kit	2518	Consumable Devices	11590	Mechanical Repair Kit	200	240	3860:1,4338:1,10505:1				1 Mithril Bar, 1 Mageweave Cloth, 1 Solid Blasting Powder
+15628	Pet Bombling	2521	Pets and Guardians	11825	Pet Bombling	205	210	4394:1,7077:1,7191:1,3860:6	11828:205	Schematic: Pet Bombling		1 Big Iron Bomb, 1 Heart of Fire, 1 Fused Wiring, 6 Mithril Bar
+15633	Lil' Smoky	2521	Pets and Guardians	11826	Lil' Smoky	205	205	7075:1,4389:2,7191:1,3860:2,6037:1	11827:205	Schematic: Lil' Smoky		1 Core of Earth, 2 Gyrochronatom, 1 Fused Wiring, 2 Mithril Bar, 1 Truesilver Bar
+19567	Salt Shaker	2519	Devices	15846	Salt Shaker	270	290	10561:1,12359:6,10558:1,10560:4				1 Mithril Casing, 6 Thorium Bar, 1 Gold Power Core, 4 Unstable Trigger
+19788	Dense Blasting Powder	2515	Parts	15992	Dense Blasting Powder	250	260	12365:2				2 Dense Stone
+19790	Thorium Grenade	2516	Explosives	15993	Thorium Grenade	280	300	15994:1,12359:3,15992:3,14047:3	16041:260	Schematic: Thorium Grenade		1 Thorium Widget, 3 Thorium Bar, 3 Dense Blasting Powder, 3 Runecloth
+19791	Thorium Widget	2515	Parts	15994	Thorium Widget	280	300	12359:3,14047:1	16042:260	Schematic: Thorium Widget		3 Thorium Bar, 1 Runecloth
+19792	Thorium Rifle	2526	Ranged Weapons	15995	Thorium Rifle	280	300	10559:2,10561:2,15994:2,12359:4,10546:1	16043:260	Schematic: Thorium Rifle		2 Mithril Tube, 2 Mithril Casing, 2 Thorium Widget, 4 Thorium Bar, 1 Deadly Scope
+19793	Lifelike Mechanical Toad	2521	Pets and Guardians	15996	Lifelike Mechanical Toad	285	305	12803:1,15994:4,10558:1,8170:1	16044:265	Schematic: Lifelike Mechanical Toad		1 Living Essence, 4 Thorium Widget, 1 Gold Power Core, 1 Rugged Leather
+19794	Spellpower Goggles Xtreme Plus	2522	Cloth Headgear	15999	Spellpower Goggles Xtreme Plus	290	310	10502:1,7910:4,12810:2,14047:8	16045:270	Schematic: Spellpower Goggles Xtreme Plus		1 Spellpower Goggles Xtreme, 4 Star Ruby, 2 Enchanted Leather, 8 Runecloth
+19795	Thorium Tube	2515	Parts	16000	Thorium Tube	295	315	12359:6	16047:275	Schematic: Thorium Tube		6 Thorium Bar
+19796	Dark Iron Rifle	2526	Ranged Weapons	16004	Dark Iron Rifle	295	315	16000:2,11371:6,10546:2,12361:2,12799:2,8170:4	16048:275	Schematic: Dark Iron Rifle		2 Thorium Tube, 6 Dark Iron Bar, 2 Deadly Scope, 2 Blue Sapphire, 2 Large Opal, 4 Rugged Leather
+19799	Dark Iron Bomb	2516	Explosives	16005	Dark Iron Bomb	305	325	15994:2,11371:1,15992:3,14047:3	16049:285	Schematic: Dark Iron Bomb		2 Thorium Widget, 1 Dark Iron Bar, 3 Dense Blasting Powder, 3 Runecloth
+19800	Thorium Shells	2528	Ammunition	15997	Thorium Shells	305	325	12359:2,15992:1	16051:285	Schematic: Thorium Shells		2 Thorium Bar, 1 Dense Blasting Powder
+19814	Masterwork Target Dummy	2521	Pets and Guardians	16023	Masterwork Target Dummy	295	315	10561:1,16000:1,15994:2,6037:1,8170:2,14047:4	16046:275	Schematic: Masterwork Target Dummy		1 Mithril Casing, 1 Thorium Tube, 2 Thorium Widget, 1 Truesilver Bar, 2 Rugged Leather, 4 Runecloth
+19815	Delicate Arcanite Converter	2515	Parts	16006	Delicate Arcanite Converter	305	325	12360:1,14227:1	16050:285	Schematic: Delicate Arcanite Converter		1 Arcanite Bar, 1 Ironweb Spider Silk
+19819	Voice Amplification Modulator	2519	Devices	16009	Voice Amplification Modulator	310	330	16006:2,10558:1,15994:1,12799:1	16052:290	Schematic: Voice Amplification Modulator		2 Delicate Arcanite Converter, 1 Gold Power Core, 1 Thorium Widget, 1 Large Opal
+19825	Master Engineer's Goggles	2522	Cloth Headgear	16008	Master Engineer's Goggles	310	330	10500:1,12364:2,12810:4	16053:290	Schematic: Master Engineer's Goggles		1 Fire Goggles, 2 Huge Emerald, 4 Enchanted Leather
+19830	Arcanite Dragonling	2521	Pets and Guardians	16022	Arcanite Dragonling	320	340	10576:1,16006:8,12655:10,15994:6,10558:4,12810:6	16054:300	Schematic: Arcanite Dragonling		1 Mithril Mechanical Dragonling, 8 Delicate Arcanite Converter, 10 Enchanted Thorium Bar, 6 Thorium Widget, 4 Gold Power Core, 6 Enchanted Leather
+19831	Arcane Bomb	2516	Explosives	16040	Arcane Bomb	320	340	16006:1,12359:3,14047:1	16055:300	Schematic: Arcane Bomb		1 Delicate Arcanite Converter, 3 Thorium Bar, 1 Runecloth
+19833	Flawless Arcanite Rifle	2526	Ranged Weapons	16007	Flawless Arcanite Rifle	320	340	12360:10,16000:2,7078:2,7076:2,12800:2,12810:2	16056:300	Schematic: Flawless Arcanite Rifle		10 Arcanite Bar, 2 Thorium Tube, 2 Essence of Fire, 2 Essence of Earth, 2 Azerothian Diamond, 2 Enchanted Leather
+21940	Snowmaster 9000	2519	Devices	17716	Snowmaster 9000	190	230	3860:8,4389:4,17202:4,3829:1	17720:190	Schematic: Snowmaster 9000		8 Mithril Bar, 4 Gyrochronatom, 4 Snowball, 1 Frost Oil
+22704	Field Repair Bot 74A	2518	Consumable Devices	18232	Field Repair Bot 74A	320	340	12359:12,8170:4,7191:1,7067:2,7068:1	18235:300	Schematic: Field Repair Bot 74A		12 Thorium Bar, 4 Rugged Leather, 1 Fused Wiring, 2 Elemental Earth, 1 Elemental Fire
+22793	Biznicks 247x128 Accurascope	2527	Scopes	18283	Biznicks 247x128 Accurascope	320	340	17011:2,7076:2,16006:4,11371:6,16000:1	18290:300	Schematic: Biznicks 247x128 Accurascope		2 Lava Core, 2 Essence of Earth, 4 Delicate Arcanite Converter, 6 Dark Iron Bar, 1 Thorium Tube
+22795	Core Marksman Rifle	2526	Ranged Weapons	18282	Core Marksman Rifle	320	340	17010:4,17011:2,12360:6,16006:2,16000:2	18292:300	Schematic: Core Marksman Rifle		4 Fiery Core, 2 Lava Core, 6 Arcanite Bar, 2 Delicate Arcanite Converter, 2 Thorium Tube
+22797	Force Reactive Disk	2520	Gadgets	18168	Force Reactive Disk	320	340	12360:6,16006:2,7082:8,12803:12,7076:8	18291:300	Schematic: Force Reactive Disk		6 Arcanite Bar, 2 Delicate Arcanite Converter, 8 Essence of Air, 12 Living Essence, 8 Essence of Earth
+23066	Red Firework	2517	Fireworks	9318	Red Firework	150	175	4377:1,4234:1	18647:150	Schematic: Red Firework		1 Heavy Blasting Powder, 1 Heavy Leather
+23067	Blue Firework	2517	Fireworks	9312	Blue Firework	150	175	4377:1,4234:1	18649:150	Schematic: Blue Firework		1 Heavy Blasting Powder, 1 Heavy Leather
+23068	Green Firework	2517	Fireworks	9313	Green Firework	150	175	4377:1,4234:1	18648:150	Schematic: Green Firework		1 Heavy Blasting Powder, 1 Heavy Leather
+23069	EZ-Thro Dynamite II	2516	Explosives	18588	Ez-Thro Dynamite II	200	220	10505:1,4306:1,260801:1	18650:200	Schematic: EZ-Thro Dynamite II		1 Solid Blasting Powder, 1 Silk Cloth, 1 EZ-Thro Fireproof Fuse
+23070	Dense Dynamite	2516	Explosives	18641	Dense Dynamite	250	270	15992:2,14047:3				2 Dense Blasting Powder, 3 Runecloth
+23071	Truesilver Transformer	2515	Parts	18631	Truesilver Transformer	270	280	6037:2,7067:2,7069:1	18651:260	Schematic: Truesilver Transformer		2 Truesilver Bar, 2 Elemental Earth, 1 Elemental Air
+23077	Gyrofreeze Ice Reflector	2519	Devices	18634	Gyrofreeze Ice Reflector	280	300	15994:6,18631:2,12361:2,7078:4,3829:2,13467:4	18652:260	Schematic: Gyrofreeze Ice Reflector		6 Thorium Widget, 2 Truesilver Transformer, 2 Blue Sapphire, 4 Essence of Fire, 2 Frost Oil, 4 Icecap
+23078	Goblin Jumper Cables XL	2519	Devices	18587	Goblin Jumper Cables XL	285	305	15994:2,18631:2,7191:2,14227:2,7910:2	18653:265	Schematic: Goblin Jumper Cables XL		2 Thorium Widget, 2 Truesilver Transformer, 2 Fused Wiring, 2 Ironweb Spider Silk, 2 Star Ruby
+23079	Major Recombobulator	2519	Devices	18637	Major Recombobulator	285	295	16000:2,18631:1,14047:2	18655:275	Schematic: Major Recombobulator		2 Thorium Tube, 1 Truesilver Transformer, 2 Runecloth
+23080	Powerful Seaforium Charge	2516	Explosives	18594	Powerful Seaforium Charge	275	295	15994:2,15992:3,8170:2,159:1	18656:275	Schematic: Powerful Seaforium Charge		2 Thorium Widget, 3 Dense Blasting Powder, 2 Rugged Leather, 1 Refreshing Spring Water
+23081	Hyper-Radiant Flame Reflector	2519	Devices	18638	Hyper-Radiant Flame Reflector	310	330	11371:4,18631:3,7080:6,7910:4,12800:2	18657:290	Schematic: Hyper-Radiant Flame Reflector		4 Dark Iron Bar, 3 Truesilver Transformer, 6 Essence of Water, 4 Star Ruby, 2 Azerothian Diamond
+23082	Ultra-Flash Shadow Reflector	2519	Devices	18639	Ultra-Flash Shadow Reflector	320	340	11371:8,18631:4,12803:6,12808:4,12800:2,12799:2	18658:300	Schematic: Ultra-Flash Shadow Reflector		8 Dark Iron Bar, 4 Truesilver Transformer, 6 Living Essence, 4 Essence of Undeath, 2 Azerothian Diamond, 2 Large Opal
+23096	Alarm-O-Bot	2521	Pets and Guardians	18645	Gnomish Alarm-O-Bot	275	285	12359:4,15994:2,8170:4,7910:1,7191:1	18654:265	Schematic: Gnomish Alarm-O-Bot		4 Thorium Bar, 2 Thorium Widget, 4 Rugged Leather, 1 Star Ruby, 1 Fused Wiring
+23129	World Enlarger	2519	Devices	18660	World Enlarger	260	270	10561:1,15994:2,10558:1,10560:1,3864:1	18661:260	Schematic: World Enlarger		1 Mithril Casing, 2 Thorium Widget, 1 Gold Power Core, 1 Unstable Trigger, 1 Citrine
+23486	Dimensional Ripper - Everlook	2519	Devices	18984	Dimensional Ripper - Everlook	285	305	3860:10,18631:1,7077:4,7910:2,10586:1				10 Mithril Bar, 1 Truesilver Transformer, 4 Heart of Fire, 2 Star Ruby, 1 The Big One
+23489	Ultrasafe Transporter - Gadgetzan	2519	Devices	18986	Ultrasafe Transporter: Gadgetzan	285	305	3860:12,18631:2,7075:4,7079:2,7909:4,9060:1				12 Mithril Bar, 2 Truesilver Transformer, 4 Core of Earth, 2 Globe of Water, 4 Aquamarine, 1 Inlaid Mithril Cylinder
+23507	Snake Burst Firework	2517	Fireworks	19026	Snake Burst Firework	250	270	15992:2,14047:2,8150:1	19027:250	Schematic: Snake Burst Firework		2 Dense Blasting Powder, 2 Runecloth, 1 Deeprock Salt
+24356	Bloodvine Goggles	2522	Cloth Headgear	19999	Bloodvine Goggles	320	340	19726:4,19774:5,16006:2,12804:8,12810:4	20000:300	Schematic: Bloodvine Goggles		4 Bloodvine, 5 Souldarite, 2 Delicate Arcanite Converter, 8 Powerful Mojo, 4 Enchanted Leather
+24357	Bloodvine Lens	2522	Cloth Headgear	19998	Bloodvine Lens	320	340	19726:5,19774:5,16006:1,12804:8,12810:4	20001:300	Schematic: Bloodvine Lens		5 Bloodvine, 5 Souldarite, 1 Delicate Arcanite Converter, 8 Powerful Mojo, 4 Enchanted Leather
+26011	Tranquil Mechanical Yeti	2521	Pets and Guardians	21277	Tranquil Mechanical Yeti	320	340	15407:1,15994:4,7079:2,18631:2,10558:1				1 Cured Rugged Hide, 4 Thorium Widget, 2 Globe of Water, 2 Truesilver Transformer, 1 Gold Power Core
+26416	Small Blue Rocket	2517	Fireworks	21558	Small Blue Rocket	125	150	4364:1,2319:1	21724:125	Schematic: Small Blue Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+26417	Small Green Rocket	2517	Fireworks	21559	Small Green Rocket	125	150	4364:1,2319:1	21725:125	Schematic: Small Green Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+26418	Small Red Rocket	2517	Fireworks	21557	Small Red Rocket	125	150	4364:1,2319:1	21726:125	Schematic: Small Red Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+26420	Large Blue Rocket	2517	Fireworks	21589	Large Blue Rocket	175	200	4377:1,4234:1	21727:175	Schematic: Large Blue Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+26421	Large Green Rocket	2517	Fireworks	21590	Large Green Rocket	175	200	4377:1,4234:1	21728:175	Schematic: Large Green Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+26422	Large Red Rocket	2517	Fireworks	21592	Large Red Rocket	175	200	4377:1,4234:1	21729:175	Schematic: Large Red Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+26423	Blue Rocket Cluster	2517	Fireworks	21571	Blue Rocket Cluster	225	250	10505:1,4304:1	21730:225	Schematic: Blue Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+26424	Green Rocket Cluster	2517	Fireworks	21574	Green Rocket Cluster	225	250	10505:1,4304:1	21731:225	Schematic: Green Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+26425	Red Rocket Cluster	2517	Fireworks	21576	Red Rocket Cluster	225	250	10505:1,4304:1	21732:225	Schematic: Red Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+26426	Large Blue Rocket Cluster	2517	Fireworks	21714	Large Blue Rocket Cluster	275	285	15992:1,8170:1	21733:275	Schematic: Large Blue Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather
+26427	Large Green Rocket Cluster	2517	Fireworks	21716	Large Green Rocket Cluster	275	285	15992:1,8170:1	21734:275	Schematic: Large Green Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather
+26428	Large Red Rocket Cluster	2517	Fireworks	21718	Large Red Rocket Cluster	275	285	15992:1,8170:1	21735:275	Schematic: Large Red Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather
+26442	Firework Launcher	2517	Fireworks	21569	Firework Launcher	245	265	9060:2,9061:2,10560:2,10561:1	21738:225	Schematic: Firework Launcher		2 Inlaid Mithril Cylinder, 2 Goblin Rocket Fuel, 2 Unstable Trigger, 1 Mithril Casing
+26443	Firework Cluster Launcher	2517	Fireworks	21570	Cluster Launcher	295	315	9060:3,9061:3,18631:1,10561:1	21737:275	Schematic: Cluster Launcher		3 Inlaid Mithril Cylinder, 3 Goblin Rocket Fuel, 1 Truesilver Transformer, 1 Mithril Casing
+28327	Steam Tonk Controller	2519	Devices	22728	Steam Tonk Controller	295	315	15994:2,10561:1,10558:1	22729:275	Schematic: Steam Tonk Controller		2 Thorium Widget, 1 Mithril Casing, 1 Gold Power Core
+424641	Shredder Autosalvage Unit	2519	Devices	210147	Shredder Autosalvage Unit	135	145	4382:1,4375:2,4234:1	210178:135	Schematic: Shredder Autosalvage Unit		1 Bronze Framework, 2 Whirring Bronze Gizmo, 1 Heavy Leather
+431362	Soul Vessel	2596	SEASON OF DISCOVERY	211427	Soul Vessel	205	215	1210:4,9262:1,16583:1	212230:205	Schematic: Soul Vessel	in the Season of Discovery group	4 Shadowgem, 1 Black Vitriol, 1 Demonic Figurine
+435956	Polished Truesilver Gears	2596	SEASON OF DISCOVERY	213383	Polished Truesilver Gears	200	220	6037:1,213381:5	215429:200	Schematic: Polished Truesilver Gears	in the Season of Discovery group	1 Truesilver Bar, 5 Pile of Tarnished Gears
+435958	Whirling Truesilver Gearwall	2596	SEASON OF DISCOVERY	213390		225	240	213376:3,213383:5,213369:2,10561:2,4389:2,3860:15	215153:225	Schematic: Whirling Truesilver Gearwall	in the Season of Discovery group	3 Low-Background Truesilver Plates, 5 Polished Truesilver Gears, 2 Faintly Glowing Leather, 2 Mithril Casing, 2 Gyrochronatom, 15 Mithril Bar
+435960	Hyperconductive Goldwap	2596	SEASON OF DISCOVERY	215115		225	235	213383:3,213379:3,213369:1,3577:10	215156:225	Schematic: Hyperconductive Goldwrap	in the Season of Discovery group	3 Polished Truesilver Gears, 3 Hyperconductive Arcano-Filament, 1 Faintly Glowing Leather, 10 Gold Bar
+435964	High-Yield Radiation Bomb	2596	SEASON OF DISCOVERY	215127		225	235	10505:1,215430:1,3860:2	215431:225	Schematic: High-Yield Radiation Bomb	in the Season of Discovery group	1 Solid Blasting Powder, 1 Gnomeregan Fallout, 2 Mithril Bar
+435966	Ez-Thro Radiation Bomb	2596	SEASON OF DISCOVERY	215168		225	235	10505:2,215430:1,3860:2	215432:225	Schematic: Ez-Thro Radiation Bomb	in the Season of Discovery group	2 Solid Blasting Powder, 1 Gnomeregan Fallout, 2 Mithril Bar
+446236	Void-Powered Invoker's Vambraces	2596	SEASON OF DISCOVERY	221025		250	260	221021:10,220688:1,220689:1,10558:2,15994:2			in the Season of Discovery group	10 item 221021, 1 item 220688, 1 item 220689, 2 Gold Power Core, 2 Thorium Widget
+446237	Void-Powered Slayer's Vambraces	2596	SEASON OF DISCOVERY	221026		250	260	221021:10,220688:1,220689:1,15992:3,7910:2			in the Season of Discovery group	10 item 221021, 1 item 220688, 1 item 220689, 3 Dense Blasting Powder, 2 Star Ruby
+446238	Void-Powered Protector's Vambraces	2596	SEASON OF DISCOVERY	221027		250	260	221021:10,220688:1,220689:1,10558:2,16000:2			in the Season of Discovery group	10 item 221021, 1 item 220688, 1 item 220689, 2 Gold Power Core, 2 Thorium Tube
+461710	Fiery Core Sharpshooter Rifle	2596	SEASON OF DISCOVERY	227849		320	340	17010:4,17011:2,12360:6,16006:2,16000:2	228304:		in the Season of Discovery group; teaching item looks unused	4 Fiery Core, 2 Lava Core, 6 Arcanite Bar, 2 Delicate Arcanite Converter, 2 Thorium Tube
+1213573	Arcane Megabomb	2596	SEASON OF DISCOVERY	233984		315	330	16006:1,20725:1,14047:1	234261:		in the Season of Discovery group; teaching item looks unused	1 Delicate Arcanite Converter, 1 Nexus Crystal, 1 Runecloth
+1213576	The Fumigator	2596	SEASON OF DISCOVERY	233985		315	330	234011:1,234005:2,14047:1	234262:		in the Season of Discovery group; teaching item looks unused	1 item 234011, 2 item 234005, 1 Runecloth
+1213578	Obsidian Bomb	2596	SEASON OF DISCOVERY	233986		315	330	234005:3,234007:1,234008:1,12365:1	234263:		in the Season of Discovery group; teaching item looks unused	3 item 234005, 1 item 234007, 1 item 234008, 1 Dense Stone
+1213586	G00 DV-1B3 Generator	2596	SEASON OF DISCOVERY	233987		315	330	234005:20,234012:30,234009:8,234011:8,234010:8,234007:8	234264:		in the Season of Discovery group; teaching item looks unused	20 item 234005, 30 Hive Thistle, 8 item 234009, 8 item 234011, 8 item 234010, 8 item 234007
+1213588	Tuned Force Reactive Disk	2596	SEASON OF DISCOVERY	233988		315	330	18168:1,234007:4,234003:8,234005:5	234265:		in the Season of Discovery group; teaching item looks unused	1 Force Reactive Disk, 4 item 234007, 8 item 234003, 5 item 234005
+1213646	Obsidian Blasting Powder	2596	SEASON OF DISCOVERY	234005		315	330	22202:2	234280:		in the Season of Discovery group; teaching item looks unused	2 Small Obsidian Shard
+1214145	Obsidian Shotgun	2596	SEASON OF DISCOVERY	234434		320	340	12360:30,234003:8,20725:3,20868:3,20870:3,20881:2	234435:		in the Season of Discovery group; teaching item looks unused	30 Arcanite Bar, 8 item 234003, 3 Nexus Crystal, 3 Lambent Idol, 3 Jasper Idol, 2 Idol of Strife
+1217207	Obsidian Scope	2596	SEASON OF DISCOVERY	235529		320	340	16000:1,12363:1,234003:1	235530:		in the Season of Discovery group; teaching item looks unused	1 Thorium Tube, 1 Arcane Crystal, 1 item 234003
+1221012	Creepy Censor Sensors	2596	SEASON OF DISCOVERY	236871		275	280	8170:8,12800:2	236872:250	Schematic: Creepy Censor Sensors	in the Season of Discovery group	8 Rugged Leather, 2 Azerothian Diamond
+1226206	Tinkerbox	2596	SEASON OF DISCOVERY	238737		260	280	10561:1,10558:2	238782:,250400:	; 	in the Season of Discovery group; teaching item looks unused	1 Mithril Casing, 2 Gold Power Core
+1226207	Tinkerbox: Teleport	2596	SEASON OF DISCOVERY	238734		270	290	238737:1,10560:1,15994:1	238783:,250401:	; 	in the Season of Discovery group; teaching item looks unused	1 item 238737, 1 Unstable Trigger, 1 Thorium Widget
+1226208	Tinkerbox: Nitro Boosts	2596	SEASON OF DISCOVERY	238735		270	290	238737:1,10560:1,16000:1	238784:		in the Season of Discovery group; teaching item looks unused	1 item 238737, 1 Unstable Trigger, 1 Thorium Tube
+1226209	Tinkerbox: Magnetic Displacement	2596	SEASON OF DISCOVERY	238736		270	290	238737:1,10560:1,4387:2	238785:		in the Season of Discovery group; teaching item looks unused	1 item 238737, 1 Unstable Trigger, 2 Iron Strut
+1226210	Tinker: Teleport	2596	SEASON OF DISCOVERY			280	285	238737:1,16006:1,15994:1	238786:		in the Season of Discovery group; no crafted item; teaching item looks unused	1 item 238737, 1 Delicate Arcanite Converter, 1 Thorium Widget
+1226211	Tinker: Nitro Boosts	2596	SEASON OF DISCOVERY			280	285	238737:1,16006:1,16000:1	238787:		in the Season of Discovery group; no crafted item; teaching item looks unused	1 item 238737, 1 Delicate Arcanite Converter, 1 Thorium Tube
+1226212	Tinker: Magnetic Displacement	2596	SEASON OF DISCOVERY			280	285	238737:1,16006:1,4387:2	238788:		in the Season of Discovery group; no crafted item; teaching item looks unused	1 item 238737, 1 Delicate Arcanite Converter, 2 Iron Strut
+1226213	Semisafe Transporter: New Avalon	2596	SEASON OF DISCOVERY	238781		305	305	16006:1,18631:2,10560:1,10561:2,10588:2,12811:1	238789:300	Schematic: Semisafe Transporter: New Avalon	in the Season of Discovery group	1 Delicate Arcanite Converter, 2 Truesilver Transformer, 1 Unstable Trigger, 2 Mithril Casing, 2 Goblin Rocket Helmet, 1 Righteous Orb
+1228088	Pop-Up Shrub	2596	SEASON OF DISCOVERY	237023	Pop-Up Shrub	255	260	15994:1,10560:1,4382:1	239222:250	Schematic: Pop-Up Shrub	in the Season of Discovery group	1 Thorium Widget, 1 Unstable Trigger, 1 Bronze Framework
+1230656	Reagent Bot	2529	Camping	279950	Reagent Bot	20	20	4359:1,4361:1				1 Handful of Copper Bolts, 1 Copper Tube
+1249634	Sandpaper	2515	Parts	249432	Sandpaper	130	155	249425:2,2996:1				2 Bauxite, 1 Bolt of Linen Cloth
+1263034	Repair Bot	2529	Camping	279949	Repair Bot	140	140	4375:2,4371:1,4234:1	273092:140	Blueprint: Repair Bot		2 Whirring Bronze Gizmo, 1 Bronze Tube, 1 Heavy Leather
+1263083	Anarchist's Workbench	2529	Camping	279989	Anarchist's Workbench	300	300	273129:1,15994:2	273117:300	Blueprint: Anarchist's Workbench		1 Essence of Anarchy, 2 Thorium Widget
+1266893	SAF-T Tabs	2515	Parts	260784	SAF-T Tabs	25	30	2589:1,249409:1	264201:25	Schematic: SAF-T Tabs		1 Linen Cloth, 1 Cerulean Dye
+1266905	SAF-T Dynamite	2516	Explosives	260792	SAF-T Dynamite	25	35	4357:2,2589:1	264202:25	Schematic: SAF-T Dynamite		2 Rough Blasting Powder, 1 Linen Cloth
+1266906	SAF-T Copper Bomb	2516	Explosives	260793	SAF-T Copper Bomb	55	65	2840:1,4359:1,4357:2,2589:1,260784:2	264203:55	Schematic: SAF-T Copper Bomb		1 Copper Bar, 1 Handful of Copper Bolts, 2 Rough Blasting Powder, 1 Linen Cloth, 2 SAF-T Tabs
+1266907	EZ-Thro Wrap	2515	Parts	260794	EZ-Thro Wrap	100	105	2592:1,249410:1	264204:100	Schematic: EZ-Thro Wrap		1 Wool Cloth, 1 Sulfuric Acid
+1266908	EZ-Thro Copper Bomb XL	2516	Explosives	260795	EZ-Thro Copper Bomb XL	130	180	2840:3,4364:4,4404:1,260794:1	264205:130	Schematic: EZ-Thro Copper Bomb XL		3 Copper Bar, 4 Coarse Blasting Powder, 1 Silver Contact, 1 EZ-Thro Wrap
+1266909	No Slip SAF-T Padding	2515	Parts	260796	No Slip SAF-T Padding	145	150	4234:1,249430:1	264206:145	Schematic: No Slip SAF-T Padding		1 Heavy Leather, 1 Magenta Dye
+1266910	SAF-T Bronze Bomb	2516	Explosives	260797	SAF-T Bronze Bomb	145	195	4364:4,2841:2,4404:1,2592:1,260796:1	264207:145	Schematic: SAF-T Bronze Bomb		4 Coarse Blasting Powder, 2 Bronze Bar, 1 Silver Contact, 1 Wool Cloth, 1 No Slip SAF-T Padding
+1266911	SAF-T Jumbo Dynamite	2516	Explosives	260798	SAF-T Jumbo Dynamite	150	170	4377:2,2592:1,260796:1	264208:150	Schematic: SAF-T Jumbo Dynamite		2 Heavy Blasting Powder, 1 Wool Cloth, 1 No Slip SAF-T Padding
+1266912	SAF-T Bell	2515	Parts	260799	SAF-T Bell	175	180	2841:2,249432:1	264209:175	Schematic: SAF-T Bell		2 Bronze Bar, 1 Sandpaper
+1266913	Shafety Sheep	2516	Explosives	260800	Shafety Sheep	200	225	4382:1,4375:1,4377:2,2592:2,260799:1	264210:175	Schematic: Shafety Sheep		1 Bronze Framework, 1 Whirring Bronze Gizmo, 2 Heavy Blasting Powder, 2 Wool Cloth, 1 SAF-T Bell
+1266914	EZ-Thro Fireproof Fuse	2515	Parts	260801	EZ-Thro Fireproof Fuse	190	195	4404:1,249428:1	264211:190	Schematic: EZ-Thro Fireproof Fuse		1 Silver Contact, 1 Pristine Hide
+1266915	EZ-Thro Bronze Mortar	2516	Explosives	260802	EZ-Thro Bronze Mortar	210	230	4371:4,4387:1,4377:4,2319:4,260801:1	264212:190	Schematic: EZ-Thro Bronze Mortar		4 Bronze Tube, 1 Iron Strut, 4 Heavy Blasting Powder, 4 Medium Leather, 1 EZ-Thro Fireproof Fuse
+1266916	EZ-Thro Grenade	2516	Explosives	260803	EZ-Thro Grenade	200	240	3575:1,4377:1,4306:1,260801:1	264213:200	Schematic: EZ-Thro Grenade		1 Iron Bar, 1 Heavy Blasting Powder, 1 Silk Cloth, 1 EZ-Thro Fireproof Fuse
+1266917	SAF-T Casing	2515	Parts	260804	SAF-T Casing	215	220	10561:1,4234:1	264214:215	Schematic: SAF-T Casing		1 Mithril Casing, 1 Heavy Leather
+1266918	SAF-T Bomb	2516	Explosives	260805	SAF-T Bomb	215	245	3575:3,4377:3,4404:1,260804:1	264215:215	Schematic: SAF-T Bomb		3 Iron Bar, 3 Heavy Blasting Powder, 1 Silver Contact, 1 SAF-T Casing
+1266919	Emergency Field Cloak	2520	Gadgets	260806	Emergency Field Cloak	245	265	4397:1,260804:1	264216:225	Schematic: Emergency Field Cloak		1 Gnomish Cloaking Device, 1 SAF-T Casing
+1266920	Compact Critter Carrier	2519	Devices	260807	Compact Critter Carrier	230	235	4234:10,10559:10,11175:2,10558:1	264217:225	Schematic: Compact Critter Carrier		10 Heavy Leather, 10 Mithril Tube, 2 Greater Nether Essence, 1 Gold Power Core
+1266921	EZ-Thro Tru-Trigger	2515	Parts	260808	EZ-Thro Tru-Trigger	240	245	6037:1,249431:1	264218:240	Schematic: EZ-Thro Tru-Trigger		1 Truesilver Bar, 1 Viridian Dye
+1266922	Tru-Trigger Frag Bomb	2516	Explosives	260809	Tru-Trigger Frag Bomb	240	280	10561:1,10560:1,10505:1,260808:1	264219:240	Schematic: Tru-Trigger Frag Bomb		1 Mithril Casing, 1 Unstable Trigger, 1 Solid Blasting Powder, 1 EZ-Thro Tru-Trigger
+1266923	SAF-T Disposable Parachute	2520	Gadgets	260810	SAF-T Disposable Parachute	270	290	10518:1,260804:1	264220:250	Schematic: SAF-T Disposable Parachute		1 Parachute Cloak, 1 SAF-T Casing
+1266924	Gnomish Army Knife	2519	Devices	260811	Gnomish Army Knife	250	255	10561:1,10558:1,15994:2	264221:250	Schematic: Gnomish Army Knife		1 Mithril Casing, 1 Gold Power Core, 2 Thorium Widget
+1266925	Loot-A-Rang	2519	Devices	260812	Loot-A-Rang	275	280	12359:5,16203:5	264222:275	Schematic: Loot-A-Rang		5 Thorium Bar, 5 Greater Eternal Essence
+1266926	SAF-T Tube	2515	Parts	260813	SAF-T Tube	275	280	12359:1,249726:1	264223:275	Schematic: SAF-T Tube		1 Thorium Bar, 1 Azerothium Bar
+1266927	SAF-T Clever Dynamite	2516	Explosives	260814	SAF-T Clever Dynamite	275	295	15992:2,14047:3,260813:1	264224:275	Schematic: SAF-T Clever Dynamite		2 Dense Blasting Powder, 3 Runecloth, 1 SAF-T Tube
+1266928	EZ-Thro Shell	2515	Parts	260815	EZ-Thro Shell	285	290	12359:2,249429:1	264225:285	Schematic: EZ-Thro Shell		2 Thorium Bar, 1 Pristine Scale
+1266929	EZ-Thro Thorium Grenade	2516	Explosives	260816	EZ-Thro Thorium Grenade	285	305	15994:1,12359:3,15992:3,14047:3,260815:1	264226:285	Schematic: EZ-Thro Thorium Grenade		1 Thorium Widget, 3 Thorium Bar, 3 Dense Blasting Powder, 3 Runecloth, 1 EZ-Thro Shell
+1266930	EZ-Thro Dark Bomb	2516	Explosives	260817	EZ-Thro Dark Bomb	320	340	15994:2,11371:1,15992:3,14047:3,260815:1	264227:300	Schematic: EZ-Thro Dark Bomb		2 Thorium Widget, 1 Dark Iron Bar, 3 Dense Blasting Powder, 3 Runecloth, 1 EZ-Thro Shell
+1266931	EZ-Thro Mana Bomb	2516	Explosives	260818	EZ-Thro Mana Bomb	320	340	16006:1,12359:3,14047:1,260815:1	264228:300	Schematic: EZ-Thro Mana Bomb		1 Delicate Arcanite Converter, 3 Thorium Bar, 1 Runecloth, 1 EZ-Thro Shell
+1266932	EZ-Thro Field Transporter: Gadgetzan	2518	Consumable Devices	260819	EZ-Thro Field Transporter: Gadgetzan	320	340	18986:1,260815:1	264229:300	Schematic: EZ-Thro Field Transporter: Gadgetzan		1 Ultrasafe Transporter: Gadgetzan, 1 EZ-Thro Shell
+1266933	SAF-T Emergency Ripper: Everlook	2518	Consumable Devices	260820	SAF-T Emergency Ripper: Everlook	320	340	18984:1,260813:2	264230:300	Schematic: SAF-T Emergency Ripper: Everlook		1 Dimensional Ripper - Everlook, 2 SAF-T Tube
+1266934	EZ and SAF Field Transporter: Mt. Hyjal	2518	Consumable Devices	260821	EZ and SAF Field Transporter: Mt. Hyjal	320	340	260823:1,260815:1,260813:1	264231:300	Schematic: EZ and SAF Field Transporter: Mt. Hyjal		1 Dimensional Transporter - Mt. Hyjal, 1 EZ-Thro Shell, 1 SAF-T Tube
+1266935	Ultrasafe Rechargeable Battery	2518	Consumable Devices	260822	Ultrasafe Rechargeable Battery	320	340	249410:2,249426:1,249431:1,12359:2,3860:1,248822:1	264232:300	Schematic: Ultrasafe Rechargeable Battery		2 Sulfuric Acid, 1 Pitchblende, 1 Viridian Dye, 2 Thorium Bar, 1 Mithril Bar, 1 Death Lotus
+1266936	Dimensional Transporter - Mt. Hyjal	2519	Devices	260823	Dimensional Transporter - Mt. Hyjal	320	340	3860:10,18631:1,7075:4,7082:4,251290:2	264233:300	Schematic: Dimensional Transporter: Mt. Hyjal		10 Mithril Bar, 1 Truesilver Transformer, 4 Core of Earth, 4 Essence of Air, 2 Legionite Bar
+1266937	Gnomish Poultryizer	2520	Gadgets	260824	Gnomish Poultryizer	320	340	16204:10,14344:2,249726:2,251290:2	264234:300	Schematic: Gnomish Poultryizer		10 Illusion Dust, 2 Large Brilliant Shard, 2 Azerothium Bar, 2 Legionite Bar
+1266938	Ultralight Goblin Glider	2520	Gadgets	260825	Ultralight Goblin Glider	320	340	249431:2,249726:2,249429:8,12359:6	264235:300	Schematic: Ultralight Goblin Glider		2 Viridian Dye, 2 Azerothium Bar, 8 Pristine Scale, 6 Thorium Bar
+1266939	Gnomish Weather Machine	2519	Devices	260826	Gnomish Weather Machine NYI	320	340	7076:2,7078:2,7082:2,7080:2,248822:2	264236:300	Schematic: Gnomish Weather Machine		2 Essence of Earth, 2 Essence of Fire, 2 Essence of Air, 2 Essence of Water, 2 Death Lotus
+1266940	Stealthman 52	2520	Gadgets	260827	Stealthman 52	320	340	15994:2,16204:2,15992:2	264237:300	Schematic: Stealthman 52		2 Thorium Widget, 2 Illusion Dust, 2 Dense Blasting Powder
+1266941	SAF-T Nitro Boosts	2518	Consumable Devices	260828	SAF-T Nitro Boosts	320	340	238787:1,260813:2	264238:300	Schematic: SAF-T Nitro Boosts		1 item 238787, 2 SAF-T Tube
+1266942	EZ-Thro Magnetic Displacer	2518	Consumable Devices	260829	EZ-Thro Magnetic Displacer	320	340	238788:1,260815:1	264239:300	Schematic: EZ-Thro Magnetic Displacer		1 item 238788, 1 EZ-Thro Shell
+1266943	SAF-T Teleport	2518	Consumable Devices	260830	SAF-T Teleport	320	340	238786:1,260813:2	264240:300	Schematic: SAF-T Teleport		1 item 238786, 2 SAF-T Tube
+1277782	Moongazer's Lens	2515	Parts	266147	Moongazer's Lens	315	315	266141:1,16006:12,16000:4,7191:5	266135:300	Schematic: Moongazer's Lens		1 Radiant Power Crystal, 12 Delicate Arcanite Converter, 4 Thorium Tube, 5 Fused Wiring
+1286792	Centaur Banner Deployment Device	2519	Devices	269900	Centaur Banner Deployment Device	190	205	4387:6,4389:2,10558:4,4234:30	269901:190	Schematic: Centaur Banner Deployment Device		6 Iron Strut, 2 Gyrochronatom, 4 Gold Power Core, 30 Heavy Leather
+1286796	Hoof-Shaped Foot Pedal	2518	Consumable Devices	269902	Hoof-Shaped Foot Pedal	150	160	4387:3,4382:2,4389:1,10558:1,4234:4	269903:140	Schematic: Hoof-Shaped Foot Pedal		3 Iron Strut, 2 Bronze Framework, 1 Gyrochronatom, 1 Gold Power Core, 4 Heavy Leather
+1293088	9-60 Battery Pack	2518	Consumable Devices	274048		125	145	249409:1,249391:1,3575:1	274049:		teaching item looks unused	1 Cerulean Dye, 1 Pyrite, 1 Iron Bar
+1293849	Swiftfeather Arrow	2528	Ammunition	274387	Swiftfeather Arrow	310	320	251291:8,17056:5,7069:1	274389:300	Schematic: Swiftfeather Arrow		8 Heavy Thorium Bar, 5 Light Feather, 1 Elemental Air
+1293850	Swiftstrike Shot	2528	Ammunition	274388	Swiftstrike Shot	310	320	251291:8,12365:8,7067:1	274390:300	Schematic: Swiftstrike Shot		8 Heavy Thorium Bar, 8 Dense Stone, 1 Elemental Earth
+1302161	Harvester Override Signalcaster	2518	Consumable Devices	277132	Harvester Override Signalcaster	65	80	255007:4,4363:2,4405:1	277470:65	Schematic: Harvester Override Signalcaster		4 Golem Isospring, 2 Copper Modulator, 1 Crude Scope
+1306546	SAF-T Ultra Precision Scope	2527	Scopes	279272	SAF-T Ultra Precision Scope	310	325	251290:1,251291:12	279321:300	Schematic: SAF-T Ultra Precision Scope		1 Legionite Bar, 12 Heavy Thorium Bar
+1306547	Hyper Deluxe Sniper Rifle Mk XVII	2526	Ranged Weapons	279273	Hyper Deluxe Sniper Rifle Mk XVII	310	325	274030:4,251290:2,251291:10,12800:1	279322:300	Schematic: Hyper Deluxe Sniper Rifle Mk XVII		4 Malleable Essence of Nature, 2 Legionite Bar, 10 Heavy Thorium Bar, 1 Azerothian Diamond
+1308178	Whimsical Waistwrap	2520	Gadgets	280306	Whimsical Waistwrap	180	185	4382:2,4375:1,4305:2	280321:175	Schematic: Whimsical Waistwrap		2 Bronze Framework, 1 Whirring Bronze Gizmo, 2 Bolt of Silk Cloth
+1308179	Gizmo Girdle	2520	Gadgets	280307	Gizmo Girdle	180	185	4375:2,4382:1,2319:4	280322:175	Schematic: Gizmo Girdle		2 Whirring Bronze Gizmo, 1 Bronze Framework, 4 Medium Leather
+1308180	Clanking Cord	2520	Gadgets	280308	Clanking Cord	180	185	4371:2,4363:1,2319:4	280323:175	Schematic: Clanking Cord		2 Bronze Tube, 1 Copper Modulator, 4 Medium Leather
+1308182	Serrated Strap	2520	Gadgets	280309		180	185	4363:2,4371:1,3575:1	280324:175	Schematic: Serrated Strap		2 Copper Modulator, 1 Bronze Tube, 1 Iron Bar
+1308183	Floppy Goggles	2522	Cloth Headgear	280310	Floppy Goggles	205	210	5507:1,4389:1,4339:2	280325:200	Schematic: Floppy Goggles		1 Ornate Spyglass, 1 Gyrochronatom, 2 Bolt of Mageweave
+1308184	Bent Goggles	2523	Leather Headgear	280311	Bent Goggles	205	210	5507:1,4389:1,4234:8	280326:200	Schematic: Bent Goggles		1 Ornate Spyglass, 1 Gyrochronatom, 8 Heavy Leather
+1308185	Stuckbutton Goggles	2524	Mail Headgear	280312	Stuckbutton Goggles	205	210	5507:1,4389:1,4234:8	280327:200	Schematic: Stuckbutton Goggles		1 Ornate Spyglass, 1 Gyrochronatom, 8 Heavy Leather
+1308186	Dented Goggles	2525	Plate Headgear	280313	Dented Goggles	205	210	5507:1,4389:1,3860:2	280328:200	Schematic: Dented Goggles		1 Ornate Spyglass, 1 Gyrochronatom, 2 Mithril Bar
+1317270	Unsanctified Grenade	2516	Explosives	284869	Unsanctified Grenade	280	300	18631:1,12359:1,15992:3,14047:2	284870:260	Schematic: Unsanctified Grenade		1 Truesilver Transformer, 1 Thorium Bar, 3 Dense Blasting Powder, 2 Runecloth
+1317958	Satchel of Copper Bombs	2526	Ranged Weapons	285275	Satchel of Copper Bombs	90	95	4360:20,2318:6,4359:4	285285:85	Schematic: Satchel of Copper Bombs		20 Rough Copper Bomb, 6 Light Leather, 4 Handful of Copper Bolts
+1317959	Satchel of Bronze Bombs	2526	Ranged Weapons	285276	Satchel of Bronze Bombs	170	175	4380:20,2319:6,4375:1	285286:165	Schematic: Satchel of Bronze Bombs		20 Big Bronze Bomb, 6 Medium Leather, 1 Whirring Bronze Gizmo
+1317960	Satchel of Iron Bombs	2526	Ranged Weapons	285277	Satchel of Iron Bombs	235	240	4394:20,4304:6,4389:1	285287:230	Schematic: Satchel of Iron Bombs		20 Big Iron Bomb, 6 Thick Leather, 1 Gyrochronatom
+1317961	Satchel of Dark Iron Bombs	2526	Ranged Weapons	285278	Satchel of Dark Iron Bombs	290	295	16005:20,8170:6,10560:1	285288:285	Schematic: Satchel of Dark Iron Bombs		20 Dark Iron Bomb, 6 Rugged Leather, 1 Unstable Trigger
+1319154	Small Purple Rocket	2517	Fireworks	21560	Small Purple Rocket	125	150	4364:1,2319:1	286076:125	Schematic: Small Purple Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+1319155	Small White Rocket	2517	Fireworks	21561	Small White Rocket	125	150	4364:1,2319:1	286077:125	Schematic: Small White Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+1319156	Small Yellow Rocket	2517	Fireworks	21562	Small Yellow Rocket	125	150	4364:1,2319:1	286078:125	Schematic: Small Yellow Rocket		1 Coarse Blasting Powder, 1 Medium Leather
+1319157	Large Purple Rocket	2517	Fireworks	21591	Large Purple Rocket	175	200	4377:1,4234:1	286079:175	Schematic: Large Purple Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+1319158	Large White Rocket	2517	Fireworks	21593	Large White Rocket	175	200	4377:1,4234:1	286080:175	Schematic: Large White Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+1319159	Large Yellow Rocket	2517	Fireworks	21595	Large Yellow Rocket	175	200	4377:1,4234:1	286081:175	Schematic: Large Yellow Rocket		1 Heavy Blasting Powder, 1 Heavy Leather
+1319160	Purple Rocket Cluster	2517	Fireworks	21575	Purple Rocket Cluster	225	250	10505:1,4304:1	286082:225	Schematic: Purple Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+1319161	White Rocket Cluster	2517	Fireworks	21577	White Rocket Cluster	225	250	10505:1,4304:1	286083:225	Schematic: White Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+1319162	Yellow Rocket Cluster	2517	Fireworks	21578	Yellow Rocket Cluster	225	250	10505:1,4304:1	286084:225	Schematic: Yellow Rocket Cluster		1 Solid Blasting Powder, 1 Thick Leather
+1319163	Large Purple Rocket Cluster	2517	Fireworks	21717	Large Purple Rocket Cluster	275	285	15992:1,8170:1	286085:275	Schematic: Large Purple Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather
+1319164	Large White Rocket Cluster	2517	Fireworks	21719	Large White Rocket Cluster	275	285	15992:1,8170:1	286086:275	Schematic: Large White Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather
+1319165	Large Yellow Rocket Cluster	2517	Fireworks	21720	Large Yellow Rocket Cluster	275	285	15992:1,8170:1	286087:275	Schematic: Large Yellow Rocket Cluster		1 Dense Blasting Powder, 1 Rugged Leather

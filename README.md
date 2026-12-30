@@ -2,14 +2,15 @@
 
 A codex for professions in World of Warcraft: Forever. It shows the recipes your character has not learned, and where to get them, inside the game's own professions window.
 
-**Status:** early development. First Aid only. 25 of its 30 recipes have a source, most of them not yet checked in game.
+**Status:** early development. All professions with recipes: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Herbalism, Leatherworking, Mining, Skinning and Tailoring. Many sources are missing or not yet checked in game: see [data/INCOMPLETE.md](data/INCOMPLETE.md).
 
 ## What it does
 
 - **Unlearned section** at the bottom of the recipe list. Click a recipe to see its materials and how many you have.
 - **Search** in the game's own search box also finds unlearned recipes, by name, material or item level (`52`, `30-40`, `~35`).
 - **Source field** below the materials: the item that teaches the recipe, and where your faction can get it.
-- `/formularium` (or `/fm`) prints a summary of the data.
+- `/formularium` (or `/fm`) prints a summary of the data for your professions.
+- Only the data of your character's professions stays in memory. After learning a new profession, type `/reload` once.
 
 ## How the data works
 
@@ -19,6 +20,8 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 | `data/recipes/` | Recipes from the game files | `build-recipes.sh` only |
 | `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh` |
 | `data/sources/` | Where recipes are obtained, and how we know | `add-source.sh`, `import-sources.py` after confirmation, or hand for corrections |
+| `data/open/` | Sources found in a dataset but not accepted yet, if there are any | `import-sources.py` only |
+| `data/INCOMPLETE.md` | **Everything that is still missing or doubtful** | `list-incomplete.py` only |
 | `Formularium/Data/` | **The readable overview**, and the data the addon loads | `generate-lua.sh` only |
 
 Game tables come from [wago.tools](https://wago.tools). They describe recipes but not who teaches, sells or drops them, so sources are recorded separately, each with its origin, game build and date. An unknown source stays unknown.
@@ -32,6 +35,7 @@ bash tools/fetch-db2.sh 1.60.1.71619
 bash tools/build-recipes.sh 1.60.1.71619
 bash tools/generate-lua.sh
 bash tools/check-coverage.sh
+python tools/list-incomplete.py
 bash tools/test.sh
 ```
 

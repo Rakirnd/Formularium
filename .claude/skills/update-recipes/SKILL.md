@@ -19,14 +19,16 @@ Run everything from the repository root in Git Bash.
    If the build is not available yet, say so and stop. Do not use another build in its place.
 3. **Read the report** and summarise it for the user:
    - `added`, `removed`, `changed`: what the patch did.
-   - `review`: looks unused. Ask the user whether to include or exclude it, giving the reason shown. Never decide for them. Record the answer:
+   - `review`: looks unused. If the reason is the Season of Discovery group, exclude it: the user decided that for all of them. For the others: Ask the user whether to include or exclude it, giving the reason shown. Never decide for them. Record the answer:
      ```bash
      bash tools/review-recipe.sh <profession> <recipe id> <include|exclude> "<reason>"
      ```
+     Several IDs can be given at once, separated by commas. `undecided` means all that are left. Start the reason with "Exists" if the user knows the recipe from the game: it is then no longer listed as not confirmed.
    - `orphan`: a recorded source whose recipe is gone. Report it. Do not delete it unless the user says so.
 4. **Generate the addon data and test:**
    ```bash
    bash tools/generate-lua.sh
+   python tools/list-incomplete.py
    bash tools/test.sh
    ```
 5. **Finish** with the build, the counts, anything undecided, and the next step: `/reload` in game, then `/formularium`.

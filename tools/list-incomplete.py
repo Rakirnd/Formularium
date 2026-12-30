@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Writes data/INCOMPLETE.md: everything in the knowledge base that is still to be solved.
+
+Usage: list-incomplete.py [--check]     (--check only says whether the file is up to date)
+"""
+import csv
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(os.environ.get("FORMULARIUM_ROOT", Path(__file__).resolve().parent.parent))
+DATA = ROOT / "data"
+
+
+def read_tsv(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8", newline="") as file:
+        lines = (line for line in file if not line.startswith("#"))
+        return list(csv.DictReader(lines, delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+def section(title, note, lines):
+    return [f"### {title} ({len(lines)})", "", note, "", *(f"- {line}" for line in lines), ""] if lines else []
+
+
+def profession(slug, name, decisions, reasons):
+    recipes, undecided, doubtful = {}, [], []
+    for row in read_tsv(DATA / "recipes" / f"{slug}.tsv"):
+        decision = decisions.get((slug, row["recipe_id"]), "" if row["flag"] else "include")
+        if decision == "include":
+            recipes[row["recipe_id"]] = row
+            # A reason that starts with "Exists" means that someone knows it from the game
+            if row["flag"] and not reasons.get((slug, row["recipe_id"]), "").startswith("Exists"):
+                doubtful.append(row)
+        elif not decision:
+            undecided.append(f"{row['name'] or 'unnamed'} ({row['recipe_id']}): {row['flag']}")
+
+    by_recipe = {key: [] for key in recipes}
+    for source in read_tsv(DATA / "sources" / f"{slug}.tsv"):
+        if source["recipe_id"] in by_recipe:
+            by_recipe[source["recipe_id"]].append(source)
+    waiting = [row for row in read_tsv(DATA / "open" / f"{slug}.tsv") if row["recipe_id"] in recipes]
+
+    missing, assumed, one_side, details, unchecked, total = [], [], [], [], 0, 0
+    for key, recipe in recipes.items():
+        label = f"{recipe['name']} ({key})"
+        sources = by_recipe[key]
+        sides = {source["faction"] for source in sources}
+        if not sources:
+            missing.append(label + (f", taught by {recipe['teach_names'].strip('; ')}" if recipe["teach_names"] else ""))
+        elif len(sides) == 1 and "Both" not in sides:
+            one_side.append(f"{label}: {sides.pop()} only")
+        gaps = {}
+        for source in sources:
+            total += 1
+            unchecked += "not reviewed" in source["origin"] or "not checked" in source["origin"]
+            kind = source["type"]
+            if "assumed Both" in source["origin"]:
+                assumed.append(f"{label}: {kind} {source['name'] or source['zone']}".rstrip())
+            lacks = []
+            if kind in ("vendor", "quest", "object") and not source["name"]:
+                lacks.append("name")
+            if kind == "vendor" and not source["price_copper"]:
+                lacks.append("price")
+            if kind == "trainer" and not source["name"]:
+                lacks.append("trainer names and places")
+            elif kind not in ("automatic", "world", "other") and not source["zone"]:
+                lacks.append("zone and coordinates")
+            elif kind in ("vendor", "quest") and not source["x"]:
+                lacks.append("coordinates")
+            if lacks:
+                gaps.setdefault(", ".join(lacks), []).append(source["name"] or (f"{kind} {source['id']}" if source["id"] else kind))
+        if gaps:
+            details.append(f"{label}: " + "; ".join(
+                lack if names == ["trainer"] else f"{lack} ({', '.join(names)})" for lack, names in gaps.items()))
+
+    # A recorded source makes it likely that the recipe exists
+    doubtful = [f"{row['name'] or 'unnamed'} ({row['recipe_id']}): {row['flag']}"
+                + (", but has a source" if by_recipe[row["recipe_id"]] else "") for row in doubtful]
+
+    lines = [f"## {name}", "",
+             f"{len(recipes)} recipes in the addon, {len(recipes) - len(missing)} with a source. "
+             f"{unchecked} of {total} sources have not been checked in game.", ""]
+    lines += section("Undecided recipes", "Not in the addon until someone confirms that they exist in the game.", undecided)
+    lines += section("Not confirmed to exist", "In the addon, but the game files suggest that they may be unused.", doubtful)
+    lines += section("No source", "The addon says that the source is unknown.", missing)
+    lines += section("Faction assumed", "In the addon for both factions, because the real one is not known.", assumed)
+    lines += section("Source not accepted yet", "Found in a dataset, but not in the addon.",
+                     [f"{row['recipe']} ({row['recipe_id']}): {row['type']} {row['name']}, {row['zone'] or 'no zone'}" for row in waiting])
+    lines += section("Source for one faction only", "May be right, or the other faction's source is missing.", one_side)
+    lines += section("Missing details", "In the addon, but something about the source is not known.", details)
+    return lines
+
+
+def main():
+    review = read_tsv(DATA / "review.tsv")
+    decisions = {(row["profession"], row["recipe_id"]): row["decision"] for row in review}
+    reasons = {(row["profession"], row["recipe_id"]): row["reason"] for row in review}
+    lines = ["# Incomplete records", "",
+             "Written by `tools/list-incomplete.py`. Do not edit: solve an entry with `/add-source` or "
+             "`review-recipe.sh`, then run the script again.", ""]
+    for row in read_tsv(DATA / "professions.tsv"):
+        lines += profession(row["slug"], row["name"], decisions, reasons)
+    text = "\n".join(lines).rstrip() + "\n"
+    target = DATA / "INCOMPLETE.md"
+    if "--check" in sys.argv[1:]:
+        if not target.exists() or target.read_text(encoding="utf-8") != text:
+            sys.exit("ERROR: data/INCOMPLETE.md is out of date. Run tools/list-incomplete.py.")
+        return
+    with open(target, "w", encoding="utf-8", newline="\n") as file:
+        file.write(text)
+    print(f"Wrote {target}")
+
+
+if __name__ == "__main__":
+    main()

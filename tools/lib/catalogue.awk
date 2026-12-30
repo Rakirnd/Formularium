@@ -70,6 +70,7 @@ END {
         if (!(spell in reagents)) continue # profession ranks and passive skills
         flag = ""
         if (looks_unused(spell_name[spell])) flag = "recipe name looks unused"
+        if (category_name[category[spell]] == "SEASON OF DISCOVERY") flag = flag (flag == "" ? "" : "; ") "in the Season of Discovery group"
         out = (spell in output) ? output[spell] : ""
         if (out + 0 == 0) out = ""
         if (out == "" && needs_output) flag = flag (flag == "" ? "" : "; ") "no crafted item"

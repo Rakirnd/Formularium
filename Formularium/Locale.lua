@@ -3,6 +3,7 @@ local _, ns = ...
 -- Every text of the addon that the game does not already supply in the player's language
 ns.L = {
     SUMMARY = "%s: %s, %d recipes, %d with a known %s source (game build %s)",
+    RELOAD_NEEDED = "%s: type /reload to see the unlearned recipes of %s.",
 
     SOURCE = "Source:",
     SOURCE_MORE = "%d more",
@@ -16,6 +17,8 @@ ns.L = {
         trainer = "Trainer",
         vendor = "Vendor",
         drop = "Drop",
+        world = "Dropped by various creatures",
+        object = "Found in",
         quest = "Quest",
         automatic = "Learned automatically",
     },

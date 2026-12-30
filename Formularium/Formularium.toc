@@ -1,13 +1,25 @@
 ## Interface: 16001
 ## Title: Formularium
 ## Notes: A codex for professions: which recipes exist and where to get them.
-## Version: 0.2.2
+## Author: Yearberry
+## Version: 0.3.0
 ## Category: Professions
 ## X-License: GPL-3.0-or-later
 ## IconTexture: Interface\Icons\INV_Scroll_04
 
 Locale.lua
 Data\FirstAid.lua
+Data\Cooking.lua
+Data\Fishing.lua
+Data\Alchemy.lua
+Data\Blacksmithing.lua
+Data\Enchanting.lua
+Data\Engineering.lua
+Data\Herbalism.lua
+Data\Leatherworking.lua
+Data\Mining.lua
+Data\Skinning.lua
+Data\Tailoring.lua
 Data.lua
 Search.lua
 UnlearnedList.lua

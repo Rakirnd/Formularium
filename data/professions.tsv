@@ -1,2 +1,13 @@
 slug	name	skill_line	lua_name	needs_output
 first-aid	First Aid	129	FirstAid	1
+cooking	Cooking	185	Cooking	1
+fishing	Fishing	356	Fishing	1
+alchemy	Alchemy	171	Alchemy	1
+blacksmithing	Blacksmithing	164	Blacksmithing	1
+enchanting	Enchanting	333	Enchanting	0
+engineering	Engineering	202	Engineering	1
+herbalism	Herbalism	182	Herbalism	1
+leatherworking	Leatherworking	165	Leatherworking	1
+mining	Mining	186	Mining	1
+skinning	Skinning	393	Skinning	1
+tailoring	Tailoring	197	Tailoring	1

@@ -13,13 +13,14 @@ Run everything from the repository root in Git Bash. The profession must already
    ```
    - "The dataset is for build ...": the catalogue and the dataset do not match. To use a newer dataset, find its newest commit for our build, tell the user, and change `DATASET_COMMIT` in the script.
    - A missing field means the format changed. Fix the script and its tests, do not work around it.
-2. **Show the user the list**: `new`, `conflict` and `disagree` lines, with the faction hints. Ask for all missing factions at once.
+2. **Show the user the list**: `new`, `conflict` and `disagree` lines, with the faction hints. Do not ask about missing factions: unknown means Both.
    - Hints come from ForeverDB or the quest data. They are not answers: the user decides.
    - On a conflict, our recorded source stays unless the user says otherwise.
-3. **Mark what the user confirmed** in `.cache/import/<profession>.tsv`: `yes` under `accept`, and the faction. Leave everything else as it is. Then:
+3. **Mark what the user confirmed** in `.cache/import/<profession>.tsv`: `yes` under `accept`, and the faction. For a long list that the user accepts as a whole, `--accept-hints` does this for every line, and marks an unknown faction as assumed Both. First check for vendors marked Both inside one faction's capital city. Lines without a yes are kept in `data/open/`. Then:
    ```bash
    python tools/import-sources.py <profession> --record
    bash tools/generate-lua.sh <profession>
+   python tools/list-incomplete.py
    bash tools/check-coverage.sh <profession>
    bash tools/test.sh
    ```

@@ -12,7 +12,7 @@ Run everything from the repository root in Git Bash.
    - Never fill a gap from memory or by guessing. Leave out what is not known.
    - **Always ask for coordinates** if they are missing: a planned map button needs them. If the user does not have them, record the source without.
    - Write the zone exactly as the game's map names it (for example "Arathi Highlands"), because the map ID is looked up by that name.
-   - If the faction is not clear, ask. On Wowhead, a green letter under "React" means friendly to that faction.
+   - If the faction is not known, use Both and add "faction unknown, assumed Both" to the origin. On Wowhead, a green letter under "React" means friendly to that faction.
    - Screenshots may be read from `D:\Games\World of Warcraft\_forever_\Screenshots`.
 2. **Find the recipe ID** by name. If several match, ask.
    ```bash
@@ -23,7 +23,7 @@ Run everything from the repository root in Git Bash.
    bash tools/add-source.sh --profession first-aid --recipe <id> --type <type> --faction <Alliance|Horde|Both> --origin "<where the user saw it>" --build <build> \
        --name "<npc>" --id <npc id> --zone "<zone>" --x <x> --y <y> --price <copper> --requires "<requirement>"
    ```
-   - Types: `trainer`, `vendor`, `drop`, `quest`, `automatic` (known without learning it), `other`.
+   - Types: `trainer`, `vendor`, `drop` (a creature, or a dungeon as the zone), `world` (many creatures, no name), `object` (such as a chest), `quest`, `automatic` (known without learning it), `other`.
    - Price is in copper: 1 gold = 10000, 1 silver = 100.
    - `--origin` says how we know, for example "Seen in game by the user" or "Wowhead, looked up by the user". No personal or character names.
    - Add one entry per place. A recipe can have several.
@@ -31,6 +31,7 @@ Run everything from the repository root in Git Bash.
 5. **Generate and confirm:**
    ```bash
    bash tools/generate-lua.sh <profession>
+   python tools/list-incomplete.py
    ```
    Repeat to the user what was recorded and what was left empty.
 

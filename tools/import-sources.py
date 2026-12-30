@@ -5,18 +5,23 @@ Usage:
   import-sources.py <profession> [--cross-check] [--commit SHA]
       Compares the dataset with our data and writes the new sources to
       .cache/import/<profession>.tsv, for the user to confirm.
+  import-sources.py <profession> --accept-hints
+      Says "yes" to every line of that file. Without a faction or a hint for it, the faction
+      becomes Both, and the origin says that this is assumed.
   import-sources.py <profession> --record
-      Records the lines of that file that say "yes" under "accept", through add-source.sh.
+      Records the lines that say "yes" under "accept", all of them or none. The others are
+      kept in data/open/<profession>.tsv, to be solved later.
 
---cross-check also compares with ForeverDB. Nothing of ForeverDB is written to a file in data/.
+--cross-check also compares with ForeverDB, and takes hints for the factions of vendors from it.
+Its leads are only shown, never written to a file in data/.
 """
 import argparse
+import collections
 import csv
+import datetime
 import json
 import os
 import re
-import shutil
-import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -33,6 +38,19 @@ DATASET_URL = "https://raw.githubusercontent.com/Danpiel/foreverdata/{}/{}"
 CHECK_COMMIT = "818581c81bffb63c8b1090e037a2f58b2f5c4250"
 CHECK_URL = "https://raw.githubusercontent.com/foreverfraddons/forever-db/{}/ForeverDB/{}"
 CHECK_FILES = ["ForeverDB.lua"] + [f"ForeverDB_{i}.lua" for i in range(2, 8)]
+
+REVIEWED = "approved by the user, not checked in game"
+IN_BULK = "accepted in bulk, not reviewed one by one or checked in game"
+ASSUMED = "faction unknown, assumed Both"
+
+# Vendors here serve one side, whatever a hint says
+CAPITALS = {"Stormwind City": "Alliance", "Ironforge": "Alliance", "Darnassus": "Alliance",
+            "Orgrimmar": "Horde", "Thunder Bluff": "Horde", "Undercity": "Horde"}
+
+# Same rules as add-source.sh
+TYPES = {"trainer", "vendor", "drop", "world", "object", "quest", "automatic", "other"}
+FACTIONS = {"Alliance", "Horde", "Both"}
+FACTS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price", "requires"]
 
 STANDINGS = ["Hated", "Hostile", "Unfriendly", "Neutral", "Friendly", "Honored", "Revered", "Exalted"]
 COLUMNS = ["accept", "recipe_id", "recipe", "type", "name", "id", "zone", "x", "y", "faction",
@@ -82,16 +100,17 @@ class Dataset:
         path = download(DATASET_URL.format(commit, "professions.json"), folder / "professions.json")
         with open(path, encoding="utf-8") as file:
             self.data = json.load(file)
-        for field in ("build", "professions", "recipe_items", "npcs", "quests", "instances", "vendor_prices"):
+        for field in ("build", "professions", "recipe_items", "npcs", "quests", "instances", "vendor_prices",
+                      "objects", "recipe_instances"):
             if field not in self.data:
                 stop(f"the dataset has no field '{field}'. Its format has changed.")
         if self.data["build"] != build:
             stop(f"the dataset is for build {self.data['build']}, but our recipes are for {build}")
         found = [p for p in self.data["professions"] if p["id"] == line]
         if not found:
-            stop(f"the dataset has no {profession}")
-        self.recipes = {str(recipe["spell"]): recipe for recipe in found[0]["recipes"]}
-        self.origin = f"{DATASET}, commit {commit[:7]}, approved by the user, not checked in game"
+            print(f"The dataset has no {profession}. Nothing can be proposed.")
+        self.recipes = {str(recipe["spell"]): recipe for recipe in (found[0]["recipes"] if found else [])}
+        self.origin = f"{DATASET}, commit {commit[:7]}, {REVIEWED}"
         self.zones = read_table(build, "UiMap")
         self.items = read_table(build, "ItemSparse")
         self.factions = read_table(build, "Faction")
@@ -125,9 +144,12 @@ class Dataset:
         item = str(recipe.get("recipe_item", ""))
         for kind, *entry in self.data["recipe_items"].get(item, []):
             key = str(entry[0])
-            if kind == "v" or kind == "d":
-                npc = self.data["npcs"].get(key, {})
-                source = {"type": "vendor" if kind == "v" else "drop", "id": key,
+            if kind == "w":
+                # More creatures drop it than the dataset lists
+                source = {"type": "world"}
+            elif kind in ("v", "d", "o"):
+                npc = self.data["objects" if kind == "o" else "npcs"].get(key, {})
+                source = {"type": {"v": "vendor", "d": "drop", "o": "object"}[kind], "id": key,
                           "name": npc.get("name", ""), **self.place(npc)}
                 if kind == "v":
                     source["price"] = str(self.data["vendor_prices"].get(item, ""))
@@ -142,6 +164,11 @@ class Dataset:
                 print(f"skipped  {recipe['name']}: source kind '{kind}' is not supported yet")
                 continue
             result.append(source)
+        # Drops of a whole dungeon, unless one of its creatures is already named
+        for instance, _ in self.data["recipe_instances"].get(item, []):
+            zone = self.data["instances"][instance]["name"]
+            if not any(source.get("zone") == zone for source in result):
+                result.append({"type": "drop", "zone": zone})
         return result
 
 
@@ -191,9 +218,11 @@ def propose(args, profession, line):
     if not catalogue_path.exists():
         stop(f"no catalogue for '{args.profession}'")
     build = catalogue_path.read_text(encoding="utf-8").split("\n", 1)[0].removeprefix("# build ")
-    excluded = {row["recipe_id"] for row in read_tsv(ROOT / "data/review.tsv")
-                if row["profession"] == args.profession and row["decision"] == "exclude"}
-    catalogue = [row for row in read_tsv(catalogue_path) if row["recipe_id"] not in excluded]
+    decisions = {row["recipe_id"]: row["decision"] for row in read_tsv(ROOT / "data/review.tsv")
+                 if row["profession"] == args.profession}
+    # Doubtful recipes wait for a decision first
+    catalogue = [row for row in read_tsv(catalogue_path)
+                 if decisions.get(row["recipe_id"], "" if row["flag"] else "include") == "include"]
     recorded = {}
     for row in read_tsv(ROOT / "data/sources" / f"{args.profession}.tsv"):
         recorded.setdefault(row["recipe_id"], []).append(row)
@@ -207,8 +236,9 @@ def propose(args, profession, line):
         sources = dataset.sources(theirs, profession) if theirs else []
         for source in sources:
             same = [r for r in recorded.get(key, [])
-                    if r["type"] == source["type"] and r["name"] == source.get("name", "")]
-            label = " ".join(filter(None, [source["type"], source.get("name")]))
+                    if r["type"] == source["type"] and r["name"] == source.get("name", "")
+                    and (r["name"] or (r["id"], r["zone"]) == (source.get("id", ""), source.get("zone", "")))]
+            label = " ".join(filter(None, [source["type"], source.get("name") or source.get("zone")]))
             if same:
                 count += 1
                 conflict = [f"{field} {same[0][field]} / {source[field]}" for field in ("zone", "faction")
@@ -216,7 +246,10 @@ def propose(args, profession, line):
                 print(f"{'conflict' if conflict else 'recorded'} {key} {name}: {label}", *conflict)
                 continue
             if check and source["type"] == "vendor":
-                source["faction_hint"] = check.faction(source["id"])
+                hint = check.faction(source["id"])
+                if hint in ("", "Both"):
+                    hint = CAPITALS.get(source.get("zone"), hint)
+                source["faction_hint"] = hint
             rows.append({"recipe_id": key, "recipe": name, "origin": dataset.origin, "build": build, **source})
             print(f"new      {key} {name}: {label}")
         if not sources and key not in recorded:
@@ -236,33 +269,100 @@ def propose(args, profession, line):
     for ours in missing:
         print(f"nothing  {ours['recipe_id']} {ours['name']}" +
               (f" (taught by {ours['teach_names']})" if ours["teach_names"] else ""))
+    summarise(rows)
     target = CACHE / f"{args.profession}.tsv"
-    target.parent.mkdir(parents=True, exist_ok=True)
-    with open(target, "w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, COLUMNS, delimiter="\t", restval="", lineterminator="\n",
-                                quoting=csv.QUOTE_NONE, quotechar=None)
-        writer.writeheader()
-        writer.writerows(rows)
+    write_tsv(target, rows)
     print(f"{len(rows)} new, {count} already recorded, {len(missing)} recipes without a source. "
           f"Proposal: {target}")
 
 
+def write_tsv(path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, COLUMNS, delimiter="\t", restval="", lineterminator="\n",
+                                quoting=csv.QUOTE_NONE, quotechar=None)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def summarise(rows):
+    """Names each vendor, creature and quest once, by the faction it seems to be for."""
+    groups = collections.defaultdict(set)
+    for row in rows:
+        if row.get("name"):
+            faction = row.get("faction") or row.get("faction_hint") or "Unknown faction"
+            groups[faction, row["type"]].add(f"{row['name']} ({row.get('zone') or 'no zone'})")
+    for (faction, kind), names in sorted(groups.items()):
+        print(f"{faction}, {kind}: {', '.join(sorted(names))}")
+
+
+def accept_hints(args):
+    path = CACHE / f"{args.profession}.tsv"
+    rows = read_tsv(path)
+    for row in rows:
+        if row["accept"]:
+            continue
+        row["accept"] = "yes"
+        row["origin"] = row["origin"].replace(REVIEWED, IN_BULK)
+        row["faction"] = row["faction"] or row["faction_hint"]
+        if not row["faction"]:
+            row["faction"] = "Both"
+            row["origin"] += f", {ASSUMED}"
+            print(f"assumed  {row['recipe_id']} {row['recipe']}: {row['type']} {row['name']}, Both")
+    write_tsv(path, rows)
+    print(f"{sum(row['accept'] == 'yes' for row in rows)} of {len(rows)} accepted. Nothing is recorded yet.")
+
+
+def problem(row, known):
+    """Says why a line cannot be recorded, or returns nothing."""
+    if row["recipe_id"] not in known:
+        return "is not in the catalogue"
+    if not row["faction"]:
+        return "has no faction"
+    if row["faction"] not in FACTIONS or row["type"] not in TYPES:
+        return f"has an unsupported type or faction: {row['type']}, {row['faction']}"
+    if not re.fullmatch(r"\d*", row["id"]) or not re.fullmatch(r"\d*", row["price"]):
+        return "has an ID or price that is not a whole number"
+    if bool(row["x"]) != bool(row["y"]):
+        return "has only half of its coordinates"
+    for value in filter(None, (row["x"], row["y"])):
+        if not re.fullmatch(r"\d{1,3}(\.\d+)?", value) or float(value) > 100:
+            return f"has a coordinate that is not between 0 and 100: {value}"
+    if not row["origin"] or not row["build"]:
+        return "has no origin or build"
+    return ""
+
+
 def record(args):
     path = CACHE / f"{args.profession}.tsv"
-    accepted = [row for row in read_tsv(path) if row["accept"] == "yes"]
+    proposed = read_tsv(path)
+    accepted = [row for row in proposed if row["accept"] == "yes"]
     if not accepted:
         stop(f"no line says 'yes' under 'accept' in {path}")
+    known = {row["recipe_id"] for row in read_tsv(ROOT / "data/recipes" / f"{args.profession}.tsv")}
+    target = ROOT / "data/sources" / f"{args.profession}.tsv"
+    header, *lines = target.read_text(encoding="utf-8").splitlines()
+    seen = {tuple(line.split("\t")[:len(FACTS)]) for line in lines}
+    today = datetime.date.today().isoformat()
     for row in accepted:
-        if not row["faction"]:
-            stop(f"{row['recipe']} ({row['name']}) has no faction. Nothing was recorded.")
-    for row in accepted:
-        command = [shutil.which("bash") or stop("bash was not found. Run this in Git Bash."), (TOOLS / "add-source.sh").as_posix(), "--profession", args.profession,
-                   "--recipe", row["recipe_id"]]
-        for field in ("type", "name", "id", "zone", "x", "y", "faction", "price", "requires", "origin", "build"):
-            if row[field]:
-                command += [f"--{field}", row[field]]
-        if subprocess.run(command).returncode:
-            stop(f"stopped at {row['recipe']} ({row['type']}). The lines before it were recorded.")
+        facts = tuple(row[field] for field in FACTS)
+        reason = problem(row, known) or ("is already recorded" if facts in seen else "")
+        if reason:
+            stop(f"{row['recipe']} ({row['type']} {row['name']}) {reason}. Nothing was recorded.")
+        seen.add(facts)
+        lines.append("\t".join([*facts, row["origin"], row["build"], today]))
+    # Same order as add-source.sh: by recipe, then by the rest of the line
+    lines.sort(key=lambda line: (int(line.split("\t", 1)[0]), line.split("\t", 1)[1].encode()))
+    part = target.with_name(target.name + ".part")
+    part.write_text("\n".join([header, *lines]) + "\n", encoding="utf-8", newline="\n")
+    part.replace(target)
+    open_rows = [row for row in proposed if row["accept"] != "yes"]
+    open_path = ROOT / "data/open" / f"{args.profession}.tsv"
+    if open_rows:
+        write_tsv(open_path, open_rows)
+    else:
+        open_path.unlink(missing_ok=True)
+    print(f"{len(accepted)} recorded, {len(open_rows)} left open")
 
 
 def main():
@@ -270,6 +370,7 @@ def main():
     parser.add_argument("profession")
     parser.add_argument("--commit", default=DATASET_COMMIT)
     parser.add_argument("--cross-check", action="store_true")
+    parser.add_argument("--accept-hints", action="store_true")
     parser.add_argument("--record", action="store_true")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
@@ -278,6 +379,8 @@ def main():
         stop(f"unknown profession '{args.profession}' (see data/professions.tsv)")
     if args.record:
         record(args)
+    elif args.accept_hints:
+        accept_hints(args)
     else:
         propose(args, found[0]["name"], int(found[0]["skill_line"]))
 

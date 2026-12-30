@@ -1,0 +1,5 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+1229517	Camp Chair	2718	Camping	279979	Camp Chair	20	20	2318:3,4470:2				3 Light Leather, 2 Simple Wood
+1262982	Trapper's Workbench	2718	Camping	279938	Trapper's Workbench	300	300	4470:2,4234:4,3575:1	273109:300	Blueprint: Trapper's Workbench		2 Simple Wood, 4 Heavy Leather, 1 Iron Bar
+1262985	Field Guide	2718	Camping	279969	Field Guide	140	140	2319:3,5784:2,2321:1	273098:140	Blueprint: Field Guide		3 Medium Leather, 2 Slimy Murloc Scale, 1 Fine Thread

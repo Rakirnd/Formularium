@@ -26,7 +26,8 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - **As immersive and unobtrusive as possible.** What we add must look like Blizzard's own interface and change as little of it as possible. Unlearned recipes sit at the bottom of the list and never show a crafting button.
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
 - Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
-- First Aid (skill line 129) is the first profession.
+- All twelve professions with recipes are supported. `data/professions.tsv` lists them with their skill lines.
+- **Incomplete recipes go into the addon anyway** (the user's decision). What is missing or doubtful is listed in `data/INCOMPLETE.md`, to be solved later. Do not hold a change up for it. The file is written by `tools/list-incomplete.py`: run it after every data change. When a source's faction is unknown, record it as Both, with "faction unknown, assumed Both" in its origin, so that the list names it.
 
 ## Versioning
 
@@ -50,6 +51,11 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 - Rows added by the addon to Blizzard's recipe list do not block crafting, in or out of combat (tested by the user). Add them after `CraftingPage:Init`, not during it.
 - Blizzard rebuilds the recipe list on every refresh, which loses our rows, highlight, collapsed headers and scroll position. `UnlearnedList.lua` restores them.
 
+- **Recipes in the "SEASON OF DISCOVERY" group are hidden, all of them** (the user's decision). They stay in `data/recipes/`, with `exclude` in `data/review.tsv`. None had a source. The catalogue build marks new ones as doubtful: hide those too.
+- Danpiel's data has no Fishing, Herbalism or Skinning. The game tables have three recipes for each, all in the Camping group. The Fishing and Herbalism windows show a recipe list (confirmed by the user on 2026-12-30). Skinning was not checked.
+- 353 recipes look unused in the game files. 254 of them are also missing from Danpiel's data, so they are hidden (the user's decision): `exclude` in `data/review.tsv`. One of them, Basic Campfire, was brought back because the user knows it from the game. Of the remaining 100, the 42 in the Season of Discovery group are hidden too. The others are in the addon and listed as not confirmed. Treat new doubtful recipes the same way.
+- **Only the character's own professions keep their data** (the user's decision). The game reads every data file at login, about 0.5 MB by estimate. `Data.lua` drops the others 10 seconds later (`GetProfessions`, once `C_SkillInfo.GetNumSkillLines` is above 0). A profession learned afterwards needs a `/reload`, and the addon says so when its window opens. Load-on-demand addons would avoid the first read, but need a separate addon folder per profession.
+
 ## Data sources
 
 | Source | Gives | Access |
@@ -57,7 +63,7 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 | wago.tools DB2 exports | Recipes, reagents, skill levels, categories, and which item teaches a recipe | Automated use allowed for `/db2/{table}/csv?build=<full version>` and `/api/`. Read `https://wago.tools/llms.txt` first. Pin the exact build, and reuse downloads. |
 | The running game | Trainers, vendors, prices, loot, as seen by the player | A development-only collector, read from SavedVariables |
 | [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata) | Trainers, vendors, drops and quests, for nine professions | Approved by the user. MIT, partly CC BY 4.0. `tools/import-sources.py`, at a fixed commit |
-| [ForeverDB](https://github.com/foreverfraddons/forever-db) | The same and more, partly from Classic server databases | **Only for comparing** (`--cross-check`). GPL-3.0. Its leads need the user's own check |
+| [ForeverDB](https://github.com/foreverfraddons/forever-db) | The same and more, partly from Classic server databases | For comparing (`--cross-check`), and for the factions of vendors. GPL-3.0. Its leads need the user's own check |
 | Wowhead, WoWDB | Trainers, vendors, drops, quests | **No automated access by Claude**: both sites' `robots.txt` block Anthropic's crawlers. Do not fetch them, and do not get around this with another tool, user agent or script. The user can look things up and supply facts. |
 
 Game files do **not** contain which NPC sells, teaches or drops something. That is server-side.
@@ -73,6 +79,26 @@ Every source entry must record where it came from and for which build. Show unkn
 Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and the .NET 6 SDK are installed. Node.js is not. The existing scripts use Bash and gawk; new ones may use Python where it is clearer. Ask before adding a dependency.
 
 ## Measurements
+
+### 0.3.0
+
+Readings by the user on 2026-12-31, all twelve professions in the data. The second row comes from a run with a temporary command that also counted what still existed and whose code had created Blizzard's list.
+
+| Run | After login | Window open | Closed once | 5 more openings | 5 more |
+|---|---|---|---|---|---|
+| 1 | 171 KB | 731 KB | 209 KB | 991 KB | |
+| 2 | 176 KB | | 310 KB | 1783 KB | 1772 KB |
+
+- **Nothing of ours stays after closing:** 0 data tables, 0 recipe lists, and one emptied header row, at every reading of run 2.
+- **The high numbers are mostly Blizzard's own list of learned recipes** (150 rows in run 2), which it keeps while its window is closed. The game counts it as ours after reopening, because our rows influenced the code that builds it (`issecurevariable` named Formularium as its owner). After the first closing it still counted as Blizzard's.
+- So do not judge this addon by `GetAddOnMemoryUsage` after reopening. Check that the number stops growing, and count our own tables with a weak table if in doubt.
+
+### 0.3.0, before the memory fix
+
+Four readings by the user on 2026-12-30, all twelve professions in the data: 169.8 KB after login, then 1658, 1696 and 1676 KB once a profession window had been used. The first shows that dropping other professions works. The others led to two changes in `UnlearnedList.lua`:
+
+- Rows were not freed on closing. Blizzard's reused buttons remember the last row they showed (`SetScript("OnClick")` in its recipe list), and rows link to each other. `FreeSection` now cuts those links.
+- Each row of Blizzard's tree holds a copy of about 35 functions, about 2.5 KB. Our rows share them (`CreateRow`).
 
 ### 0.2.1
 

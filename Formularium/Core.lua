@@ -11,21 +11,23 @@ local function HasSourceFor(recipe, faction)
     return false
 end
 
--- Prints what the data files hold for the player's faction. The data is built only
+-- Prints what the data files hold for the character's professions and faction. The data is built only
 -- for this command and not kept, so that it can be garbage collected afterwards.
 SLASH_FORMULARIUM1 = "/formularium"
 SLASH_FORMULARIUM2 = "/fm"
 SlashCmdList.FORMULARIUM = function()
     local faction, factionName = UnitFactionGroup("player")
     for skillLineID, load in pairs(ns.DataLoaders) do
-        local data = load()
-        local recipes, sourced = 0, 0
-        for _, recipe in pairs(data.recipes) do
-            recipes = recipes + 1
-            if HasSourceFor(recipe, faction) then
-                sourced = sourced + 1
+        if load then -- false: not one of the character's professions
+            local data = load()
+            local recipes, sourced = 0, 0
+            for _, recipe in pairs(data.recipes) do
+                recipes = recipes + 1
+                if HasSourceFor(recipe, faction) then
+                    sourced = sourced + 1
+                end
             end
+            print(ns.L.SUMMARY:format(addonName, C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID), recipes, sourced, factionName, data.build))
         end
-        print(ns.L.SUMMARY:format(addonName, C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID), recipes, sourced, factionName, data.build))
     end
 end

@@ -66,6 +66,14 @@ local function RememberCollapsed()
     end
 end
 
+-- Blizzard's rows each hold a copy of every tree function, about 2.5 KB per row. Ours look the
+-- functions up in one shared row instead, and are the same in every other way.
+local function CreateRow(rowMetatable, parent, data)
+    local row = setmetatable({ nodes = {}, dataProvider = parent.dataProvider, parent = parent, data = data }, rowMetatable)
+    table.insert(parent.nodes, row)
+    return row
+end
+
 -- Returns the header with all rows beneath it, or nil if no recipe matches
 local function BuildHeader(recipes, searchText)
     local matches = searchText and ns.CreateSearchFilter(searchText)
@@ -95,15 +103,18 @@ local function BuildHeader(recipes, searchText)
         return CompareCategories(a.info, b.info)
     end)
 
+    -- Built in a tree of its own: every row added to a list on screen redraws all of it
+    local root = CreateTreeDataProvider():GetRootNode()
+    local rowMetatable = { __index = root }
+
     -- Search results start expanded, so that no match is hidden. Outside a search, headers
     -- stay as the player left them.
     local function InsertCategory(parent, categoryInfo)
-        local node = parent:Insert({ group = GROUP, categoryInfo = categoryInfo })
-        node:SetCollapsed(not searchText and collapsed[categoryInfo.categoryID])
+        local node = CreateRow(rowMetatable, parent, { group = GROUP, categoryInfo = categoryInfo })
+        node.collapsed = not searchText and collapsed[categoryInfo.categoryID]
         return node
     end
-    -- Built in a tree of its own: every row added to a list on screen redraws all of it
-    local header = InsertCategory(CreateTreeDataProvider():GetRootNode(), {
+    local header = InsertCategory(root, {
         categoryID = HEADER_ID,
         name = ("%s (%d)"):format(PROFESSIONS_CATEGORY_UNLEARNED, count),
         uiOrder = 0,
@@ -111,18 +122,32 @@ local function BuildHeader(recipes, searchText)
     })
     for _, category in ipairs(categories) do
         local node = InsertCategory(header, category.info)
-        node:Insert({ topPadding = true })
+        CreateRow(rowMetatable, node, { topPadding = true })
         for _, recipeInfo in ipairs(category.recipes) do
-            node:Insert({ recipeInfo = recipeInfo })
+            CreateRow(rowMetatable, node, { recipeInfo = recipeInfo })
         end
-        node:Insert({ bottomPadding = true })
+        CreateRow(rowMetatable, node, { bottomPadding = true })
     end
     return header
+end
+
+-- Forgets the section. Its rows must be out of the list on screen. Blizzard reuses its buttons,
+-- and each remembers the last row it showed. So the rows are cut loose from each other:
+-- otherwise one button would keep the whole section in memory.
+local function FreeSection()
+    if section and section.header then
+        for _, category in ipairs(section.header:GetNodes()) do
+            wipe(category:GetNodes())
+        end
+        wipe(section.header:GetNodes())
+    end
+    section = nil
 end
 
 local function GetHeader(recipes, searchText)
     if not section or section.unlearned ~= recipes or section.searchText ~= searchText then
         RememberCollapsed()
+        FreeSection()
         section = { unlearned = recipes, searchText = searchText, header = BuildHeader(recipes, searchText) }
     end
     return section.header
@@ -237,14 +262,16 @@ end
 -- Builds the section again without waiting for Blizzard to refresh the list
 function RebuildSection(craftingPage)
     RememberCollapsed()
-    section = nil
     local recipeList = craftingPage.RecipeList
     local dataProvider = recipeList.ScrollBox:GetDataProvider()
     if craftingPage:IsVisible() and craftingPage.professionInfo and dataProvider then
         scrollOffset = recipeList.ScrollBox:GetDerivedScrollOffset()
         RemoveRows(recipeList)
+        FreeSection()
         recipeList.NoResultsText:SetShown(dataProvider:IsEmpty())
         AddUnlearned(craftingPage, craftingPage.professionInfo)
+    else
+        FreeSection()
     end
 end
 
@@ -287,7 +314,8 @@ EventUtil.ContinueOnAddOnLoaded("Blizzard_Professions", function()
         listener:UnregisterEvent("NEW_RECIPE_LEARNED")
         RememberCollapsed()
         RemoveRows(recipeList) -- Blizzard keeps its list while the window is closed
-        section, unlearned, unlearnedKey = nil, nil, nil
+        FreeSection()
+        unlearned, unlearnedKey = nil, nil
         ns.FreeData()
         ns.FreeSearch()
     end)

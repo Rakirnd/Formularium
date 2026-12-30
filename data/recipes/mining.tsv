@@ -1,0 +1,20 @@
+# build 1.60.1.71619
+recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	reagents	teach_items	teach_names	flag	reagent_names
+2657	Smelt Copper	2575	Smelted Bars	2840	Copper Bar	25	70	2770:1				1 Copper Ore
+2658	Smelt Silver	2575	Smelted Bars	2842	Silver Bar	100	125	2775:1				1 Silver Ore
+2659	Smelt Bronze	2575	Smelted Bars	2841	Bronze Bar	65	115	2840:1,3576:1				1 Copper Bar, 1 Tin Bar
+3304	Smelt Tin	2575	Smelted Bars	3576	Tin Bar	50	75	2771:1				1 Tin Ore
+3307	Smelt Iron	2575	Smelted Bars	3575	Iron Bar	130	140	2772:1				1 Iron Ore
+3308	Smelt Gold	2575	Smelted Bars	3577	Gold Bar	170	185	2776:1				1 Gold Ore
+3569	Smelt Steel	2575	Smelted Bars	3859	Steel Bar	165	165	3575:1,3857:1				1 Iron Bar, 1 Coal
+10097	Smelt Mithril	2575	Smelted Bars	3860	Mithril Bar	175	175	3858:1				1 Mithril Ore
+10098	Smelt Truesilver	2575	Smelted Bars	6037	Truesilver Bar	230	230	7911:1				1 Truesilver Ore
+14891	Smelt Dark Iron	2575	Smelted Bars	11371	Dark Iron Bar	230	230	11370:8				8 Dark Iron Ore
+16153	Smelt Thorium	2575	Smelted Bars	12359	Thorium Bar	250	250	10620:1				1 Thorium Ore
+22967	Smelt Elementium	2575	Smelted Bars	17771	Elementium Bar	310	320	18562:1,12360:10,17010:1,18567:3				1 Elementium Ore, 10 Arcanite Bar, 1 Fiery Core, 3 Elemental Flux
+1213638	Smelt Obsidian-Infused Thorium Bar	0		234003		315	330	12655:2,22203:2	234278:		teaching item looks unused	2 Enchanted Thorium Bar, 2 Large Obsidian Shard
+1230161	Lodestone	2717	Camping	279960	Lodestone	20	20	2835:1,2840:1				1 Rough Stone, 1 Copper Bar
+1249637	Smelt Azerothium	2575	Smelted Bars	249726	Azerothium Bar	275	275	249426:2,3857:1				2 Pitchblende, 1 Coal
+1262975	Rock Garden	2717	Camping	279948	Rock Garden	140	140	2838:2,2772:1,2842:1	273097:140	Blueprint: Rock Garden		2 Heavy Stone, 1 Iron Ore, 1 Silver Bar
+1263071	Molten Foundry	2717	Camping	279952	Molten Foundry	300	300	12359:5,12365:2,6037:1	273122:300	Blueprint: Molten Foundry		5 Thorium Bar, 2 Dense Stone, 1 Truesilver Bar
+1306126	Smelt Heavy Thorium	2575	Smelted Bars	251291	Heavy Thorium Bar	300	315	248815:1				1 Heavy Thorium Ore
