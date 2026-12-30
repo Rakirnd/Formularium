@@ -1,0 +1,54 @@
+# source-field Specification
+
+## Purpose
+
+Tells players where they can get a recipe they have not learned, and says so plainly when it is not known.
+
+## Requirements
+
+### Requirement: Source field
+The recipe view SHALL show a Source field for every unlearned recipe in the addon's data, and SHALL NOT show it for learned recipes.
+
+#### Scenario: Known vendor
+- **WHEN** a Horde character opens Mageweave Bandage (10840), not learned
+- **THEN** the field shows the vendor Balai Lok'Wein, Dustwallow Marsh, 36.6, 30.6, and the price of 47 silver 64 copper
+
+#### Scenario: Switching to a learned recipe
+- **WHEN** the player then selects a learned recipe
+- **THEN** the Source field disappears
+
+### Requirement: Only usable sources are shown
+The field SHALL show only sources that the player's faction can use.
+
+#### Scenario: Vendors for both factions
+- **WHEN** an Alliance character opens Mageweave Bandage
+- **THEN** the field shows Deneb Walker and not Balai Lok'Wein
+
+#### Scenario: Known only for the other faction
+- **WHEN** a recipe's recorded sources all belong to the other faction
+- **THEN** the field says that no source is known for the player's faction
+
+### Requirement: Missing information is stated
+The field SHALL say "Unknown" when no source is recorded, and SHALL leave out details that are not recorded instead of showing empty values.
+
+#### Scenario: Nothing recorded
+- **WHEN** a recipe has no recorded source and no teaching item
+- **THEN** the field says "Unknown"
+
+#### Scenario: Only the teaching item is known
+- **WHEN** a recipe has a teaching item and no recorded source
+- **THEN** the field names that item and its required skill, and says that where to get it is unknown
+
+### Requirement: Teaching item
+When an item teaches the recipe, the field SHALL name it in the player's language, with the skill it needs.
+
+#### Scenario: Recipe taught by a manual
+- **WHEN** Mageweave Bandage is shown
+- **THEN** the field names Manual: Mageweave Bandage and skill 210
+
+### Requirement: Long source lists stay readable
+When a recipe has more sources than fit, the field SHALL show the first ones and say how many more there are, and SHALL list all of them in its tooltip.
+
+#### Scenario: Many vendors
+- **WHEN** a recipe has six usable sources and three fit
+- **THEN** three are shown with "3 more", and the tooltip lists all six

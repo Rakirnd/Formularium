@@ -1,8 +1,15 @@
 # Formularium
 
-A codex for professions in World of Warcraft: Forever. It will show the recipes your character has not learned, and where to get them.
+A codex for professions in World of Warcraft: Forever. It shows the recipes your character has not learned, and where to get them, inside the game's own professions window.
 
-**Status:** early development. The addon holds First Aid data and one command, `/formularium` (or `/fm`), which prints a summary of it.
+**Status:** early development. First Aid only, and most of its sources are still unknown.
+
+## What it does
+
+- **Unlearned section** at the bottom of the recipe list. Click a recipe to see its materials and how many you have.
+- **Search** in the game's own search box also finds unlearned recipes, by name, material or item level (`52`, `30-40`, `~35`).
+- **Source field** below the materials: the item that teaches the recipe, and where your faction can get it.
+- `/formularium` (or `/fm`) prints a summary of the data.
 
 ## How the data works
 

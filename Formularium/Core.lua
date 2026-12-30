@@ -1,18 +1,9 @@
 local addonName, ns = ...
 
-local L = {
-    SUMMARY = "%s: %s, %d recipes, %d with a known %s source (game build %s)",
-}
-
--- True if a character of this faction ("Alliance" or "Horde") can use the source
-local function IsForFaction(source, faction)
-    return source.faction == "Both" or source.faction == faction
-end
-
 local function HasSourceFor(recipe, faction)
     if recipe.sources then
         for _, source in ipairs(recipe.sources) do
-            if IsForFaction(source, faction) then
+            if ns.IsForFaction(source, faction) then
                 return true
             end
         end
@@ -35,6 +26,6 @@ SlashCmdList.FORMULARIUM = function()
                 sourced = sourced + 1
             end
         end
-        print(L.SUMMARY:format(addonName, C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID), recipes, sourced, factionName, data.build))
+        print(ns.L.SUMMARY:format(addonName, C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID), recipes, sourced, factionName, data.build))
     end
 end

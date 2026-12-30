@@ -22,6 +22,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - **We build our own knowledge base.** Do not copy data from other addons, even where the license allows it.
 - **We build skills for updating it**, so that a game patch means running a skill, not hand editing.
 - Forever only.
+- **As immersive and unobtrusive as possible.** What we add must look like Blizzard's own interface and change as little of it as possible. Unlearned recipes sit at the bottom of the list and never show a crafting button.
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
 - Sources come from game files plus an in-game collector. Wowhead is only for facts the user looks up.
 - First Aid (skill line 129) is the first profession.
@@ -38,12 +39,15 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 
 ## Findings (build 1.60.1.71619, 2026-12-30)
 
-- Blizzard's shared code can show an Unlearned group, but Forever switches it off (`Professions.GetDefaultShowUnlearned` in `Blizzard_ProfessionsTemplates/Camelot/`). Switching it on in game showed nothing (tested by the user), so the list must come from our data.
+- Blizzard's shared code can show an Unlearned group, but Forever switches it off (`Professions.GetDefaultShowUnlearned` in `Blizzard_ProfessionsTemplates/Camelot/`). Switching it on in game showed nothing (tested by the user), so the list must come from our data. `GetFilteredRecipeIDs` also returns no unlearned recipes after `SetShowUnlearned(true)` (tested on the Alchemy page), so our search must do its own matching.
 - `GetAllRecipeIDs` is not used anywhere in Forever's UI code. Do not assume it exists.
 - `C_TradeSkillUI.GetRecipeInfo` works in game for unlearned recipes and reports `learned` correctly (tested: 17573 unlearned = false, 11464 known = true).
 - **Blizzard's recipe view can be reused for unlearned recipes.** With a profession page open, `ProfessionsFrame.CraftingPage:SelectRecipe(recipeInfo, true)` showed unlearned recipe 17573 on the right (confirmed by the user). Materials show owned/needed counts, and there is no Create button. It only shows while the crafting page is visible: a run with that page hidden printed `false false` and showed nothing, which probably explains the earlier failed attempts. The UI must open the page first.
 - Blizzard's own "source" line did not appear for that recipe, so Forever seems to have no source text for it. Our Source field needs our own data.
 - The recipe list on the left keeps its old highlight when a recipe is opened this way. Our list must handle the selection.
+- The game ignores an item level typed in the search box: `GetFilteredRecipeIDs` still returned every learned recipe for "51" and "52" (tested by the user). Name and material searches do work.
+- Rows added by the addon to Blizzard's recipe list do not block crafting, in or out of combat (tested by the user). Add them after `CraftingPage:Init`, not during it.
+- Blizzard rebuilds the recipe list on every refresh, which loses our rows, highlight, collapsed headers and scroll position. `UnlearnedList.lua` restores them.
 
 ## Data sources
 
@@ -63,9 +67,26 @@ Every source entry must record where it came from and for which build. Show unkn
 
 ## Tooling
 
-Python and Node.js are not installed. Git Bash (with `gawk`), PowerShell 5.1 and the .NET 6 SDK are. Ask before adding a dependency.
+Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and the .NET 6 SDK are installed. Node.js is not. The existing scripts use Bash and gawk; new ones may use Python where it is clearer. Ask before adding a dependency.
 
 ## Measurements
+
+### 0.2.0
+
+Taken in game by the user on 2026-12-30, build 1.60.1.71619, First Aid only. Memory is always read after a forced `collectgarbage()`: without it, the number also counts garbage that has not been cleaned up yet.
+
+| When | Memory | Shows |
+|---|---|---|
+| After a reload | 49 to 50 KB | |
+| Every unlearned recipe clicked 4 times, then 7 times | 373, then 375 KB | Changing recipes keeps nothing |
+| 20 simulated "recipe learned" events, 4 times over | 239.14 KB each time | Rebuilding the section keeps nothing |
+| Window opened and closed 5, then 15, then 25 times | 369.2, 369.3, then 381.6 KB | No growth per opening: about 320 KB is set up once and stays. The last 12 KB is unexplained, but far below the 330 KB that a leak of 33 KB per opening would give |
+
+- CPU (recent average) was 0 ms at every reading.
+- One reading of 925 KB, after really learning a recipe, was taken before a fix to `RemoveRows` and not repeated since.
+- The game can count memory that Blizzard's code uses while handling our rows as ours, so the number does not return to its level after login.
+
+### 0.1.0
 
 Taken in game by the user on 2026-12-30, build 1.60.1.71619, First Aid data only. Compare new features against these.
 
