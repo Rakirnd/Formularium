@@ -1,3 +1,34 @@
 recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
+3275	automatic						Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+3276	trainer						Both	100	First Aid 40	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+3277	trainer						Both	250	First Aid 80	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+3278	trainer						Both	1000	First Aid 115	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+7928	trainer						Both	5000	First Aid 150	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+7929	vendor	Balai Lok'Wein	13476	Dustwallow Marsh	36.5	30.4	Horde			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+7929	vendor	Deneb Walker	2805	Arathi Highlands	27.0	58.8	Alliance			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+7934	trainer						Both	250	First Aid 80	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+7935	drop	Syndicate Watchman	2261	Hillsbrad Foothills	77.7	43.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 10840	vendor	Balai Lok'Wein		Dustwallow Marsh	36.6	30.6	Horde	4764		Wowhead Forever page for item 16113, looked up by the user	1.60.1.71619	2026-12-30
 10840	vendor	Deneb Walker		Arathi Highlands	27.0	58.8	Alliance	5029		Wowhead Forever page for item 16113, looked up by the user	1.60.1.71619	2026-12-30
+10841	trainer	Doctor Gregory Victor					Horde			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+10841	trainer	Doctor Gustaf VanHowzen					Alliance			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+18629	trainer	Doctor Gregory Victor					Horde			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+18629	trainer	Doctor Gustaf VanHowzen					Alliance			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+18630	trainer	Doctor Gregory Victor					Horde			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+18630	trainer	Doctor Gustaf VanHowzen					Alliance			Confirmed by the user (Trauma Surgeon)	1.60.1.71619	2026-12-30
+23787	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+23787	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+23787	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both		Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1230117	trainer						Both	100	First Aid 20	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244431	trainer						Both	100	First Aid 1	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244432	trainer						Both	150	First Aid 55	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244433	trainer						Both	800	First Aid 110	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244434	drop	Syndicate Mercenary	2589	Arathi Highlands	32.1	27.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244436	quest	A Rest Without Pain	96622	Mount Hyjal	13.0	52.9	Horde			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244436	vendor	Pexmit	266901	Mount Hyjal	58.8	41.8	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1259341	drop	Lost One Muckdweller	760	Swamp of Sorrows	63.9	25.9	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1259342	trainer						Both	250	First Aid 90	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1259345	quest	Transmuted Tincture	86812	Azshara	41.6	19.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1259347	trainer						Both	1200	First Aid 120	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1262996	drop	Commander Springvale	4278	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1263001	drop	Doctor Theolen Krastinov	11261	Scholomance			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30

@@ -1,0 +1,13 @@
+{
+"build": "1.0.0.1",
+"professions": [{"id": 129, "name": "First Aid", "recipes": [
+{"spell": 200, "name": "Plain Bandage", "skill": 40, "trainer": 100},
+{"spell": 201, "name": "Best Bandage", "skill": 40, "recipe_item": 800},
+{"spell": 202, "name": "Strange Bandage", "skill": 1, "trainer": 5}
+]}],
+"recipe_items": {"800": [["v", 1], ["v", 2], ["d", 3, 1.5]]},
+"npcs": {"1": {"name": "Bob", "place": [1411, 0.126, 0.401]}, "2": {"name": "Ann", "place": [1411, 0.1, 0.205]}, "3": {"name": "Boss", "instance": "33:800"}},
+"instances": {"33:800": {"name": "Shadowfang Keep"}},
+"quests": {},
+"vendor_prices": {}
+}

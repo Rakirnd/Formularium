@@ -15,31 +15,41 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
     -- Linen Bandage
     -- Reagents: 1 Linen Cloth. Skill thresholds: 30 to 60.
     [3275] = {
-        -- Source: unknown
+        sources = {
+            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Heavy Linen Bandage
     -- Reagents: 2 Linen Cloth. Skill thresholds: 50 to 100.
     [3276] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 40" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Wool Bandage
     -- Reagents: 1 Wool Cloth. Skill thresholds: 80 to 150.
     [3277] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Heavy Wool Bandage
     -- Reagents: 2 Wool Cloth. Skill thresholds: 115 to 185.
     [3278] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 1000, requires = "First Aid 115" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Silk Bandage
     -- Reagents: 1 Silk Cloth. Skill thresholds: 150 to 210.
     [7928] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 5000, requires = "First Aid 150" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Heavy Silk Bandage
@@ -48,7 +58,10 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 16112, 180 }, -- Manual: Heavy Silk Bandage (needs skill 180)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Balai Lok'Wein", id = 13476, zone = "Dustwallow Marsh", x = 36.5, y = 30.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "vendor", name = "Deneb Walker", id = 2805, zone = "Arathi Highlands", x = 27.0, y = 58.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Mageweave Bandage
@@ -66,19 +79,28 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
     -- Heavy Mageweave Bandage
     -- Reagents: 2 Mageweave Cloth. Skill thresholds: 240 to 300.
     [10841] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Doctor Gregory Victor", faction = "Horde" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+            { type = "trainer", name = "Doctor Gustaf VanHowzen", faction = "Alliance" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+        },
     },
 
     -- Runecloth Bandage
     -- Reagents: 1 Runecloth. Skill thresholds: 260 to 320.
     [18629] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Doctor Gregory Victor", faction = "Horde" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+            { type = "trainer", name = "Doctor Gustaf VanHowzen", faction = "Alliance" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+        },
     },
 
     -- Heavy Runecloth Bandage
     -- Reagents: 2 Runecloth. Skill thresholds: 290 to 350.
     [18630] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Doctor Gregory Victor", faction = "Horde" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+            { type = "trainer", name = "Doctor Gustaf VanHowzen", faction = "Alliance" }, -- Confirmed by the user (Trauma Surgeon), 2026-12-30
+        },
     },
 
     ---------- Camping ----------
@@ -86,7 +108,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
     -- First Aid Kit
     -- Reagents: 3 Linen Bandage, 1 Refreshing Spring Water. Skill thresholds: 20 to 20.
     [1230117] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 20" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Toxin Study
@@ -95,7 +119,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273105, 140 }, -- Blueprint: Toxin Study (needs skill 140)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Commander Springvale", id = 4278, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Plague Doctor's Laboratory
@@ -104,7 +130,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 273118, 300 }, -- Blueprint: Plague Doctor's Laboratory (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Doctor Theolen Krastinov", id = 11261, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     ---------- Curatives ----------
@@ -112,19 +140,25 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
     -- Anti-Venom
     -- Reagents: 1 Small Venom Sac. Skill thresholds: 80 to 150.
     [7934] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Simple Poultice
     -- Reagents: 1 Spider Ichor, 1 Mild Spices, 1 Bottle of Dalaran Noir. Skill thresholds: 90 to 160.
     [1259342] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 90" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Woolen Tourniquet
     -- Reagents: 2 Wool Cloth, 2 Fine Thread. Skill thresholds: 120 to 190.
     [1259347] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 1200, requires = "First Aid 120" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Strong Anti-Venom
@@ -133,7 +167,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 6454, 130 }, -- Manual: Strong Anti-Venom (needs skill 130)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Syndicate Watchman", id = 2261, zone = "Hillsbrad Foothills", x = 77.7, y = 43.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Clever Poultice
@@ -169,7 +205,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 255728, 215 }, -- Manual: Potent Anti-Venom (needs skill 215)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Lost One Muckdweller", id = 760, zone = "Swamp of Sorrows", x = 63.9, y = 25.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Surgical Tourniquet
@@ -187,7 +225,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 255731, 280 }, -- Manual: Powerful Poultice (needs skill 280)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Transmuted Tincture", id = 86812, zone = "Azshara", x = 41.6, y = 19.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Powerful Anti-Venom
@@ -196,7 +236,11 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 19442, 300 }, -- Formula: Powerful Anti-Venom (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     ---------- Healing Potions ----------
@@ -204,19 +248,25 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
     -- Minor Healing Potion
     -- Reagents: 1 Empty Vial, 1 Mild Spices, 1 Peacebloom. Skill thresholds: 55 to 95.
     [1244431] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 1" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Lesser Healing Potion
     -- Reagents: 1 Empty Vial, 2 Mild Spices, 1 Briarthorn. Skill thresholds: 85 to 125.
     [1244432] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 150, requires = "First Aid 55" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Healing Potion
     -- Reagents: 1 Leaded Vial, 1 Hot Spices, 1 Bruiseweed. Skill thresholds: 135 to 175.
     [1244433] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", faction = "Both", price = 800, requires = "First Aid 110" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Greater Healing Potion
@@ -225,7 +275,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 255723, 155 }, -- Manual: Greater Healing Potion (needs skill 155)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "drop", name = "Syndicate Mercenary", id = 2589, zone = "Arathi Highlands", x = 32.1, y = 27.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 
     -- Superior Healing Potion
@@ -243,6 +295,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619", recipes = {
         items = {
             { 255729, 275 }, -- Manual: Major Healing Potion (needs skill 275)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "A Rest Without Pain", id = 96622, zone = "Mount Hyjal", x = 13.0, y = 52.9, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+        },
     },
 } } end

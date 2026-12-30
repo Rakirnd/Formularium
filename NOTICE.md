@@ -1,0 +1,49 @@
+# Notice
+
+Formularium, Copyright (C) 2026 Yearberry
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty. The full text is in `LICENSE`.
+
+The license covers this project's own code and data. World of Warcraft, its names and its game content belong to Blizzard Entertainment, Inc. This project is not affiliated with or endorsed by Blizzard Entertainment.
+
+## Data from others
+
+### Game tables
+
+Recipes, reagents, skill levels and names come from the game's own tables, read through [wago.tools](https://wago.tools).
+
+### Danpiel's Forever Data
+
+Some recipe sources (trainers, vendors, drops and quests) come from [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata), made by [LibForeverProfessions](https://github.com/Danpiel/LibForeverProfessions). In the data files, their origin says "Danpiel's Forever Data". Changed here: only some sources were taken, after review by this project's author, with factions, zone names and requirements added, and drop chances left out.
+
+Its authors ask for this credit:
+
+> Data: Danpiel's LibForeverLoot, LibForeverFactions, LibForeverProfessions and LibForeverQuests (MIT), built from World of Warcraft: Forever's game data (names and game content (c) Blizzard Entertainment), EG Link data by Efficient Games (https://efficient.games, CC BY 4.0, changed: combined, filtered, rounded) and AllTheThings (MIT).
+
+- **EG Link** output for WoW Forever, by [Efficient Games](https://efficient.games): [source](https://github.com/JIVESCORP/eg-link-output-wowf), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **AllTheThings**: [source](https://github.com/ATTWoWAddon/AllTheThings), MIT license.
+- **Chain Reaction**, a guild whose players recorded what they saw in game: [website](https://cr.danpiel.net), MIT license.
+- Dungeon drops may also build on **AtlasLoot Forever** by Sliccer, which Danpiel's project credits for facts about which creature drops what.
+
+The MIT license, under which Danpiel's data and AllTheThings are shared:
+
+    Copyright (c) 2026 Danpiel
+    Copyright (c) 2026 AllTheThings WoW Addon
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage: test.sh [data|download]   (no argument: both, at the same time)
+# Usage: test.sh [data|download|import]   (no argument: all, at the same time)
 # Runs all script tests on small fixture tables. Uses no network and never touches real data.
 source "$(dirname "${BASH_SOURCE[0]}")/lib/common.sh"
 set +e
@@ -35,11 +35,13 @@ source_for() { run add-source.sh --profession first-aid --recipe "$1" --type "$2
 if [ $# -eq 0 ]; then
     bash "$0" data > "$WORK/data.log" 2>&1 & first=$!
     bash "$0" download > "$WORK/download.log" 2>&1 & second=$!
+    bash "$0" import > "$WORK/import.log" 2>&1 & third=$!
     wait $first; a=$?
     wait $second; b=$?
-    cat "$WORK/data.log" "$WORK/download.log"
-    [ $a -eq 0 ] && [ $b -eq 0 ] && echo "ALL TESTS PASSED" || echo "SOME TESTS FAILED"
-    exit $((a + b))
+    wait $third; c=$?
+    cat "$WORK/data.log" "$WORK/download.log" "$WORK/import.log"
+    [ $((a + b + c)) -eq 0 ] && echo "ALL TESTS PASSED" || echo "SOME TESTS FAILED"
+    exit $((a + b + c))
 fi
 
 test_data() {
@@ -184,7 +186,65 @@ check "an error page leaves nothing" [ ! -e "$C/1.0.0.3" ]
 
 }
 
-case "$1" in data|download) "test_$1" ;; *) die "usage: test.sh [data|download]" ;; esac
+test_import() {
+echo "-- import"
+new_root import
+import() { out="$(python -I "$TOOLS/import-sources.py" first-aid --commit test "$@" 2>&1)"; code=$?; }
+proposal() { grep -F "$1" "$R/.cache/import/first-aid.tsv" | cut -f"$2"; }
+run build-recipes.sh $B1 first-aid
+run review-recipe.sh first-aid 202 exclude "Unused"
+source_for 201 vendor --origin test --name "Bob" --zone Durotar --x 12.5 --y 40
+mkdir -p "$R/.cache/import/test"
+dataset="$R/.cache/import/test/professions.json"
+cp "$TOOLS/fixtures/import/professions.json" "$dataset"
+before="$(snapshot)"
+import
+check "proposes" ok
+check "changes nothing in data" is "$(snapshot)" "$before"
+check "keeps a recorded source with slightly different coordinates" says "recorded 201"
+check "proposes one source for all trainers" is "$(proposal trainer 4,10,12,13)" $'trainer\tBoth\t100\tFirst Aid 40'
+check "leaves an unknown faction empty" is "$(proposal Ann 10)" ""
+check "takes the zone name from the game tables" is "$(proposal Ann 7,8,9)" $'Durotar\t10.0\t20.5'
+check "takes the reputation from the game tables" is "$(proposal Ann 13)" "Argent Dawn - Honored"
+check "names the dungeon of a creature" is "$(proposal Boss 7,8)" $'Shadowfang Keep\t'
+check "leaves out excluded recipes" silent_on "202"
+import --record
+check "records nothing without a yes" says "no line says 'yes'"
+sed -i 's/^\(.*\tAnn\t\)/yes\1/' "$R/.cache/import/first-aid.tsv"
+import --record
+check "does not record without a faction" says "has no faction"
+check "still nothing changed" is "$(snapshot)" "$before"
+sed -i 's/^\(yes.*\t20.5\t\)/\1Horde/' "$R/.cache/import/first-aid.tsv"
+import --record
+check "records a confirmed source" ok
+check "with its origin" grep -q "Ann.*Horde.*Danpiel's Forever Data, commit test" "$R/data/sources/first-aid.tsv"
+check "and nothing else" is "$(wc -l < "$R/data/sources/first-aid.tsv")" 3
+
+check_commit="$(sed -n 's/^CHECK_COMMIT = "\(.*\)"/\1/p' "$TOOLS/import-sources.py")"
+mkdir -p "$R/.cache/import/$check_commit"
+for n in "" _2 _3 _4 _5 _6 _7; do : > "$R/.cache/import/$check_commit/ForeverDB$n.lua"; done
+cp "$TOOLS/fixtures/import/ForeverDB.lua" "$R/.cache/import/$check_commit/"
+sed -i '/"spell": 200/d' "$dataset"
+before="$(snapshot)"
+import --cross-check
+check "shows a lead for a recipe without a source" says "lead     200 Plain Bandage: trainer Doctor (77), unconfirmed"
+check "shows disagreement" says "disagree 201"
+check "the cross-check changes nothing" is "$(snapshot)" "$before"
+
+sed -i 's/"build": "1.0.0.1"/"build": "1.0.0.7"/' "$dataset"
+import
+check "stops at another build and names both" says "is for build 1.0.0.7, but our recipes are for 1.0.0.1"
+sed -i 's/"npcs"/"renamed"/' "$dataset"
+import
+check "stops when a field is missing" says "no field 'npcs'"
+
+echo "-- license"
+for file in LICENSE NOTICE.md; do
+    check "the addon folder has the same $file" cmp -s "$TOOLS/../$file" "$TOOLS/../Formularium/$file"
+done
+}
+
+case "$1" in data|download|import) "test_$1" ;; *) die "usage: test.sh [data|download|import]" ;; esac
 echo
 echo "$passed passed, $failed failed"
 [ "$failed" -eq 0 ]

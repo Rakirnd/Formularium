@@ -19,12 +19,13 @@ The list, recipe view and search are shared code. Each profession's data is its 
 
 ## Decisions
 
-- **We build our own knowledge base.** Do not copy data from other addons, even where the license allows it.
+- **We build our own knowledge base**, and it is the only thing the addon reads. Data from others comes in only from datasets the user approved (so far: Danpiel's Forever Data), only after the user has confirmed each source, and with credit in `NOTICE.md`. Code is never copied from other addons.
+- **License: GPL-3.0-or-later**, copyright Yearberry. The project is fully open source and the user has no commercial intent. Include only data whose license can be combined with it. `LICENSE` and `NOTICE.md` exist twice, in the root and in `Formularium/`, and must stay the same (`tools/test.sh` checks this).
 - **We build skills for updating it**, so that a game patch means running a skill, not hand editing.
 - Forever only.
 - **As immersive and unobtrusive as possible.** What we add must look like Blizzard's own interface and change as little of it as possible. Unlearned recipes sit at the bottom of the list and never show a crafting button.
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
-- Sources come from game files plus an in-game collector. Wowhead is only for facts the user looks up.
+- Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
 - First Aid (skill line 129) is the first profession.
 
 ## Versioning
@@ -55,6 +56,8 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 |---|---|---|
 | wago.tools DB2 exports | Recipes, reagents, skill levels, categories, and which item teaches a recipe | Automated use allowed for `/db2/{table}/csv?build=<full version>` and `/api/`. Read `https://wago.tools/llms.txt` first. Pin the exact build, and reuse downloads. |
 | The running game | Trainers, vendors, prices, loot, as seen by the player | A development-only collector, read from SavedVariables |
+| [Danpiel's Forever Data](https://github.com/Danpiel/foreverdata) | Trainers, vendors, drops and quests, for nine professions | Approved by the user. MIT, partly CC BY 4.0. `tools/import-sources.py`, at a fixed commit |
+| [ForeverDB](https://github.com/foreverfraddons/forever-db) | The same and more, partly from Classic server databases | **Only for comparing** (`--cross-check`). GPL-3.0. Its leads need the user's own check |
 | Wowhead, WoWDB | Trainers, vendors, drops, quests | **No automated access by Claude**: both sites' `robots.txt` block Anthropic's crawlers. Do not fetch them, and do not get around this with another tool, user agent or script. The user can look things up and supply facts. |
 
 Game files do **not** contain which NPC sells, teaches or drops something. That is server-side.
@@ -70,6 +73,10 @@ Every source entry must record where it came from and for which build. Show unkn
 Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and the .NET 6 SDK are installed. Node.js is not. The existing scripts use Bash and gawk; new ones may use Python where it is clearer. Ask before adding a dependency.
 
 ## Measurements
+
+### 0.2.1
+
+More sources in the data, no change in code. Four readings by the user on 2026-12-30, in a raid: 357.5, 417.4, 389.4 and 400.8 KB, about the same as 0.2.0.
 
 ### 0.2.0
 

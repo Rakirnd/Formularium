@@ -1,8 +1,9 @@
 ## Interface: 16001
 ## Title: Formularium
 ## Notes: A codex for professions: which recipes exist and where to get them.
-## Version: 0.2.0
+## Version: 0.2.1
 ## Category: Professions
+## X-License: GPL-3.0-or-later
 ## IconTexture: Interface\Icons\INV_Scroll_04
 
 Locale.lua

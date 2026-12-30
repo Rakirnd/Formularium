@@ -1,0 +1,286 @@
+#!/usr/bin/env python3
+"""Proposes recipe sources from Danpiel's Forever Data. Saves nothing in data/ by itself.
+
+Usage:
+  import-sources.py <profession> [--cross-check] [--commit SHA]
+      Compares the dataset with our data and writes the new sources to
+      .cache/import/<profession>.tsv, for the user to confirm.
+  import-sources.py <profession> --record
+      Records the lines of that file that say "yes" under "accept", through add-source.sh.
+
+--cross-check also compares with ForeverDB. Nothing of ForeverDB is written to a file in data/.
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import urllib.request
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+ROOT = Path(os.environ.get("FORMULARIUM_ROOT", TOOLS.parent))
+DB2 = Path(os.environ.get("FORMULARIUM_CACHE", ROOT / ".cache/db2"))
+CACHE = ROOT / ".cache/import"
+
+# Fixed versions, so that a run can be repeated. Raise them on purpose, after a patch.
+DATASET = "Danpiel's Forever Data"
+DATASET_COMMIT = "690479ddc59548c9238cdc1c22bdc20671672561"
+DATASET_URL = "https://raw.githubusercontent.com/Danpiel/foreverdata/{}/{}"
+CHECK_COMMIT = "818581c81bffb63c8b1090e037a2f58b2f5c4250"
+CHECK_URL = "https://raw.githubusercontent.com/foreverfraddons/forever-db/{}/ForeverDB/{}"
+CHECK_FILES = ["ForeverDB.lua"] + [f"ForeverDB_{i}.lua" for i in range(2, 8)]
+
+STANDINGS = ["Hated", "Hostile", "Unfriendly", "Neutral", "Friendly", "Honored", "Revered", "Exalted"]
+COLUMNS = ["accept", "recipe_id", "recipe", "type", "name", "id", "zone", "x", "y", "faction",
+           "faction_hint", "price", "requires", "origin", "build"]
+
+
+def stop(message):
+    sys.exit(f"ERROR: {message}")
+
+
+def download(url, target):
+    """Reuses an earlier download. The version is part of the path."""
+    if not target.exists():
+        print(f"Downloading {target.name}")
+        request = urllib.request.Request(url, headers={"User-Agent": "formularium-tools/0.1"})
+        try:
+            with urllib.request.urlopen(request, timeout=180) as response:
+                content = response.read()
+        except OSError as error:
+            stop(f"could not download {url}: {error}")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        part = target.with_name(target.name + ".part")
+        part.write_bytes(content)
+        part.replace(target)
+    return target
+
+
+def read_tsv(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8", newline="") as file:
+        lines = (line for line in file if not line.startswith("#"))
+        return list(csv.DictReader(lines, delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+def read_table(build, name):
+    path = DB2 / build / f"{name}.csv"
+    if not path.exists():
+        stop(f"game table {name} is missing. Run fetch-db2.sh {build} first.")
+    with open(path, encoding="utf-8", newline="") as file:
+        return {row["ID"]: row for row in csv.DictReader(file)}
+
+
+class Dataset:
+    def __init__(self, profession, line, commit, build):
+        folder = CACHE / commit
+        path = download(DATASET_URL.format(commit, "professions.json"), folder / "professions.json")
+        with open(path, encoding="utf-8") as file:
+            self.data = json.load(file)
+        for field in ("build", "professions", "recipe_items", "npcs", "quests", "instances", "vendor_prices"):
+            if field not in self.data:
+                stop(f"the dataset has no field '{field}'. Its format has changed.")
+        if self.data["build"] != build:
+            stop(f"the dataset is for build {self.data['build']}, but our recipes are for {build}")
+        found = [p for p in self.data["professions"] if p["id"] == line]
+        if not found:
+            stop(f"the dataset has no {profession}")
+        self.recipes = {str(recipe["spell"]): recipe for recipe in found[0]["recipes"]}
+        self.origin = f"{DATASET}, commit {commit[:7]}, approved by the user, not checked in game"
+        self.zones = read_table(build, "UiMap")
+        self.items = read_table(build, "ItemSparse")
+        self.factions = read_table(build, "Faction")
+
+    def place(self, npc):
+        if npc.get("instance"):
+            return {"zone": self.data["instances"][npc["instance"]]["name"]}
+        if not npc.get("place"):
+            return {}
+        zone, x, y = npc["place"]
+        if str(zone) not in self.zones:
+            stop(f"map {zone} is not in the game table UiMap")
+        return {"zone": self.zones[str(zone)]["Name_lang"], "x": f"{x * 100:.1f}", "y": f"{y * 100:.1f}"}
+
+    def reputation(self, item):
+        row = self.items.get(item, {})
+        if row.get("MinFactionID", "0") == "0":
+            return ""
+        faction = self.factions[row["MinFactionID"]]["Name_lang"]
+        return f"{faction} - {STANDINGS[int(row['MinReputation'])]}"
+
+    def sources(self, recipe, profession):
+        """Every source the dataset has for a recipe."""
+        result = []
+        if recipe.get("auto"):
+            result.append({"type": "automatic", "faction": "Both"})
+        if "trainer" in recipe:
+            # All trainers of a profession teach the same, on both sides: one source for all
+            result.append({"type": "trainer", "faction": "Both", "price": str(recipe["trainer"] or ""),
+                           "requires": f"{profession} {recipe['skill']}"})
+        item = str(recipe.get("recipe_item", ""))
+        for kind, *entry in self.data["recipe_items"].get(item, []):
+            key = str(entry[0])
+            if kind == "v" or kind == "d":
+                npc = self.data["npcs"].get(key, {})
+                source = {"type": "vendor" if kind == "v" else "drop", "id": key,
+                          "name": npc.get("name", ""), **self.place(npc)}
+                if kind == "v":
+                    source["price"] = str(self.data["vendor_prices"].get(item, ""))
+                    source["requires"] = self.reputation(item)
+            elif kind == "q":
+                quest = self.data["quests"].get(key, {})
+                giver = quest.get("giver", "")
+                npc = self.data["npcs"].get(giver[1:], {}) if giver.startswith("n") else {}
+                source = {"type": "quest", "id": key, "name": quest.get("title", ""), **self.place(npc),
+                          "faction_hint": {1: "Alliance", 2: "Horde"}.get(quest.get("side"), "")}
+            else:
+                print(f"skipped  {recipe['name']}: source kind '{kind}' is not supported yet")
+                continue
+            result.append(source)
+        return result
+
+
+class CrossCheck:
+    """Reads the few ForeverDB tables needed. The files are only searched, never run."""
+
+    def __init__(self, commit=CHECK_COMMIT):
+        self.tables = {"npc": {}, "vend": {}, "drop": {}, "rew": {}, "nfac": {}, "quest": {}, "recipe": {}}
+        table = None
+        for name in CHECK_FILES:
+            path = download(CHECK_URL.format(commit, name), CACHE / commit / name)
+            with open(path, encoding="utf-8") as file:
+                for line in file:
+                    start = re.search(r"\bD\.(\w+)\b", line[:80])
+                    if start:
+                        table = start[1]
+                    if table in self.tables:
+                        entry = re.match(r"t\[(\d+)\]=(.*)", line)
+                        if entry:
+                            self.tables[table][entry[1]] = entry[2].strip()
+
+    def numbers(self, table, key):
+        return re.findall(r"\d+", self.tables[table].get(key, ""))
+
+    def text(self, table, key):
+        found = re.match(r'\{?"((?:[^"\\]|\\.)*)"', self.tables[table].get(key, ""))
+        return found[1] if found else ""
+
+    def faction(self, npc):
+        return {"A": "Alliance", "H": "Horde", "AH": "Both"}.get(self.text("nfac", npc), "")
+
+    def trainers(self, recipe):
+        found = re.search(r"\bt=\{([\d,]+)\}", self.tables["recipe"].get(recipe, ""))
+        return {("trainer", npc) for npc in found[1].split(",") if npc} if found else set()
+
+    def sources(self, item):
+        vendors = self.numbers("vend", item)
+        found = {("vendor", npc) for npc in vendors}
+        found |= {("quest", quest) for quest in self.numbers("rew", item)}
+        # Pairs of creature and chance. Vendors are repeated here with chance 0.
+        found |= {("drop", npc) for npc in self.numbers("drop", item)[::2] if npc not in vendors}
+        return found
+
+
+def propose(args, profession, line):
+    catalogue_path = ROOT / "data/recipes" / f"{args.profession}.tsv"
+    if not catalogue_path.exists():
+        stop(f"no catalogue for '{args.profession}'")
+    build = catalogue_path.read_text(encoding="utf-8").split("\n", 1)[0].removeprefix("# build ")
+    excluded = {row["recipe_id"] for row in read_tsv(ROOT / "data/review.tsv")
+                if row["profession"] == args.profession and row["decision"] == "exclude"}
+    catalogue = [row for row in read_tsv(catalogue_path) if row["recipe_id"] not in excluded]
+    recorded = {}
+    for row in read_tsv(ROOT / "data/sources" / f"{args.profession}.tsv"):
+        recorded.setdefault(row["recipe_id"], []).append(row)
+
+    dataset = Dataset(profession, line, args.commit, build)
+    check = CrossCheck() if args.cross_check else None
+    rows, missing, count = [], [], 0
+    for ours in catalogue:
+        key, name = ours["recipe_id"], ours["name"]
+        theirs = dataset.recipes.get(key)
+        sources = dataset.sources(theirs, profession) if theirs else []
+        for source in sources:
+            same = [r for r in recorded.get(key, [])
+                    if r["type"] == source["type"] and r["name"] == source.get("name", "")]
+            label = " ".join(filter(None, [source["type"], source.get("name")]))
+            if same:
+                count += 1
+                conflict = [f"{field} {same[0][field]} / {source[field]}" for field in ("zone", "faction")
+                            if same[0][field] and source.get(field) and same[0][field] != source[field]]
+                print(f"{'conflict' if conflict else 'recorded'} {key} {name}: {label}", *conflict)
+                continue
+            if check and source["type"] == "vendor":
+                source["faction_hint"] = check.faction(source["id"])
+            rows.append({"recipe_id": key, "recipe": name, "origin": dataset.origin, "build": build, **source})
+            print(f"new      {key} {name}: {label}")
+        if not sources and key not in recorded:
+            missing.append(ours)
+
+        if check:
+            items = [part.split(":")[0] for part in ours["teach_items"].split(",") if part]
+            other = set().union(*(check.sources(item) for item in items)) if items else set()
+            mine = {(s["type"], s["id"]) for s in sources if s.get("id")}
+            if other and mine and not mine & other:
+                print(f"disagree {key} {name}: ForeverDB names none of these sources")
+            if not sources and key not in recorded:
+                for kind, number in sorted(other | check.trainers(key)):
+                    title = check.text("quest" if kind == "quest" else "npc", number)
+                    print(f"lead     {key} {name}: {kind} {title or 'unnamed'} ({number}), unconfirmed")
+
+    for ours in missing:
+        print(f"nothing  {ours['recipe_id']} {ours['name']}" +
+              (f" (taught by {ours['teach_names']})" if ours["teach_names"] else ""))
+    target = CACHE / f"{args.profession}.tsv"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with open(target, "w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, COLUMNS, delimiter="\t", restval="", lineterminator="\n",
+                                quoting=csv.QUOTE_NONE, quotechar=None)
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"{len(rows)} new, {count} already recorded, {len(missing)} recipes without a source. "
+          f"Proposal: {target}")
+
+
+def record(args):
+    path = CACHE / f"{args.profession}.tsv"
+    accepted = [row for row in read_tsv(path) if row["accept"] == "yes"]
+    if not accepted:
+        stop(f"no line says 'yes' under 'accept' in {path}")
+    for row in accepted:
+        if not row["faction"]:
+            stop(f"{row['recipe']} ({row['name']}) has no faction. Nothing was recorded.")
+    for row in accepted:
+        command = [shutil.which("bash") or stop("bash was not found. Run this in Git Bash."), (TOOLS / "add-source.sh").as_posix(), "--profession", args.profession,
+                   "--recipe", row["recipe_id"]]
+        for field in ("type", "name", "id", "zone", "x", "y", "faction", "price", "requires", "origin", "build"):
+            if row[field]:
+                command += [f"--{field}", row[field]]
+        if subprocess.run(command).returncode:
+            stop(f"stopped at {row['recipe']} ({row['type']}). The lines before it were recorded.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Proposes recipe sources from an outside dataset.")
+    parser.add_argument("profession")
+    parser.add_argument("--commit", default=DATASET_COMMIT)
+    parser.add_argument("--cross-check", action="store_true")
+    parser.add_argument("--record", action="store_true")
+    args = parser.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    found = [row for row in read_tsv(ROOT / "data/professions.tsv") if row["slug"] == args.profession]
+    if not found:
+        stop(f"unknown profession '{args.profession}' (see data/professions.tsv)")
+    if args.record:
+        record(args)
+    else:
+        propose(args, found[0]["name"], int(found[0]["skill_line"]))
+
+
+if __name__ == "__main__":
+    main()
