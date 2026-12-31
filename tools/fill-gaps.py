@@ -4,7 +4,8 @@
 Usage:
   fill-gaps.py             Shows what would be added, and compares ForeverDB with what we have
   fill-gaps.py --record    Adds it to data/: sources of recipes that have none, missing details of
-                           sources (price, place), dungeon entrances and the places of trainers
+                           sources (price, place), dungeon entrances, the places of trainers and
+                           which recipes and ranks they teach
 
 Records that come from the user are never changed. Where ForeverDB says otherwise, a line that
 starts with "ask" shows both, for the user to decide.
@@ -34,10 +35,19 @@ UNDERGROUND = {0: ("1455", "1458")}  # by continent: Ironforge, Undercity
 RENAMED = {34: "Stormwind Stockades", 36: "Deadmines", 109: "Sunken Temple", 3065: "Hall of Thanes"}
 MANY = 5  # with more creatures than this, a drop is recorded as "widespread"
 TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "drop", "odrop", "rew", "iprice",
-          "nfac", "spm", "spw", "zbord", "umaa", "inst", "recipe", "trainer"}
+          "nfac", "spm", "spw", "zbord", "umaa", "inst", "recipe", "trainer",
+          "prank", "ptrn", "tspell"}
 SOURCE_FIELDS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price_copper", "requires",
                  "origin", "build", "date"]
 TRAINER_FIELDS = ["profession", "id", "name", "zone", "x", "y", "faction", "origin", "build", "date"]
+LESSON_FIELDS = ["profession", "recipe_id", "trainer_ids", "origin", "build", "date"]
+PROFESSIONS = [row["skill_line"] for row in read_tsv(ROOT / "data/professions.tsv")]
+RANK_FIELDS = ["profession", "max_skill", "spell_id", "type", "name", "id", "zone", "x", "y", "faction",
+               "price_copper", "skill", "level", "item_id", "origin", "build", "date"]
+# Ranks that no trainer teaches, by skill line and step: the spell, and the book or the quests
+BOOKS = {129: (19903, 16084), 185: (19886, 16072), 356: (19889, 16083)}  # Expert
+QUESTS = {129: (10847, (6622, 6624)), 185: (18261, (6610,)), 356: (18249, (6607,))}  # Artisan
+QUEST_ORIGIN = f"Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit {COMMIT[:7]}, not checked"
 TOKEN = re.compile(r'\s*(?:"((?:[^"\\]|\\.)*)"|(-?\d+(?:\.\d+)?(?:e-?\d+)?)|(\w+)|(.))')
 
 
@@ -366,6 +376,7 @@ def trainers(db, profession, line, build, today):
     """Every trainer of a profession, with place and faction"""
     recipes = {npc for key in db.raw["recipe"] if f"s={line}," in db.raw["recipe"][key]
                for npc in values(db.get("recipe", key).get("t"))}
+    recipes |= {npc for step in (db.get("prank", line) or {}).values() for npc in values(step)}
     rows = []
     for npc in sorted(recipes):
         if db.name("npc", npc):
@@ -377,6 +388,110 @@ def trainers(db, profession, line, build, today):
             rows.append({"profession": profession, "id": str(npc), "name": db.name("npc", npc), **place,
                          "faction": faction, "origin": origin, "build": build, "date": today})
     return rows
+
+
+def lessons(db, profession, recipes, build, today):
+    """Which trainers teach each recipe, by ID"""
+    rows = []
+    for key in recipes:
+        ids = sorted(npc for npc in values((db.get("recipe", key) or {}).get("t")) if db.name("npc", npc))
+        if ids:
+            rows.append({"profession": profession, "recipe_id": key, "trainer_ids": ",".join(map(str, ids)),
+                         "origin": ORIGIN, "build": build, "date": today})
+    return rows
+
+
+def ranks(db, profession, line, build, today):
+    """How to learn Journeyman, Expert and Artisan: one row per source, and who teaches each rank"""
+    rows, taught = [], []
+    common = {"profession": profession, "build": build, "date": today}
+    spells = {(entry.get("skill"), entry.get("step")): key for key in db.raw["tspell"]
+              for entry in [db.get("tspell", key)] if entry}
+
+    def add(step, spell, kind, skill, level, faction="Both", origin=ORIGIN, **facts):
+        rows.append({**common, "max_skill": str(75 * step), "spell_id": str(spell), "type": kind, "faction": faction,
+                     "skill": str(skill or ""), "level": str(level or ""), "origin": origin, **facts})
+
+    for step in (2, 3, 4):
+        teachers = [npc for npc in values((db.get("prank", line) or {}).get(step)) if db.name("npc", npc)]
+        spell = spells.get((int(line), step))
+        if teachers and spell:
+            # What most of them ask for
+            offers = [tuple(values(offer)) for npc in teachers
+                      for offer in [(db.get("ptrn", npc) or {}).get(step)] if offer]
+            price, skill, level = collections.Counter(offers).most_common(1)[0][0] if offers else ("", "", "")
+            # A rank costs the same in every profession. 10% less is a player's discount for reputation.
+            normal = max((offer[1] for skill_line in PROFESSIONS for npc in values((db.get("prank", skill_line) or {}).get(step))
+                          for offer in [(db.get("ptrn", npc) or {}).get(step)] if offer), default=0)
+            if price and price * 10 == normal * 9:
+                price = normal
+            add(step, spell, "trainer", skill, level, price_copper=str(price or ""))
+            taught.append({**common, "recipe_id": spell, "trainer_ids": ",".join(map(str, sorted(teachers))), "origin": ORIGIN})
+        elif step == 3 and int(line) in BOOKS:
+            spell, book = BOOKS[int(line)]
+            facts = db.get("item", book) or {}
+            for npc in values(db.get("vend", book)):
+                if db.name("npc", npc):
+                    faction, origin = assume(db.side(npc))
+                    add(step, spell, "vendor", facts.get(11), facts.get(3), faction, origin, id=str(npc), item_id=str(book),
+                        name=db.name("npc", npc), price_copper=db.price(book, npc), **db.place(f"c{npc}"))
+        elif step == 4 and int(line) in QUESTS:
+            spell, quests = QUESTS[int(line)]
+            for quest in quests:
+                facts, giver = db.get("quest", quest), values(db.get("qg", quest))
+                if facts and giver:
+                    side = {"A": "Alliance", "H": "Horde"}.get((db.get("qflag", quest) or "")[-1:], "Both")
+                    add(step, spell, "quest", 225, facts.get(3), side, QUEST_ORIGIN, id=str(quest), name=facts[1],
+                        **db.place(giver[0]))
+    return rows, taught
+
+
+def keep_user_ranks(path, rows):
+    """A rank with a record of the user keeps all its rows. Otherwise the new ones, with their old date if
+    nothing changed."""
+    def by_rank(entries):
+        result = collections.defaultdict(list)
+        for row in entries:
+            result[row["profession"], row["max_skill"]].append(row)
+        return result
+
+    def facts(row):
+        return tuple(row.get(field, "") for field in RANK_FIELDS if field not in ("origin", "date", "build"))
+
+    old, new = by_rank(read_tsv(path)), by_rank(rows)
+    for rank, kept in old.items():
+        if any(sources_tool.from_user(row["origin"]) for row in kept):
+            mine, theirs = {facts(row) for row in kept}, {facts(row) for row in new.get(rank, [])}
+            if theirs and mine != theirs:
+                ask(f"{rank[0]} up to {rank[1]}", [f"{sum(row not in theirs for row in mine)} own / "
+                                                   f"{sum(row not in mine for row in theirs)} other sources"])
+            new[rank] = kept
+        else:
+            dates = {(facts(row), row["origin"], row["build"]): row["date"] for row in kept}
+            for row in new.get(rank, []):
+                row["date"] = dates.get((facts(row), row["origin"], row["build"]), row["date"])
+    order = {slug: i for i, slug in enumerate(dict.fromkeys(rank[0] for rank in [*new]))}
+    return [row for rank in sorted(new, key=lambda rank: (order[rank[0]], int(rank[1]))) for row in new[rank]]
+
+
+def keep_user_rows(path, key, rows, label):
+    """The new rows, with those of the user in place of ours. Rows that did not change keep their date."""
+    old = {(row["profession"], row[key]): row for row in read_tsv(path)}
+    result = {(row["profession"], row[key]): row for row in rows}
+    for place, row in old.items():
+        new = result.get(place)
+        if sources_tool.from_user(row["origin"]):
+            if new:
+                conflict = sources_tool.differences(row, new)
+                mine, theirs = row.get("trainer_ids", ""), new.get("trainer_ids", "")
+                if set(mine.split(",")) != set(theirs.split(",")):
+                    conflict.append(f"trainers {mine} / {theirs}")
+                ask(f"{label} {row.get('name') or row[key]}", conflict)
+            result[place] = row
+        elif new and all(new.get(field, "") == value for field, value in row.items() if field != "date"):
+            new["date"] = row["date"]
+    order = {slug: i for i, slug in enumerate(dict.fromkeys(slug for slug, _ in result))}
+    return [result[place] for place in sorted(result, key=lambda place: (order[place[0]], int(place[1])))]
 
 
 def write(path, fields, rows):
@@ -399,7 +514,7 @@ def main():
     db = ForeverDB()
     today = datetime.date.today().isoformat()
     review = {(row["profession"], row["recipe_id"]): row["decision"] for row in read_tsv(ROOT / "data/review.tsv")}
-    writes, everyone, before, build = [], [], [], ""
+    writes, everyone, taught, steps, before, build = [], [], [], [], [], ""
     for profession in read_tsv(ROOT / "data/professions.tsv"):
         slug = profession["slug"]
         catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
@@ -432,11 +547,22 @@ def main():
         print(f"{slug}: {len(new)} new sources, " + ", ".join(f"{n} {what}" for what, n in sorted(count.items())))
         writes.append((path, SOURCE_FIELDS, rows))
         everyone += trainers(db, slug, profession["skill_line"], build, today)
+        taught += lessons(db, slug, recipes, build, today)
+        rank_rows, rank_lessons = ranks(db, slug, profession["skill_line"], build, today)
+        steps += rank_rows
+        taught += rank_lessons
     print("compared", dict(compare(db, before)))
+    trainers_path, lessons_path = ROOT / "data/trainers.tsv", ROOT / "data/lessons.tsv"
+    everyone = keep_user_rows(trainers_path, "id", everyone, "trainer")
+    taught = keep_user_rows(lessons_path, "recipe_id", taught, "who teaches recipe")
+    ranks_path = ROOT / "data/ranks.tsv"
+    steps = keep_user_ranks(ranks_path, steps)
     path, rows, count = entrances(db, build, today)
     writes += [(path, ["dungeon", "zone", "x", "y", "origin", "build", "date"], rows),
-               (ROOT / "data/trainers.tsv", TRAINER_FIELDS, everyone)]
-    print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place")
+               (trainers_path, TRAINER_FIELDS, everyone), (lessons_path, LESSON_FIELDS, taught),
+               (ranks_path, RANK_FIELDS, steps)]
+    print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place, "
+          f"{len(taught)} recipes and ranks that they teach, {len(steps)} sources of ranks")
     if not args.record:
         print("Nothing was changed. Use --record to add this.")
         return

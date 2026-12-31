@@ -136,3 +136,14 @@ Shortly after login, the addon SHALL drop the data of professions the character 
 #### Scenario: Profession learned later
 - **WHEN** the player learns Alchemy after that and opens its window
 - **THEN** the window works as usual without the Unlearned section, and one chat message says to reload
+
+### Requirement: Skills come first
+When ranks are missing, the Unlearned section SHALL start with the Skills group, above all recipe categories. The group SHALL collapse and expand like the others, and its ranks SHALL be counted in the section's header.
+
+#### Scenario: Ranks and recipes missing
+- **WHEN** two ranks and thirty recipes are missing
+- **THEN** the header says 32, and the Skills group is the first below it
+
+#### Scenario: Only ranks missing
+- **WHEN** every recipe is learned but a rank is not
+- **THEN** the section is shown with only the Skills group

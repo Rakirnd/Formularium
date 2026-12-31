@@ -5,6 +5,7 @@ local L = ns.L
 -- source whose place is known.
 
 local MAX_LINES = 3 -- sources shown at once. The tooltip lists all of them.
+local MAX_TRAINERS = 5 -- in the tooltip of a pin
 local WIDTH = 305   -- same as Blizzard's recipe description
 local LABEL_GAP = 6
 local BLOCK_GAP = 5 -- between the teaching item and each source
@@ -43,12 +44,13 @@ local function FormatSource(source)
 end
 
 -- Sources with a place come first, so that their pins are always among those shown: first those
--- with coordinates, then dungeons whose entrance is known
+-- with coordinates or known trainers, then dungeons whose entrance is known
 local function GetUsableSources(recipe, faction, data)
     local usable, dungeons, others = {}, {}, {}
     for _, source in ipairs(recipe.sources or {}) do
         if ns.IsForFaction(source, faction) then
-            local list = source.x and usable or data.entrances[source.zone] and dungeons or others
+            local hasPlace = source.x or source.teachers and ns.HasTrainer(data, source.teachers, faction)
+            local list = hasPlace and usable or data.entrances[source.zone] and dungeons or others
             table.insert(list, source)
         end
     end
@@ -57,18 +59,15 @@ local function GetUsableSources(recipe, faction, data)
     return usable
 end
 
--- The map and coordinates to show for the source, or nil if it cannot be shown. In a dungeon,
--- this is the entrance.
-local function GetPlace(source, data)
-    local mapID, x, y
-    if source.x then
-        mapID, x, y = data.maps[source.zone], source.x, source.y
-    elseif data.entrances[source.zone] then
-        mapID, x, y = unpack(data.entrances[source.zone])
+-- The trainers who teach the shown recipe, nearest first. Worked out only when the pin is used,
+-- because the player moves. The data is still loaded: the pin is only visible with the window open.
+local function GetPinTrainers(pin)
+    local professionInfo = ProfessionsFrame.CraftingPage.professionInfo
+    local data = professionInfo and ns.GetData(professionInfo)
+    if not data or not data.teachers then
+        return {}
     end
-    if mapID and C_Map.CanSetUserWaypointOnMap(mapID) then
-        return mapID, x, y
-    end
+    return ns.GetTrainers(data, pin.teachers, (UnitFactionGroup("player")))
 end
 
 local function OnPinClick(self)
@@ -77,15 +76,39 @@ local function OnPinClick(self)
         UIErrorsFrame:AddExternalErrorMessage(ERR_NOT_IN_COMBAT)
         return
     end
-    C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(self.mapID, self.x / 100, self.y / 100))
+    local place = self
+    if self.teachers then
+        place = GetPinTrainers(self)[1]
+        if not place then
+            return
+        end
+    end
+    C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(place.mapID, place.x / 100, place.y / 100))
     PlaySound(SOUNDKIT.UI_MAP_WAYPOINT_CONTROL_CLICK)
     -- Not the global OpenWorldMap: that would run all of the map's code as part of this addon
-    C_Map.OpenWorldMap(self.mapID)
+    C_Map.OpenWorldMap(place.mapID)
 end
 
 local function OnPinEnter(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    GameTooltip:SetText(self.isEntrance and L.SHOW_ENTRANCE_ON_MAP or L.SHOW_ON_MAP)
+    if self.teachers then
+        GameTooltip_SetTitle(GameTooltip, L.SHOW_TRAINER_ON_MAP)
+        local trainers = GetPinTrainers(self)
+        for i = 1, math.min(#trainers, MAX_TRAINERS) do
+            local line = ("%s, %s"):format(trainers[i].name, trainers[i].zone)
+            -- The first one is where the pin goes
+            if i == 1 then
+                GameTooltip_AddHighlightLine(GameTooltip, line)
+            else
+                GameTooltip_AddDisabledLine(GameTooltip, line)
+            end
+        end
+        if #trainers > MAX_TRAINERS then
+            GameTooltip_AddDisabledLine(GameTooltip, L.SOURCE_MORE:format(#trainers - MAX_TRAINERS))
+        end
+    else
+        GameTooltip:SetText(self.isEntrance and L.SHOW_ENTRANCE_ON_MAP or L.SHOW_ON_MAP)
+    end
     GameTooltip:Show()
 end
 
@@ -140,14 +163,18 @@ local function SetBlocks(frame, blocks, firstSource)
     frame:SetHeight(height)
 end
 
--- Shows a pin next to the block if its source can be shown on the map, and hides it otherwise
-local function SetPin(frame, i, source, data)
-    local pin = frame.Pins[i]
-    local mapID, x, y
-    if source then
-        mapID, x, y = GetPlace(source, data)
+-- Whether the source gets a pin
+local function HasPlace(source, faction, data)
+    if source.teachers then
+        return ns.HasTrainer(data, source.teachers, faction)
     end
-    if not mapID then
+    return ns.FindPlace(data, source.zone, source.x, source.y) ~= nil
+end
+
+-- Shows a pin next to the block if its source can be shown on the map, and hides it otherwise
+local function SetPin(frame, i, source, faction, data)
+    local pin = frame.Pins[i]
+    if not source or not HasPlace(source, faction, data) then
         if pin then
             pin:Hide()
         end
@@ -164,7 +191,11 @@ local function SetPin(frame, i, source, data)
         pin:SetScript("OnLeave", GameTooltip_Hide)
         frame.Pins[i] = pin
     end
-    pin.mapID, pin.x, pin.y, pin.isEntrance = mapID, x, y, not source.x
+    pin.teachers = source.teachers -- only the number of the group, so that no data is kept
+    if not source.teachers then
+        pin.mapID, pin.x, pin.y = ns.FindPlace(data, source.zone, source.x, source.y)
+        pin.isEntrance = not source.x
+    end
     pin:Show()
 end
 
@@ -205,7 +236,7 @@ function UpdateText(recipeID, recipe, data)
     local hasPins = false
     for i = 1, math.min(#sources, MAX_LINES) do
         table.insert(blocks, FormatSource(sources[i]))
-        hasPins = hasPins or GetPlace(sources[i], data) ~= nil
+        hasPins = hasPins or HasPlace(sources[i], faction, data)
     end
     if #sources > MAX_LINES then
         table.insert(blocks, L.SOURCE_MORE:format(#sources - MAX_LINES))
@@ -221,7 +252,7 @@ function UpdateText(recipeID, recipe, data)
     SetBlocks(field, blocks, hasPins and firstSource or nil)
     for i = 1, #field.Blocks do
         local index = i - firstSource + 1
-        SetPin(field, i, index <= MAX_LINES and sources[index] or nil, data)
+        SetPin(field, i, index <= MAX_LINES and sources[index] or nil, faction, data)
     end
     field:EnableMouse(#sources > MAX_LINES)
 end
@@ -232,6 +263,16 @@ local function HideField()
         field.sources = nil
         field:Hide()
     end
+end
+
+-- Shows the sources of a recipe or rank below the given frame. The ID tells it from others.
+function ns.ShowSourceField(form, id, recipe, data, above)
+    field = field or CreateField(form)
+    shownRecipeID = id
+    UpdateText(id, recipe, data)
+    field:ClearAllPoints()
+    field:SetPoint("TOPLEFT", above, "BOTTOMLEFT", 0, -20)
+    field:Show()
 end
 
 local function OnRecipeShown(form, recipeInfo)
@@ -254,13 +295,8 @@ local function OnRecipeShown(form, recipeInfo)
         return HideField()
     end
 
-    field = field or CreateField(form)
-    shownRecipeID = recipeInfo.recipeID
-    UpdateText(shownRecipeID, recipe, data)
     local above = form.OptionalReagents:IsShown() and form.OptionalReagents or form.Reagents
-    field:ClearAllPoints()
-    field:SetPoint("TOPLEFT", above, "BOTTOMLEFT", 0, -20)
-    field:Show()
+    ns.ShowSourceField(form, recipeInfo.recipeID, recipe, data, above)
 end
 
 EventUtil.ContinueOnAddOnLoaded("Blizzard_Professions", function()

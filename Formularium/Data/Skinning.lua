@@ -4,22 +4,83 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[393] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
+        ["Ashenvale"] = 1440,
+        ["Darnassus"] = 1457,
+        ["Desolace"] = 1443,
+        ["Elwynn Forest"] = 1429,
+        ["Feralas"] = 1444,
+        ["Ironforge"] = 1455,
+        ["Mulgore"] = 1412,
+        ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Stormwind City"] = 1453,
+        ["Teldrassil"] = 1438,
+        ["The Barrens"] = 1413,
+        ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
         ["Undercity"] = 1458,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Scarlet Monastery"] = { 1420, 82.6, 33.8 }, -- Tirisfal Glades
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1292] = { "Maris Granger", "Alliance", "Stormwind City", 72.2, 62.3 },
+        [6287] = { "Radnaal Maneweaver", "Alliance", "Teldrassil", 42.1, 50.0 },
+        [6288] = { "Jayla", "Alliance", "Ashenvale", 50.0, 67.3 },
+        [6289] = { "Rand Rhobart", "Horde", "Tirisfal Glades", 65.6, 60.0 },
+        [6290] = { "Yonn Deepcut", "Horde", "Mulgore", 45.0, 61.5 },
+        [6291] = { "Balthus Stoneflayer", "Alliance", "Ironforge", 39.9, 32.6 },
+        [6292] = { "Eladriel", "Alliance", "Darnassus", 64.1, 22.3 },
+        [6295] = { "Wilma Ranthal", "Alliance", "Redridge Mountains", 83.7, 71.3 },
+        [6306] = { "Helene Peltskinner", "Alliance", "Elwynn Forest", 46.3, 62.2 },
+        [6387] = { "Dranh", "Horde", "The Barrens", 45.1, 59.1 },
+        [7087] = { "Killian Hagey", "Horde", "Undercity", 70.3, 59.4 },
+        [7088] = { "Thuwd", "Horde", "Orgrimmar", 63.3, 45.4 },
+        [7089] = { "Mooranta", "Horde", "Thunder Bluff", 44.5, 43.1 },
+        [8144] = { "Kulleg Stonehorn", "Horde", "Feralas", 74.5, 43.0 },
+        [12030] = { "Malux", "Horde", "Desolace", 23.2, 69.7 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 1292, 6291, 6292, 7087, 7088, 7089, 6287, 6288, 6289, 6290, 6295, 6306, 6387, 8144, 12030 }, -- 1
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 8619, skill = 50,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 8620, skill = 125,
+            sources = {
+                { type = "trainer", teachers = 1, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 10769, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 1, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {

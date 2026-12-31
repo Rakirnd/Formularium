@@ -4,21 +4,92 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[182] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
+        ["Ashenvale"] = 1440,
+        ["Darnassus"] = 1457,
+        ["Durotar"] = 1411,
+        ["Dustwallow Marsh"] = 1445,
+        ["Elwynn Forest"] = 1429,
+        ["Feralas"] = 1444,
+        ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
+        ["Loch Modan"] = 1432,
+        ["Moonglade"] = 1450,
+        ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Stormwind City"] = 1453,
+        ["Stranglethorn Vale"] = 1434,
+        ["Teldrassil"] = 1438,
+        ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
         ["Undercity"] = 1458,
+        ["Wetlands"] = 1437,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Dire Maul"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Excavation Site: Wetlands"] = { 1437, 47.8, 56.2 }, -- Wetlands
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [812] = { "Alma Jainrose", "Alliance", "Redridge Mountains", 16.6, 45.8 },
+        [908] = { "Flora Silverwind", "Both", "Stranglethorn Vale", 27.7, 77.9 },
+        [1218] = { "Herbalist Pomeroy", "Alliance", "Elwynn Forest", 39.9, 48.4 },
+        [1458] = { "Telurinon Moonshadow", "Alliance", "Wetlands", 8.0, 55.8 },
+        [1473] = { "Kali Healtouch", "Alliance", "Loch Modan", 36.5, 48.5 },
+        [2114] = { "Faruza", "Horde", "Tirisfal Glades", 59.8, 52.1 },
+        [2390] = { "Aranae Venomblood", "Horde", "Hillsbrad Foothills", 61.7, 19.5 },
+        [2856] = { "Angrun", "Horde", "Stranglethorn Vale", 32.2, 27.4 },
+        [3013] = { "Komin Winterhoof", "Horde", "Thunder Bluff", 49.9, 39.9 },
+        [3185] = { "Mishiki", "Horde", "Durotar", 55.4, 75.1 },
+        [3404] = { "Jandi", "Horde", "Orgrimmar", 55.6, 39.4 },
+        [3604] = { "Malorne Bladeleaf", "Alliance", "Teldrassil", 57.7, 60.6 },
+        [3965] = { "Cylania Rootstalker", "Alliance", "Ashenvale", 50.7, 67.2 },
+        [4204] = { "Firodren Mooncaller", "Alliance", "Darnassus", 47.9, 68.1 },
+        [4614] = { "Martha Alliestar", "Horde", "Undercity", 54.1, 49.7 },
+        [4898] = { "Brant Jasperbloom", "Alliance", "Dustwallow Marsh", 64.0, 47.5 },
+        [5137] = { "Reyna Stonebranch", "Alliance", "Ironforge", 56.0, 59.1 },
+        [5502] = { "Shylamiir", "Alliance", "Stormwind City", 31.2, 62.9 },
+        [5566] = { "Tannysa", "Alliance", "Stormwind City", 54.4, 84.2 },
+        [8146] = { "Ruw", "Horde", "Feralas", 76.0, 43.3 },
+        [12025] = { "Malvor", "Both", "Moonglade", 45.4, 46.9 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 3013, 3404, 4204, 4614, 5137, 5502, 5566, 812, 908, 1218, 1458, 1473, 2114, 2390, 2856, 3185, 3604, 3965, 4898, 8146, 12025 }, -- 1
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 2373, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3571, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 1, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 11994, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 1, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {

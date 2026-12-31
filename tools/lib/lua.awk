@@ -2,6 +2,17 @@
 # Comments hold what the game can supply itself (names, reagents). They cost no memory in game.
 role == "map" { map_id[$1] = $2; map_count[$1]++; next }
 role == "entrance" { entrance[$1] = $2 "\t" $3 "\t" $4; next }
+# The trainers of this profession: name, zone, x, y, faction
+role == "trainer" { if ($1 == slug) trainer[$2] = $3 "\t" $4 "\t" $5 "\t" $6 "\t" $7; next }
+# The ranks of this profession, by maximum skill: one line per source
+role == "rank" {
+    if ($1 == slug) {
+        if (NF != 17) { print "ERROR: " FILENAME " line " FNR " has " NF " fields, expected 17" > "/dev/stderr"; failed = 1; exit 1 }
+        rank[$2][++rank_count[$2]] = $0
+    }
+    next
+}
+role == "lesson" { if ($1 == slug) lesson[$2] = $3; next }
 
 function quote(s) {
     gsub(/\\/, "\\\\", s)
@@ -10,6 +21,45 @@ function quote(s) {
 }
 function text(key, value) { return value == "" ? "" : ", " key " = " quote(value) }
 function number(key, value) { return value == "" ? "" : ", " key " = " value }
+
+function fail(message) {
+    print "ERROR: " message > "/dev/stderr"
+    exit 1
+}
+
+# Notes a zone or dungeon for the map pins. Returns false if it cannot be shown on a map.
+function add_place(label, place, x,    e) {
+    if (x == "") {
+        if (!(place in entrance)) return 0
+        dungeons[place] = 1
+        split(entrance[place], e, "\t")
+        place = e[1]
+    } else zones[place] = 1
+    if (map_count[place] != 1)
+        fail(label ": the zone \"" place "\" matches " map_count[place] + 0 " maps in data/maps.tsv, expected 1")
+    return 1
+}
+
+# The group of trainers who teach the recipe. Recipes with the same trainers share one. Trainers in
+# capital cities come first: the addon uses this order when it does not know where the player is.
+function add_group(id,    n, i, ids, t, cities, others) {
+    n = split(lesson[id], ids, ",")
+    for (i = 1; i <= n; i++) {
+        if (!(ids[i] in trainer)) fail("recipe " id ": the trainer " ids[i] " is not in data/trainers.tsv")
+        split(trainer[ids[i]], t, "\t")
+        if (!add_place("trainer " ids[i], t[2], t[3])) continue
+        used[ids[i]] = 1
+        if (t[2] ~ /^(Orgrimmar|Thunder Bluff|Undercity|Stormwind City|Ironforge|Darnassus)$/) cities = cities ", " ids[i]
+        else others = others ", " ids[i]
+    }
+    cities = substr(cities others, 3)
+    if (cities == "") return
+    if (!(cities in group_of)) {
+        group_of[cities] = ++groups
+        group[groups] = cities
+    }
+    teachers[id] = group_of[cities]
+}
 
 function write_items(id,    n, i, list, names, part) {
     if (items[id] == "") return
@@ -23,7 +73,30 @@ function write_items(id,    n, i, list, names, part) {
     print "        },"
 }
 
-function write_sources(id,    i, f) {
+function write_ranks(    max, i, f, group_id, faction) {
+    print "    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it"
+    print "    ranks = {"
+    PROCINFO["sorted_in"] = "@ind_num_asc"
+    for (max in rank) {
+        split(rank[max][1], f, "\t")
+        print "        [" max "] = {"
+        print "            spell = " f[3] number("skill", f[12]) number("level", f[13]) number("book", f[14]) ","
+        print "            sources = {"
+        for (i = 1; i <= rank_count[max]; i++) {
+            split(rank[max][i], f, "\t")
+            group_id = f[4] == "trainer" && f[5] == "" ? teachers[f[3]] : ""
+            faction = group_id != "" && f[10] == "Both" ? "" : f[10]
+            print "                { type = " quote(f[4]) text("name", f[5]) number("id", f[6]) text("zone", f[7]) \
+                number("x", f[8]) number("y", f[9]) text("faction", faction) number("teachers", group_id) number("price", f[11]) " }, -- " f[15] ", " f[17]
+        }
+        print "            },"
+        print "        },"
+    }
+    print "    },"
+    print ""
+}
+
+function write_sources(id,    i, f, group_id, faction) {
     if (!(id in source)) {
         print "        -- Source: " (items[id] != "" ? "partial (we know the item that teaches it, not where to get it)" : "unknown")
         return
@@ -31,30 +104,32 @@ function write_sources(id,    i, f) {
     print "        sources = {"
     for (i = 1; i <= source_count[id]; i++) {
         split(source[id][i], f, "\t")
+        # Trainers have their own faction, so that the source needs none
+        group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
+        faction = group_id != "" && f[8] == "Both" ? "" : f[8]
         print "            { type = " quote(f[2]) text("name", f[3]) number("id", f[4]) text("zone", f[5]) \
-            number("x", f[6]) number("y", f[7]) text("faction", f[8]) number("price", f[9]) text("requires", f[10]) " }, -- " f[11] ", " f[13]
+            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) number("price", f[9]) text("requires", f[10]) " }, -- " f[11] ", " f[13]
     }
     print "        },"
 }
 
 END {
     if (failed) exit 1
-    # Places for the map pin: zones in which a source has coordinates, and dungeon entrances
+    # Places for the map pin: zones in which a source or trainer has coordinates, and dungeon entrances
+    PROCINFO["sorted_in"] = "@ind_num_asc"
     for (id in source) {
         if (status[id] != "include") continue
         for (i = 1; i <= source_count[id]; i++) {
             split(source[id][i], f, "\t")
-            place = f[5]
-            if (f[6] == "") {
-                if (!(place in entrance)) continue
-                dungeons[place] = 1
-                split(entrance[place], e, "\t")
-                place = e[1]
-            } else zones[place] = 1
-            if (map_count[place] != 1) {
-                print "ERROR: recipe " id ": the zone \"" place "\" matches " map_count[place] + 0 " maps in data/maps.tsv, expected 1" > "/dev/stderr"
-                exit 1
-            }
+            add_place("recipe " id, f[5], f[6])
+            if (f[2] == "trainer" && f[3] == "" && id in lesson) add_group(id)
+        }
+    }
+    for (max in rank) {
+        for (i = 1; i <= rank_count[max]; i++) {
+            split(rank[max][i], f, "\t")
+            add_place("rank " max, f[7], f[8])
+            if (f[4] == "trainer" && f[5] == "" && f[3] in lesson) add_group(f[3])
         }
     }
     print "-- Generated by tools/generate-lua.sh. Do not edit: changes would be overwritten."
@@ -63,6 +138,7 @@ END {
     print "-- [recipe ID] = {"
     print "--     items   = items that teach the recipe: { item ID, skill needed }"
     print "--     sources = where to get it. Prices are in copper."
+    print "--               teachers = the group of trainers who teach it"
     print "-- }"
     print "local _, ns = ..."
     print "ns.DataLoaders = ns.DataLoaders or {}"
@@ -70,12 +146,12 @@ END {
     print "ns.DataLoaders[" skill_line "] = function() return { build = " quote(build) ","
     print ""
     PROCINFO["sorted_in"] = "@ind_str_asc"
-    print "    -- Map ID of each zone where a source has coordinates"
+    print "    -- Map ID of each zone where a source or trainer has coordinates"
     print "    maps = {"
     for (zone in zones) print "        [" quote(zone) "] = " map_id[zone] ","
     print "    },"
     print ""
-    print "    -- Entrance of each dungeon that is a source: { map ID, x, y }"
+    print "    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }"
     print "    entrances = {"
     for (dungeon in dungeons) {
         split(entrance[dungeon], e, "\t")
@@ -83,6 +159,23 @@ END {
     }
     print "    },"
     print ""
+    if (groups) {
+        print "    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y."
+        print "    trainers = {"
+        PROCINFO["sorted_in"] = "@ind_num_asc"
+        for (npc in used) {
+            split(trainer[npc], t, "\t")
+            print "        [" npc "] = { " quote(t[1]) ", " quote(t[5]) ", " quote(t[2]) (t[3] != "" ? ", " t[3] ", " t[4] : "") " },"
+        }
+        print "    },"
+        print ""
+        print "    -- Groups of trainers who teach the same recipes"
+        print "    teachers = {"
+        for (i = 1; i <= groups; i++) print "        { " group[i] " }, -- " i
+        print "    },"
+        print ""
+    }
+    if (length(rank)) write_ranks()
     print "    recipes = {"
 
     # By category, then by skill

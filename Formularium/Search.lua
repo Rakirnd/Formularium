@@ -74,11 +74,14 @@ function ns.CreateSearchFilter(text)
     local low, high = GetLevelRange(text)
     if low then
         return function(recipeInfo)
-            return recipeInfo.itemLevel >= low and recipeInfo.itemLevel <= high
+            return not recipeInfo.rank and recipeInfo.itemLevel >= low and recipeInfo.itemLevel <= high
         end
     end
     text = ToLower(text)
     return function(recipeInfo)
+        if recipeInfo.rank then -- not a recipe, so it has no materials
+            return ToLower(recipeInfo.name):find(text, 1, true) ~= nil
+        end
         return GetSearchText(recipeInfo):find(text, 1, true) ~= nil
     end
 end

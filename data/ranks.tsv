@@ -1,0 +1,40 @@
+profession	max_skill	spell_id	type	name	id	zone	x	y	faction	price_copper	skill	level	item_id	origin	build	date
+first-aid	150	3280	trainer						Both	500	50			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+first-aid	225	19903	vendor	Deneb Walker	2805	Arathi Highlands	27.1	58.8	Alliance	10000	125		16084	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+first-aid	225	19903	vendor	Balai Lok'Wein	13476	Dustwallow Marsh	36.5	30.5	Horde	10000	125		16084	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+first-aid	300	10847	quest	Triage	6622	Arathi Highlands	73.4	36.8	Horde		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
+first-aid	300	10847	quest	Triage	6624	Dustwallow Marsh	67.8	48.9	Alliance		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
+cooking	150	3412	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+cooking	225	19886	vendor	Shandrina	3955	Ashenvale	49.5	67.1	Alliance	10000	125		16072	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+cooking	225	19886	vendor	Wulan	12033	Desolace	26.2	69.7	Horde	10000	125		16072	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+cooking	300	18261	quest	Clamlette Surprise	6610	Tanaris	52.6	28.1	Both		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
+fishing	150	7734	trainer						Both	500	50			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	225	19889	vendor	Old Man Heming	2626	Stranglethorn Vale	27.5	77.1	Both	10000	125	20	16083	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	300	18249	quest	Nat Pagle, Angler Extreme	6607	Dustwallow Marsh	58.6	60.0	Both		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
+alchemy	150	2280	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+alchemy	225	3465	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+alchemy	300	11612	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+blacksmithing	150	2021	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+blacksmithing	225	3539	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+blacksmithing	300	9786	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+enchanting	150	7415	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+enchanting	225	7416	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+enchanting	300	13921	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+engineering	150	4040	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+engineering	225	4041	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+engineering	300	12657	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	150	2373	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	225	3571	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	300	11994	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+leatherworking	150	2154	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+leatherworking	225	3812	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+leatherworking	300	10663	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+mining	150	2582	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+mining	225	3568	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+mining	300	10249	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	150	8619	trainer						Both	500	50			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	225	8620	trainer						Both	5000	125			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	300	10769	trainer						Both	50000	200	35		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+tailoring	150	3912	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+tailoring	225	3913	trainer						Both	5000	125	20		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+tailoring	300	12181	trainer						Both	50000	200			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31

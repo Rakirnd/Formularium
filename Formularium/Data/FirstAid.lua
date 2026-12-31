@@ -4,34 +4,94 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
         ["Azshara"] = 1447,
         ["Badlands"] = 1418,
+        ["Darnassus"] = 1457,
+        ["Dun Morogh"] = 1426,
+        ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
         ["Eastern Plaguelands"] = 1423,
+        ["Elwynn Forest"] = 1429,
         ["Feralas"] = 1444,
         ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
         ["Mount Hyjal"] = 2482,
+        ["Mulgore"] = 1412,
+        ["Orgrimmar"] = 1454,
+        ["Stormwind City"] = 1453,
         ["Swamp of Sorrows"] = 1435,
+        ["Teldrassil"] = 1438,
+        ["Thunder Bluff"] = 1456,
         ["Tirisfal Glades"] = 1420,
+        ["Undercity"] = 1458,
         ["Western Plaguelands"] = 1422,
+        ["Wetlands"] = 1437,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Scarlet Monastery"] = { 1420, 82.6, 33.8 }, -- Tirisfal Glades
         ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
         ["Shadowfang Keep"] = { 1421, 44.7, 67.8 }, -- Silverpine Forest
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [2326] = { "Thamner Pol", "Alliance", "Dun Morogh", 47.2, 52.5 },
+        [2327] = { "Shaina Fuller", "Alliance", "Stormwind City", 52.9, 44.8 },
+        [2329] = { "Michelle Belle", "Alliance", "Elwynn Forest", 43.4, 65.6 },
+        [2798] = { "Pand Stonebinder", "Horde", "Thunder Bluff", 29.7, 21.9 },
+        [3181] = { "Fremal Doohickey", "Alliance", "Wetlands", 10.8, 61.4 },
+        [3373] = { "Arnok", "Horde", "Orgrimmar", 34.1, 84.5 },
+        [4211] = { "Dannelor", "Alliance", "Darnassus", 51.5, 12.4 },
+        [4591] = { "Mary Edras", "Horde", "Undercity", 73.4, 55.7 },
+        [5150] = { "Nissa Firestone", "Alliance", "Ironforge", 54.9, 58.6 },
+        [5759] = { "Nurse Neela", "Horde", "Tirisfal Glades", 61.8, 52.8 },
+        [5939] = { "Vira Younghoof", "Horde", "Mulgore", 46.0, 64.0 },
+        [5943] = { "Rawrk", "Horde", "Durotar", 54.2, 42.0 },
+        [6094] = { "Byancie", "Alliance", "Teldrassil", 55.3, 56.8 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 2327, 2798, 3373, 4211, 4591, 5150, 2326, 2329, 3181, 5759, 5939, 5943, 6094 }, -- 1
+        { 5759 }, -- 2
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 3280, skill = 50,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 19903, skill = 125, book = 16084,
+            sources = {
+                { type = "vendor", name = "Deneb Walker", id = 2805, zone = "Arathi Highlands", x = 27.1, y = 58.8, faction = "Alliance", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "vendor", name = "Balai Lok'Wein", id = 13476, zone = "Dustwallow Marsh", x = 36.5, y = 30.5, faction = "Horde", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 10847, skill = 225, level = 35,
+            sources = {
+                { type = "quest", name = "Triage", id = 6622, zone = "Arathi Highlands", x = 73.4, y = 36.8, faction = "Horde" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Triage", id = 6624, zone = "Dustwallow Marsh", x = 67.8, y = 48.9, faction = "Alliance" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -50,7 +110,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Linen Cloth. Skill thresholds: 50 to 100.
     [3276] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 40" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "First Aid 40" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -58,7 +118,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Wool Cloth. Skill thresholds: 80 to 150.
     [3277] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -66,7 +126,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Wool Cloth. Skill thresholds: 115 to 185.
     [3278] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "First Aid 115" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 1000, requires = "First Aid 115" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -74,7 +134,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silk Cloth. Skill thresholds: 150 to 210.
     [7928] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "First Aid 150" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 5000, requires = "First Aid 150" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -135,7 +195,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Linen Bandage, 1 Refreshing Spring Water. Skill thresholds: 20 to 20.
     [1230117] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 20" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 100, requires = "First Aid 20" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -167,7 +227,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Small Venom Sac. Skill thresholds: 80 to 150.
     [7934] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "First Aid 80" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -175,7 +235,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Spider Ichor, 1 Mild Spices, 1 Bottle of Dalaran Noir. Skill thresholds: 90 to 160.
     [1259342] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "First Aid 90" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "First Aid 90" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -183,7 +243,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Wool Cloth, 2 Fine Thread. Skill thresholds: 120 to 190.
     [1259347] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1200, requires = "First Aid 120" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1200, requires = "First Aid 120" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -291,7 +351,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Empty Vial, 2 Mild Spices, 1 Briarthorn. Skill thresholds: 85 to 125.
     [1244432] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "First Aid 55" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 150, requires = "First Aid 55" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -299,7 +359,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Leaded Vial, 1 Hot Spices, 1 Bruiseweed. Skill thresholds: 135 to 175.
     [1244433] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 800, requires = "First Aid 110" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 800, requires = "First Aid 110" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 

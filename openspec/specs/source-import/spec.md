@@ -109,3 +109,32 @@ No import SHALL change a record that comes from the user. When a dataset disagre
 #### Scenario: Data from ForeverDB
 - **WHEN** a record comes from ForeverDB
 - **THEN** `NOTICE.md` names ForeverDB, its sources and their licenses
+
+### Requirement: Who teaches a recipe
+The import SHALL record which trainers teach each recipe, with their origin, and SHALL mark them as not checked in game.
+
+#### Scenario: Import from ForeverDB
+- **WHEN** the gaps are filled from ForeverDB
+- **THEN** each recipe with trainers there has their IDs recorded, with the commit they come from
+
+### Requirement: Trainers from the user are kept
+The import SHALL NOT change or remove a trainer, or a record of who teaches a recipe, that comes from the user. When the other source differs, it SHALL show both for the user to decide.
+
+#### Scenario: Corrected place
+- **WHEN** the user has corrected a trainer's coordinates and the import runs again
+- **THEN** the user's coordinates stay, and the difference is shown as an `ask` line
+
+### Requirement: Ranks of a profession
+The import SHALL record, for each rank of each supported profession, the skill, level and price it needs and every known way to learn it, with the origin. A way that no source states outright SHALL be recorded only after the user confirms it.
+
+#### Scenario: Rank from trainers
+- **WHEN** the import runs for Engineering
+- **THEN** the trainers who teach Expert Engineering are recorded for that rank
+
+#### Scenario: Quest that teaches a rank
+- **WHEN** the user has confirmed that a quest teaches a rank, and ForeverDB holds its place
+- **THEN** the quest is recorded with that place, and its origin names both
+
+#### Scenario: Correction by the user
+- **WHEN** the user has corrected how a rank is learned and the import runs again
+- **THEN** the correction stays, and a difference is shown as an `ask` line

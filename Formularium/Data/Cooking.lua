@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -18,6 +19,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
         ["Azshara"] = 1447,
         ["Badlands"] = 1418,
         ["Darkshore"] = 1439,
+        ["Darnassus"] = 1457,
         ["Deadwind Pass"] = 1430,
         ["Desolace"] = 1443,
         ["Dun Morogh"] = 1426,
@@ -48,13 +50,14 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
         ["Thunder Bluff"] = 1456,
         ["Tirisfal Glades"] = 1420,
         ["Un'Goro Crater"] = 1449,
+        ["Undercity"] = 1458,
         ["Westfall"] = 1436,
         ["Wetlands"] = 1437,
         ["Winterspring"] = 1452,
         ["Zephras Isle"] = 2521,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
         ["Dire Maul (East)"] = { 1444, 59.2, 45.1 }, -- Feralas
@@ -62,6 +65,55 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
         ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1355] = { "Cook Ghilm", "Alliance", "Dun Morogh", 68.4, 54.6 },
+        [1382] = { "Mudduk", "Horde", "Stranglethorn Vale", 31.4, 28.0 },
+        [1430] = { "Tomas", "Alliance", "Elwynn Forest", 44.4, 66.0 },
+        [1699] = { "Gremlock Pilsnor", "Alliance", "Dun Morogh", 47.6, 52.3 },
+        [2818] = { "Slagg", "Horde", "Arathi Highlands", 74.1, 33.8 },
+        [3026] = { "Aska Mistrunner", "Horde", "Thunder Bluff", 50.8, 52.9 },
+        [3067] = { "Pyall Silentstride", "Horde", "Mulgore", 44.9, 61.7 },
+        [3087] = { "Crystal Boughman", "Alliance", "Redridge Mountains", 17.7, 43.6 },
+        [3399] = { "Zamja", "Horde", "Orgrimmar", 57.6, 53.8 },
+        [4210] = { "Alegorn", "Alliance", "Darnassus", 49.0, 21.4 },
+        [4552] = { "Eunice Burch", "Horde", "Undercity", 62.2, 44.5 },
+        [5159] = { "Daryl Riknussun", "Alliance", "Ironforge", 60.2, 36.6 },
+        [5482] = { "Stephen Ryback", "Alliance", "Stormwind City", 78.2, 53.2 },
+        [6286] = { "Zarrin", "Alliance", "Teldrassil", 57.2, 61.2 },
+        [8306] = { "Duhng", "Horde", "The Barrens", 55.3, 31.8 },
+        [265944] = { "William Pickman", "Horde", "Tirisfal Glades", 61.8, 51.4 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 3026, 3399, 4210, 4552, 5159, 5482, 1355, 1382, 1430, 1699, 3067, 3087, 6286, 8306, 265944 }, -- 1
+        { 2818 }, -- 2
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 3412, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 19886, skill = 125, book = 16072,
+            sources = {
+                { type = "vendor", name = "Shandrina", id = 3955, zone = "Ashenvale", x = 49.5, y = 67.1, faction = "Alliance", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "vendor", name = "Wulan", id = 12033, zone = "Desolace", x = 26.2, y = 69.7, faction = "Horde", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 18261, skill = 225, level = 35,
+            sources = {
+                { type = "quest", name = "Clamlette Surprise", id = 6610, zone = "Tanaris", x = 52.6, y = 28.1, faction = "Both" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -80,7 +132,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Stringy Wolf Meat, 1 Mild Spices. Skill thresholds: 50 to 90.
     [2539] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Cooking 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Cooking 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -88,7 +140,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Coyote Meat. Skill thresholds: 90 to 130.
     [2541] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Cooking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Cooking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -576,7 +628,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 White Spider Meat. Skill thresholds: 240 to 280.
     [21175] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Cooking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 4000, requires = "Cooking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -688,7 +740,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Crawler Meat, 1 Mild Spices. Skill thresholds: 115 to 155.
     [2544] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Cooking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Cooking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -737,7 +789,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Barbecued Buzzard Wings", id = 703, zone = "Badlands", x = 42.4, y = 53.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "trainer", faction = "Both", price = 450, requires = "Cooking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 450, requires = "Cooking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Narj Deepslice", id = 2814, zone = "Arathi Highlands", x = 45.6, y = 47.4, faction = "Alliance", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -1153,7 +1205,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Clam Meat, 1 Refreshing Spring Water. Skill thresholds: 90 to 130.
     [6499] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Cooking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Cooking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1208,7 +1260,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Tangy Clam Meat, 1 Hot Spices. Skill thresholds: 165 to 205.
     [6500] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Cooking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 300, requires = "Cooking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1370,7 +1422,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Boar Ribs, 1 Mild Spices. Skill thresholds: 120 to 160.
     [2546] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Cooking 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 150, requires = "Cooking 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

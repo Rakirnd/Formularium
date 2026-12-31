@@ -12,7 +12,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 
 ## Planned for later versions
 
-- **Trainers on the map:** 420 sources are trainers, without a name or place. `data/trainers.tsv` has all trainers with their places, but the addon does not use it yet. There are many per profession, so this needs its own design (such as the nearest one, or one per city).
+- Pins for the 34 recipes whose trainers nobody has recorded yet (see `data/INCOMPLETE.md`).
 
 ## Map pins
 
@@ -20,6 +20,19 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - Addons cannot open the map in combat (`CheckProtectedFunctionsAllowed` in Blizzard's `UIParentPanelManager.lua`), so a click then only shows the game's message.
 - Map IDs come from `data/maps.tsv`, which `build-recipes.sh` writes from the `UiMap` table. Only maps of `System` 0 count: others repeat zone names. The generated data holds one ID per zone, not per source, to save memory.
 - For a dungeon or raid, the pin shows the entrance; with several, one of them (the user's decision). `data/entrances.tsv` holds them, under the names the sources use. The classic ones were computed on 2026-12-31 from the game tables: `Corpse_0/1` in `Map` (or the landmark in `AreaPOI` where that is closer to the door), turned into map coordinates with `UiMapAssignment`. A dungeon without an entrance there simply gets no pin. The new dungeons come from ForeverDB (Excavation Site: Wetlands from the user), and so do Blackrock Mountain, Gnomeregan and Dire Maul, where the game's point is the portal inside and not the way in.
+- **Trainers** (`Places.lua`): the pin goes to the nearest trainer who teaches that recipe, not just any of the profession: 25 trainers teach Minor Mana Potion, 4 teach Lesser Invisibility Potion. The distance is a straight line in world coordinates, worked out only on hover and click. Trainers on another continent come last, capital cities first. The same order is used where the game gives no position.
+- A trainer source without a name has `teachers`, the number of its group, in place of `faction`. That keeps the table at four fields: a fifth would double the space for its fields.
+- 383 of 417 unnamed trainer sources have known trainers. For 15 of them only Horde trainers are known, so Alliance characters see no pin there. "Both" was not changed on that evidence alone.
+- To correct a trainer or who teaches a recipe, edit `data/trainers.tsv` or `data/lessons.tsv` and put "user" in the origin. `fill-gaps.py` then keeps the row and prints `ask` where ForeverDB differs.
+
+## Skill ranks
+
+- `Ranks.lua` lists the missing ranks (Journeyman to Artisan) in a "Skills" group at the top of the Unlearned section. A rank is missing if `maxSkillLevel` of the window's profession info is below what it gives.
+- A rank is not a recipe: Blizzard's view would ask for its materials. So the row's click is replaced each time Blizzard sets up the row, Blizzard's view is emptied with `Init(nil)`, and a small view of our own is shown. Blizzard selects a recipe at every refresh of the list, so the rank is opened again right after.
+- Sources are in `data/ranks.tsv`, one line per source, and who teaches a rank is in `data/lessons.tsv` under its spell ID.
+- Expert in Cooking, First Aid and Fishing is taught by a book. For those, only the icon and the source with its pin are shown (the user's decision); the icon has the game's tooltip.
+- Artisan in the same three comes from a quest: Clamlette Surprise, Triage, and Nat Pagle, Angler Extreme (confirmed by the user on 2026-12-31).
+- ForeverDB's prices for ranks are 10% lower in some professions: a player's discount for reputation. The normal price is recorded.
 
 ## ForeverDB
 
@@ -95,6 +108,17 @@ Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and 
 
 Always read memory after a forced clean-up, or the number counts garbage too:
 `/run collectgarbage() UpdateAddOnMemoryUsage() print(GetAddOnMemoryUsage("Formularium"))`
+
+### 0.5.0
+
+Readings by the user on 2026-12-31, in this order, with the command above (forced clean-up):
+
+| After a reload | Window open, on a rank | 90 seconds after closing | 10 openings | 90 seconds later | About 15 more openings | 90 seconds later |
+|---|---|---|---|---|---|---|
+| 291 KB | 1425 KB | 385 KB | 1795 KB | **714 KB** | 1795 KB | **714 KB** |
+
+- **No growth per opening:** both pairs of readings after repeated openings are the same (1794.56 and 1795.06 KB, then 714.19 KB twice).
+- CPU (recent average) was 0 ms at all four readings of an earlier run the same day. The memory of that run was read without a clean-up, so it is not recorded.
 
 ### 0.4.0, before the memory fix
 

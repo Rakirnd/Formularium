@@ -5,7 +5,9 @@ source "$(dirname "${BASH_SOURCE[0]}")/lib/common.sh"
 
 [ $# -le 1 ] || die "usage: generate-lua.sh [profession]"
 [ -f "$ROOT/data/maps.tsv" ] || die "data/maps.tsv is missing. Run build-recipes.sh first."
-[ -f "$ROOT/data/entrances.tsv" ] || die "data/entrances.tsv is missing"
+for file in entrances trainers lessons ranks; do
+    [ -f "$ROOT/data/$file.tsv" ] || die "data/$file.tsv is missing"
+done
 if [ $# -eq 1 ]; then professions="$1"; else professions="$(all_professions)"; fi
 for slug in $professions; do
     line="$(profession_field "$slug" 3)"
@@ -13,7 +15,8 @@ for slug in $professions; do
     need_catalogue "$slug"
     gawk -v slug="$slug" -v skill_line="$line" -f "$LIB/status.awk" -f "$LIB/lua.awk" \
         role=catalogue "$(catalogue "$slug")" role=review "$ROOT/data/review.tsv" role=source "$(sources "$slug")" role=map "$ROOT/data/maps.tsv" \
-        role=entrance "$ROOT/data/entrances.tsv" \
+        role=entrance "$ROOT/data/entrances.tsv" role=trainer "$ROOT/data/trainers.tsv" role=lesson "$ROOT/data/lessons.tsv" \
+        role=rank "$ROOT/data/ranks.tsv" \
         > "$WORK/$lua_name.lua" || die "generating '$slug' failed. Nothing was changed."
     target="$ROOT/Formularium/Data/$lua_name.lua"
     count="$(grep -c '^    \[' "$WORK/$lua_name.lua" || true)"

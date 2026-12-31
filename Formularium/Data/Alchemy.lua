@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -25,6 +26,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         ["Dun Morogh"] = 1426,
         ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
+        ["Dustwallow Marsh"] = 1445,
         ["Eastern Plaguelands"] = 1423,
         ["Elwynn Forest"] = 1429,
         ["Felwood"] = 1448,
@@ -48,6 +50,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thousand Needles"] = 1441,
+        ["Thunder Bluff"] = 1456,
         ["Tirisfal Glades"] = 1420,
         ["Un'Goro Crater"] = 1449,
         ["Undercity"] = 1458,
@@ -56,7 +59,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         ["Winterspring"] = 1452,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
@@ -68,6 +71,66 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Zul'Farrak"] = { 1446, 38.7, 19.9 }, -- Tanaris
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1215] = { "Alchemist Mallory", "Alliance", "Elwynn Forest", 39.8, 48.2 },
+        [1246] = { "Vosur Brakthel", "Alliance", "Ironforge", 66.5, 55.4 },
+        [1386] = { "Rogvar", "Horde", "Swamp of Sorrows", 48.4, 55.7 },
+        [1470] = { "Ghak Healtouch", "Alliance", "Loch Modan", 37.1, 49.3 },
+        [2132] = { "Carolai Anise", "Horde", "Tirisfal Glades", 59.5, 52.2 },
+        [2391] = { "Serge Hinott", "Horde", "Hillsbrad Foothills", 61.6, 19.2 },
+        [2837] = { "Jaxin Chong", "Both", "Stranglethorn Vale", 28.1, 77.9 },
+        [3009] = { "Bena Winterhoof", "Horde", "Thunder Bluff", 46.8, 33.3 },
+        [3184] = { "Miao'zan", "Horde", "Durotar", 55.4, 73.9 },
+        [3347] = { "Yelmak", "Horde", "Orgrimmar", 56.6, 33.1 },
+        [3603] = { "Cyndra Kindwhisper", "Alliance", "Teldrassil", 57.6, 60.8 },
+        [3964] = { "Kylanna", "Alliance", "Ashenvale", 50.8, 67.1 },
+        [4160] = { "Ainethil", "Alliance", "Darnassus", 55.1, 24.0 },
+        [4609] = { "Doctor Marsh", "Horde", "Undercity", 51.3, 74.2 },
+        [4611] = { "Doctor Herbert Halsey", "Horde", "Undercity", 47.9, 72.9 },
+        [4900] = { "Alchemist Narett", "Alliance", "Dustwallow Marsh", 63.9, 47.6 },
+        [5177] = { "Tally Berryfizz", "Alliance", "Ironforge", 66.5, 55.4 },
+        [5499] = { "Lilyssia Nightbreeze", "Alliance", "Stormwind City", 55.6, 85.9 },
+        [5500] = { "Tel'Athir", "Alliance", "Stormwind City", 55.5, 85.5 },
+        [7948] = { "Kylanna Windwhisper", "Alliance", "Feralas", 32.6, 43.8 },
+        [11041] = { "Milla Fairancora", "Alliance", "Darnassus", 55.3, 23.0 },
+        [11042] = { "Sylvanna Forestmoon", "Alliance", "Darnassus", 56.0, 24.5 },
+        [11044] = { "Doctor Martin Felben", "Horde", "Undercity", 46.7, 74.4 },
+        [11046] = { "Whuut", "Horde", "Orgrimmar", 55.9, 33.2 },
+        [11047] = { "Kray", "Horde", "Thunder Bluff", 46.7, 34.5 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 1246, 3009, 3347, 4160, 4609, 4611, 5177, 5499, 5500, 11041, 11042, 11044, 11046, 11047, 1215, 1386, 1470, 2132, 2391, 2837, 3184, 3603, 3964, 4900, 7948 }, -- 1
+        { 3009, 3347, 4160, 4609, 4611, 5177, 5499, 11042, 1386, 2391, 2837, 3964, 4900, 7948 }, -- 2
+        { 4160, 4611, 1386, 7948 }, -- 3
+        { 1386, 7948 }, -- 4
+        { 11044 }, -- 5
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 2280, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 2, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3465, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 3, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 11612, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -110,7 +173,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Stranglekelp, 2 Blackmouth Oil, 1 Empty Vial. Skill thresholds: 120 to 160.
     [7179] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 450, requires = "Alchemy 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 450, requires = "Alchemy 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -151,7 +214,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Goldthorn, 1 Fadeleaf, 1 Leaded Vial. Skill thresholds: 220 to 260.
     [12609] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 8000, requires = "Alchemy 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 8000, requires = "Alchemy 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -159,7 +222,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Ichor of Undeath, 2 Purple Lotus, 1 Crystal Vial. Skill thresholds: 230 to 270.
     [22808] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Alchemy 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 10000, requires = "Alchemy 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -167,7 +230,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Arthas' Tears, 1 Crystal Vial. Skill thresholds: 245 to 285.
     [11460] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Alchemy 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 5000, requires = "Alchemy 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -186,7 +249,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Gromsblood, 1 Crystal Vial. Skill thresholds: 265 to 305.
     [11478] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 14000, requires = "Alchemy 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 14000, requires = "Alchemy 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -264,7 +327,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Peacebloom, 2 Earthroot, 1 Empty Vial. Skill thresholds: 60 to 100.
     [3170] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Alchemy 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Alchemy 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -287,7 +350,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 2554, 50 }, -- Deprecated Recipe: Elixir of Fortitude (needs skill 50)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Alchemy 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Alchemy 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -342,7 +405,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Mageroyal, 2 Briarthorn, 1 Empty Vial. Skill thresholds: 120 to 160.
     [3171] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Alchemy 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Alchemy 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -406,7 +469,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bruiseweed, 2 Briarthorn, 1 Leaded Vial. Skill thresholds: 150 to 190.
     [3176] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Alchemy 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1500, requires = "Alchemy 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -425,7 +488,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Wild Steelbloom, 1 Stranglekelp, 1 Leaded Vial. Skill thresholds: 155 to 195.
     [3177] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Alchemy 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2000, requires = "Alchemy 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -466,7 +529,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Fire Oil, 1 Kingsblood, 1 Leaded Vial. Skill thresholds: 165 to 205.
     [7845] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Alchemy 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 3000, requires = "Alchemy 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -512,7 +575,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3830, 175 }, -- Recipe: Elixir of Lesser Fortitude (needs skill 175)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 6000, requires = "Alchemy 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 6000, requires = "Alchemy 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -543,7 +606,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Stranglekelp, 1 Goldthorn, 1 Leaded Vial. Skill thresholds: 205 to 245.
     [11449] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 6500, requires = "Alchemy 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 6500, requires = "Alchemy 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -575,7 +638,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Wild Steelbloom, 1 Goldthorn, 1 Leaded Vial. Skill thresholds: 215 to 255.
     [11450] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 7500, requires = "Alchemy 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 7500, requires = "Alchemy 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -583,7 +646,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Blindweed, 1 Goldthorn, 1 Crystal Vial. Skill thresholds: 250 to 290.
     [11461] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Alchemy 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 10000, requires = "Alchemy 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -591,7 +654,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Blindweed, 1 Khadgar's Whisker, 1 Crystal Vial. Skill thresholds: 250 to 290.
     [11465] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 12000, requires = "Alchemy 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 12000, requires = "Alchemy 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -611,7 +674,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Sungrass, 1 Goldthorn, 1 Crystal Vial. Skill thresholds: 255 to 295.
     [11467] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 12000, requires = "Alchemy 240" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 12000, requires = "Alchemy 240" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1259,7 +1322,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Swiftthistle, 1 Blackmouth Oil, 1 Empty Vial. Skill thresholds: 130 to 170.
     [7841] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Alchemy 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Alchemy 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1340,7 +1403,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Fadeleaf, 1 Wild Steelbloom, 1 Leaded Vial. Skill thresholds: 185 to 225.
     [3448] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Alchemy 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Alchemy 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1433,7 +1496,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Firebloom, 1 Goldthorn, 1 Crystal Vial. Skill thresholds: 220 to 260.
     [11451] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 8000, requires = "Alchemy 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 8000, requires = "Alchemy 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1728,7 +1791,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Frilled Lichen, 1 Empty Vial. Skill thresholds: 50 to 90.
     [1249630] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1736,7 +1799,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Pyrite, 1 Empty Vial. Skill thresholds: 50 to 90.
     [1249633] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1744,7 +1807,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Oily Blackmouth, 1 Empty Vial. Skill thresholds: 80 to 100.
     [7836] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Alchemy 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Alchemy 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1760,7 +1823,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Firefin Snapper, 1 Empty Vial. Skill thresholds: 150 to 170.
     [7837] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Alchemy 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Alchemy 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1785,7 +1848,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Stonescale Eel, 1 Leaded Vial. Skill thresholds: 250 to 260.
     [17551] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 15000, requires = "Alchemy 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 15000, requires = "Alchemy 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1834,7 +1897,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Mageroyal, 1 Peacebloom, 1 Empty Vial. Skill thresholds: 65 to 105.
     [2331] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Alchemy 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Alchemy 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1842,7 +1905,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Mageroyal, 1 Peacebloom, 1 Empty Vial. Skill thresholds: 70 to 110.
     [2332] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 150, requires = "Alchemy 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1862,7 +1925,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Mageroyal, 1 Stranglekelp, 1 Empty Vial. Skill thresholds: 145 to 185.
     [3173] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Alchemy 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1500, requires = "Alchemy 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1876,7 +1939,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Stranglekelp, 1 Kingsblood, 1 Leaded Vial. Skill thresholds: 180 to 220.
     [3452] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Alchemy 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Alchemy 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1884,7 +1947,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Khadgar's Whisker, 1 Goldthorn, 1 Leaded Vial. Skill thresholds: 220 to 260.
     [11448] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 9000, requires = "Alchemy 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 9000, requires = "Alchemy 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1910,7 +1973,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Purple Lotus, 1 Crystal Vial. Skill thresholds: 245 to 285.
     [15833] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Alchemy 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 10000, requires = "Alchemy 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

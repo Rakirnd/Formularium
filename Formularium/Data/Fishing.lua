@@ -4,21 +4,95 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
+        ["Ashenvale"] = 1440,
+        ["Darnassus"] = 1457,
+        ["Desolace"] = 1443,
+        ["Dun Morogh"] = 1426,
+        ["Durotar"] = 1411,
+        ["Dustwallow Marsh"] = 1445,
+        ["Elwynn Forest"] = 1429,
+        ["Feralas"] = 1444,
+        ["Hillsbrad Foothills"] = 1424,
+        ["Ironforge"] = 1455,
+        ["Loch Modan"] = 1432,
+        ["Mulgore"] = 1412,
         ["Orgrimmar"] = 1454,
+        ["Redridge Mountains"] = 1433,
+        ["Stormwind City"] = 1453,
+        ["Stranglethorn Vale"] = 1434,
+        ["Teldrassil"] = 1438,
+        ["The Hinterlands"] = 1425,
+        ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
+        ["Undercity"] = 1458,
+        ["Wetlands"] = 1437,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1651] = { "Lee Brown", "Alliance", "Elwynn Forest", 47.6, 62.3 },
+        [1680] = { "Matthew Hooper", "Alliance", "Redridge Mountains", 21.9, 51.1 },
+        [1683] = { "Warg Deepwater", "Alliance", "Loch Modan", 40.5, 39.4 },
+        [1700] = { "Paxton Ganter", "Alliance", "Dun Morogh", 35.4, 40.3 },
+        [2367] = { "Donald Rabonne", "Alliance", "Hillsbrad Foothills", 50.4, 64.2 },
+        [2834] = { "Myizz Luckycatch", "Both", "Stranglethorn Vale", 27.5, 77.1 },
+        [3028] = { "Kah Mistrunner", "Horde", "Thunder Bluff", 56.1, 46.4 },
+        [3179] = { "Harold Riggs", "Alliance", "Wetlands", 8.1, 58.5 },
+        [3332] = { "Lumak", "Horde", "Orgrimmar", 69.7, 29.2 },
+        [3607] = { "Androl Oakhand", "Alliance", "Teldrassil", 55.8, 93.4 },
+        [4156] = { "Astaia", "Alliance", "Darnassus", 47.8, 56.7 },
+        [4573] = { "Armand Cromwell", "Horde", "Undercity", 80.7, 31.2 },
+        [5161] = { "Grimnur Stonebrand", "Alliance", "Ironforge", 48.1, 7.0 },
+        [5493] = { "Arnold Leland", "Alliance", "Stormwind City", 55.0, 69.7 },
+        [5690] = { "Clyde Kellen", "Horde", "Tirisfal Glades", 67.2, 51.0 },
+        [5938] = { "Uthan Stillwater", "Horde", "Mulgore", 44.2, 63.8 },
+        [5941] = { "Lau'Tiki", "Horde", "Durotar", 53.2, 81.6 },
+        [7946] = { "Brannock", "Alliance", "Feralas", 32.3, 41.6 },
+        [12032] = { "Lui'Mala", "Horde", "Desolace", 22.7, 72.4 },
+        [12961] = { "Kil'Hiwana", "Horde", "Ashenvale", 10.8, 33.7 },
+        [14740] = { "Katoom the Angler", "Horde", "The Hinterlands", 80.4, 81.5 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 3028, 3332, 4156, 4573, 5161, 5493, 1651, 1680, 1683, 1700, 2367, 2834, 3179, 3607, 5690, 5938, 5941, 7946, 12032, 12961, 14740 }, -- 1
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 7734, skill = 50,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 19889, skill = 125, level = 20, book = 16083,
+            sources = {
+                { type = "vendor", name = "Old Man Heming", id = 2626, zone = "Stranglethorn Vale", x = 27.5, y = 77.1, faction = "Both", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 18249, skill = 225, level = 35,
+            sources = {
+                { type = "quest", name = "Nat Pagle, Angler Extreme", id = 6607, zone = "Dustwallow Marsh", x = 58.6, y = 60.0, faction = "Both" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+        },
     },
 
     recipes = {

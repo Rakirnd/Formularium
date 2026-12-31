@@ -12,12 +12,13 @@ local _, ns = ...
 local GROUP = 100
 -- The window remembers collapsed headers by category ID. Real IDs are numbers.
 local HEADER_ID = "Formularium"
+local RANKS_ID = "FormulariumRanks"
 -- Seconds for which the data is kept after closing. Building it for every opening would leave
 -- a lot of garbage behind when the window is opened often.
 local KEEP_TIME = 60
 
-local unlearned    -- recipeInfo of every unlearned recipe of the open profession
-local unlearnedKey -- the profession and skill level it was made for
+local unlearned    -- recipeInfo of every unlearned recipe of the open profession, and .ranks
+local unlearnedKey -- the profession and skill levels it was made for
 local section      -- the rows in use: { unlearned, searchText, header }. No header = no rows.
 local collapsed = {} -- by category ID, for the session
 local scrollOffset
@@ -42,10 +43,10 @@ local function CompareCategories(a, b)
 end
 
 -- The same table is returned until something in it can have changed
-local function GetUnlearned(data, skillLineID, skillLevel)
-    local key = skillLineID * 10000 + skillLevel
+local function GetUnlearned(data, skillLineID, professionInfo)
+    local key = (skillLineID * 1000 + professionInfo.skillLevel) * 1000 + professionInfo.maxSkillLevel
     if unlearnedKey ~= key then
-        unlearned, unlearnedKey = {}, key
+        unlearned, unlearnedKey = { ranks = ns.GetMissingRanks(data, skillLineID, professionInfo) }, key
         for recipeID in pairs(data.recipes) do
             local recipeInfo = C_TradeSkillUI.GetRecipeInfo(recipeID)
             if recipeInfo and not recipeInfo.learned then
@@ -77,7 +78,7 @@ local function CreateRow(rowMetatable, parent, data)
     return row
 end
 
--- Returns the header with all rows beneath it, or nil if no recipe matches
+-- Returns the header with all rows beneath it, or nil if nothing matches
 local function BuildHeader(recipes, searchText)
     local matches = searchText and ns.CreateSearchFilter(searchText)
     local categories, byID, count = {}, {}, 0
@@ -99,12 +100,23 @@ local function BuildHeader(recipes, searchText)
             end
         end
     end
+    local ranks = {}
+    for _, rankInfo in ipairs(recipes.ranks) do
+        if not matches or matches(rankInfo) then
+            table.insert(ranks, rankInfo)
+        end
+    end
+    count = count + #ranks
     if count == 0 then
         return nil
     end
     table.sort(categories, function(a, b)
         return CompareCategories(a.info, b.info)
     end)
+    if #ranks > 0 then
+        local ranksInfo = { categoryID = RANKS_ID, name = SKILLS, unlearned = true }
+        table.insert(categories, 1, { info = ranksInfo, recipes = ranks })
+    end
 
     -- Built in a tree of its own: every row added to a list on screen redraws all of it
     local root = CreateTreeDataProvider():GetRootNode()
@@ -224,11 +236,14 @@ local function AddUnlearned(craftingPage, professionInfo)
     scrollOffset = nil
 
     -- Nothing to do while the window is closed: OnShow adds the rows
-    if not craftingPage:IsVisible() or not Professions.InLocalCraftingMode() or IsFiltered() then
+    if not craftingPage:IsVisible() or not Professions.InLocalCraftingMode() or IsFiltered()
+        or ProfessionsUtil.IsCraftingMinimized() then
+        ns.CloseRank()
         return
     end
     local data, skillLineID = ns.GetData(professionInfo)
     if not data then
+        ns.CloseRank()
         return
     end
     -- Blizzard's Init can return early and keep the old rows, which already hold ours
@@ -239,7 +254,7 @@ local function AddUnlearned(craftingPage, professionInfo)
     end
 
     local searchText = recipeList.SearchBox:HasText() and recipeList.SearchBox:GetText() or nil
-    local recipes = GetUnlearned(data, skillLineID, professionInfo.skillLevel)
+    local recipes = GetUnlearned(data, skillLineID, professionInfo)
     local header = GetHeader(recipes, searchText)
     if header then
         AttachHeader(header, dataProvider)
@@ -253,6 +268,8 @@ local function AddUnlearned(craftingPage, professionInfo)
     if oldOffset and not isNewSearch and not professionInfo.openRecipeID then
         recipeList.ScrollBox:ScrollToOffset(oldOffset, ScrollBoxConstants.NoScrollInterpolation)
     end
+
+    ns.RestoreRank(craftingPage, recipes.ranks, professionInfo.openRecipeID ~= nil)
 
     if searchText then
         -- Search again once every material has a name

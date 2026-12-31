@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -25,6 +26,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
         ["Eastern Plaguelands"] = 1423,
+        ["Elwynn Forest"] = 1429,
         ["Felwood"] = 1448,
         ["Feralas"] = 1444,
         ["Hillsbrad Foothills"] = 1424,
@@ -41,6 +43,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Stranglethorn Vale"] = 1434,
         ["Swamp of Sorrows"] = 1435,
         ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thunder Bluff"] = 1456,
@@ -52,7 +55,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Winterspring"] = 1452,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["City of Dalaran"] = { 1416, 8.5, 59.2 }, -- Alterac Mountains
@@ -70,6 +73,59 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1317] = { "Lucan Cordell", "Alliance", "Stormwind City", 53.0, 74.1 },
+        [3011] = { "Teg Dawnstrider", "Horde", "Thunder Bluff", 45.0, 38.2 },
+        [3345] = { "Godan", "Horde", "Orgrimmar", 53.8, 38.3 },
+        [3606] = { "Alanna Raveneye", "Alliance", "Teldrassil", 36.7, 34.2 },
+        [4213] = { "Taladan", "Alliance", "Darnassus", 58.2, 13.4 },
+        [4616] = { "Lavinia Crowe", "Horde", "Undercity", 62.2, 61.7 },
+        [5157] = { "Gimble Thistlefuzz", "Alliance", "Ironforge", 59.8, 45.4 },
+        [5695] = { "Vance Undergloom", "Horde", "Tirisfal Glades", 61.7, 51.6 },
+        [7949] = { "Xylinnia Starshine", "Alliance", "Feralas", 31.5, 44.3 },
+        [11065] = { "Thonys Pillarstone", "Alliance", "Ironforge", 60.3, 44.9 },
+        [11066] = { "Jhag", "Horde", "Orgrimmar", 53.5, 38.4 },
+        [11067] = { "Malcomb Wynn", "Horde", "Undercity", 62.2, 60.4 },
+        [11068] = { "Betty Quin", "Alliance", "Stormwind City", 53.1, 73.8 },
+        [11070] = { "Lalina Summermoon", "Alliance", "Darnassus", 59.1, 12.8 },
+        [11071] = { "Mot Dawnstrider", "Horde", "Thunder Bluff", 45.0, 38.9 },
+        [11072] = { "Kitta Firewind", "Alliance", "Elwynn Forest", 65.0, 70.6 },
+        [11073] = { "Annora", "Both", "Uldaman" },
+        [11074] = { "Hgarth", "Horde", "Stonetalon Mountains", 49.2, 57.2 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 1317, 3011, 3345, 4213, 4616, 5157, 11065, 11066, 11067, 11068, 11070, 11071, 3606, 5695, 7949, 11072, 11073, 11074 }, -- 1
+        { 1317, 3011, 3345, 4213, 4616, 5157, 7949, 11072, 11073, 11074 }, -- 2
+        { 11072, 11073, 11074 }, -- 3
+        { 11066 }, -- 4
+        { 11073 }, -- 5
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 7415, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 2, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 7416, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 3, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 13921, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 5, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -145,7 +201,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6376, 125 }, -- Formula: Enchant Boots - Minor Stamina (needs skill 125)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1400, requires = "Enchanting 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1400, requires = "Enchanting 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -165,7 +221,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Soul Dust. Skill thresholds: 180 to 220.
     [13637] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2800, requires = "Enchanting 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2800, requires = "Enchanting 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -173,7 +229,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Soul Dust. Skill thresholds: 190 to 230.
     [13644] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2800, requires = "Enchanting 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2800, requires = "Enchanting 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -192,7 +248,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Vision Dust. Skill thresholds: 235 to 275.
     [13836] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4600, requires = "Enchanting 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4600, requires = "Enchanting 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -200,7 +256,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Small Radiant Shard, 1 Aquamarine, 1 Lesser Nether Essence. Skill thresholds: 245 to 285.
     [13890] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Enchanting 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Enchanting 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -279,7 +335,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Strange Dust. Skill thresholds: 100 to 140.
     [7457] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Enchanting 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Enchanting 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -311,7 +367,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 2 Lesser Magic Essence. Skill thresholds: 115 to 155.
     [7779] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Enchanting 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 400, requires = "Enchanting 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -353,7 +409,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Soul Dust. Skill thresholds: 155 to 195.
     [13501] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Enchanting 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1500, requires = "Enchanting 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -386,7 +442,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Astral Essence. Skill thresholds: 175 to 215.
     [13622] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -394,7 +450,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Mystic Essence. Skill thresholds: 185 to 225.
     [13642] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2800, requires = "Enchanting 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2800, requires = "Enchanting 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -414,7 +470,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Soul Dust. Skill thresholds: 190 to 230.
     [13648] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2800, requires = "Enchanting 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2800, requires = "Enchanting 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -422,7 +478,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Vision Dust. Skill thresholds: 200 to 240.
     [13661] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3600, requires = "Enchanting 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3600, requires = "Enchanting 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -454,7 +510,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Nether Essence. Skill thresholds: 230 to 270.
     [13822] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4400, requires = "Enchanting 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4400, requires = "Enchanting 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -639,7 +695,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood, 1 Strange Dust. Skill thresholds: 20 to 20.
     [1230643] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Enchanting 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 100, requires = "Enchanting 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -673,7 +729,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust. Skill thresholds: 70 to 110.
     [7420] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Enchanting 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Enchanting 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -694,7 +750,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Magic Essence. Skill thresholds: 90 to 130.
     [7426] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Enchanting 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Enchanting 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -702,7 +758,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 1 Lesser Magic Essence. Skill thresholds: 105 to 145.
     [7748] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Enchanting 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Enchanting 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -722,7 +778,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Strange Dust, 1 Lesser Astral Essence. Skill thresholds: 145 to 185.
     [7857] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Enchanting 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Enchanting 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -730,7 +786,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 1 Lesser Astral Essence, 1 Large Glimmering Shard. Skill thresholds: 165 to 205.
     [13538] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Enchanting 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2500, requires = "Enchanting 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -738,7 +794,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Astral Essence. Skill thresholds: 170 to 210.
     [13607] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2400, requires = "Enchanting 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2400, requires = "Enchanting 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -746,7 +802,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Astral Essence, 1 Soul Dust, 1 Large Glimmering Shard. Skill thresholds: 175 to 215.
     [13626] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -754,7 +810,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Soul Dust. Skill thresholds: 180 to 220.
     [13640] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2700, requires = "Enchanting 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2700, requires = "Enchanting 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -762,7 +818,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Mystic Essence. Skill thresholds: 205 to 245.
     [13663] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3800, requires = "Enchanting 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3800, requires = "Enchanting 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -770,7 +826,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Mystic Essence, 1 Vision Dust, 1 Large Glowing Shard. Skill thresholds: 220 to 260.
     [13700] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -790,7 +846,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Vision Dust. Skill thresholds: 240 to 280.
     [13858] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4800, requires = "Enchanting 220" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4800, requires = "Enchanting 220" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -849,7 +905,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 1 Lesser Magic Essence. Skill thresholds: 95 to 135.
     [7454] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Enchanting 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Enchanting 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -860,7 +916,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6345, 90 }, -- Formula: Imbue Cloak - Protection (needs skill 90)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Enchanting 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Enchanting 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -882,7 +938,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Strange Dust, 1 Small Glimmering Shard. Skill thresholds: 140 to 180.
     [13421] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 800, requires = "Enchanting 115" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 800, requires = "Enchanting 115" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -890,7 +946,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Fire Oil, 1 Lesser Astral Essence. Skill thresholds: 150 to 190.
     [7861] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1250, requires = "Enchanting 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1250, requires = "Enchanting 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -909,7 +965,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Small Glowing Shard, 1 Soul Dust. Skill thresholds: 175 to 215.
     [13635] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -917,7 +973,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Mystic Essence, 1 Elemental Fire. Skill thresholds: 195 to 235.
     [13657] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Enchanting 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3000, requires = "Enchanting 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -925,7 +981,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Vision Dust. Skill thresholds: 225 to 265.
     [13746] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4200, requires = "Enchanting 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4200, requires = "Enchanting 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -933,7 +989,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Nether Essence. Skill thresholds: 225 to 265.
     [13794] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4200, requires = "Enchanting 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4200, requires = "Enchanting 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1149,7 +1205,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Vision Dust. Skill thresholds: 230 to 270.
     [13815] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4400, requires = "Enchanting 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4400, requires = "Enchanting 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1183,7 +1239,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Nether Essence, 2 Vision Dust. Skill thresholds: 245 to 285.
     [13887] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Enchanting 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Enchanting 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1674,7 +1730,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silver Rod, 3 Strange Dust, 4 Lesser Magic Essence, 1 Shadowgem. Skill thresholds: 130 to 170.
     [7795] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Enchanting 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Enchanting 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1682,7 +1738,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust. Skill thresholds: 175 to 215.
     [13628] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2500, requires = "Enchanting 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1690,7 +1746,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Truesilver Rod, 1 Black Pearl, 1 Greater Mystic Essence, 1 Vision Dust. Skill thresholds: 220 to 260.
     [13702] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1711,7 +1767,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Astral Essence, 1 Strange Dust. Skill thresholds: 130 to 170.
     [13378] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 600, requires = "Enchanting 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 600, requires = "Enchanting 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1730,7 +1786,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Astral Essence, 2 Strange Dust. Skill thresholds: 155 to 195.
     [13485] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Enchanting 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1500, requires = "Enchanting 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1738,7 +1794,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Mystic Essence. Skill thresholds: 175 to 215.
     [13631] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1746,7 +1802,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Mystic Essence, 1 Vision Dust. Skill thresholds: 200 to 240.
     [13659] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3200, requires = "Enchanting 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3200, requires = "Enchanting 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1892,7 +1948,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 1 Small Glimmering Shard. Skill thresholds: 130 to 170.
     [7745] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Enchanting 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Enchanting 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1924,7 +1980,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Soul Dust, 1 Large Glimmering Shard. Skill thresholds: 170 to 210.
     [13529] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2400, requires = "Enchanting 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2400, requires = "Enchanting 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1932,7 +1988,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Vision Dust, 1 Large Glowing Shard. Skill thresholds: 220 to 260.
     [13695] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Enchanting 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2073,7 +2129,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood, 1 Lesser Magic Essence. Skill thresholds: 75 to 115.
     [14293] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Enchanting 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Enchanting 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2081,7 +2137,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood, 2 Lesser Magic Essence. Skill thresholds: 110 to 150.
     [14807] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Enchanting 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Enchanting 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2089,7 +2145,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Star Wood, 1 Lesser Mystic Essence. Skill thresholds: 175 to 215.
     [14809] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2600, requires = "Enchanting 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2097,7 +2153,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Star Wood, 1 Lesser Mystic Essence, 1 Vision Dust. Skill thresholds: 195 to 235.
     [14810] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Enchanting 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3000, requires = "Enchanting 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2186,7 +2242,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust, 1 Lesser Magic Essence, 1 Small Glimmering Shard. Skill thresholds: 120 to 160.
     [7788] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Enchanting 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Enchanting 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2230,7 +2286,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Soul Dust, 1 Large Glimmering Shard. Skill thresholds: 165 to 205.
     [13503] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Enchanting 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 2000, requires = "Enchanting 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2272,7 +2328,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Mystic Essence, 1 Large Glowing Shard. Skill thresholds: 215 to 255.
     [13693] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Enchanting 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Enchanting 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

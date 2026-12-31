@@ -26,3 +26,12 @@ end)()
 ;(function() local t = D.recipe
 t[200]={g=1,s=129,t={77},y=1}
 end)()
+;(function() local t = D.prank
+t[129]={[2]={77}}
+end)()
+;(function() local t = D.ptrn
+t[77]={[2]={500,50,10}}
+end)()
+;(function() local t = D.tspell
+t[3280]={learn=3280,n="Journeyman First Aid",skill=129,step=2}
+end)()

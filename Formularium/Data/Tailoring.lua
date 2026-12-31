@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -18,6 +19,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Badlands"] = 1418,
         ["Blasted Lands"] = 1419,
         ["Burning Steppes"] = 1428,
+        ["Darkshore"] = 1439,
         ["Darnassus"] = 1457,
         ["Desolace"] = 1443,
         ["Durotar"] = 1411,
@@ -56,7 +58,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Zephras Isle"] = 2521,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
@@ -86,6 +88,64 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Zul'Farrak"] = { 1446, 38.7, 19.9 }, -- Tanaris
     },
 
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1103] = { "Eldrin", "Alliance", "Elwynn Forest", 79.3, 69.0 },
+        [1300] = { "Lawrence Schneider", "Alliance", "Stormwind City", 53.5, 81.7 },
+        [1346] = { "Georgio Bolero", "Alliance", "Stormwind City", 53.1, 81.2 },
+        [1703] = { "Uthrar Threx", "Alliance", "Ironforge", 43.8, 27.8 },
+        [2399] = { "Daryl Stack", "Horde", "Hillsbrad Foothills", 63.7, 20.8 },
+        [2627] = { "Grarnik Goodstitch", "Both", "Stranglethorn Vale", 28.7, 76.8 },
+        [2855] = { "Snang", "Horde", "Orgrimmar", 62.9, 49.4 },
+        [3004] = { "Tepa", "Horde", "Thunder Bluff", 44.2, 45.0 },
+        [3363] = { "Magar", "Horde", "Orgrimmar", 63.5, 49.9 },
+        [3484] = { "Kil'hala", "Horde", "The Barrens", 52.2, 31.7 },
+        [3523] = { "Bowen Brisboise", "Horde", "Tirisfal Glades", 52.5, 55.6 },
+        [3704] = { "Mahani", "Horde", "The Barrens", 44.9, 59.4 },
+        [4159] = { "Me'lynn", "Alliance", "Darnassus", 63.3, 22.5 },
+        [4193] = { "Grondal Moonbreeze", "Alliance", "Darkshore", 38.2, 40.5 },
+        [4576] = { "Josef Gregorian", "Horde", "Undercity", 70.6, 30.5 },
+        [5153] = { "Jormund Stonebrow", "Alliance", "Ironforge", 43.2, 29.3 },
+        [5567] = { "Sellandus", "Alliance", "Stormwind City", 52.2, 83.4 },
+        [11048] = { "Victor Ward", "Horde", "Undercity", 70.5, 30.2 },
+        [11049] = { "Rhiannon Davis", "Horde", "Undercity", 70.4, 30.2 },
+        [11050] = { "Trianna", "Alliance", "Darnassus", 63.7, 21.4 },
+        [11051] = { "Vhan", "Horde", "Thunder Bluff", 44.3, 44.9 },
+        [11052] = { "Timothy Worthington", "Alliance", "Dustwallow Marsh", 66.2, 51.8 },
+        [11557] = { "Meilosh", "Both", "Felwood", 65.0, 1.0 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 1300, 1346, 1703, 2855, 3004, 3363, 4159, 4576, 5153, 5567, 11048, 11049, 11050, 11051, 1103, 2399, 2627, 3484, 3523, 3704, 4193, 11052, 11557 }, -- 1
+        { 1346, 3004, 3363, 4159, 4576, 5153, 5567, 11049, 2399, 2627, 3704, 11052, 11557 }, -- 2
+        { 1346, 4576, 2399, 11052, 11557 }, -- 3
+        { 2399, 11052, 11557 }, -- 4
+        { 3363 }, -- 5
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 3912, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 2, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3913, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 3, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 12181, skill = 200,
+            sources = {
+                { type = "trainer", teachers = 4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+    },
+
     recipes = {
 
     ---------- Bags ----------
@@ -94,7 +154,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 3 Coarse Thread. Skill thresholds: 30 to 65.
     [3755] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Tailoring 5" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Tailoring 5" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -102,7 +162,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 1 Fine Thread. Skill thresholds: 75 to 110.
     [3757] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Tailoring 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -147,7 +207,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 2 Heavy Leather, 3 Fine Thread. Skill thresholds: 145 to 175.
     [3813] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 800, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 800, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -178,7 +238,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Mageweave, 2 Silken Thread. Skill thresholds: 205 to 235.
     [12065] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -186,7 +246,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Mageweave, 2 Red Dye, 2 Heavy Silken Thread. Skill thresholds: 210 to 240.
     [12079] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5850, requires = "Tailoring 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 5850, requires = "Tailoring 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -230,7 +290,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 50 to 85.
     [8776] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -354,7 +414,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 1 Elemental Water, 2 Blue Dye, 2 Fine Thread, 1 Iron Buckle. Skill thresholds: 160 to 190.
     [8766] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -362,7 +422,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 1 Iron Buckle, 2 Red Dye, 1 Silken Thread. Skill thresholds: 160 to 190.
     [8772] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -488,7 +548,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Runecloth, 1 Rune Thread. Skill thresholds: 225 to 255.
     [18402] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 9000, requires = "Tailoring 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 9000, requires = "Tailoring 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -689,7 +749,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 2 Coarse Thread, 1 Green Dye. Skill thresholds: 60 to 95.
     [3841] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Tailoring 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -884,7 +944,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 3 Coarse Thread. Skill thresholds: 60 to 95.
     [2397] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Tailoring 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -892,7 +952,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Woolen Cloth, 1 Fine Thread. Skill thresholds: 80 to 115.
     [2402] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -900,7 +960,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 2 Fine Thread, 1 Small Lustrous Pearl. Skill thresholds: 95 to 130.
     [6521] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Tailoring 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 400, requires = "Tailoring 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -943,7 +1003,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 1 Mana Potion, 1 Silken Thread. Skill thresholds: 170 to 200.
     [3861] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1064,7 +1124,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Coarse Thread, 1 Blue Dye, 1 Bleach. Skill thresholds: 50 to 85.
     [8465] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1072,7 +1132,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 4 Bleach, 1 Fine Thread. Skill thresholds: 110 to 145.
     [8467] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1104,7 +1164,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 1 Black Dye, 1 Heavy Silken Thread, 1 Bleach. Skill thresholds: 200 to 210.
     [12077] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4500, requires = "Tailoring 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 4500, requires = "Tailoring 195" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1160,7 +1220,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 50 to 85.
     [3840] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1190,7 +1250,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 1 Fine Thread. Skill thresholds: 85 to 120.
     [3843] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Tailoring 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 400, requires = "Tailoring 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1270,7 +1330,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Woolen Cloth, 3 Fine Thread, 1 Elixir of Wisdom. Skill thresholds: 125 to 155.
     [3852] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Tailoring 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 750, requires = "Tailoring 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1405,7 +1465,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bolt of Silk Cloth, 2 Elemental Fire, 2 Fire Oil, 2 Thick Leather, 4 Red Dye, 2 Silken Thread. Skill thresholds: 190 to 220.
     [8804] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1413,7 +1473,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Mageweave, 2 Heavy Silken Thread. Skill thresholds: 195 to 225.
     [12053] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1446,7 +1506,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Mageweave, 4 Wildvine, 2 Heart of the Wild, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12067] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1800,7 +1860,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Silk Cloth, 2 Blue Dye, 1 Fine Thread. Skill thresholds: 130 to 140.
     [8760] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 600, requires = "Tailoring 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 600, requires = "Tailoring 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1877,7 +1937,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 2 Fine Thread. Skill thresholds: 135 to 145.
     [8762] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 750, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1952,7 +2012,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12072] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2005,7 +2065,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Bolt of Mageweave, 4 Wildvine, 2 Heart of the Wild, 3 Heavy Silken Thread, 1 Truesilver Bar, 1 Jade. Skill thresholds: 220 to 250.
     [12092] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 6750, requires = "Tailoring 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 6750, requires = "Tailoring 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2100,7 +2160,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 50 to 85.
     [3914] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2130,7 +2190,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Linen Cloth, 2 Fine Thread. Skill thresholds: 70 to 105.
     [3842] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 300, requires = "Tailoring 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2138,7 +2198,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Linen Cloth, 1 Fine Thread. Skill thresholds: 75 to 110.
     [12046] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 300, requires = "Tailoring 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2226,7 +2286,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Woolen Cloth, 4 Fine Thread. Skill thresholds: 110 to 145.
     [3850] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2248,7 +2308,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 2 Blue Dye, 3 Fine Thread. Skill thresholds: 135 to 165.
     [8758] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 600, requires = "Tailoring 115" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 600, requires = "Tailoring 115" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2339,7 +2399,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 2 Red Dye, 2 Silken Thread. Skill thresholds: 180 to 200.
     [8799] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Tailoring 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 3000, requires = "Tailoring 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2347,7 +2407,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Mageweave, 3 Silken Thread. Skill thresholds: 185 to 215.
     [12049] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Tailoring 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Tailoring 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2584,7 +2644,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Wool Cloth. Skill thresholds: 70 to 85.
     [2964] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2592,7 +2652,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Silk Cloth. Skill thresholds: 110 to 120.
     [3839] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Tailoring 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Tailoring 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2600,7 +2660,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Mageweave Cloth. Skill thresholds: 145 to 150.
     [3865] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2608,7 +2668,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Runecloth. Skill thresholds: 210 to 215.
     [18401] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 9000, requires = "Tailoring 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 9000, requires = "Tailoring 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2638,7 +2698,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 45 to 70.
     [2385] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 10" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2657,7 +2717,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 50 to 85.
     [7623] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2665,7 +2725,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 1 Coarse Thread, 1 Bleach. Skill thresholds: 50 to 85.
     [7624] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2697,7 +2757,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Linen Cloth, 1 Light Leather, 1 Fine Thread. Skill thresholds: 65 to 100.
     [2395] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 300, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2811,7 +2871,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Woolen Cloth, 2 Fine Thread, 1 Green Dye. Skill thresholds: 85 to 120.
     [2399] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 300, requires = "Tailoring 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2865,7 +2925,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Silk Cloth, 2 Fine Thread, 2 Spider's Silk. Skill thresholds: 130 to 160.
     [6690] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Tailoring 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2945,7 +3005,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Silk Cloth, 4 Blue Dye. Skill thresholds: 145 to 175.
     [3859] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 750, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2975,7 +3035,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 1 Elemental Earth, 2 Fine Thread. Skill thresholds: 155 to 185.
     [8764] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 900, requires = "Tailoring 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 900, requires = "Tailoring 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2983,7 +3043,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Silk Cloth, 2 Red Dye, 2 Fine Thread. Skill thresholds: 170 to 190.
     [8791] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Tailoring 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Tailoring 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2991,7 +3051,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Mageweave, 2 Elemental Earth, 2 Elemental Water, 2 Elemental Fire, 2 Elemental Air, 2 Silken Thread. Skill thresholds: 175 to 205.
     [8770] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3010,7 +3070,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Mageweave, 3 Silken Thread. Skill thresholds: 185 to 215.
     [12048] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Tailoring 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Tailoring 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3018,7 +3078,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 1 Heavy Silken Thread. Skill thresholds: 190 to 220.
     [12050] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Tailoring 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 4000, requires = "Tailoring 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3056,7 +3116,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Mageweave, 2 Heart of Fire, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12069] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3064,7 +3124,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bolt of Mageweave, 6 Wildvine, 2 Heart of the Wild, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12070] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3329,7 +3389,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread, 1 Bleach. Skill thresholds: 35 to 60.
     [2393] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 25, requires = "Tailoring 1" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 25, requires = "Tailoring 1" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3345,7 +3405,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Coarse Thread, 1 Red Dye. Skill thresholds: 50 to 85.
     [2392] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3353,7 +3413,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Coarse Thread, 1 Blue Dye. Skill thresholds: 50 to 85.
     [2394] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3361,7 +3421,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 1 Fine Thread, 1 Green Dye. Skill thresholds: 65 to 100.
     [2396] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3369,7 +3429,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Woolen Cloth, 1 Fine Thread, 1 Gray Dye. Skill thresholds: 90 to 110.
     [2406] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Tailoring 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3377,7 +3437,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 2 Red Dye, 1 Fine Thread. Skill thresholds: 110 to 145.
     [3866] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3431,7 +3491,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 2 Bleach, 1 Silken Thread. Skill thresholds: 135 to 145.
     [8483] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 500, requires = "Tailoring 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3439,7 +3499,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 2 Bleach, 1 Fine Thread. Skill thresholds: 145 to 155.
     [3871] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Tailoring 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 500, requires = "Tailoring 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3447,7 +3507,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Silk Cloth, 2 Red Dye, 1 Silken Thread. Skill thresholds: 150 to 160.
     [8489] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 750, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3491,7 +3551,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Mageweave, 1 Orange Dye, 1 Heavy Silken Thread. Skill thresholds: 185 to 195.
     [12061] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Tailoring 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Tailoring 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3537,7 +3597,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Linen Cloth, 1 Light Leather, 1 Coarse Thread. Skill thresholds: 50 to 85.
     [12045] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3567,7 +3627,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Linen Cloth, 1 Coarse Thread, 1 Light Leather. Skill thresholds: 65 to 100.
     [2386] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Tailoring 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3575,7 +3635,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Linen Cloth, 2 Light Leather, 1 Fine Thread. Skill thresholds: 80 to 115.
     [3845] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 300, requires = "Tailoring 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3666,7 +3726,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Bolt of Woolen Cloth, 2 Fine Thread, 2 Light Leather. Skill thresholds: 95 to 130.
     [2401] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Tailoring 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 300, requires = "Tailoring 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3674,7 +3734,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Silk Cloth, 4 Medium Leather, 4 Spider's Silk, 1 Iridescent Pearl. Skill thresholds: 125 to 160.
     [3855] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Tailoring 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 750, requires = "Tailoring 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3705,7 +3765,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254002, 140 }, -- Pattern: Gilded Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3716,7 +3776,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254004, 140 }, -- Pattern: Frothing Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3727,7 +3787,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254006, 140 }, -- Pattern: Fiery Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3738,7 +3798,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254008, 140 }, -- Pattern: Black Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3749,7 +3809,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254010, 140 }, -- Pattern: Golden Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3760,7 +3820,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254012, 140 }, -- Pattern: Radiant Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3793,7 +3853,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 2 Heavy Silken Thread, 2 Thick Leather. Skill thresholds: 205 to 235.
     [12073] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3810,7 +3870,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Mageweave, 1 Heart of Fire, 3 Heavy Silken Thread, 2 Thick Leather. Skill thresholds: 215 to 245.
     [12088] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 6750, requires = "Tailoring 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 6750, requires = "Tailoring 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4065,7 +4125,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Woolen Cloth, 2 Fine Thread. Skill thresholds: 110 to 145.
     [3848] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Tailoring 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4084,7 +4144,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Silk Cloth, 2 Silken Thread. Skill thresholds: 165 to 195.
     [8774] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Tailoring 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Tailoring 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4159,7 +4219,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12074] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 5400, requires = "Tailoring 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

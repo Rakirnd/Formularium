@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -18,11 +19,14 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         ["Azshara"] = 1447,
         ["Badlands"] = 1418,
         ["Burning Steppes"] = 1428,
+        ["Darkshore"] = 1439,
         ["Desolace"] = 1443,
         ["Dun Morogh"] = 1426,
+        ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
         ["Eastern Plaguelands"] = 1423,
+        ["Elwynn Forest"] = 1429,
         ["Felwood"] = 1448,
         ["Feralas"] = 1444,
         ["Hillsbrad Foothills"] = 1424,
@@ -35,6 +39,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         ["Searing Gorge"] = 1427,
         ["Shen'dralas"] = 2652,
         ["Silithus"] = 1451,
+        ["Silverpine Forest"] = 1421,
         ["Stonetalon Mountains"] = 1442,
         ["Stormwind City"] = 1453,
         ["Stranglethorn Vale"] = 1434,
@@ -43,14 +48,16 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thousand Needles"] = 1441,
+        ["Thunder Bluff"] = 1456,
         ["Tirisfal Glades"] = 1420,
+        ["Undercity"] = 1458,
         ["Western Plaguelands"] = 1422,
         ["Wetlands"] = 1437,
         ["Winterspring"] = 1452,
         ["Zephras Isle"] = 2521,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Alcaz Prison"] = { 1445, 75.3, 14.1 }, -- Dustwallow Marsh
         ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
@@ -75,6 +82,69 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         ["The Drowned City"] = { 1434, 21.2, 27.8 }, -- Stranglethorn Vale
         ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [514] = { "Smith Argus", "Alliance", "Elwynn Forest", 41.7, 65.6 },
+        [957] = { "Dane Lindgren", "Alliance", "Stormwind City", 64.1, 37.2 },
+        [1241] = { "Tognus Flintfire", "Alliance", "Dun Morogh", 45.3, 52.0 },
+        [1383] = { "Snarl", "Horde", "Orgrimmar", 79.7, 22.9 },
+        [2836] = { "Brikk Keencraft", "Both", "Stranglethorn Vale", 29.0, 75.5 },
+        [2998] = { "Karn Stonehoof", "Horde", "Thunder Bluff", 39.3, 55.0 },
+        [3136] = { "Clarise Gnarltree", "Alliance", "Duskwood", 73.9, 48.6 },
+        [3174] = { "Dwukk", "Horde", "Durotar", 52.0, 40.7 },
+        [3355] = { "Saru Steelfury", "Horde", "Orgrimmar", 82.2, 23.3 },
+        [3478] = { "Traugh", "Horde", "The Barrens", 51.3, 28.9 },
+        [3557] = { "Guillaume Sorouy", "Horde", "Silverpine Forest", 43.2, 41.1 },
+        [4258] = { "Bengus Deepforge", "Alliance", "Ironforge", 52.6, 41.1 },
+        [4596] = { "James Van Brunt", "Horde", "Undercity", 61.2, 30.0 },
+        [4605] = { "Basil Frye", "Horde", "Undercity", 60.1, 28.7 },
+        [5164] = { "Grumnus Steelshaper", "Alliance", "Ironforge", 50.5, 42.4 },
+        [5511] = { "Therum Deepforge", "Alliance", "Stormwind City", 63.5, 36.8 },
+        [6299] = { "Delfrum Flintbeard", "Alliance", "Darkshore", 38.2, 41.0 },
+        [7230] = { "Shayis Steelfury", "Horde", "Orgrimmar", 80.2, 23.2 },
+        [7231] = { "Kelgruk Bloodaxe", "Horde", "Orgrimmar", 81.9, 18.1 },
+        [7232] = { "Borgus Steelhand", "Alliance", "Stormwind City", 59.6, 34.4 },
+        [10266] = { "Ug'thok", "Horde", "Orgrimmar", 80.7, 23.4 },
+        [10276] = { "Rotgath Stonebeard", "Alliance", "Ironforge", 52.1, 42.2 },
+        [10277] = { "Groum Stonebeard", "Alliance", "Ironforge", 52.3, 42.0 },
+        [10278] = { "Thrag Stonehoof", "Horde", "Thunder Bluff", 39.4, 56.6 },
+        [11146] = { "Ironus Coldsteel", "Alliance", "Ironforge", 50.5, 43.0 },
+        [11177] = { "Okothos Ironrager", "Horde", "Orgrimmar", 79.9, 23.8 },
+        [11178] = { "Borgosh Corebender", "Horde", "Orgrimmar", 79.4, 23.7 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 957, 1383, 2998, 3355, 4258, 4596, 4605, 5511, 10266, 10276, 10277, 10278, 514, 1241, 2836, 3136, 3174, 3478, 3557, 6299 }, -- 1
+        { 1383, 2998, 3355, 4258, 4596, 5511, 10276, 2836, 3136, 3478 }, -- 2
+        { 3355, 4258, 2836 }, -- 3
+        { 5164, 7230, 11177 }, -- 4
+        { 2836 }, -- 5
+        { 7231, 7232, 11146, 11178 }, -- 6
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 2021, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 2, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3539, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 3, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 9786, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 5, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -117,7 +187,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Copper Bar, 1 Weak Flux, 1 Rough Grinding Stone, 1 Light Leather. Skill thresholds: 65 to 105.
     [8880] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -125,7 +195,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar, 4 Weak Flux, 2 Rough Grinding Stone, 1 Tigerseye, 1 Medium Leather. Skill thresholds: 110 to 140.
     [3491] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 600, requires = "Blacksmithing 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 600, requires = "Blacksmithing 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -133,7 +203,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar, 1 Strong Flux, 2 Small Lustrous Pearl, 2 Coarse Grinding Stone. Skill thresholds: 115 to 145.
     [6517] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 800, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 800, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -152,7 +222,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Steel Bar, 2 Strong Flux, 1 Moss Agate, 1 Elemental Earth, 1 Heavy Leather. Skill thresholds: 180 to 205.
     [15972] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 7500, requires = "Blacksmithing 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 7500, requires = "Blacksmithing 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -316,7 +386,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silver Bar, 2 Rough Grinding Stone. Skill thresholds: 80 to 85.
     [7818] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -324,7 +394,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Gold Bar, 2 Coarse Grinding Stone. Skill thresholds: 130 to 135.
     [14379] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -332,7 +402,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Truesilver Bar, 1 Heavy Grinding Stone. Skill thresholds: 180 to 185.
     [14380] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -340,7 +410,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Arcanite Bar, 1 Dense Grinding Stone. Skill thresholds: 250 to 260.
     [20201] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 10000, requires = "Blacksmithing 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -372,7 +442,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Copper Bar. Skill thresholds: 70 to 110.
     [2661] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -380,7 +450,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Copper Bar. Skill thresholds: 85 to 125.
     [2666] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Blacksmithing 80" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -571,7 +641,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Copper Bar. Skill thresholds: 60 to 100.
     [3319] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -613,7 +683,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar, 6 Rough Grinding Stone. Skill thresholds: 100 to 130.
     [7817] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Blacksmithing 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -692,7 +762,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar, 1 Silver Bar, 2 Coarse Grinding Stone. Skill thresholds: 135 to 165.
     [3331] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -790,7 +860,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Copper Bar, 3 Rough Grinding Stone. Skill thresholds: 90 to 115.
     [2664] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -807,7 +877,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bronze Bar, 2 Coarse Grinding Stone. Skill thresholds: 125 to 155.
     [2672] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -815,7 +885,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Iron Bar, 1 Green Dye. Skill thresholds: 165 to 190.
     [3501] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Blacksmithing 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -823,7 +893,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Steel Bar, 2 Heavy Grinding Stone. Skill thresholds: 185 to 210.
     [7223] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1000, requires = "Blacksmithing 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -987,7 +1057,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 7 Bronze Bar. Skill thresholds: 120 to 150.
     [2670] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1066,7 +1136,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 20 Bronze Bar, 2 Moss Agate, 2 Lesser Moonstone, 2 Iridescent Pearl, 4 Silver Bar. Skill thresholds: 150 to 180.
     [2675] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1107,7 +1177,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 20 Iron Bar, 4 Heavy Grinding Stone, 2 Jade, 2 Moss Agate, 1 Green Leather Armor. Skill thresholds: 180 to 205.
     [3508] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 7500, requires = "Blacksmithing 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 7500, requires = "Blacksmithing 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1126,7 +1196,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 16 Steel Bar, 3 Heavy Grinding Stone. Skill thresholds: 200 to 225.
     [9916] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1202,7 +1272,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Copper Bar, 2 Rough Grinding Stone. Skill thresholds: 75 to 115.
     [3323] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1299,7 +1369,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Bronze Bar, 1 Silver Bar, 2 Coarse Grinding Stone. Skill thresholds: 140 to 170.
     [3333] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1588,7 +1658,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Iron Bar, 1 Citrine, 1 Green Dye. Skill thresholds: 170 to 195.
     [3502] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1250, requires = "Blacksmithing 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 1250, requires = "Blacksmithing 145" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1651,7 +1721,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Mithril Bar, 6 Mageweave Cloth. Skill thresholds: 225 to 245.
     [9961] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1672,7 +1742,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Copper Bar. Skill thresholds: 50 to 90.
     [2662] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1702,7 +1772,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Copper Bar, 3 Coarse Thread, 3 Rough Grinding Stone. Skill thresholds: 75 to 115.
     [3324] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1770,7 +1840,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar. Skill thresholds: 120 to 150.
     [2668] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Blacksmithing 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 300, requires = "Blacksmithing 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1789,7 +1859,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Iron Bar, 1 Heavy Grinding Stone, 1 Green Dye. Skill thresholds: 155 to 180.
     [3506] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Blacksmithing 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Blacksmithing 130" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1900,7 +1970,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Mithril Bar. Skill thresholds: 205 to 225.
     [9931] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Blacksmithing 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Blacksmithing 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1935,7 +2005,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bronze Bar, 1 Shadowgem, 1 Coarse Grinding Stone. Skill thresholds: 115 to 145.
     [3328] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2066,7 +2136,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silver Bar, 1 Rough Grinding Stone. Skill thresholds: 75 to 95.
     [19666] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2074,7 +2144,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Gold Bar, 1 Heavy Grinding Stone. Skill thresholds: 125 to 145.
     [19667] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2104,7 +2174,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Truesilver Bar, 1 Solid Grinding Stone. Skill thresholds: 175 to 195.
     [19668] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2145,7 +2215,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Arcanite Bar, 1 Dense Grinding Stone. Skill thresholds: 250 to 260.
     [19669] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 10000, requires = "Blacksmithing 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2166,7 +2236,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Copper Bar, 1 Weak Flux, 2 Linen Cloth. Skill thresholds: 60 to 100.
     [2738] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2174,7 +2244,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Copper Bar, 2 Weak Flux, 2 Silver Bar, 2 Rough Grinding Stone, 2 Light Leather. Skill thresholds: 85 to 125.
     [3294] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 500, requires = "Blacksmithing 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2182,7 +2252,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 7 Bronze Bar, 4 Weak Flux, 1 Medium Leather. Skill thresholds: 120 to 150.
     [2741] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Blacksmithing 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2202,7 +2272,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Mithril Bar, 2 Citrine, 1 Solid Grinding Stone, 4 Heavy Leather. Skill thresholds: 210 to 235.
     [9993] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 10000, requires = "Blacksmithing 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2267,7 +2337,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Copper Bar, 1 Weak Flux, 2 Linen Cloth. Skill thresholds: 55 to 95.
     [2737] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Blacksmithing 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Blacksmithing 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2275,7 +2345,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bronze Bar, 4 Weak Flux, 1 Medium Leather. Skill thresholds: 115 to 145.
     [2740] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Blacksmithing 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2283,7 +2353,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Bronze Bar, 1 Strong Flux, 1 Moss Agate, 1 Shadowgem, 2 Coarse Grinding Stone, 2 Medium Leather. Skill thresholds: 135 to 165.
     [3296] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2326,7 +2396,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 16 Mithril Bar, 1 Black Pearl, 4 Shadowgem, 1 Solid Grinding Stone, 2 Thick Leather. Skill thresholds: 230 to 255.
     [10001] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2334,7 +2404,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 24 Mithril Bar, 4 Core of Earth, 6 Truesilver Bar, 5 Citrine, 5 Jade, 4 Solid Grinding Stone, 4 Thick Leather. Skill thresholds: 235 to 260.
     [10003] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 13500, requires = "Blacksmithing 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 13500, requires = "Blacksmithing 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2421,7 +2491,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Copper Bar, 1 Weak Flux, 2 Linen Cloth. Skill thresholds: 65 to 105.
     [2739] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2429,7 +2499,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bronze Bar, 4 Weak Flux, 2 Medium Leather. Skill thresholds: 125 to 155.
     [2742] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Blacksmithing 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Blacksmithing 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2483,7 +2553,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 28 Mithril Bar, 6 Breath of Wind, 8 Truesilver Bar, 2 Lesser Invisibility Potion, 6 Aquamarine, 4 Solid Grinding Stone, 2 Thick Leather. Skill thresholds: 245 to 270.
     [10007] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 13500, requires = "Blacksmithing 220" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 13500, requires = "Blacksmithing 220" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2770,7 +2840,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Mithril Bar, 4 Thick Leather. Skill thresholds: 230 to 250.
     [9968] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 20000, requires = "Blacksmithing 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 20000, requires = "Blacksmithing 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3132,7 +3202,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 16 Mithril Bar. Skill thresholds: 225 to 245.
     [9959] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 15000, requires = "Blacksmithing 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3149,7 +3219,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Mithril Bar, 24 Truesilver Bar, 4 Star Ruby, 4 Black Pearl, 2 Solid Grinding Stone. Skill thresholds: 240 to 260.
     [9974] = {
         sources = {
-            { type = "trainer", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", teachers = 4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3304,7 +3374,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Mithril Bar, 4 Mageweave Cloth. Skill thresholds: 200 to 220.
     [9928] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Blacksmithing 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Blacksmithing 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3323,7 +3393,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Mithril Bar, 8 Truesilver Bar, 3 Aquamarine, 3 Citrine, 1 Guardian Gloves, 2 Solid Grinding Stone. Skill thresholds: 220 to 240.
     [9954] = {
         sources = {
-            { type = "trainer", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", teachers = 4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3579,7 +3649,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Steel Bar, 1 Solid Grinding Stone. Skill thresholds: 210 to 230.
     [9935] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Blacksmithing 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Blacksmithing 190" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3966,7 +4036,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Mithril Bar, 6 Heavy Leather. Skill thresholds: 200 to 220.
     [9926] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Blacksmithing 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 5000, requires = "Blacksmithing 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4203,7 +4273,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 28 Mithril Bar, 10 Ichor of Undeath, 10 Truesilver Bar, 6 Solid Grinding Stone, 6 Thick Leather. Skill thresholds: 250 to 275.
     [10011] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 13500, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 13500, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4256,7 +4326,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Rough Stone. Skill thresholds: 45 to 85.
     [3320] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4264,7 +4334,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Coarse Stone. Skill thresholds: 50 to 90.
     [3326] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Blacksmithing 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4272,7 +4342,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Heavy Stone. Skill thresholds: 100 to 125.
     [3337] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4280,7 +4350,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Iron Bar. Skill thresholds: 125 to 130.
     [8768] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4288,7 +4358,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Solid Stone. Skill thresholds: 175 to 185.
     [9920] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4305,7 +4375,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Dense Stone. Skill thresholds: 230 to 235.
     [16639] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4386,7 +4456,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Copper Bar, 2 Weak Flux, 2 Malachite, 2 Rough Grinding Stone, 2 Light Leather. Skill thresholds: 70 to 110.
     [3293] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "Blacksmithing 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4394,7 +4464,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Bronze Bar, 1 Strong Flux, 2 Medium Leather. Skill thresholds: 140 to 170.
     [9987] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4513,7 +4583,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Copper Bar, 2 Weak Flux, 2 Light Leather. Skill thresholds: 80 to 120.
     [7408] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 300, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4534,7 +4604,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Bronze Bar, 1 Strong Flux, 1 Medium Leather. Skill thresholds: 155 to 185.
     [9985] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4633,7 +4703,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Copper Bar, 2 Weak Flux, 1 Rough Grinding Stone, 1 Light Leather. Skill thresholds: 65 to 105.
     [9983] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4641,7 +4711,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Copper Bar, 2 Weak Flux, 2 Tigerseye, 2 Medium Leather. Skill thresholds: 110 to 150.
     [3292] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4649,7 +4719,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Bronze Bar, 2 Strong Flux, 2 Medium Leather. Skill thresholds: 135 to 165.
     [9986] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Blacksmithing 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4690,7 +4760,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 30 Mithril Bar, 16 Truesilver Bar, 6 Star Ruby, 4 Breath of Wind, 8 Solid Grinding Stone, 6 Thick Leather. Skill thresholds: 260 to 285.
     [10015] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 13500, requires = "Blacksmithing 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 13500, requires = "Blacksmithing 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4747,7 +4817,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Coarse Stone. Skill thresholds: 40 to 55.
     [2665] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4755,7 +4825,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Coarse Stone. Skill thresholds: 40 to 55.
     [3116] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Blacksmithing 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4763,7 +4833,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Heavy Stone. Skill thresholds: 100 to 115.
     [2674] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4771,7 +4841,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Heavy Stone. Skill thresholds: 100 to 115.
     [3117] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 1000, requires = "Blacksmithing 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4779,7 +4849,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Solid Stone. Skill thresholds: 175 to 185.
     [9918] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4787,7 +4857,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Solid Stone. Skill thresholds: 175 to 185.
     [9921] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 2500, requires = "Blacksmithing 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4795,7 +4865,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Dense Stone. Skill thresholds: 230 to 235.
     [16640] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4803,7 +4873,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Dense Stone. Skill thresholds: 230 to 235.
     [16641] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 10000, requires = "Blacksmithing 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

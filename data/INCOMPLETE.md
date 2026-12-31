@@ -16,21 +16,21 @@ In the addon for both factions, because the real one is not known.
 - Leather Tourniquet (1259348): drop Shadowforge Tunneler
 - Surgical Tourniquet (1259349): drop Scarlet Trainee
 
-### Missing details (11)
+### Source for one faction only (5)
+
+May be right, or the other faction's source is missing.
+
+- First Aid Kit (1230117): trainers known for Horde only
+- Lesser Healing Potion (1244432): trainers known for Horde only
+- Healing Potion (1244433): trainers known for Horde only
+- Simple Poultice (1259342): trainers known for Horde only
+- Woolen Tourniquet (1259347): trainers known for Horde only
+
+### Missing details (1)
 
 In the addon, but something about the source is not known.
 
-- Heavy Linen Bandage (3276): trainer names and places
-- Wool Bandage (3277): trainer names and places
-- Heavy Wool Bandage (3278): trainer names and places
-- Silk Bandage (7928): trainer names and places
-- Anti-Venom (7934): trainer names and places
-- First Aid Kit (1230117): trainer names and places
 - Minor Healing Potion (1244431): trainer names and places
-- Lesser Healing Potion (1244432): trainer names and places
-- Healing Potion (1244433): trainer names and places
-- Simple Poultice (1259342): trainer names and places
-- Woolen Tourniquet (1259347): trainer names and places
 
 ## Cooking
 
@@ -91,7 +91,7 @@ In the addon for both factions, because the real one is not known.
 - Briny Seafood Stew (1295805): quest A Taste of the Sea
 - Plated Armorfish (1319313): object Recipe: Raw Plated Armorfish
 
-### Source for one faction only (24)
+### Source for one faction only (25)
 
 May be right, or the other faction's source is missing.
 
@@ -107,6 +107,7 @@ May be right, or the other faction's source is missing.
 - Crocolisk Gumbo (3373): Alliance only
 - Gooey Spider Cake (3377): Alliance only
 - Tasty Lion Steak (3399): Alliance only
+- Barbecued Buzzard Wing (4094): trainers known for Horde only
 - Kaldorei Spider Kabob (6412): Alliance only
 - Scorpid Surprise (6413): Horde only
 - Roasted Kodo Meat (6414): Horde only
@@ -120,18 +121,10 @@ May be right, or the other faction's source is missing.
 - Crispy Bat Wing (15935): Horde only
 - Heavy Crocolisk Stew (24418): Horde only
 
-### Missing details (15)
+### Missing details (7)
 
 In the addon, but something about the source is not known.
 
-- Spiced Wolf Meat (2539): trainer names and places
-- Coyote Steak (2541): trainer names and places
-- Crab Cake (2544): trainer names and places
-- Dry Pork Ribs (2546): trainer names and places
-- Barbecued Buzzard Wing (4094): trainer names and places
-- Boiled Clams (6499): trainer names and places
-- Goblin Deviled Clams (6500): trainer names and places
-- Spider Sausage (21175): trainer names and places
 - Basic Campfire (1229737): trainer names and places
 - Venomous Smoothie (1249963): price (Aza'bek, Kalsey Sanden)
 - Slimy Smoothie (1249964): price (Aza'bek, Kalsey Sanden)
@@ -269,47 +262,23 @@ In the addon for both factions, because the real one is not known.
 - Transmute: Legionite (1317279): drop Felguard Sentinel
 - Transmute: Legionite (1317279): drop Mazzogore
 
-### Missing details (67)
+### Source for one faction only (2)
+
+May be right, or the other faction's source is missing.
+
+- Cerulean Dye (1249630): trainers known for Horde only
+- Sulfuric Acid (1249633): trainers known for Horde only
+
+### Missing details (36)
 
 In the addon, but something about the source is not known.
 
 - Elixir of Minor Strength (2329): trainer names and places
-- Minor Mana Potion (2331): trainer names and places
-- Minor Rejuvenation Potion (2332): trainer names and places
-- Elixir of Minor Fortitude (2334): trainer names and places
-- Minor Troll's Blood Elixir (3170): trainer names and places
-- Elixir of Wisdom (3171): trainer names and places
-- Lesser Mana Potion (3173): trainer names and places
-- Lesser Troll's Blood Elixir (3176): trainer names and places
-- Elixir of Lesser Defense (3177): trainer names and places
-- Lesser Invisibility Potion (3448): trainer names and places
-- Elixir of Lesser Fortitude (3450): trainer names and places
-- Mana Potion (3452): trainer names and places
-- Draught of Water Breathing (7179): trainer names and places
-- Blackmouth Oil (7836): trainer names and places
-- Fire Oil (7837): trainer names and places
-- Swim Speed Potion (7841): trainer names and places
-- Elixir of Fire Power (7845): trainer names and places
-- Greater Mana Potion (11448): trainer names and places
-- Elixir of Agility (11449): trainer names and places
-- Elixir of Defense (11450): trainer names and places
-- Oil of Immolation (11451): trainer names and places
-- Draught of Detect Undead (11460): trainer names and places
-- Arcane Elixir (11461): trainer names and places
-- Elixir of Greater Intellect (11465): trainer names and places
-- Elixir of Greater Agility (11467): trainer names and places
-- Draught of Detect Demon (11478): trainer names and places
-- Catseye Draught (12609): trainer names and places
-- Dreamless Sleep Potion (15833): trainer names and places
-- Stonescale Oil (17551): trainer names and places
 - Alchemist's Stone (17632): price (Dala Fairmaw)
-- Draught of Greater Water Breathing (22808): trainer names and places
 - Transmute: Elemental Fire (25146): coordinates (Lokhtos Darkbargainer)
 - Mana Well (1230564): trainer names and places
-- Cerulean Dye (1249630): trainer names and places
 - Magenta Dye (1249631): trainer names and places
 - Viridian Dye (1249632): trainer names and places
-- Sulfuric Acid (1249633): trainer names and places
 - Elixir of Cunning (1250777): price (Apothecary Durelle, Nina Surefire)
 - Elixir of the Phalanx (1250778): price (Apothecary Durelle, Nina Surefire)
 - Lesser Cleric's Elixir (1250780): price (Apothecary Durelle, Nina Surefire)
@@ -601,90 +570,13 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-### Missing details (193)
+### Missing details (116)
 
 In the addon, but something about the source is not known.
 
-- Copper Chain Belt (2661): trainer names and places
-- Copper Chain Pants (2662): trainer names and places
-- Runed Copper Bracers (2664): trainer names and places
-- Coarse Sharpening Stone (2665): trainer names and places
-- Runed Copper Belt (2666): trainer names and places
-- Rough Bronze Leggings (2668): trainer names and places
-- Rough Bronze Cuirass (2670): trainer names and places
-- Patterned Bronze Bracers (2672): trainer names and places
-- Heavy Sharpening Stone (2674): trainer names and places
-- Shining Silver Breastplate (2675): trainer names and places
-- Copper Mace (2737): trainer names and places
-- Copper Axe (2738): trainer names and places
-- Copper Shortsword (2739): trainer names and places
-- Bronze Mace (2740): trainer names and places
-- Bronze Axe (2741): trainer names and places
-- Bronze Shortsword (2742): trainer names and places
-- Coarse Weightstone (3116): trainer names and places
-- Heavy Weightstone (3117): trainer names and places
-- Heavy Copper Broadsword (3292): trainer names and places
-- Copper Battle Axe (3293): trainer names and places
-- Thick War Axe (3294): trainer names and places
-- Heavy Bronze Mace (3296): trainer names and places
-- Copper Chain Boots (3319): trainer names and places
-- Rough Grinding Stone (3320): trainer names and places
-- Runed Copper Gauntlets (3323): trainer names and places
-- Runed Copper Pants (3324): trainer names and places
-- Coarse Grinding Stone (3326): trainer names and places
-- Rough Bronze Shoulders (3328): trainer names and places
-- Silvered Bronze Boots (3331): trainer names and places
-- Silvered Bronze Gauntlets (3333): trainer names and places
-- Heavy Grinding Stone (3337): trainer names and places
-- Big Bronze Knife (3491): trainer names and places
-- Green Iron Bracers (3501): trainer names and places
-- Green Iron Helm (3502): trainer names and places
-- Green Iron Leggings (3506): trainer names and places
-- Green Iron Hauberk (3508): trainer names and places
-- Pearl-handled Dagger (6517): trainer names and places
-- Golden Scale Bracers (7223): trainer names and places
-- Heavy Copper Maul (7408): trainer names and places
-- Rough Bronze Boots (7817): trainer names and places
-- Silver Rod (7818): trainer names and places
-- Iron Buckle (8768): trainer names and places
-- Copper Dagger (8880): trainer names and places
-- Steel Breastplate (9916): trainer names and places
-- Solid Sharpening Stone (9918): trainer names and places
-- Solid Grinding Stone (9920): trainer names and places
-- Solid Weightstone (9921): trainer names and places
-- Heavy Mithril Shoulder (9926): trainer names and places
-- Heavy Mithril Gauntlet (9928): trainer names and places
-- Mithril Plate Pants (9931): trainer names and places
-- Steel Plate Helm (9935): trainer names and places
-- Truesilver Gauntlets (9954): trainer names and places
-- Heavy Mithril Breastplate (9959): trainer names and places
-- Mithril Coif (9961): trainer names and places
-- Heavy Mithril Boots (9968): trainer names and places
-- Truesilver Breastplate (9974): trainer names and places
-- Copper Claymore (9983): trainer names and places
-- Bronze Warhammer (9985): trainer names and places
-- Bronze Greatsword (9986): trainer names and places
-- Bronze Battle Axe (9987): trainer names and places
-- Heavy Mithril Axe (9993): trainer names and places
-- Big Black Mace (10001): trainer names and places
-- The Shatterer (10003): trainer names and places
-- Phantom Blade (10007): trainer names and places
-- Blight (10011): trainer names and places
-- Truesilver Champion (10015): trainer names and places
-- Golden Rod (14379): trainer names and places
-- Truesilver Rod (14380): trainer names and places
-- Glinting Steel Dagger (15972): trainer names and places
-- Dense Grinding Stone (16639): trainer names and places
-- Dense Weightstone (16640): trainer names and places
-- Dense Sharpening Stone (16641): trainer names and places
 - Enchanted Thorium Helm (16742): coordinates (Enchanted Thorium Platemail: Volume III)
 - Enchanted Thorium Leggings (16744): coordinates (Enchanted Thorium Platemail: Volume II)
 - Enchanted Thorium Breastplate (16745): coordinates (Enchanted Thorium Platemail: Volume I)
-- Silver Skeleton Key (19666): trainer names and places
-- Golden Skeleton Key (19667): trainer names and places
-- Truesilver Skeleton Key (19668): trainer names and places
-- Arcanite Skeleton Key (19669): trainer names and places
-- Arcanite Rod (20201): trainer names and places
 - Fiery Chain Girdle (20872): coordinates (Lokhtos Darkbargainer)
 - Fiery Chain Shoulders (20873): coordinates (Lokhtos Darkbargainer)
 - Dark Iron Bracers (20874): coordinates (Lokhtos Darkbargainer)
@@ -923,67 +815,17 @@ In the addon for both factions, because the real one is not known.
 - Totem of Urgency (1306523): drop Frost Elemental
 - Totem of Urgency (1306523): drop Frostsaber
 
-### Source for one faction only (1)
+### Source for one faction only (2)
 
 May be right, or the other faction's source is missing.
 
 - Enchant Chest - Lesser Intellect (7776): Horde only
+- Enchanted Lute (1230643): trainers known for Horde only
 
-### Missing details (101)
+### Missing details (49)
 
 In the addon, but something about the source is not known.
 
-- Enchant Chest - Inferior Stamina (7420): trainer names and places
-- Enchant Chest - Minor Absorption (7426): trainer names and places
-- Enchant Cloak - Minor Resistance (7454): trainer names and places
-- Enchant Bracer - Minor Stamina (7457): trainer names and places
-- Enchant 2H Weapon - Minor Impact (7745): trainer names and places
-- Enchant Chest - Lesser Stamina (7748): trainer names and places
-- Enchant Cloak - Minor Protection (7771): trainer names and places
-- Enchant Bracer - Minor Agility (7779): trainer names and places
-- Enchant Weapon - Minor Striking (7788): trainer names and places
-- Runed Silver Rod (7795): trainer names and places
-- Enchant Chest - Stamina (7857): trainer names and places
-- Enchant Cloak - Lesser Fire Resistance (7861): trainer names and places
-- Enchant Boots - Minor Stamina (7863): trainer names and places
-- Enchant Shield - Minor Stamina (13378): trainer names and places
-- Enchant Cloak - Lesser Protection (13421): trainer names and places
-- Enchant Shield - Lesser Spirit (13485): trainer names and places
-- Enchant Bracer - Lesser Stamina (13501): trainer names and places
-- Enchant Weapon - Lesser Striking (13503): trainer names and places
-- Enchant 2H Weapon - Lesser Impact (13529): trainer names and places
-- Enchant Chest - Lesser Absorption (13538): trainer names and places
-- Enchant Chest - Intellect (13607): trainer names and places
-- Enchant Bracer - Lesser Intellect (13622): trainer names and places
-- Enchant Chest - Minor Stats (13626): trainer names and places
-- Runed Golden Rod (13628): trainer names and places
-- Enchant Shield - Lesser Stamina (13631): trainer names and places
-- Enchant Cloak - Defense (13635): trainer names and places
-- Enchant Boots - Lesser Agility (13637): trainer names and places
-- Enchant Chest - Greater Stamina (13640): trainer names and places
-- Enchant Bracer - Spirit (13642): trainer names and places
-- Enchant Boots - Lesser Stamina (13644): trainer names and places
-- Enchant Bracer - Stamina (13648): trainer names and places
-- Enchant Cloak - Fire Resistance (13657): trainer names and places
-- Enchant Shield - Spirit (13659): trainer names and places
-- Enchant Bracer - Strength (13661): trainer names and places
-- Enchant Chest - Greater Intellect (13663): trainer names and places
-- Enchant Weapon - Striking (13693): trainer names and places
-- Enchant 2H Weapon - Impact (13695): trainer names and places
-- Enchant Chest - Lesser Stats (13700): trainer names and places
-- Runed Truesilver Rod (13702): trainer names and places
-- Enchant Cloak - Greater Defense (13746): trainer names and places
-- Enchant Cloak - Resistance (13794): trainer names and places
-- Enchant Gloves - Agility (13815): trainer names and places
-- Enchant Bracer - Intellect (13822): trainer names and places
-- Enchant Boots - Stamina (13836): trainer names and places
-- Enchant Chest - Superior Stamina (13858): trainer names and places
-- Enchant Gloves - Strength (13887): trainer names and places
-- Enchant Boots - Minor Speed (13890): trainer names and places
-- Lesser Magic Wand (14293): trainer names and places
-- Greater Magic Wand (14807): trainer names and places
-- Lesser Mystic Wand (14809): trainer names and places
-- Greater Mystic Wand (14810): trainer names and places
 - Enchant Weapon - Strength (23799): coordinates (Lokhtos Darkbargainer)
 - Enchant Weapon - Mighty Spirit (23803): coordinates (Lokhtos Darkbargainer)
 - Enchant Weapon - Mighty Intellect (23804): coordinates (Lokhtos Darkbargainer)
@@ -995,7 +837,6 @@ In the addon, but something about the source is not known.
 - Enchant 2H Weapon - Spellblasting (1219580): price (Alynsia, Beneris)
 - Enchant Cloak - Agility (1219587): price (Alynsia, Beneris)
 - Enchant Bracer - Greater Spellpower (1220624): price (Alynsia, Beneris)
-- Enchanted Lute (1230643): trainer names and places
 - Enchant Bracer - Lesser Agility (1248460): price (Gorhak, Molkar)
 - Enchant Bracer - Lesser Healing Power (1248498): price (Gorhak, Molkar)
 - Enchant 2H Weapon - Mighty Spell Power (1248607): price (Alynsia, Beneris)
@@ -1187,71 +1028,13 @@ May be right, or the other faction's source is missing.
 - Blue Firework (23067): Alliance only
 - Harvester Override Signalcaster (1302161): Alliance only
 
-### Missing details (89)
+### Missing details (31)
 
 In the addon, but something about the source is not known.
 
-- Handful of Copper Bolts (3922): trainer names and places
-- Rough Copper Bomb (3923): trainer names and places
-- Copper Tube (3924): trainer names and places
-- Rough Boomstick (3925): trainer names and places
-- Copper Modulator (3926): trainer names and places
-- Coarse Blasting Powder (3929): trainer names and places
-- Crafted Heavy Shot (3930): trainer names and places
-- Coarse Dynamite (3931): trainer names and places
-- Target Dummy (3932): trainer names and places
-- Flying Tiger Goggles (3934): trainer names and places
-- Deadly Blunderbuss (3936): trainer names and places
-- Large Copper Bomb (3937): trainer names and places
-- Bronze Tube (3938): trainer names and places
-- Small Bronze Bomb (3941): trainer names and places
-- Whirring Bronze Gizmo (3942): trainer names and places
-- Heavy Blasting Powder (3945): trainer names and places
-- Heavy Dynamite (3946): trainer names and places
-- Crafted Solid Shot (3947): trainer names and places
-- Silver-plated Shotgun (3949): trainer names and places
-- Big Bronze Bomb (3950): trainer names and places
-- Bronze Framework (3953): trainer names and places
-- Explosive Sheep (3955): trainer names and places
-- Green Tinted Goggles (3956): trainer names and places
-- Iron Strut (3958): trainer names and places
-- Gyrochronatom (3961): trainer names and places
-- Iron Grenade (3962): trainer names and places
-- Compact Harvest Reaper Kit (3963): trainer names and places
-- Advanced Target Dummy (3965): trainer names and places
-- Big Iron Bomb (3967): trainer names and places
-- Silver Contact (3973): trainer names and places
-- Crude Scope (3977): trainer names and places
-- Standard Scope (3978): trainer names and places
-- Ornate Spyglass (6458): trainer names and places
-- Arclight Spanner (7430): trainer names and places
-- Practice Lock (8334): trainer names and places
-- Aquadynamic Fish Attractor (9271): trainer names and places
-- Gold Power Core (12584): trainer names and places
-- Solid Blasting Powder (12585): trainer names and places
-- Solid Dynamite (12586): trainer names and places
-- Mithril Tube (12589): trainer names and places
-- Gyromatic Micro-Adjustor (12590): trainer names and places
-- Unstable Trigger (12591): trainer names and places
-- Fire Goggles (12594): trainer names and places
-- Mithril Blunderbuss (12595): trainer names and places
-- Hi-Impact Mithril Slugs (12596): trainer names and places
-- Mithril Casing (12599): trainer names and places
-- Mithril Frag Bomb (12603): trainer names and places
-- Rose Colored Goggles (12618): trainer names and places
-- Hi-Explosive Bomb (12619): trainer names and places
-- Mithril Gyro-Shot (12621): trainer names and places
-- Green Lens (12622): trainer names and places
 - Goblin Mining Helmet (12717): price (Maximillian "The Greaser")
-- Inlaid Mithril Cylinder Plans (12895): trainer names and places
-- Mechanical Repair Kit (15255): trainer names and places
-- Salt Shaker (19567): trainer names and places
-- Dense Blasting Powder (19788): trainer names and places
 - Lifelike Mechanical Toad (19793): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
-- Dense Dynamite (23070): trainer names and places
 - Steam Tonk Controller (28327): price (Gelvas Grimegate)
-- Reagent Bot (1230656): trainer names and places
-- Sandpaper (1249634): trainer names and places
 - SAF-T Tabs (1266893): price (Fizzlefuse, Fritz Fizzle)
 - SAF-T Dynamite (1266905): price (Fizzlefuse, Fritz Fizzle)
 - SAF-T Copper Bomb (1266906): price (Fizzlefuse, Fritz Fizzle)
@@ -1579,74 +1362,14 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-### Missing details (201)
+### Missing details (141)
 
 In the addon, but something about the source is not known.
 
-- Handstitched Leather Pants (2153): trainer names and places
-- Fine Leather Cloak (2159): trainer names and places
-- Embossed Leather Vest (2160): trainer names and places
-- Embossed Leather Boots (2161): trainer names and places
-- Embossed Leather Cloak (2162): trainer names and places
-- Medium Armor Kit (2165): trainer names and places
-- Toughened Leather Armor (2166): trainer names and places
-- Gray Leather Boots (2167): trainer names and places
-- Dark Leather Cloak (2168): trainer names and places
-- Handstitched Leather Belt (3753): trainer names and places
-- Embossed Leather Gloves (3756): trainer names and places
-- Embossed Leather Pants (3759): trainer names and places
-- Hillman's Cloak (3760): trainer names and places
-- Fine Leather Tunic (3761): trainer names and places
-- Fine Leather Belt (3763): trainer names and places
-- Hillman's Leather Gloves (3764): trainer names and places
-- Dark Leather Belt (3766): trainer names and places
-- Hillman's Shoulders (3768): trainer names and places
-- Toughened Leather Gloves (3770): trainer names and places
-- Green Leather Belt (3774): trainer names and places
-- Green Leather Bracers (3776): trainer names and places
-- Heavy Armor Kit (3780): trainer names and places
-- Cured Light Hide (3816): trainer names and places
-- Cured Medium Hide (3817): trainer names and places
-- Cured Heavy Hide (3818): trainer names and places
-- Barbaric Harness (6661): trainer names and places
-- Dark Leather Pants (7135): trainer names and places
-- Guardian Pants (7147): trainer names and places
-- Barbaric Shoulders (7151): trainer names and places
-- Guardian Gloves (7156): trainer names and places
-- Light Leather Quiver (9060): trainer names and places
-- Small Leather Ammo Pouch (9062): trainer names and places
-- Light Leather Bracers (9065): trainer names and places
-- Light Leather Pants (9068): trainer names and places
-- Nimble Leather Gloves (9074): trainer names and places
-- Fletcher's Gloves (9145): trainer names and places
-- Heavy Quiver (9193): trainer names and places
-- Heavy Leather Ammo Pouch (9194): trainer names and places
-- Dusky Leather Armor (9196): trainer names and places
-- Frost Leather Cloak (9198): trainer names and places
-- Dusky Bracers (9201): trainer names and places
-- Dusky Belt (9206): trainer names and places
-- Cured Thick Hide (10482): trainer names and places
-- Thick Armor Kit (10487): trainer names and places
-- Nightscape Tunic (10499): trainer names and places
-- Nightscape Headband (10507): trainer names and places
-- Turtle Scale Breastplate (10511): trainer names and places
-- Turtle Scale Bracers (10518): trainer names and places
-- Nightscape Pants (10548): trainer names and places
-- Turtle Scale Helm (10552): trainer names and places
-- Turtle Scale Leggings (10556): trainer names and places
-- Nightscape Boots (10558): trainer names and places
-- Quickdraw Quiver (14930): trainer names and places
-- Thick Leather Ammo Pouch (14932): trainer names and places
-- Cured Rugged Hide (19047): trainer names and places
-- Rugged Armor Kit (19058): trainer names and places
 - Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
-- Medium Leather (20648): trainer names and places
-- Heavy Leather (20649): trainer names and places
-- Thick Leather (20650): trainer names and places
 - Corehound Boots (20853): coordinates (Lokhtos Darkbargainer)
 - Molten Helm (20854): coordinates (Lokhtos Darkbargainer)
 - Black Dragonscale Boots (20855): coordinates (Lokhtos Darkbargainer)
-- Rugged Leather (22331): trainer names and places
 - Lava Belt (23707): coordinates (Lokhtos Darkbargainer)
 - Chromatic Gauntlets (23708): coordinates (Lokhtos Darkbargainer)
 - Corehound Belt (23709): coordinates (Lokhtos Darkbargainer)
@@ -1803,19 +1526,10 @@ In the addon for both factions, because the real one is not known.
 - Rock Garden (1262975): drop Relic Guardian
 - Molten Foundry (1263071): drop Ambassador Flamelash
 
-### Missing details (12)
+### Missing details (3)
 
 In the addon, but something about the source is not known.
 
-- Smelt Silver (2658): trainer names and places
-- Smelt Bronze (2659): trainer names and places
-- Smelt Tin (3304): trainer names and places
-- Smelt Iron (3307): trainer names and places
-- Smelt Gold (3308): trainer names and places
-- Smelt Steel (3569): trainer names and places
-- Smelt Mithril (10097): trainer names and places
-- Smelt Truesilver (10098): trainer names and places
-- Smelt Thorium (16153): trainer names and places
 - Lodestone (1230161): trainer names and places
 - Smelt Azerothium (1249637): trainer names and places
 - Smelt Heavy Thorium (1306126): trainer names and places
@@ -2038,7 +1752,7 @@ In the addon for both factions, because the real one is not known.
 - Spinning Wheel (1263032): drop Unstable Sentinel
 - Loom (1263080): drop Baroness Anastari
 
-### Source for one faction only (11)
+### Source for one faction only (17)
 
 May be right, or the other faction's source is missing.
 
@@ -2049,89 +1763,23 @@ May be right, or the other faction's source is missing.
 - Red Winter Clothes (44958): Alliance only
 - Linen Reagent Bag (1257013): Alliance only
 - Woolen Reagent Bag (1257017): Alliance only
+- Gilded Slippers (1257426): trainers known for Horde only
+- Frothing Slippers (1257427): trainers known for Horde only
+- Fiery Slippers (1257428): trainers known for Horde only
+- Black Slippers (1257429): trainers known for Horde only
+- Golden Slippers (1257430): trainers known for Horde only
+- Radiant Slippers (1257431): trainers known for Horde only
 - Cloudy Stormsewn Cowl (1301532): Horde only
 - Cloudy Stormsewn Epaulets (1301533): Horde only
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-### Missing details (175)
+### Missing details (97)
 
 In the addon, but something about the source is not known.
 
-- Brown Linen Vest (2385): trainer names and places
-- Linen Boots (2386): trainer names and places
-- Red Linen Shirt (2392): trainer names and places
-- White Linen Shirt (2393): trainer names and places
-- Blue Linen Shirt (2394): trainer names and places
-- Barbaric Linen Vest (2395): trainer names and places
-- Green Linen Shirt (2396): trainer names and places
-- Reinforced Linen Cape (2397): trainer names and places
-- Green Woolen Vest (2399): trainer names and places
-- Woolen Boots (2401): trainer names and places
-- Woolen Cape (2402): trainer names and places
-- Gray Woolen Shirt (2406): trainer names and places
-- Bolt of Woolen Cloth (2964): trainer names and places
-- Linen Bag (3755): trainer names and places
-- Woolen Bag (3757): trainer names and places
-- Small Silk Pack (3813): trainer names and places
-- Bolt of Silk Cloth (3839): trainer names and places
-- Heavy Linen Gloves (3840): trainer names and places
-- Green Linen Bracers (3841): trainer names and places
-- Handstitched Linen Britches (3842): trainer names and places
-- Heavy Woolen Gloves (3843): trainer names and places
-- Soft-soled Linen Boots (3845): trainer names and places
-- Double-stitched Woolen Shoulders (3848): trainer names and places
-- Heavy Woolen Pants (3850): trainer names and places
-- Gloves of Meditation (3852): trainer names and places
-- Spidersilk Boots (3855): trainer names and places
-- Azure Silk Vest (3859): trainer names and places
-- Long Silken Cloak (3861): trainer names and places
-- Bolt of Mageweave (3865): trainer names and places
-- Stylish Red Shirt (3866): trainer names and places
-- Formal White Shirt (3871): trainer names and places
 - Rich Purple Silk Shirt (3872): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
-- Brown Linen Pants (3914): trainer names and places
-- Pearl-clasped Cloak (6521): trainer names and places
-- Lesser Wizard's Robe (6690): trainer names and places
-- Brown Linen Robe (7623): trainer names and places
-- White Linen Robe (7624): trainer names and places
-- Simple Dress (8465): trainer names and places
-- White Woolen Dress (8467): trainer names and places
-- White Swashbuckler's Shirt (8483): trainer names and places
-- Red Swashbuckler's Shirt (8489): trainer names and places
-- Azure Silk Pants (8758): trainer names and places
-- Azure Silk Hood (8760): trainer names and places
-- Silk Headband (8762): trainer names and places
-- Earthen Vest (8764): trainer names and places
-- Azure Silk Belt (8766): trainer names and places
-- Robe of Power (8770): trainer names and places
-- Crimson Silk Belt (8772): trainer names and places
-- Green Silken Shoulders (8774): trainer names and places
-- Linen Belt (8776): trainer names and places
-- Crimson Silk Vest (8791): trainer names and places
-- Crimson Silk Pantaloons (8799): trainer names and places
-- Crimson Silk Gloves (8804): trainer names and places
-- Simple Linen Boots (12045): trainer names and places
-- Simple Kilt (12046): trainer names and places
-- Black Mageweave Vest (12048): trainer names and places
-- Black Mageweave Leggings (12049): trainer names and places
-- Black Mageweave Robe (12050): trainer names and places
-- Black Mageweave Gloves (12053): trainer names and places
-- Orange Mageweave Shirt (12061): trainer names and places
 - Stormcloth Gloves (12063): price (Gorhak, Molkar)
-- Mageweave Bag (12065): trainer names and places
-- Dreamweave Gloves (12067): trainer names and places
-- Cindercloth Robe (12069): trainer names and places
-- Dreamweave Vest (12070): trainer names and places
-- Black Mageweave Headband (12072): trainer names and places
-- Black Mageweave Boots (12073): trainer names and places
-- Black Mageweave Shoulders (12074): trainer names and places
-- Simple Black Dress (12077): trainer names and places
-- Red Mageweave Bag (12079): trainer names and places
-- Cindercloth Boots (12088): trainer names and places
-- Dreamweave Circlet (12092): trainer names and places
-- Bolt of Runecloth (18401): trainer names and places
-- Runecloth Belt (18402): trainer names and places
 - Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
 - Flarecore Mantle (20848): coordinates (Lokhtos Darkbargainer)
 - Flarecore Gloves (20849): coordinates (Lokhtos Darkbargainer)
@@ -2178,12 +1826,6 @@ In the addon, but something about the source is not known.
 - Shadow Leggings (1257422): price (Jim'bek, Mivin Shadowweave)
 - Pearly Leggings (1257423): price (Jim'bek, Mivin Shadowweave)
 - Shining Leggings (1257424): price (Jim'bek, Mivin Shadowweave)
-- Gilded Slippers (1257426): trainer names and places
-- Frothing Slippers (1257427): trainer names and places
-- Fiery Slippers (1257428): trainer names and places
-- Black Slippers (1257429): trainer names and places
-- Golden Slippers (1257430): trainer names and places
-- Radiant Slippers (1257431): trainer names and places
 - Frothing Handwraps (1257437): price (Jim'bek, Mivin Shadowweave)
 - Fiery Handwraps (1257438): price (Jim'bek, Mivin Shadowweave)
 - Black Handwraps (1257439): price (Jim'bek, Mivin Shadowweave)

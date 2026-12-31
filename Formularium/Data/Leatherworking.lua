@@ -4,13 +4,14 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -45,6 +46,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Stranglethorn Vale"] = 1434,
         ["Swamp of Sorrows"] = 1435,
         ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thunder Bluff"] = 1456,
@@ -58,7 +60,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Zephras Isle"] = 2521,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Blackmaw Hold"] = { 1447, 38.6, 33.2 }, -- Azshara
@@ -92,6 +94,67 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Zul'Farrak"] = { 1446, 38.7, 19.9 }, -- Tanaris
     },
 
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [223] = { "Dan Golthas", "Horde", "Undercity", 70.7, 59.0 },
+        [1385] = { "Brawn", "Horde", "Stranglethorn Vale", 31.7, 28.8 },
+        [1466] = { "Gretta Finespindle", "Alliance", "Ironforge", 38.8, 32.9 },
+        [1632] = { "Adele Fielder", "Alliance", "Elwynn Forest", 46.4, 62.1 },
+        [3007] = { "Una", "Horde", "Thunder Bluff", 41.7, 42.7 },
+        [3008] = { "Mak", "Horde", "Thunder Bluff", 42.0, 43.4 },
+        [3069] = { "Chaw Stronghide", "Horde", "Mulgore", 44.9, 61.5 },
+        [3365] = { "Karolek", "Horde", "Orgrimmar", 62.7, 44.4 },
+        [3549] = { "Shelene Rhobart", "Horde", "Tirisfal Glades", 65.4, 60.1 },
+        [3605] = { "Nadyia Maneweaver", "Alliance", "Teldrassil", 41.8, 49.4 },
+        [3703] = { "Krulmoo Fullmoon", "Horde", "The Barrens", 44.8, 59.4 },
+        [3967] = { "Aayndia Floralwind", "Alliance", "Ashenvale", 36.0, 52.2 },
+        [4212] = { "Telonis", "Alliance", "Darnassus", 64.0, 21.3 },
+        [4588] = { "Arthur Moore", "Horde", "Undercity", 70.6, 57.7 },
+        [5127] = { "Fimble Finespindle", "Alliance", "Ironforge", 40.3, 33.7 },
+        [5564] = { "Simon Tanner", "Alliance", "Stormwind City", 71.6, 62.6 },
+        [5784] = { "Waldor", "Both", "Kalimdor", 51.9, 55.5 },
+        [5811] = { "Kamari", "Horde", "Orgrimmar", 63.1, 44.5 },
+        [8153] = { "Narv Hidecrafter", "Horde", "Desolace", 55.3, 56.2 },
+        [11081] = { "Faldron", "Alliance", "Darnassus", 64.7, 21.9 },
+        [11083] = { "Darianna", "Alliance", "Darnassus", 64.3, 20.8 },
+        [11084] = { "Tarn", "Horde", "Thunder Bluff", 42.3, 42.5 },
+        [11096] = { "Randal Worth", "Alliance", "Stormwind City", 72.1, 62.7 },
+        [11097] = { "Drakk Stonehand", "Alliance", "The Hinterlands", 13.4, 43.5 },
+        [11098] = { "Hahrana Ironhide", "Horde", "Feralas", 74.4, 43.1 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 223, 1466, 3007, 3008, 3365, 4212, 4588, 5127, 5564, 5811, 11081, 11083, 11084, 11096, 1385, 1632, 3069, 3549, 3605, 3703, 3967, 5784, 11097, 11098 }, -- 1
+        { 3007, 3365, 4212, 4588, 5127, 5564, 11081, 11084, 1385, 3703, 3967, 8153, 11097, 11098 }, -- 2
+        { 223, 1466, 3007, 3008, 3365, 4212, 4588, 5127, 5564, 5811, 11081, 11083, 11084, 11096, 1385, 1632, 3069, 3549, 3605, 3703, 3967, 5784, 8153, 11097, 11098 }, -- 3
+        { 3007, 3365, 4212, 4588, 5127, 5564, 11081, 11084, 1385, 3703, 3967, 11097, 11098 }, -- 4
+        { 3007, 4212, 11097, 11098 }, -- 5
+        { 11097, 11098 }, -- 6
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 2154, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 2, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3812, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 5, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 10663, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 6, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+    },
+
     recipes = {
 
     ---------- Ammo Pouches ----------
@@ -100,7 +163,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Light Leather, 4 Coarse Thread. Skill thresholds: 55 to 85.
     [9062] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -108,7 +171,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Heavy Leather, 2 Fine Thread. Skill thresholds: 145 to 165.
     [9194] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -116,7 +179,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Thick Leather, 1 Cured Thick Hide, 1 Elixir of Defense, 6 Silken Thread. Skill thresholds: 220 to 240.
     [14932] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3600, requires = "Leatherworking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3600, requires = "Leatherworking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -134,7 +197,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Medium Leather, 1 Coarse Thread. Skill thresholds: 90 to 105.
     [2165] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -168,7 +231,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Heavy Leather, 1 Fine Thread. Skill thresholds: 145 to 165.
     [3780] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 750, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 750, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -202,7 +265,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Thick Leather, 1 Silken Thread. Skill thresholds: 195 to 215.
     [10487] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -235,7 +298,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Rugged Leather. Skill thresholds: 225 to 245.
     [19058] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -356,7 +419,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Light Leather, 2 Fine Thread. Skill thresholds: 70 to 100.
     [2159] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 250, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 250, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -364,7 +427,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Light Leather, 2 Coarse Thread. Skill thresholds: 70 to 100.
     [2162] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Leatherworking 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Leatherworking 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -395,7 +458,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Medium Leather, 1 Fine Thread, 1 Gray Dye. Skill thresholds: 110 to 135.
     [2168] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 350, requires = "Leatherworking 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 350, requires = "Leatherworking 85" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -403,7 +466,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Heavy Leather, 2 Fine Thread. Skill thresholds: 145 to 165.
     [3760] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 600, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 600, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -411,7 +474,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Heavy Leather, 2 Elemental Earth, 2 Elemental Water, 2 Fine Thread. Skill thresholds: 175 to 195.
     [9198] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2000, requires = "Leatherworking 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -510,7 +573,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Light Leather, 1 Coarse Thread. Skill thresholds: 55 to 85.
     [3753] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 75, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 75, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -562,7 +625,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Light Leather, 2 Coarse Thread. Skill thresholds: 85 to 115.
     [3763] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 300, requires = "Leatherworking 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 300, requires = "Leatherworking 55" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -667,7 +730,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Fine Leather Belt, 1 Cured Medium Hide, 2 Fine Thread, 1 Gray Dye. Skill thresholds: 125 to 150.
     [3766] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Leatherworking 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 400, requires = "Leatherworking 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -686,7 +749,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Cured Heavy Hide, 5 Heavy Leather, 1 Fine Thread, 1 Green Dye, 1 Iron Buckle. Skill thresholds: 155 to 175.
     [3774] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Leatherworking 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1000, requires = "Leatherworking 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -811,7 +874,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Heavy Leather, 2 Bolt of Silk Cloth, 2 Black Dye, 1 Iron Buckle. Skill thresholds: 190 to 210.
     [9206] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Leatherworking 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2500, requires = "Leatherworking 170" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1149,7 +1212,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Light Leather, 5 Coarse Thread. Skill thresholds: 80 to 110.
     [2161] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1170,7 +1233,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Medium Leather, 2 Fine Thread, 1 Gray Dye. Skill thresholds: 100 to 125.
     [2167] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 350, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 350, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1354,7 +1417,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 16 Thick Leather, 2 Heavy Silken Thread. Skill thresholds: 230 to 250.
     [10558] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4500, requires = "Leatherworking 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 4500, requires = "Leatherworking 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1667,7 +1730,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Light Leather, 4 Coarse Thread. Skill thresholds: 75 to 105.
     [9065] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Leatherworking 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 150, requires = "Leatherworking 45" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1687,7 +1750,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Cured Heavy Hide, 6 Heavy Leather, 1 Green Dye, 1 Fine Thread. Skill thresholds: 175 to 195.
     [3776] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1200, requires = "Leatherworking 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1200, requires = "Leatherworking 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1695,7 +1758,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 16 Heavy Leather, 1 Black Dye, 2 Silken Thread. Skill thresholds: 180 to 200.
     [9201] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2000, requires = "Leatherworking 160" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1874,7 +1937,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Light Leather, 4 Coarse Thread. Skill thresholds: 65 to 95.
     [2160] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2003,7 +2066,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Cured Light Hide, 6 Light Leather, 4 Coarse Thread. Skill thresholds: 90 to 120.
     [3761] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 350, requires = "Leatherworking 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 350, requires = "Leatherworking 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2071,7 +2134,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Medium Leather, 2 Cured Light Hide, 2 Fine Thread. Skill thresholds: 120 to 145.
     [2166] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 450, requires = "Leatherworking 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 450, requires = "Leatherworking 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2200,7 +2263,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Heavy Leather, 1 Shadow Oil, 2 Fine Thread. Skill thresholds: 170 to 190.
     [9196] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1500, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2219,7 +2282,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Heavy Leather, 2 Fine Thread, 1 Iron Buckle. Skill thresholds: 185 to 205.
     [6661] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2000, requires = "Leatherworking 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2227,7 +2290,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 7 Thick Leather, 2 Silken Thread. Skill thresholds: 200 to 220.
     [10499] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Leatherworking 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3000, requires = "Leatherworking 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2490,7 +2553,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Light Leather, 2 Coarse Thread. Skill thresholds: 70 to 100.
     [3756] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 150, requires = "Leatherworking 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 150, requires = "Leatherworking 40" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2614,7 +2677,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Elixir of Minor Agility, 6 Medium Leather, 1 Fine Thread. Skill thresholds: 120 to 145.
     [9074] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Leatherworking 95" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2622,7 +2685,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Medium Leather, 4 Long Tail Feather, 2 Fine Thread. Skill thresholds: 125 to 150.
     [9145] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 100" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2630,7 +2693,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Medium Leather, 2 Cured Medium Hide, 2 Elixir of Lesser Defense, 2 Spider's Silk, 2 Fine Thread. Skill thresholds: 135 to 160.
     [3770] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 110" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2672,7 +2735,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Medium Leather, 4 Fine Thread. Skill thresholds: 145 to 170.
     [3764] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2702,7 +2765,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Heavy Leather, 1 Cured Heavy Hide, 1 Silken Thread. Skill thresholds: 185 to 205.
     [7156] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2400, requires = "Leatherworking 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2400, requires = "Leatherworking 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3283,7 +3346,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Thick Leather, 2 Silken Thread. Skill thresholds: 200 to 220.
     [10507] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Leatherworking 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3000, requires = "Leatherworking 180" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3435,7 +3498,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Light Leather, 1 Coarse Thread. Skill thresholds: 45 to 75.
     [2153] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Leatherworking 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Leatherworking 15" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3498,7 +3561,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Cured Light Hide, 6 Light Leather, 2 Coarse Thread. Skill thresholds: 80 to 110.
     [3759] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 200, requires = "Leatherworking 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3506,7 +3569,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 10 Light Leather, 1 Cured Light Hide, 1 Fine Thread. Skill thresholds: 100 to 130.
     [9068] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Leatherworking 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 400, requires = "Leatherworking 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3594,7 +3657,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Medium Leather, 1 Gray Dye, 1 Fine Thread. Skill thresholds: 115 to 140.
     [7135] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 400, requires = "Leatherworking 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 400, requires = "Leatherworking 90" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3687,7 +3750,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Heavy Leather, 2 Bolt of Silk Cloth, 2 Fine Thread. Skill thresholds: 155 to 175.
     [7147] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Leatherworking 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1000, requires = "Leatherworking 135" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3719,7 +3782,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Thick Leather, 4 Silken Thread. Skill thresholds: 225 to 245.
     [10548] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Leatherworking 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 4000, requires = "Leatherworking 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3957,7 +4020,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Cured Medium Hide, 4 Medium Leather, 1 Fine Thread. Skill thresholds: 130 to 155.
     [3768] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 105" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3988,7 +4051,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Heavy Leather, 1 Cured Heavy Hide, 2 Fine Thread. Skill thresholds: 170 to 190.
     [7151] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1200, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 1200, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4651,7 +4714,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Thick Leather, 12 Turtle Scale, 1 Heavy Silken Thread. Skill thresholds: 205 to 225.
     [10518] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3500, requires = "Leatherworking 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3500, requires = "Leatherworking 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4809,7 +4872,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Thick Leather, 12 Turtle Scale, 1 Heavy Silken Thread. Skill thresholds: 205 to 225.
     [10511] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3000, requires = "Leatherworking 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3000, requires = "Leatherworking 185" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5233,7 +5296,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Thick Leather, 24 Turtle Scale, 1 Heavy Silken Thread. Skill thresholds: 225 to 245.
     [10552] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Leatherworking 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 4000, requires = "Leatherworking 205" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5320,7 +5383,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Thick Leather, 28 Turtle Scale, 1 Heavy Silken Thread. Skill thresholds: 230 to 250.
     [10556] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4500, requires = "Leatherworking 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 4500, requires = "Leatherworking 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5663,7 +5726,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Light Leather, 2 Coarse Thread. Skill thresholds: 55 to 85.
     [9060] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Leatherworking 25" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5671,7 +5734,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Heavy Leather, 2 Fine Thread. Skill thresholds: 145 to 165.
     [9193] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5679,7 +5742,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 12 Thick Leather, 1 Cured Thick Hide, 1 Elixir of Agility, 4 Silken Thread. Skill thresholds: 220 to 240.
     [14930] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 3600, requires = "Leatherworking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 3600, requires = "Leatherworking 200" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5697,7 +5760,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Light Hide, 1 Salt. Skill thresholds: 50 to 70.
     [3816] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Leatherworking 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Leatherworking 30" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5705,7 +5768,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 4 Light Leather. Skill thresholds: 75 to 85.
     [20648] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 500, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5713,7 +5776,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Medium Hide, 1 Salt. Skill thresholds: 90 to 105.
     [3817] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 2, price = 200, requires = "Leatherworking 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5721,7 +5784,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Medium Leather. Skill thresholds: 125 to 135.
     [20649] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1000, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 1000, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5729,7 +5792,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Heavy Hide, 3 Salt. Skill thresholds: 135 to 145.
     [3818] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 4, price = 500, requires = "Leatherworking 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5737,7 +5800,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Thick Hide, 1 Deeprock Salt. Skill thresholds: 175 to 175.
     [10482] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 2000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5745,7 +5808,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Heavy Leather. Skill thresholds: 175 to 180.
     [20650] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 4000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 5, price = 4000, requires = "Leatherworking 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5753,7 +5816,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Rugged Hide, 1 Refined Deeprock Salt. Skill thresholds: 225 to 235.
     [19047] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5761,7 +5824,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Thick Leather. Skill thresholds: 225 to 225.
     [22331] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 5000, requires = "Leatherworking 225" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

@@ -25,7 +25,19 @@ def section(title, note, lines):
     return [f"### {title} ({len(lines)})", "", note, "", *(f"- {line}" for line in lines), ""] if lines else []
 
 
+def teaching_sides(slug):
+    """For each recipe, the factions that its trainers with a known place serve"""
+    trainers = {row["id"]: row for row in read_tsv(DATA / "trainers.tsv") if row["profession"] == slug}
+    sides = {}
+    for row in read_tsv(DATA / "lessons.tsv"):
+        if row["profession"] == slug:
+            known = [trainers[key] for key in row["trainer_ids"].split(",") if key in trainers]
+            sides[row["recipe_id"]] = {trainer["faction"] for trainer in known if trainer["zone"]}
+    return sides
+
+
 def profession(slug, name, decisions, reasons):
+    taught = teaching_sides(slug)
     recipes, undecided, doubtful = {}, [], []
     for row in read_tsv(DATA / "recipes" / f"{slug}.tsv"):
         decision = decisions.get((slug, row["recipe_id"]), "" if row["flag"] else "include")
@@ -65,7 +77,11 @@ def profession(slug, name, decisions, reasons):
             if kind == "vendor" and not source["price_copper"]:
                 lacks.append("price")
             if kind == "trainer" and not source["name"]:
-                lacks.append("trainer names and places")
+                serves = taught.get(key)
+                if not serves:
+                    lacks.append("trainer names and places")
+                elif len(serves) == 1 and source["faction"] == "Both" and "Both" not in serves:
+                    one_side.append(f"{label}: trainers known for {serves.pop()} only")
             elif kind not in ("automatic", "world", "other") and not source["zone"]:
                 lacks.append("zone and coordinates")
             elif kind in ("vendor", "quest") and not source["x"]:
@@ -85,6 +101,10 @@ def profession(slug, name, decisions, reasons):
              f"{unchecked} of {total} sources have not been checked in game.", ""]
     lines += section("Undecided recipes", "Not in the addon until someone confirms that they exist in the game.", undecided)
     lines += section("Not confirmed to exist", "In the addon, but the game files suggest that they may be unused.", doubtful)
+    known = {row["max_skill"] for row in read_tsv(DATA / "ranks.tsv") if row["profession"] == slug}
+    lines += section("Ranks without a source", "The addon does not list them.",
+                     [f"{title} ({skill})" for title, skill in (("Journeyman", "150"), ("Expert", "225"), ("Artisan", "300"))
+                      if skill not in known])
     lines += section("No source", "The addon says that the source is unknown.", missing)
     lines += section("Faction assumed", "In the addon for both factions, because the real one is not known.", assumed)
     lines += section("Source not accepted yet", "Found in a dataset, but not in the addon.",

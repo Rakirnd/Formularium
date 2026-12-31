@@ -7,9 +7,10 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 ## What it does
 
 - **Unlearned section** at the bottom of the recipe list. Click a recipe to see its materials and how many you have.
+- **Skills** at the top of that section: the ranks you still lack, such as Expert Engineering, what they need and who teaches them.
 - **Search** in the game's own search box also finds unlearned recipes, by name, material or item level (`52`, `30-40`, `~35`).
 - **Source field** below the materials: the item that teaches the recipe, and where your faction can get it.
-- **Map pin** next to each source whose place is known. Click it to see the place on the map. For a dungeon, the pin shows the entrance. The game does not allow this in combat.
+- **Map pin** next to each source whose place is known. Click it to see the place on the map. For a dungeon, the pin shows the entrance. For a trainer, it shows the nearest one who teaches the recipe, and its tooltip names the others. The game does not allow this in combat.
 - `/formularium` (or `/fm`) prints a summary of the data for your professions.
 - Only the data of your character's professions stays in memory. After learning a new profession, type `/reload` once.
 
@@ -21,7 +22,9 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 | `data/recipes/` | Recipes from the game files | `build-recipes.sh` only |
 | `data/maps.tsv` | The game's map ID of each zone | `build-recipes.sh` only |
 | `data/entrances.tsv` | One entrance for each dungeon | `fill-gaps.py`, or by hand |
-| `data/trainers.tsv` | Every trainer and where they are. Not used by the addon yet | `fill-gaps.py` only |
+| `data/trainers.tsv` | Every trainer and where they are | `fill-gaps.py`, or by hand |
+| `data/lessons.tsv` | Which trainers teach each recipe, by NPC ID | `fill-gaps.py`, or by hand |
+| `data/ranks.tsv` | How to learn Journeyman, Expert and Artisan in each profession | `fill-gaps.py`, or by hand |
 | `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh` |
 | `data/sources/` | Where recipes are obtained, and how we know | `add-source.sh`, `import-sources.py` after confirmation, or hand for corrections |
 | `data/open/` | Sources found in a dataset but not accepted yet, if there are any | `import-sources.py` only |

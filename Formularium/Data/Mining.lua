@@ -4,20 +4,77 @@
 -- [recipe ID] = {
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
+--               teachers = the group of trainers who teach it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates
     maps = {
+        ["Darkshore"] = 1439,
+        ["Dun Morogh"] = 1426,
+        ["Durotar"] = 1411,
+        ["Duskwood"] = 1431,
+        ["Ironforge"] = 1455,
+        ["Loch Modan"] = 1432,
+        ["Orgrimmar"] = 1454,
+        ["Silverpine Forest"] = 1421,
+        ["Stormwind City"] = 1453,
+        ["Tanaris"] = 1446,
+        ["Thunder Bluff"] = 1456,
+        ["Undercity"] = 1458,
     },
 
-    -- Entrance of each dungeon that is a source: { map ID, x, y }
+    -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Excavation Site: Wetlands"] = { 1437, 47.8, 56.2 }, -- Wetlands
+    },
+
+    -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
+    trainers = {
+        [1681] = { "Brock Stoneseeker", "Alliance", "Loch Modan", 37.0, 47.8 },
+        [1701] = { "Dank Drizzlecut", "Alliance", "Dun Morogh", 69.3, 55.5 },
+        [3001] = { "Brek Stonehoof", "Horde", "Thunder Bluff", 34.7, 57.3 },
+        [3137] = { "Matt Johnson", "Alliance", "Duskwood", 74.1, 49.6 },
+        [3175] = { "Krunn", "Horde", "Durotar", 51.9, 40.9 },
+        [3357] = { "Makaru", "Horde", "Orgrimmar", 73.1, 26.1 },
+        [3555] = { "Johan Focht", "Horde", "Silverpine Forest", 43.4, 40.5 },
+        [4254] = { "Geofram Bouldertoe", "Alliance", "Ironforge", 50.0, 26.3 },
+        [4598] = { "Brom Killian", "Horde", "Undercity", 55.9, 37.2 },
+        [5392] = { "Yarr Hammerstone", "Alliance", "Dun Morogh", 50.0, 50.3 },
+        [5513] = { "Gelman Stonehand", "Alliance", "Stormwind City", 59.2, 37.8 },
+        [6297] = { "Kurdram Stonehammer", "Alliance", "Darkshore", 38.3, 41.0 },
+        [8128] = { "Pikkle", "Both", "Tanaris", 51.1, 28.1 },
+    },
+
+    -- Groups of trainers who teach the same recipes
+    teachers = {
+        { 3001, 3357, 4254, 4598, 5513, 1681, 1701, 3137, 3175, 3555, 5392, 6297, 8128 }, -- 1
+    },
+
+    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
+    ranks = {
+        [150] = {
+            spell = 2582, skill = 50, level = 10,
+            sources = {
+                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [225] = {
+            spell = 3568, skill = 125, level = 20,
+            sources = {
+                { type = "trainer", teachers = 1, price = 5000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
+        [300] = {
+            spell = 10249, skill = 200, level = 35,
+            sources = {
+                { type = "trainer", teachers = 1, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            },
+        },
     },
 
     recipes = {
@@ -68,7 +125,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Tin Ore. Skill thresholds: 50 to 75.
     [3304] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50, requires = "Mining 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50, requires = "Mining 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -76,7 +133,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Copper Bar, 1 Tin Bar. Skill thresholds: 65 to 115.
     [2659] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Mining 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Mining 65" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -84,7 +141,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silver Ore. Skill thresholds: 100 to 125.
     [2658] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 200, requires = "Mining 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 200, requires = "Mining 75" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -92,7 +149,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Iron Ore. Skill thresholds: 130 to 140.
     [3307] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Mining 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 500, requires = "Mining 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -100,7 +157,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Iron Bar, 1 Coal. Skill thresholds: 165 to 165.
     [3569] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Mining 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 2500, requires = "Mining 165" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -108,7 +165,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Gold Ore. Skill thresholds: 170 to 185.
     [3308] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 2500, requires = "Mining 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 2500, requires = "Mining 155" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -116,7 +173,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Mithril Ore. Skill thresholds: 175 to 175.
     [10097] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 5000, requires = "Mining 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 5000, requires = "Mining 175" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -124,7 +181,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Truesilver Ore. Skill thresholds: 230 to 230.
     [10098] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Mining 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 10000, requires = "Mining 230" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -138,7 +195,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Thorium Ore. Skill thresholds: 250 to 250.
     [16153] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 20000, requires = "Mining 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 20000, requires = "Mining 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

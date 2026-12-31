@@ -31,7 +31,27 @@ cooking	6286	Zarrin	Teldrassil	57.2	61.2	Alliance	ForeverDB, commit 818581c, acc
 cooking	8306	Duhng	The Barrens	55.3	31.8	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 cooking	8696	Henry Stern	Razorfen Downs			Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 cooking	265944	William Pickman	Tirisfal Glades	61.8	51.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	1651	Lee Brown	Elwynn Forest	47.6	62.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	1680	Matthew Hooper	Redridge Mountains	21.9	51.1	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	1683	Warg Deepwater	Loch Modan	40.5	39.4	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	1700	Paxton Ganter	Dun Morogh	35.4	40.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	2367	Donald Rabonne	Hillsbrad Foothills	50.4	64.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	2834	Myizz Luckycatch	Stranglethorn Vale	27.5	77.1	Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	3028	Kah Mistrunner	Thunder Bluff	56.1	46.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	3179	Harold Riggs	Wetlands	8.1	58.5	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 fishing	3332	Lumak	Orgrimmar	69.7	29.2	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	3607	Androl Oakhand	Teldrassil	55.8	93.4	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	4156	Astaia	Darnassus	47.8	56.7	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	4573	Armand Cromwell	Undercity	80.7	31.2	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	5161	Grimnur Stonebrand	Ironforge	48.1	7.0	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	5493	Arnold Leland	Stormwind City	55.0	69.7	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	5690	Clyde Kellen	Tirisfal Glades	67.2	51.0	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	5938	Uthan Stillwater	Mulgore	44.2	63.8	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	5941	Lau'Tiki	Durotar	53.2	81.6	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	7946	Brannock	Feralas	32.3	41.6	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	12032	Lui'Mala	Desolace	22.7	72.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	12961	Kil'Hiwana	Ashenvale	10.8	33.7	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	14740	Katoom the Angler	The Hinterlands	80.4	81.5	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	1215	Alchemist Mallory	Elwynn Forest	39.8	48.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	1246	Vosur Brakthel	Ironforge	66.5	55.4	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	1386	Rogvar	Swamp of Sorrows	48.4	55.7	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -125,7 +145,27 @@ engineering	11029	Trixie Quikswitch	Ironforge	67.5	43.0	Alliance	ForeverDB, comm
 engineering	11031	Franklin Lloyd	Undercity	76.3	73.8	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 engineering	11037	Jenna Lemkenilli	Darkshore	38.3	41.1	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 engineering	249235	Kaylaena Springwhisper	Mount Hyjal	60.1	61.2	Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	812	Alma Jainrose	Redridge Mountains	16.6	45.8	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	908	Flora Silverwind	Stranglethorn Vale	27.7	77.9	Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	1218	Herbalist Pomeroy	Elwynn Forest	39.9	48.4	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	1458	Telurinon Moonshadow	Wetlands	8.0	55.8	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	1473	Kali Healtouch	Loch Modan	36.5	48.5	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	2114	Faruza	Tirisfal Glades	59.8	52.1	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	2390	Aranae Venomblood	Hillsbrad Foothills	61.7	19.5	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	2856	Angrun	Stranglethorn Vale	32.2	27.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	3013	Komin Winterhoof	Thunder Bluff	49.9	39.9	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	3185	Mishiki	Durotar	55.4	75.1	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	3404	Jandi	Orgrimmar	55.6	39.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	3604	Malorne Bladeleaf	Teldrassil	57.7	60.6	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	3965	Cylania Rootstalker	Ashenvale	50.7	67.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	4204	Firodren Mooncaller	Darnassus	47.9	68.1	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 herbalism	4614	Martha Alliestar	Undercity	54.1	49.7	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	4898	Brant Jasperbloom	Dustwallow Marsh	64.0	47.5	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	5137	Reyna Stonebranch	Ironforge	56.0	59.1	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	5502	Shylamiir	Stormwind City	31.2	62.9	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	5566	Tannysa	Stormwind City	54.4	84.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	8146	Ruw	Feralas	76.0	43.3	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+herbalism	12025	Malvor	Moonglade	45.4	46.9	Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 leatherworking	223	Dan Golthas	Undercity	70.7	59.0	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 leatherworking	1385	Brawn	Stranglethorn Vale	31.7	28.8	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 leatherworking	1466	Gretta Finespindle	Ironforge	38.8	32.9	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -170,7 +210,21 @@ mining	5392	Yarr Hammerstone	Dun Morogh	50.0	50.3	Alliance	ForeverDB, commit 818
 mining	5513	Gelman Stonehand	Stormwind City	59.2	37.8	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	6297	Kurdram Stonehammer	Darkshore	38.3	41.0	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	8128	Pikkle	Tanaris	51.1	28.1	Both	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	1292	Maris Granger	Stormwind City	72.2	62.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6287	Radnaal Maneweaver	Teldrassil	42.1	50.0	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6288	Jayla	Ashenvale	50.0	67.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6289	Rand Rhobart	Tirisfal Glades	65.6	60.0	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6290	Yonn Deepcut	Mulgore	45.0	61.5	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6291	Balthus Stoneflayer	Ironforge	39.9	32.6	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6292	Eladriel	Darnassus	64.1	22.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6295	Wilma Ranthal	Redridge Mountains	83.7	71.3	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6306	Helene Peltskinner	Elwynn Forest	46.3	62.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	6387	Dranh	The Barrens	45.1	59.1	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 skinning	7087	Killian Hagey	Undercity	70.3	59.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	7088	Thuwd	Orgrimmar	63.3	45.4	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	7089	Mooranta	Thunder Bluff	44.5	43.1	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	8144	Kulleg Stonehorn	Feralas	74.5	43.0	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+skinning	12030	Malux	Desolace	23.2	69.7	Horde	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1103	Eldrin	Elwynn Forest	79.3	69.0	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1300	Lawrence Schneider	Stormwind City	53.5	81.7	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1346	Georgio Bolero	Stormwind City	53.1	81.2	Alliance	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31

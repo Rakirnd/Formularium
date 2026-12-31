@@ -29,9 +29,10 @@ function ns.FreeData()
     loadedID, loadedData = nil, nil
 end
 
--- True if a character of this faction ("Alliance" or "Horde") can use the source
+-- True if a character of this faction ("Alliance" or "Horde") can use the source. Without a
+-- faction, both can: its trainers have their own.
 function ns.IsForFaction(source, faction)
-    return source.faction == "Both" or source.faction == faction
+    return not source.faction or source.faction == "Both" or source.faction == faction
 end
 
 -- The skill lines of the character's professions, or nil if that is not certain
