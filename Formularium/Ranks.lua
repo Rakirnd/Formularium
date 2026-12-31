@@ -1,8 +1,9 @@
 local _, ns = ...
 local L = ns.L
 
--- The ranks of a profession that the character still lacks (Journeyman, Expert, Artisan), as rows
--- at the top of the Unlearned section, and a view of the selected one.
+-- The ranks of a profession that the character still lacks (Journeyman, Expert, Artisan), and the
+-- specializations it can still learn, as rows at the top of the Unlearned section, and a view of the
+-- selected one. Below, "rank" means either.
 --
 -- A rank is not a recipe, so Blizzard's recipe view cannot show it: it would ask the game for its
 -- materials. While a rank is open, that view is empty, and ours takes its place.
@@ -17,7 +18,8 @@ local view         -- created when first needed, then reused
 local openSpellID  -- the rank that is open. Only its ID, so that no data is kept.
 local isRebuilding -- while Blizzard builds its list again and selects a recipe of its own choice
 
--- The missing ranks, lowest first. They look like recipes to Blizzard's rows, with the rank added.
+-- The missing ranks, lowest first, then the specializations. They look like recipes to Blizzard's
+-- rows, with the rank added.
 function ns.GetMissingRanks(data, skillLineID, professionInfo)
     local ranks = {}
     if data.ranks and professionInfo.maxSkillLevel > 0 then
@@ -36,6 +38,7 @@ function ns.GetMissingRanks(data, skillLineID, professionInfo)
             end
         end
     end
+    ns.AddMissingSpecializations(ranks, data)
     return ranks
 end
 
@@ -74,21 +77,27 @@ local function CreateView(form)
     return frame
 end
 
--- For example "Requires Engineering 125, level 20"
+-- For example "Requires Engineering 125, level 20". Only a rank raises the maximum skill.
 local function GetDetails(rankInfo)
     local rank = rankInfo.rank
     local needs = {}
     if rank.skill then
         table.insert(needs, ("%s %d"):format(rankInfo.professionName, rank.skill))
     end
+    if rank.parent then
+        table.insert(needs, ns.GetSpecializationName(rank.parent))
+    end
     if rank.level then
         table.insert(needs, L.LEVEL:format(rank.level))
     end
-    local text = L.RANK_MAX_SKILL:format(rankInfo.maxSkill)
-    if #needs > 0 then
-        text = text .. "\n" .. L.REQUIRES:format(table.concat(needs, ", "))
+    local lines = {}
+    if rankInfo.maxSkill then
+        table.insert(lines, L.RANK_MAX_SKILL:format(rankInfo.maxSkill))
     end
-    return text
+    if #needs > 0 then
+        table.insert(lines, L.REQUIRES:format(table.concat(needs, ", ")))
+    end
+    return table.concat(lines, "\n")
 end
 
 local function HideView()

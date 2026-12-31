@@ -25,6 +25,8 @@ new_root() {
     printf 'profession\tid\tname\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/trainers.tsv"
     printf 'profession\trecipe_id\ttrainer_ids\torigin\tbuild\tdate\n' > "$R/data/lessons.tsv"
     printf 'profession\tmax_skill\tspell_id\ttype\tname\tid\tzone\tx\ty\tfaction\tprice_copper\tskill\tlevel\titem_id\torigin\tbuild\tdate\n' > "$R/data/ranks.tsv"
+    printf 'profession\tspell_id\tparent\tlabel\tlevel\ttype\tname\tid\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/specialization-sources.tsv"
+    printf 'profession\trecipe_id\tspell_id\torigin\tbuild\tdate\n' > "$R/data/specializations.tsv"
 }
 run() { out="$(bash "$TOOLS/$1" "${@:2}" 2>&1)"; code=$?; }
 ok() { [ "$code" -eq 0 ]; }
@@ -200,6 +202,24 @@ check "holds what a rank needs" grep -Fq 'spell = 900, skill = 50, level = 10,' 
 check "and who teaches it" grep -Fq '{ type = "trainer", teachers = 2, price = 500 }' "$lua"
 check "holds the book of a rank" grep -Fq 'spell = 901, skill = 125, book = 16084,' "$lua"
 check "a named trainer stays as it is" grep -Fq '{ type = "trainer", name = "Named", zone = "Durotar", x = 3, y = 4, faction = "Horde" }' "$lua"
+check "says nothing about specializations when there are none" is "$(grep -c "specializations = {" "$lua")" 0
+special() { printf 'first-aid\t%s\t%s\t%s\t%s\t%s\t%s\t%s\tDurotar\t7\t8\tHorde\ttest\t1\t1\n' "$@" >> "$R/data/specialization-sources.tsv"; }
+needs() { printf 'first-aid\t%s\t%s\ttest\t1\t1\n' "$@" >> "$R/data/specializations.tsv"; }
+special 555 "" Healer 40 quest "The Way" 12
+special 556 555 "Master Healer" "" trainer Ann 13
+needs 201 555
+run generate-lua.sh first-aid
+check "holds a specialization with its level and recipes" is "$(grep -A7 -- "-- Healer" "$lua" | grep -oE "spell = 555, level = 40,|recipes = \{ 201 \}" | xargs)" "spell = 555, level = 40, recipes = { 201 }"
+check "holds the one it builds on" grep -Fq 'spell = 556, parent = 555,' "$lua"
+check "holds where to learn it" grep -Fq '{ type = "quest", name = "The Way", id = 12, zone = "Durotar", x = 7, y = 8, faction = "Horde" }' "$lua"
+needs 200 777
+run generate-lua.sh first-aid
+check "stops at an unknown specialization" says "recipe 200: the specialization 777 is not in data/specialization-sources.tsv"
+sed -i '$d' "$R/data/specializations.tsv"
+needs 999 555
+run generate-lua.sh first-aid
+check "stops at a recipe that is not in the catalogue" says "recipe 999 is not in the first-aid catalogue"
+sed -i '$d' "$R/data/specializations.tsv"
 lesson 200 5,99
 before="$(snapshot)"
 run generate-lua.sh first-aid
@@ -341,6 +361,8 @@ check "the cross-check changes nothing" is "$(snapshot)" "$before"
 
 echo "-- fill gaps"
 cp -r "$R/data" "$WORK/data.kept"
+for spell in 555 556; do printf 'first-aid\t%s\t\tHealer\t\t\t\t\t\t\t\t\ttest\t1\t1\n' $spell >> "$R/data/specialization-sources.tsv"; done
+before="$(snapshot)"
 fill() { out="$(python -I "$TOOLS/fill-gaps.py" "$@" 2>&1)"; code=$?; }
 fill
 check "shows what it would add, and changes nothing" is "$(snapshot)" "$before"
@@ -355,6 +377,8 @@ check "keeps the entrance that was there" grep -q "^The Cave	Durotar	30.5	40	tes
 check "lists the trainers" grep -q "^first-aid	77	Doctor	Durotar	30.0	50.0	Horde" "$R/data/trainers.tsv"
 check "records who teaches a recipe" grep -q "^first-aid	200	77	ForeverDB, commit" "$R/data/lessons.tsv"
 check "records a rank with its needs" grep -q "^first-aid	150	3280	trainer						Both	500	50	10		ForeverDB" "$R/data/ranks.tsv"
+check "records the specialization that an item needs" grep -q "^first-aid	201	555	game files" "$R/data/specializations.tsv"
+check "and one that all trainers of a recipe need" grep -q "^first-aid	200	556	ForeverDB" "$R/data/specializations.tsv"
 check "records who teaches a rank" grep -q "^first-aid	3280	77	" "$R/data/lessons.tsv"
 before="$(snapshot)"
 fill --record
@@ -365,12 +389,14 @@ sed -i 's/^\(first-aid\t77\tDoctor\tDurotar\)\t.*/\1\t80.0\t50.0\tHorde\tSeen in
 printf 'first-aid\t90\tNew One\tDurotar\t1\t2\tHorde\tSeen in game by the user\t1\t1\n' >> "$R/data/trainers.tsv"
 sed -i 's/^first-aid\t200\t.*/first-aid\t200\t77,90\tAccording to the user\t1\t1/' "$R/data/lessons.tsv"
 sed -i 's/^\(first-aid\t150\t.*\)\t50\t10\t\tForeverDB[^\t]*/\1\t60\t10\t\tAccording to the user/' "$R/data/ranks.tsv"
+sed -i 's/^first-aid\t201\t555\t[^\t]*/first-aid\t201\t556\tAccording to the user/' "$R/data/specializations.tsv"
 before="$(snapshot)"
 fill --record
 check "never changes the user's records" is "$(snapshot)" "$before"
 check "asks about another entrance" says "entrance of New \"Cave\", the user's record / ForeverDB: place 60, 70 / 10.5, 20.0"
 check "asks about another place of a trainer" says "trainer Doctor, the user's record / ForeverDB: place 80.0, 50.0 / 30.0, 50.0"
 check "asks about who teaches a recipe" says "who teaches recipe 200, the user's record / ForeverDB: trainers 77,90 / 77"
+check "asks about a specialization" says "specialization of recipe 201, the user's record / ForeverDB: specialization 556 / 555"
 check "asks about a rank" says "first-aid up to 150, the user's record / ForeverDB: 1 own / 1 other sources"
 check "asks about another faction" says "trainer Doctor, the user's record / ForeverDB: faction Alliance / Horde"
 rm -r "$R/data" && mv "$WORK/data.kept" "$R/data"

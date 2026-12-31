@@ -134,6 +134,32 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
     },
 
+    -- Specializations, by the spell that a character with it knows. parent = the one it builds on.
+    -- sources = where to learn it, recipes = those that need it.
+    specializations = {
+        { -- Gnomish Engineer
+            spell = 20219, level = 30,
+            sources = {
+                { type = "quest", name = "Gnome Engineering", id = 3632, zone = "Ironforge", x = 68.5, y = 43.5, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Gnome Engineering", id = 3630, zone = "Stormwind City", x = 62.1, y = 30.5, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Gnome Engineering", id = 3634, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Gnome Engineering", id = 3635, zone = "Undercity", x = 75.8, y = 73.3, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Gnome Engineering", id = 3637, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 12759, 12897, 12899, 12902, 12903, 12905, 12906, 12907, 23096, 23129, 23489 },
+        },
+        { -- Goblin Engineer
+            spell = 20222, level = 30,
+            sources = {
+                { type = "quest", name = "Goblin Engineering", id = 3629, zone = "Ironforge", x = 68.5, y = 43.5, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Goblin Engineering", id = 3629, zone = "Stormwind City", x = 62.1, y = 30.5, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Goblin Engineering", id = 3633, zone = "The Barrens", x = 62.7, y = 36.3, faction = "Both" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Goblin Engineering", id = 3526, zone = "Undercity", x = 75.8, y = 73.3, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 12715, 12718, 12754, 12755, 12758, 12760, 12908, 13240, 23078, 23486 },
+        },
+    },
+
     recipes = {
 
     ---------- Ammunition ----------

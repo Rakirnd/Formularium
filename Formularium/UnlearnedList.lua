@@ -17,8 +17,8 @@ local RANKS_ID = "FormulariumRanks"
 -- a lot of garbage behind when the window is opened often.
 local KEEP_TIME = 60
 
-local unlearned    -- recipeInfo of every unlearned recipe of the open profession, and .ranks
-local unlearnedKey -- the profession and skill levels it was made for
+local unlearned    -- recipeInfo of every unlearned recipe of the open profession, .ranks and .needed
+local unlearnedKey -- the profession, skill levels and specializations it was made for
 local section      -- the rows in use: { unlearned, searchText, header }. No header = no rows.
 local collapsed = {} -- by category ID, for the session
 local scrollOffset
@@ -35,7 +35,11 @@ local function CompareRecipes(a, b)
     return strcmputf8i(a.name, b.name) < 0
 end
 
+-- Specializations before the game's own categories. Theirs have the negative spell ID as category ID.
 local function CompareCategories(a, b)
+    if a.isSpecialization ~= b.isSpecialization then
+        return a.isSpecialization == true
+    end
     if a.uiOrder ~= b.uiOrder then
         return a.uiOrder < b.uiOrder
     end
@@ -45,11 +49,16 @@ end
 -- The same table is returned until something in it can have changed
 local function GetUnlearned(data, skillLineID, professionInfo)
     local key = (skillLineID * 1000 + professionInfo.skillLevel) * 1000 + professionInfo.maxSkillLevel
+    key = key * 1000 + ns.UpdateSpecializations(data)
     if unlearnedKey ~= key then
-        unlearned, unlearnedKey = { ranks = ns.GetMissingRanks(data, skillLineID, professionInfo) }, key
+        local needed = ns.GetNeededSpecializations(data)
+        unlearned = { ranks = ns.GetMissingRanks(data, skillLineID, professionInfo), needed = needed }
+        unlearnedKey = key
         local faction = UnitFactionGroup("player")
         for recipeID, recipe in pairs(data.recipes) do
-            local recipeInfo = ns.IsForFaction(recipe, faction) and C_TradeSkillUI.GetRecipeInfo(recipeID)
+            -- "false" means that it needs a specialization which is closed to the character
+            local isOpen = ns.IsForFaction(recipe, faction) and not (needed and needed[recipeID] == false)
+            local recipeInfo = isOpen and C_TradeSkillUI.GetRecipeInfo(recipeID)
             if recipeInfo and not recipeInfo.learned then
                 table.insert(unlearned, recipeInfo)
                 if recipeInfo.name == "" then
@@ -85,11 +94,23 @@ local function BuildHeader(recipes, searchText)
     local categories, byID, count = {}, {}, 0
     for _, recipeInfo in ipairs(recipes) do
         if not matches or matches(recipeInfo) then
-            local category = byID[recipeInfo.categoryID]
+            local spell = recipes.needed and recipes.needed[recipeInfo.recipeID]
+            local categoryID = spell and -spell or recipeInfo.categoryID
+            local category = byID[categoryID]
             if category == nil then
-                local categoryInfo = C_TradeSkillUI.GetCategoryInfo(recipeInfo.categoryID)
+                local categoryInfo
+                if spell then
+                    categoryInfo = {
+                        categoryID = categoryID,
+                        name = ns.GetSpecializationName(spell),
+                        uiOrder = 0,
+                        isSpecialization = true,
+                    }
+                else
+                    categoryInfo = C_TradeSkillUI.GetCategoryInfo(categoryID)
+                end
                 category = categoryInfo and { info = categoryInfo, recipes = {} } or false
-                byID[recipeInfo.categoryID] = category
+                byID[categoryID] = category
                 if category then
                     categoryInfo.unlearned = true
                     table.insert(categories, category)
@@ -147,23 +168,42 @@ local function BuildHeader(recipes, searchText)
     return header
 end
 
--- Forgets the section. Its rows must be out of the list on screen. Blizzard reuses its buttons,
--- and each remembers the last row it showed. So the rows are cut loose from each other:
--- otherwise one button would keep the whole section in memory.
-local function FreeSection()
-    if section and section.header then
-        for _, category in ipairs(section.header:GetNodes()) do
-            wipe(category:GetNodes())
+local EMPTY = {}
+
+-- Takes everything out of a row and those beneath it, except out of rows that a button still shows
+local function EmptyRow(row, isShown)
+    for _, child in ipairs(row:GetNodes()) do
+        EmptyRow(child, isShown)
+    end
+    wipe(row:GetNodes())
+    if not isShown[row] then
+        row.data, row.parent, row.dataProvider = EMPTY, nil, nil
+    end
+end
+
+-- Forgets the section. Its rows must be out of the list on screen. The game can hold on to them
+-- until the list is drawn again: a button remembers the last row it showed, and after a search
+-- all rows of the list before it stayed (measured in game, reason unknown). So the rows are
+-- emptied: otherwise each would keep its recipe and Blizzard's old list in memory.
+local function FreeSection(recipeList)
+    local header = section and section.header
+    if header then
+        local isShown = {}
+        recipeList.ScrollBox:ForEachFrame(function(_, row)
+            isShown[row] = true
+        end)
+        if header.parent then
+            tDeleteItem(header.parent:GetNodes(), header)
         end
-        wipe(section.header:GetNodes())
+        EmptyRow(header, isShown)
     end
     section = nil
 end
 
-local function GetHeader(recipes, searchText)
+local function GetHeader(recipeList, recipes, searchText)
     if not section or section.unlearned ~= recipes or section.searchText ~= searchText then
         RememberCollapsed()
-        FreeSection()
+        FreeSection(recipeList)
         section = { unlearned = recipes, searchText = searchText, header = BuildHeader(recipes, searchText) }
     end
     return section.header
@@ -256,7 +296,7 @@ local function AddUnlearned(craftingPage, professionInfo)
 
     local searchText = recipeList.SearchBox:HasText() and recipeList.SearchBox:GetText() or nil
     local recipes = GetUnlearned(data, skillLineID, professionInfo)
-    local header = GetHeader(recipes, searchText)
+    local header = GetHeader(recipeList, recipes, searchText)
     if header then
         AttachHeader(header, dataProvider)
         HighlightOpenRecipe(recipeList, recipes)
@@ -288,11 +328,11 @@ function RebuildSection(craftingPage)
     if craftingPage:IsVisible() and craftingPage.professionInfo and dataProvider then
         scrollOffset = recipeList.ScrollBox:GetDerivedScrollOffset()
         RemoveRows(recipeList)
-        FreeSection()
+        FreeSection(recipeList)
         recipeList.NoResultsText:SetShown(dataProvider:IsEmpty())
         AddUnlearned(craftingPage, craftingPage.professionInfo)
     else
-        FreeSection()
+        FreeSection(recipeList)
     end
 end
 
@@ -347,7 +387,7 @@ EventUtil.ContinueOnAddOnLoaded("Blizzard_Professions", function()
     craftingPage:HookScript("OnHide", function()
         RememberCollapsed()
         RemoveRows(recipeList) -- Blizzard keeps its list while the window is closed
-        FreeSection()
+        FreeSection(recipeList)
         freeTimer = freeTimer or C_Timer.NewTimer(KEEP_TIME, Free)
     end)
 end)

@@ -2,7 +2,7 @@
 ## Title: Formularium
 ## Notes: A codex for professions: which recipes exist and where to get them.
 ## Author: Yearberry
-## Version: 0.5.1
+## Version: 0.6.0
 ## Category: Professions
 ## X-License: GPL-3.0-or-later
 ## IconTexture: Interface\Icons\INV_Scroll_04
@@ -25,5 +25,6 @@ Search.lua
 UnlearnedList.lua
 Places.lua
 SourceField.lua
+Specializations.lua
 Ranks.lua
 Core.lua

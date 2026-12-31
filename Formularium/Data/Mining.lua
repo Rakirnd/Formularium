@@ -216,7 +216,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Pitchblende, 1 Coal. Skill thresholds: 275 to 275.
     [1249637] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50000, requires = "Mining 275" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50000, requires = "Mining 275" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -224,7 +224,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Heavy Thorium Ore. Skill thresholds: 300 to 315.
     [1306126] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 50000, requires = "Mining 300" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 50000, requires = "Mining 300" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

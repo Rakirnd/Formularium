@@ -126,6 +126,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         { 2836 }, -- 5
         { 7231, 7232, 11146, 11178 }, -- 6
         { 957, 4605, 10266, 10277, 10278, 514, 1241, 3174, 3557, 6299 }, -- 7
+        { 1383, 2998, 4596, 5511, 10276, 3136, 3478 }, -- 8
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -147,6 +148,48 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             sources = {
                 { type = "trainer", teachers = 5, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             },
+        },
+    },
+
+    -- Specializations, by the spell that a character with it knows. parent = the one it builds on.
+    -- sources = where to learn it, recipes = those that need it.
+    specializations = {
+        { -- Armorsmith
+            spell = 9788, level = 40,
+            sources = {
+                { type = "quest", name = "The Art of the Armorsmith", id = 5283, zone = "Ironforge", x = 50.5, y = 42.4, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "The Art of the Armorsmith", id = 5301, zone = "Orgrimmar", x = 79.9, y = 23.8, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 9954, 9974, 15296, 16655, 16660, 16667, 16724, 16729, 16741, 16742, 16744, 16745, 20872, 20873, 20874, 20876, 23636, 23637, 24399, 27829 },
+        },
+        { -- Weaponsmith
+            spell = 9787, level = 40,
+            sources = {
+                { type = "quest", name = "The Way of the Weaponsmith", id = 5284, zone = "Ironforge", x = 50.5, y = 43.0, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "The Way of the Weaponsmith", id = 5302, zone = "Orgrimmar", x = 79.4, y = 23.7, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 10003, 10007, 10011, 10015, 15292, 15294, 16995, 23638, 23639 },
+        },
+        { -- Master Swordsmith
+            spell = 17039, parent = 9787,
+            sources = {
+                { type = "trainer", name = "Seril Scourgebane", id = 11193, zone = "Winterspring", x = 61.3, y = 37.2, faction = "Both" }, -- According to the user: learned from this NPC; place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 16978, 16985, 16990, 16992, 20890, 23652, 27832 },
+        },
+        { -- Master Hammersmith
+            spell = 17040, parent = 9787,
+            sources = {
+                { type = "trainer", name = "Lilith the Lithe", id = 11191, zone = "Winterspring", x = 61.3, y = 37.1, faction = "Both" }, -- According to the user: learned from this NPC; place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 16973, 16983, 16988, 16993, 23650, 27830 },
+        },
+        { -- Master Axesmith
+            spell = 17041, parent = 9787,
+            sources = {
+                { type = "trainer", name = "Kilram", id = 11192, zone = "Winterspring", x = 61.3, y = 37.1, faction = "Both" }, -- According to the user: learned from this NPC; place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 16970, 16991, 16994, 20897, 23653 },
         },
     },
 
@@ -531,7 +574,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251408, 150 }, -- Plans: Officer's Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -542,7 +585,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251409, 150 }, -- Plans: Sentinel's Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -553,7 +596,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251410, 150 }, -- Plans: Warder's Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -564,7 +607,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251411, 150 }, -- Plans: Prefect's Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -575,7 +618,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251412, 150 }, -- Plans: Justicar's Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 4250, requires = "Blacksmithing 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -621,7 +664,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251332, 35 }, -- Plans: Gemmed Copper Boots (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -632,7 +675,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251333, 35 }, -- Plans: Strange Copper Boots (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -643,7 +686,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251334, 35 }, -- Plans: Glowing Copper Boots (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 100, requires = "Blacksmithing 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

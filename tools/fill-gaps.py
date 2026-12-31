@@ -5,7 +5,7 @@ Usage:
   fill-gaps.py             Shows what would be added, and compares ForeverDB with what we have
   fill-gaps.py --record    Adds it to data/: sources of recipes that have none, missing details of
                            sources (price, place), dungeon entrances, the places of trainers and
-                           which recipes and ranks they teach
+                           which recipes and ranks they teach, and which recipes need a specialization
 
 Records that come from the user are never changed. Where ForeverDB says otherwise, a line that
 starts with "ask" shows both, for the user to decide.
@@ -15,8 +15,10 @@ The user approved this on 2026-12-31. Run generate-lua.sh and list-incomplete.py
 """
 import argparse
 import collections
+import csv
 import datetime
 import importlib.util
+import os
 import re
 import sys
 from pathlib import Path
@@ -44,6 +46,7 @@ LESSON_FIELDS = ["profession", "recipe_id", "trainer_ids", "origin", "build", "d
 PROFESSIONS = [row["skill_line"] for row in read_tsv(ROOT / "data/professions.tsv")]
 RANK_FIELDS = ["profession", "max_skill", "spell_id", "type", "name", "id", "zone", "x", "y", "faction",
                "price_copper", "skill", "level", "item_id", "origin", "build", "date"]
+SPECIALIZATION_FIELDS = ["profession", "recipe_id", "spell_id", "origin", "build", "date"]
 # Ranks that no trainer teaches, by skill line and step: the spell, and the book or the quests
 BOOKS = {129: (19903, 16084), 185: (19886, 16072), 356: (19889, 16083)}  # Expert
 QUESTS = {129: (10847, (6622, 6624)), 185: (18261, (6610,)), 356: (18249, (6607,))}  # Artisan
@@ -446,6 +449,45 @@ def ranks(db, profession, line, build, today):
     return rows, taught
 
 
+def read_abilities(build):
+    """For every item with a name: the spell that a character must know to use it, or 0"""
+    path = Path(os.environ.get("FORMULARIUM_CACHE", ROOT / ".cache/db2")) / build / "ItemSparse.csv"
+    if not path.exists():
+        stop(f"{path} is missing. Run fetch-db2.sh {build} first. Nothing was changed.")
+    with open(path, encoding="utf-8", newline="") as file:
+        return {row["ID"]: row["RequiredAbility"] for row in csv.DictReader(file)}
+
+
+def specializations(db, profession, recipes, sources, abilities, known, build, today):
+    """Which recipes need a specialization. In doubt, none: a recipe that can be learned must not be hidden."""
+    rows = []
+    for key, recipe in recipes.items():
+        items = [part.split(":")[0] for part in recipe["teach_items"].split(",") if part]
+        by_item = {abilities[item] for item in items if item in abilities}
+        own = [row for row in sources if row["recipe_id"] == key]
+        trainers = {str(npc) for npc in values((db.get("recipe", key) or {}).get("t"))}
+        trainers |= {row["id"] for row in own if row["type"] == "trainer" and row["id"]}
+        by_trainer = {str((db.get("trainer", npc) or {}).get("need", 0)) for npc in trainers}
+        by_product = {abilities.get(recipe["output_id"], "0")}
+        origin = f"game files, build {build}: needed by the item that teaches it"
+        needs = by_item
+        if not by_item - {"0"}:
+            if by_product != {"0"}:
+                needs, origin = by_product | by_item, f"game files, build {build}: needed to use what it makes"
+            elif by_trainer - {"0"}:
+                needs, origin = set(by_trainer), f"{ORIGIN}: needed by every trainer who teaches it"
+                if "0" in by_item and any(row["type"] != "trainer" for row in own):
+                    needs.add("0")
+        if needs - {"0"}:
+            if len(needs) == 1 and needs <= known:
+                rows.append({"profession": profession, "recipe_id": key, "spell_id": needs.pop(),
+                             "origin": origin, "build": build, "date": today})
+            else:
+                print(f"doubt    {key} {recipe['name']}: not assigned to a specialization, "
+                      f"needs {' or '.join(sorted(needs, key=int))} (0 = none)")
+    return rows
+
+
 def keep_user_ranks(path, rows):
     """A rank with a record of the user keeps all its rows. Otherwise the new ones, with their old date if
     nothing changed."""
@@ -486,6 +528,8 @@ def keep_user_rows(path, key, rows, label):
                 mine, theirs = row.get("trainer_ids", ""), new.get("trainer_ids", "")
                 if set(mine.split(",")) != set(theirs.split(",")):
                     conflict.append(f"trainers {mine} / {theirs}")
+                if row.get("spell_id", "") != new.get("spell_id", ""):
+                    conflict.append(f"specialization {row['spell_id']} / {new['spell_id']}")
                 ask(f"{label} {row.get('name') or row[key]}", conflict)
             result[place] = row
         elif new and all(new.get(field, "") == value for field, value in row.items() if field != "date"):
@@ -514,7 +558,10 @@ def main():
     db = ForeverDB()
     today = datetime.date.today().isoformat()
     review = {(row["profession"], row["recipe_id"]): row["decision"] for row in read_tsv(ROOT / "data/review.tsv")}
-    writes, everyone, taught, steps, before, build = [], [], [], [], [], ""
+    known_spells = collections.defaultdict(set)
+    for row in read_tsv(ROOT / "data/specialization-sources.tsv"):
+        known_spells[row["profession"]].add(row["spell_id"])
+    writes, everyone, taught, steps, special, before, build, abilities = [], [], [], [], [], [], "", {}
     for profession in read_tsv(ROOT / "data/professions.tsv"):
         slug = profession["slug"]
         catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
@@ -551,18 +598,26 @@ def main():
         rank_rows, rank_lessons = ranks(db, slug, profession["skill_line"], build, today)
         steps += rank_rows
         taught += rank_lessons
+        if known_spells[slug]:
+            abilities = abilities or read_abilities(build)
+            included = {key: recipe for key, recipe in recipes.items()
+                        if review.get((slug, key), "" if recipe["flag"] else "include") == "include"}
+            special += specializations(db, slug, included, rows, abilities, known_spells[slug], build, today)
     print("compared", dict(compare(db, before)))
     trainers_path, lessons_path = ROOT / "data/trainers.tsv", ROOT / "data/lessons.tsv"
     everyone = keep_user_rows(trainers_path, "id", everyone, "trainer")
     taught = keep_user_rows(lessons_path, "recipe_id", taught, "who teaches recipe")
     ranks_path = ROOT / "data/ranks.tsv"
     steps = keep_user_ranks(ranks_path, steps)
+    special_path = ROOT / "data/specializations.tsv"
+    special = keep_user_rows(special_path, "recipe_id", special, "specialization of recipe")
     path, rows, count = entrances(db, build, today)
     writes += [(path, ["dungeon", "zone", "x", "y", "origin", "build", "date"], rows),
                (trainers_path, TRAINER_FIELDS, everyone), (lessons_path, LESSON_FIELDS, taught),
-               (ranks_path, RANK_FIELDS, steps)]
+               (ranks_path, RANK_FIELDS, steps), (special_path, SPECIALIZATION_FIELDS, special)]
     print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place, "
-          f"{len(taught)} recipes and ranks that they teach, {len(steps)} sources of ranks")
+          f"{len(taught)} recipes and ranks that they teach, {len(steps)} sources of ranks, "
+          f"{len(special)} recipes that need a specialization")
     if not args.record:
         print("Nothing was changed. Use --record to add this.")
         return

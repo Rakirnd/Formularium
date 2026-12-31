@@ -112,6 +112,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         { 4160, 4611, 1386, 7948 }, -- 4
         { 1386, 7948 }, -- 5
         { 11044 }, -- 6
+        { 3009, 3347, 4609, 5177, 5499, 11042, 2391, 2837, 3964, 4900 }, -- 7
+        { 4160, 4611 }, -- 8
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -1825,7 +1827,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Rosecap, 1 Leaded Vial. Skill thresholds: 130 to 155.
     [1249631] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 1500, requires = "Alchemy 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 1500, requires = "Alchemy 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1850,7 +1852,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Stranglevine, 1 Crystal Vial. Skill thresholds: 230 to 270.
     [1249632] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 10000, requires = "Alchemy 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 10000, requires = "Alchemy 215" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

@@ -38,6 +38,8 @@ Run everything from the repository root in Git Bash.
 
 To correct an entry, edit its line in `data/sources/<profession>.tsv` (tab-separated), show the user the change, and generate again. Commit only if the user asks.
 
+**Specializations** (such as Goblin Engineer) are in `data/specialization-sources.tsv`, one line per source, edited by hand. Which recipes need one is in `data/specializations.tsv`: put "user" in the origin, and `fill-gaps.py` keeps the line.
+
 **Ranks** (Journeyman, Expert, Artisan) are in `data/ranks.tsv`, one line per source. Edit it by hand, with "user" in the origin: the scripts then keep every line of that rank.
 
 **Trainers** that teach many recipes are not recorded one by one. To correct where one stands, edit the line in `data/trainers.tsv`. To correct who teaches a recipe, edit the NPC IDs in `data/lessons.tsv`, or add a line. Every ID there must be in `data/trainers.tsv`. The origin must contain "user", so that the scripts keep the line. For a recipe that lacks a source, also record a `trainer` source without a name.

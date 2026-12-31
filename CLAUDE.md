@@ -10,10 +10,6 @@ A codex for professions in WoW Forever. The workspace rules in `D:\Dev\CLAUDE.md
 
 The list, recipe view and search are shared code. Each profession's data is its own feature (its own OpenSpec change).
 
-## Planned for later versions
-
-- Pins for the 25 recipes whose trainers nobody has recorded yet (see `data/INCOMPLETE.md`).
-
 ## Map pins
 
 - `SourceField.lua` shows a pin next to each source with coordinates. A click sets the game's own map pin and opens the map. APIs, tested in game by the user on 2026-12-30: `C_Map.CanSetUserWaypointOnMap`, `C_Map.SetUserWaypoint`, `UiMapPoint.CreateFromCoordinates` and `OpenWorldMap`. The map is now opened with `C_Map.OpenWorldMap` (tested in game by the user on 2026-12-31, with no errors in the map afterwards): it only sends the `WORLD_MAP_OPEN` event, so that Blizzard's own code opens the map. The global `OpenWorldMap` would run the code of the map, and of every map addon, as ours.
@@ -22,7 +18,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - For a dungeon or raid, the pin shows the entrance; with several, one of them (the user's decision). `data/entrances.tsv` holds them, under the names the sources use. The classic ones were computed on 2026-12-31 from the game tables: `Corpse_0/1` in `Map` (or the landmark in `AreaPOI` where that is closer to the door), turned into map coordinates with `UiMapAssignment`. A dungeon without an entrance there simply gets no pin. The new dungeons come from ForeverDB (Excavation Site: Wetlands from the user), and so do Blackrock Mountain, Gnomeregan and Dire Maul, where the game's point is the portal inside and not the way in.
 - **Trainers** (`Places.lua`): the pin goes to the nearest trainer who teaches that recipe, not just any of the profession: 25 trainers teach Minor Mana Potion, 4 teach Lesser Invisibility Potion. The distance is a straight line in world coordinates, worked out only on hover and click. Trainers on another continent come last, capital cities first. The same order is used where the game gives no position.
 - A trainer source without a name has `teachers`, the number of its group, in place of `faction`. That keeps the table at four fields: a fifth would double the space for its fields.
-- 391 of 416 unnamed trainer sources have known trainers. For 15 of them only Horde trainers are known, so Alliance characters see no pin there. "Both" was not changed on that evidence alone.
+- All 416 unnamed trainer sources have known trainers. For 15 of them only Horde trainers are known, so Alliance characters see no pin there. "Both" was not changed on that evidence alone.
 - To correct a trainer or who teaches a recipe, edit `data/trainers.tsv` or `data/lessons.tsv` and put "user" in the origin. `fill-gaps.py` then keeps the row and prints `ask` where ForeverDB differs.
 
 ## Skill ranks
@@ -33,6 +29,15 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - Expert in Cooking, First Aid and Fishing is taught by a book. For those, only the icon and the source with its pin are shown (the user's decision); the icon has the game's tooltip.
 - Artisan in the same three comes from a quest: Clamlette Surprise, Triage, and Nat Pagle, Angler Extreme (confirmed by the user on 2026-12-31).
 - ForeverDB's prices for ranks are 10% lower in some professions: a player's discount for reputation. The normal price is recorded.
+
+## Specializations
+
+- `Specializations.lua`: the character has one if `C_SpellBook.IsSpellKnown` knows its spell. In game, the user has only seen "false" for all ten, on a character without one (2026-12-31). "True" has not been tested.
+- Unlearned recipes that need a specialization are in a group of their own, after Skills. Once the character has one, the others and their recipes are hidden in the list, count and search (the user's decision). A Weaponsmith still sees the three Masters until it has one of them.
+- The missing ones are listed in the Skills group, as rows like ranks.
+- `data/specializations.tsv` says which recipe needs which. `fill-gaps.py` reads it from `RequiredAbility` in `ItemSparse` (of the item that teaches it, else of what it makes), else from the trainers. **In doubt a recipe is not assigned**, because a recipe that can be learned must not be hidden. It prints those as `doubt`.
+- Goblin Rocket Boots and Goblin Mining Helmet stay in their normal category for now (the user's decision): a schematic teaches them without asking for Goblin Engineer. Inlaid Mithril Cylinder Plans is taught by trainers of both sides, so it is not assigned either.
+- `data/specialization-sources.tsv` is edited by hand. The user confirmed the quests, and who teaches the three Masters, on 2026-12-31. The skill that each one needs is not known.
 
 ## ForeverDB
 
@@ -110,6 +115,22 @@ Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and 
 
 Always read memory after a forced clean-up, or the number counts garbage too:
 `/run collectgarbage() UpdateAddOnMemoryUsage() print(GetAddOnMemoryUsage("Formularium"))`
+
+### 0.6.0, before release
+
+Readings by the user on 2026-12-31 with Leatherworking (509 rows of ours, 144 of Blizzard's), after a forced clean-up. CPU was 0 ms at every reading. A temporary command counted our tables, held in weak tables.
+
+| When | Memory | Our rows still in memory |
+|---|---|---|
+| 20 seconds after a reload | 579 to 582 KB | 0 |
+| 75 seconds after closing, nothing clicked | 645 KB | 0 |
+| 75 seconds after closing, a recipe or a specialization clicked | 712 and 1384 KB | 0 and 1 |
+| 75 seconds after closing, normal use with a search | **5565 KB** | **990** |
+| **With the fix**: first reading of the last check, 18:23 | 3110 KB | not counted |
+| **With the fix**: second reading, after closing | **803 KB** | not counted |
+
+- **A search left the whole list from before it in memory**, until the list was drawn again with results. Its rows were already cut loose from each other, and no table reachable from `_G` held them (174,090 looked at). What holds them is unknown, probably a function in the game's list code. Whether released versions do the same was not tested.
+- The fix treats the effect: `FreeSection` now empties each row. Measured right after hiding the page: the 509 rows can still be there, but **0 of them hold anything**. The empty ones cost about 250 to 300 KB (3355 and 3347 KB with them, 3039 to 3114 KB without), until the list is drawn again. These numbers include the data, which is kept for 60 seconds.
 
 ### 0.5.0
 

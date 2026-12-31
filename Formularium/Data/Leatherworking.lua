@@ -134,6 +134,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         { 3007, 4212, 11097, 11098 }, -- 5
         { 11097, 11098 }, -- 6
         { 223, 1466, 3008, 5811, 11083, 11096, 1632, 3069, 3549, 3605, 5784 }, -- 7
+        { 3365, 4588, 5127, 5564, 11081, 11084, 1385, 3703, 3967 }, -- 8
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -155,6 +156,35 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             sources = {
                 { type = "trainer", teachers = 6, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             },
+        },
+    },
+
+    -- Specializations, by the spell that a character with it knows. parent = the one it builds on.
+    -- sources = where to learn it, recipes = those that need it.
+    specializations = {
+        { -- Dragonscale Leatherworking
+            spell = 10656, level = 40,
+            sources = {
+                { type = "quest", name = "Dragonscale Leatherworking", id = 5141, zone = "Azshara", x = 37.6, y = 65.4, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Dragonscale Leatherworking", id = 5145, zone = "Badlands", x = 63.0, y = 57.0, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 10619, 10650, 19050, 19054, 19060, 19077, 19085, 19089, 19094, 19107, 20855, 22926, 23708, 24654, 24655 },
+        },
+        { -- Elemental Leatherworking
+            spell = 10658, level = 40,
+            sources = {
+                { type = "quest", name = "Elemental Leatherworking", id = 5144, zone = "Searing Gorge", x = 65.0, y = 75.0, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Elemental Leatherworking", id = 5146, zone = "Arathi Highlands", x = 28.3, y = 45.1, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 10630, 10632, 16661, 16746, 19059, 19061, 19067, 19076, 19078, 19079, 19090, 19095, 19101, 20854, 22928, 23710, 26279 },
+        },
+        { -- Tribal Leatherworking
+            spell = 10660, level = 40,
+            sources = {
+                { type = "quest", name = "Tribal Leatherworking", id = 5143, zone = "Feralas", x = 89.4, y = 46.6, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Tribal Leatherworking", id = 5148, zone = "Stranglethorn Vale", x = 36.6, y = 34.2, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
+            },
+            recipes = { 10621, 10647, 16650, 16728, 19053, 19062, 19063, 19066, 19068, 19073, 19074, 19080, 19081, 19084, 19086, 19087, 19097, 19104, 20853, 22927, 23709 },
         },
     },
 
@@ -770,7 +800,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252832, 150 }, -- Pattern: Mender's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -782,7 +812,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252831, 150 }, -- Pattern: Skycaller's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -794,7 +824,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252830, 150 }, -- Pattern: Skirmisher's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -806,7 +836,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252829, 150 }, -- Pattern: Warden's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -818,7 +848,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252828, 150 }, -- Pattern: Stalker's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -830,7 +860,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252827, 150 }, -- Pattern: Skulker's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -842,7 +872,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252826, 150 }, -- Pattern: Prowler's Leather Belt (needs skill 150)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 8, price = 2000, requires = "Leatherworking 150" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -1133,7 +1163,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252764, 35 }, -- Pattern: Moonglow Boots (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -1145,7 +1175,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252763, 35 }, -- Pattern: Murloc Scale Shoes (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -1157,7 +1187,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252762, 35 }, -- Pattern: Dark Leather Boots (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
@@ -1169,7 +1199,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252761, 35 }, -- Pattern: Black Whelp Slippers (needs skill 35)
         },
         sources = {
-            { type = "trainer", faction = "Both", price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 7, price = 500, requires = "Leatherworking 35" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Granny Finespindle", id = 258306, zone = "Ironforge", x = 39.3, y = 33.9, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },

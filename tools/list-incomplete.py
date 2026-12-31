@@ -105,6 +105,9 @@ def profession(slug, name, decisions, reasons):
     lines += section("Ranks without a source", "The addon does not list them.",
                      [f"{title} ({skill})" for title, skill in (("Journeyman", "150"), ("Expert", "225"), ("Artisan", "300"))
                       if skill not in known])
+    lines += section("Specializations without a source", "The addon says that the source is unknown.",
+                     [f"{row['label']} ({row['spell_id']})" for row in read_tsv(DATA / "specialization-sources.tsv")
+                      if row["profession"] == slug and not row["type"]])
     lines += section("No source", "The addon says that the source is unknown.", missing)
     lines += section("Faction assumed", "In the addon for both factions, because the real one is not known.", assumed)
     lines += section("Source not accepted yet", "Found in a dataset, but not in the addon.",

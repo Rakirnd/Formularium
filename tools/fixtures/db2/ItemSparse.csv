@@ -1,8 +1,8 @@
-ID,Description_lang,Display_lang,RequiredSkill,RequiredSkillRank,MinFactionID,MinReputation
+ID,Description_lang,Display_lang,RequiredSkill,RequiredSkillRank,MinFactionID,MinReputation,RequiredAbility
 800,"Two lines,
-one record","Manual: ""Best"", Bandage",2942,40,529,5
-801,,,129,300,0,0
-900,,"Plain Bandage",0,0,0,0
-901,,"Best Bandage",0,0,0,0
-902,,"Strange Bandage",0,0,0,0
-2589,,"Linen Cloth",0,0,0,0
+one record","Manual: ""Best"", Bandage",2942,40,529,5,555
+801,,,129,300,0,0,0
+900,,"Plain Bandage",0,0,0,0,0
+901,,"Best Bandage",0,0,0,0,0
+902,,"Strange Bandage",0,0,0,0,0
+2589,,"Linen Cloth",0,0,0,0,0

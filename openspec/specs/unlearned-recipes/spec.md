@@ -7,7 +7,7 @@ Lets players see, open and search the recipes their character has not learned, i
 ## Requirements
 
 ### Requirement: Unlearned section
-The professions window SHALL show an "Unlearned" section at the very bottom of the recipe list, listing every recipe in the addon's data for the open profession that the character has not learned. Recipes that only the other faction can learn SHALL be left out, also from the search.
+The professions window SHALL show an "Unlearned" section at the very bottom of the recipe list, listing every recipe in the addon's data for the open profession that the character has not learned. Recipes that only the other faction can learn, and recipes of specializations that are closed to the character, SHALL be left out, also from the count and the search.
 
 #### Scenario: Recipe of the other faction
 - **WHEN** a Horde character opens Tailoring, where Faction Banner has one version per faction
@@ -151,3 +151,33 @@ When ranks are missing, the Unlearned section SHALL start with the Skills group,
 #### Scenario: Only ranks missing
 - **WHEN** every recipe is learned but a rank is not
 - **THEN** the section is shown with only the Skills group
+
+### Requirement: Groups for specializations
+Recipes that need a specialization SHALL be listed in a group with the name of that specialization, in the player's language, and not in their normal category. These groups SHALL come after Skills and before the categories, and SHALL collapse and expand like them.
+
+#### Scenario: No specialization yet
+- **WHEN** an engineer without a specialization opens Engineering
+- **THEN** there is one group for Gnomish Engineer and one for Goblin Engineer
+
+#### Scenario: Every recipe of a specialization is learned
+- **WHEN** no recipe of a specialization is missing
+- **THEN** it has no group
+
+### Requirement: Other specializations are hidden
+Once the character has a specialization of the profession, the recipes of those that are closed to it SHALL be hidden. A specialization that builds on a known one SHALL stay visible until the character has chosen between those that build on it.
+
+#### Scenario: Goblin Engineer
+- **WHEN** a Goblin Engineer opens Engineering or searches in it
+- **THEN** no recipe that needs Gnomish Engineer is listed, counted or found
+
+#### Scenario: Weaponsmith
+- **WHEN** a Weaponsmith without a further specialization opens Blacksmithing
+- **THEN** the groups of Weaponsmith and of the three Masters are shown, and that of Armorsmith is not
+
+#### Scenario: Master Swordsmith
+- **WHEN** a Master Swordsmith opens Blacksmithing
+- **THEN** only the groups of Weaponsmith and Master Swordsmith are shown
+
+#### Scenario: Specialization learned
+- **WHEN** the character learns a specialization and the window refreshes or is opened again
+- **THEN** the recipes of the others are gone

@@ -256,14 +256,12 @@ May be right, or the other faction's source is missing.
 - Cerulean Dye (1249630): trainers known for Horde only
 - Sulfuric Acid (1249633): trainers known for Horde only
 
-### Missing details (34)
+### Missing details (32)
 
 In the addon, but something about the source is not known.
 
 - Alchemist's Stone (17632): price (Dala Fairmaw)
 - Transmute: Elemental Fire (25146): coordinates (Lokhtos Darkbargainer)
-- Magenta Dye (1249631): trainer names and places
-- Viridian Dye (1249632): trainer names and places
 - Elixir of Cunning (1250777): price (Apothecary Durelle, Nina Surefire)
 - Elixir of the Phalanx (1250778): price (Apothecary Durelle, Nina Surefire)
 - Lesser Cleric's Elixir (1250780): price (Apothecary Durelle, Nina Surefire)
@@ -555,7 +553,7 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-### Missing details (115)
+### Missing details (107)
 
 In the addon, but something about the source is not known.
 
@@ -580,9 +578,6 @@ In the addon, but something about the source is not known.
 - Thick Obsidian Breastplate (27587): zone and coordinates (The Prophet Skeram)
 - Black Grasp of the Destroyer (27589): zone and coordinates (Moam)
 - Obsidian Mail Tunic (27590): zone and coordinates (Lieutenant General Andorov)
-- Gemmed Copper Boots (1252229): trainer names and places
-- Strange Copper Boots (1252230): trainer names and places
-- Glowing Copper Boots (1252231): trainer names and places
 - Veteran's Boots (1252252): price (Gor'mak, Stondry Darkhammer)
 - Guard's Boots (1252253): price (Gor'mak, Stondry Darkhammer)
 - Protector's Boots (1252254): price (Gor'mak, Stondry Darkhammer)
@@ -614,11 +609,6 @@ In the addon, but something about the source is not known.
 - Acolyte's Silvered Chain Helm (1252280): price (Gor'mak, Stondry Darkhammer)
 - Crusader's Silvered Chain Helm (1252281): price (Gor'mak, Stondry Darkhammer)
 - Hard Gold Gauntlet (1252287): price (Gorhak, Molkar)
-- Officer's Belt (1252305): trainer names and places
-- Sentinel's Belt (1252306): trainer names and places
-- Warder's Belt (1252307): trainer names and places
-- Prefect's Belt (1252308): trainer names and places
-- Justicar's Belt (1252309): trainer names and places
 - Officer's Sabatons (1252310): price (Gor'mak, Stondry Darkhammer)
 - Sentinel's Sabatons (1252311): price (Gor'mak, Stondry Darkhammer)
 - Warder's Sabatons (1252312): price (Gor'mak, Stondry Darkhammer)
@@ -1346,7 +1336,7 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-### Missing details (140)
+### Missing details (129)
 
 In the addon, but something about the source is not known.
 
@@ -1404,13 +1394,6 @@ In the addon, but something about the source is not known.
 - Prowler's Leather Gloves (1255071): price (Daniel Stitchsong, Pawani)
 - Forceful Thick Armor Kit (1255073): price (Daniel Stitchsong, Pawani)
 - Mystic Thick Armor Kit (1255074): price (Gorhak, Molkar)
-- Mender's Leather Belt (1255075): trainer names and places
-- Skycaller's Leather Belt (1255076): trainer names and places
-- Skirmisher's Leather Belt (1255077): trainer names and places
-- Warden's Leather Belt (1255078): trainer names and places
-- Stalker's Leather Belt (1255079): trainer names and places
-- Skulker's Leather Belt (1255080): trainer names and places
-- Prowler's Leather Belt (1255081): trainer names and places
 - Wisdom's Leather Leggings (1255082): price (Daniel Stitchsong, Pawani)
 - Stormrider's Leather Kilt (1255083): price (Daniel Stitchsong, Pawani)
 - Totemic Leather Leggings (1255084): price (Daniel Stitchsong, Pawani)
@@ -1447,10 +1430,6 @@ In the addon, but something about the source is not known.
 - Defender's Leather Belt (1255140): price (Daniel Stitchsong, Pawani)
 - Trapper's Leather Belt (1255141): price (Daniel Stitchsong, Pawani)
 - Brawler's Leather Belt (1255142): price (Daniel Stitchsong, Pawani)
-- Moonglow Boots (1255143): trainer names and places
-- Murloc Scale Shoes (1255144): trainer names and places
-- Dark Leather Boots (1255145): trainer names and places
-- Black Whelp Slippers (1255146): trainer names and places
 - Grovekeeper Trousers (1292920): price (Aisarra Nightmeadow)
 - Grovekeeper Grips (1292921): price (Aisarra Nightmeadow)
 - Grovekeeper Shoulderpads (1292923): price (Aisarra Nightmeadow)
@@ -1508,13 +1487,6 @@ In the addon for both factions, because the real one is not known.
 
 - Rock Garden (1262975): drop Relic Guardian
 - Molten Foundry (1263071): drop Ambassador Flamelash
-
-### Missing details (2)
-
-In the addon, but something about the source is not known.
-
-- Smelt Azerothium (1249637): trainer names and places
-- Smelt Heavy Thorium (1306126): trainer names and places
 
 ## Skinning
 
@@ -1758,7 +1730,7 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-### Missing details (95)
+### Missing details (93)
 
 In the addon, but something about the source is not known.
 
@@ -1770,8 +1742,6 @@ In the addon, but something about the source is not known.
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
 - Flarecore Robe (23666): coordinates (Lokhtos Darkbargainer)
 - Flarecore Leggings (23667): coordinates (Lokhtos Darkbargainer)
-- Novice Arcanist's Sash (1257368): trainer names and places
-- Novice Ardent's Sash (1257369): trainer names and places
 - Pristine Boots (1257370): price (Jim'bek, Mivin Shadowweave)
 - Silky Boots (1257371): price (Jim'bek, Mivin Shadowweave)
 - Flame Boots (1257372): price (Jim'bek, Mivin Shadowweave)
