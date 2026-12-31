@@ -103,6 +103,13 @@ A recipe that looks unused in the game files and is missing from the main datase
 - **WHEN** a Tailoring recipe is in the Season of Discovery group and not in Danpiel's data
 - **THEN** the addon does not list it, and `data/review.tsv` says why
 
+### Requirement: Recipes for one faction
+The build of the catalogue SHALL read from the game files which recipes only the races of one faction can learn, and the addon's data SHALL name that faction.
+
+#### Scenario: Recipe with a race restriction
+- **WHEN** the game files allow a recipe only for Orc, Undead, Tauren and Troll
+- **THEN** it is recorded for the Horde
+
 ### Requirement: Map IDs of zones
 Each generated data file SHALL hold the game's map ID for every zone in which one of its sources has coordinates. The IDs SHALL come from the game's own table, and the generation SHALL stop, changing nothing, when a zone does not match exactly one map.
 

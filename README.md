@@ -21,6 +21,7 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 | `data/professions.tsv` | Supported professions | hand |
 | `data/recipes/` | Recipes from the game files | `build-recipes.sh` only |
 | `data/maps.tsv` | The game's map ID of each zone | `build-recipes.sh` only |
+| `data/factions.tsv` | Recipes that only one faction can learn | `build-recipes.sh` only |
 | `data/entrances.tsv` | One entrance for each dungeon | `fill-gaps.py`, or by hand |
 | `data/trainers.tsv` | Every trainer and where they are | `fill-gaps.py`, or by hand |
 | `data/lessons.tsv` | Which trainers teach each recipe, by NPC ID | `fill-gaps.py`, or by hand |

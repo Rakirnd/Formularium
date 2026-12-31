@@ -62,6 +62,8 @@ check "reads teaching item with child skill line" is "$(row 201 10)" "800:40"
 check "reads records with line breaks" is "$(row 201 11)" 'Manual: "Best", Bandage'
 check "leaves teaching item empty when there is none" is "$(row 200 10)" ""
 check "flags unnamed teaching item" says "review   202"
+check "finds recipes for one faction, but not those for races of both" \
+    is "$(tr '\t\n' ': ' < "$R/data/factions.tsv")" "recipe_id:faction 200:Horde 201:Alliance "
 
 before="$(snapshot)"
 run build-recipes.sh $B1 first-aid
@@ -142,6 +144,7 @@ run generate-lua.sh first-aid
 lua="$R/Formularium/Data/FirstAid.lua"
 check "generates" ok
 check "escapes quotes" grep -Fq 'name = "Bob \"Quote\" Smith", zone = "Durotar", x = 12.5, y = 40, faction = "Horde" }' "$lua"
+check "holds the faction of a recipe" is "$(grep -A1 -F -e '[200] = {' -e '[201] = {' "$lua" | grep -o '^        faction = .*' | xargs)" "faction = Horde, faction = Alliance,"
 check "holds both sources" grep -Fq '{ type = "drop", name = "Murloc", faction = "Both" }, -- test' "$lua"
 check "holds the teaching item with its name" grep -Fq '{ 800, 40 }, -- Manual: "Best", Bandage (needs skill 40)' "$lua"
 check "names recipes and reagents in comments" grep -Fq -- '-- Reagents: 2 Linen Cloth, 3 item 4338.' "$lua"
@@ -209,7 +212,7 @@ echo "-- patches"
 sed -i 's/^\(201,2589,4338.*,2\),3,/\1,4,/' "$C/$B2/SpellReagents.csv"
 sed -i '/^200,/d' "$C/$B2/SpellReagents.csv"
 echo '204,2589,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0' >> "$C/$B2/SpellReagents.csv"
-echo '6,129,204,1,2,5' >> "$C/$B2/SkillLineAbility.csv"
+echo '6,129,204,1,2,5,0' >> "$C/$B2/SkillLineAbility.csv"
 echo '204,"New Bandage"' >> "$C/$B2/SpellName.csv"
 echo '204,24,904' >> "$C/$B2/SpellEffect.csv"
 kept="$(md5sum < "$R/data/sources/first-aid.tsv")"

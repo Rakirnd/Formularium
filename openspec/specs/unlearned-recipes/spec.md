@@ -7,7 +7,11 @@ Lets players see, open and search the recipes their character has not learned, i
 ## Requirements
 
 ### Requirement: Unlearned section
-The professions window SHALL show an "Unlearned" section at the very bottom of the recipe list, listing every recipe in the addon's data for the open profession that the character has not learned.
+The professions window SHALL show an "Unlearned" section at the very bottom of the recipe list, listing every recipe in the addon's data for the open profession that the character has not learned. Recipes that only the other faction can learn SHALL be left out, also from the search.
+
+#### Scenario: Recipe of the other faction
+- **WHEN** a Horde character opens Tailoring, where Faction Banner has one version per faction
+- **THEN** the Alliance version is not listed, counted or found by the search
 
 #### Scenario: Character lacks some recipes
 - **WHEN** a character with First Aid opens the First Aid page and has not learned 12 of the listed recipes

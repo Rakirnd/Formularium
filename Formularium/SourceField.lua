@@ -6,6 +6,8 @@ local L = ns.L
 
 local MAX_LINES = 3 -- sources shown at once. The tooltip lists all of them.
 local MAX_TRAINERS = 5 -- in the tooltip of a pin
+local TYPE_ORDER = { trainer = 1, vendor = 2, quest = 3 }
+local OTHER_TYPES = 4 -- after those
 local WIDTH = 305   -- same as Blizzard's recipe description
 local LABEL_GAP = 6
 local BLOCK_GAP = 5 -- between the teaching item and each source
@@ -43,19 +45,25 @@ local function FormatSource(source)
     return details ~= "" and label .. ": " .. details or label
 end
 
--- Sources with a place come first, so that their pins are always among those shown: first those
--- with coordinates or known trainers, then dungeons whose entrance is known
+-- By type: trainers, vendors, quests, then all others. Within a type, those with coordinates or
+-- known trainers come first, then dungeons whose entrance is known, so that pins are not pushed out.
 local function GetUsableSources(recipe, faction, data)
-    local usable, dungeons, others = {}, {}, {}
+    local groups = {}
     for _, source in ipairs(recipe.sources or {}) do
         if ns.IsForFaction(source, faction) then
             local hasPlace = source.x or source.teachers and ns.HasTrainer(data, source.teachers, faction)
-            local list = hasPlace and usable or data.entrances[source.zone] and dungeons or others
-            table.insert(list, source)
+            local place = hasPlace and 1 or data.entrances[source.zone] and 2 or 3
+            local order = ((TYPE_ORDER[source.type] or OTHER_TYPES) - 1) * 3 + place
+            groups[order] = groups[order] or {}
+            table.insert(groups[order], source)
         end
     end
-    tAppendAll(usable, dungeons)
-    tAppendAll(usable, others)
+    local usable = {}
+    for order = 1, OTHER_TYPES * 3 do
+        if groups[order] then
+            tAppendAll(usable, groups[order])
+        end
+    end
     return usable
 end
 

@@ -68,9 +68,13 @@ Each shown source with coordinates, with a known trainer for the player's factio
 - **WHEN** all recorded trainers of a recipe belong to the other faction
 - **THEN** the source is shown without an icon
 
-### Requirement: Sources with a location come first
-The field SHALL list sources with coordinates or known trainers first, then those in dungeons with a known entrance, then the others.
+### Requirement: Order of sources
+The field SHALL list trainers first, then vendors, then quests, then all other sources. Within each of these, sources with coordinates or known trainers SHALL come first, then those in dungeons with a known entrance, then the rest.
 
-#### Scenario: Four sources, one with coordinates
-- **WHEN** three dungeon drops come before a vendor with coordinates in the data
-- **THEN** the vendor is shown first, with its icon
+#### Scenario: Several types
+- **WHEN** a recipe comes from a drop, a quest, a vendor and a trainer
+- **THEN** the order is trainer, vendor, quest, drop
+
+#### Scenario: Two vendors, one with coordinates
+- **WHEN** a vendor without coordinates comes before one with coordinates in the data
+- **THEN** the vendor with coordinates is shown first, with its icon

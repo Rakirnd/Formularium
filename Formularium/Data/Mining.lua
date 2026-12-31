@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/mining.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
@@ -17,14 +18,19 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
         ["Dun Morogh"] = 1426,
         ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
+        ["Elwynn Forest"] = 1429,
         ["Ironforge"] = 1455,
         ["Loch Modan"] = 1432,
+        ["Mulgore"] = 1412,
         ["Orgrimmar"] = 1454,
         ["Silverpine Forest"] = 1421,
         ["Stormwind City"] = 1453,
         ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
         ["Thunder Bluff"] = 1456,
+        ["Tirisfal Glades"] = 1420,
         ["Undercity"] = 1458,
+        ["Zephras Isle"] = 2521,
     },
 
     -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
@@ -85,7 +91,14 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Rough Stone, 1 Copper Bar. Skill thresholds: 20 to 20.
     [1230161] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Mining 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Camping 101: Mining", id = 96046, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97907, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97923, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97935, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97948, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97959, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", id = 97970, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Both" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "trainer", teachers = 1, price = 100, requires = "Mining 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

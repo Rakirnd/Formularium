@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/enchanting.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it

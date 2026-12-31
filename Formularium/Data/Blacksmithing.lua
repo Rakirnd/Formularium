@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/blacksmithing.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
@@ -45,6 +46,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         ["Stranglethorn Vale"] = 1434,
         ["Swamp of Sorrows"] = 1435,
         ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thousand Needles"] = 1441,
@@ -123,6 +125,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         { 5164, 7230, 11177 }, -- 4
         { 2836 }, -- 5
         { 7231, 7232, 11146, 11178 }, -- 6
+        { 957, 4605, 10266, 10277, 10278, 514, 1241, 3174, 3557, 6299 }, -- 7
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -155,7 +158,14 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Rough Stone, 1 Copper Bar. Skill thresholds: 20 to 20.
     [1230171] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 96044, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97900, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97916, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97928, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97939, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97952, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Blacksmithing", id = 97964, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Both" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "trainer", teachers = 7, price = 100, requires = "Blacksmithing 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

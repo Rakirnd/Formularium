@@ -103,7 +103,7 @@ blacksmithing	1224637	exclude	Looks unused in the game files, and not in Danpiel
 blacksmithing	1224638	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 blacksmithing	1224639	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 cooking	818	include	Exists, according to the user: learned together with Cooking	2026-12-30
-cooking	8604	include	Has a source in Danpiel's Forever Data	2026-12-30
+cooking	8604	include	Exists, seen in game by the user: learned at Cooking 2	2026-12-31
 cooking	470359	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 cooking	470370	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 cooking	1225758	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30

@@ -26,21 +26,9 @@ May be right, or the other faction's source is missing.
 - Simple Poultice (1259342): trainers known for Horde only
 - Woolen Tourniquet (1259347): trainers known for Horde only
 
-### Missing details (1)
-
-In the addon, but something about the source is not known.
-
-- Minor Healing Potion (1244431): trainer names and places
-
 ## Cooking
 
-124 recipes in the addon, 121 with a source. 208 of 209 sources have not been checked in game.
-
-### Not confirmed to exist (1)
-
-In the addon, but the game files suggest that they may be unused.
-
-- Herb Baked Egg (8604): teaching item looks unused, but has a source
+124 recipes in the addon, 121 with a source. 207 of 209 sources have not been checked in game.
 
 ### No source (3)
 
@@ -121,11 +109,10 @@ May be right, or the other faction's source is missing.
 - Crispy Bat Wing (15935): Horde only
 - Heavy Crocolisk Stew (24418): Horde only
 
-### Missing details (7)
+### Missing details (6)
 
 In the addon, but something about the source is not known.
 
-- Basic Campfire (1229737): trainer names and places
 - Venomous Smoothie (1249963): price (Aza'bek, Kalsey Sanden)
 - Slimy Smoothie (1249964): price (Aza'bek, Kalsey Sanden)
 - Mrrggl Smrrthle (1249965): price (Aza'bek, Kalsey Sanden)
@@ -152,7 +139,7 @@ May be right, or the other faction's source is missing.
 
 ## Alchemy
 
-179 recipes in the addon, 168 with a source. 248 of 248 sources have not been checked in game.
+179 recipes in the addon, 168 with a source. 255 of 255 sources have not been checked in game.
 
 ### Not confirmed to exist (2)
 
@@ -269,14 +256,12 @@ May be right, or the other faction's source is missing.
 - Cerulean Dye (1249630): trainers known for Horde only
 - Sulfuric Acid (1249633): trainers known for Horde only
 
-### Missing details (36)
+### Missing details (34)
 
 In the addon, but something about the source is not known.
 
-- Elixir of Minor Strength (2329): trainer names and places
 - Alchemist's Stone (17632): price (Dala Fairmaw)
 - Transmute: Elemental Fire (25146): coordinates (Lokhtos Darkbargainer)
-- Mana Well (1230564): trainer names and places
 - Magenta Dye (1249631): trainer names and places
 - Viridian Dye (1249632): trainer names and places
 - Elixir of Cunning (1250777): price (Apothecary Durelle, Nina Surefire)
@@ -312,7 +297,7 @@ In the addon, but something about the source is not known.
 
 ## Blacksmithing
 
-438 recipes in the addon, 417 with a source. 561 of 561 sources have not been checked in game.
+438 recipes in the addon, 417 with a source. 568 of 568 sources have not been checked in game.
 
 ### Not confirmed to exist (14)
 
@@ -570,7 +555,7 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-### Missing details (116)
+### Missing details (115)
 
 In the addon, but something about the source is not known.
 
@@ -595,7 +580,6 @@ In the addon, but something about the source is not known.
 - Thick Obsidian Breastplate (27587): zone and coordinates (The Prophet Skeram)
 - Black Grasp of the Destroyer (27589): zone and coordinates (Moam)
 - Obsidian Mail Tunic (27590): zone and coordinates (Lieutenant General Andorov)
-- Sharpening Wheel (1230171): trainer names and places
 - Gemmed Copper Boots (1252229): trainer names and places
 - Strange Copper Boots (1252230): trainer names and places
 - Glowing Copper Boots (1252231): trainer names and places
@@ -1083,7 +1067,7 @@ May be right, or the other faction's source is missing.
 
 ## Leatherworking
 
-514 recipes in the addon, 504 with a source. 724 of 724 sources have not been checked in game.
+514 recipes in the addon, 504 with a source. 731 of 731 sources have not been checked in game.
 
 ### Not confirmed to exist (18)
 
@@ -1362,7 +1346,7 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-### Missing details (141)
+### Missing details (140)
 
 In the addon, but something about the source is not known.
 
@@ -1374,7 +1358,6 @@ In the addon, but something about the source is not known.
 - Chromatic Gauntlets (23708): coordinates (Lokhtos Darkbargainer)
 - Corehound Belt (23709): coordinates (Lokhtos Darkbargainer)
 - Molten Belt (23710): coordinates (Lokhtos Darkbargainer)
-- Camp Tent (1229432): trainer names and places
 - Mystic Rugged Armor Kit (1254966): price (Daniel Stitchsong, Pawani)
 - Mender's Mail Belt (1254982): price (Daniel Stitchsong, Pawani)
 - Skirmisher's Mail Belt (1254983): price (Daniel Stitchsong, Pawani)
@@ -1510,7 +1493,7 @@ In the addon, but something about the source is not known.
 
 ## Mining
 
-17 recipes in the addon, 15 with a source. 15 of 15 sources have not been checked in game.
+17 recipes in the addon, 15 with a source. 22 of 22 sources have not been checked in game.
 
 ### No source (2)
 
@@ -1526,11 +1509,10 @@ In the addon for both factions, because the real one is not known.
 - Rock Garden (1262975): drop Relic Guardian
 - Molten Foundry (1263071): drop Ambassador Flamelash
 
-### Missing details (3)
+### Missing details (2)
 
 In the addon, but something about the source is not known.
 
-- Lodestone (1230161): trainer names and places
 - Smelt Azerothium (1249637): trainer names and places
 - Smelt Heavy Thorium (1306126): trainer names and places
 
@@ -1554,7 +1536,7 @@ May be right, or the other faction's source is missing.
 
 ## Tailoring
 
-418 recipes in the addon, 405 with a source. 570 of 570 sources have not been checked in game.
+418 recipes in the addon, 405 with a source. 578 of 578 sources have not been checked in game.
 
 ### Not confirmed to exist (7)
 
@@ -1752,7 +1734,7 @@ In the addon for both factions, because the real one is not known.
 - Spinning Wheel (1263032): drop Unstable Sentinel
 - Loom (1263080): drop Baroness Anastari
 
-### Source for one faction only (17)
+### Source for one faction only (19)
 
 May be right, or the other faction's source is missing.
 
@@ -1761,6 +1743,7 @@ May be right, or the other faction's source is missing.
 - Greater Adept's Robe (7643): Alliance only
 - Green Winter Clothes (44950): Horde only
 - Red Winter Clothes (44958): Alliance only
+- Faction Banner (1229504): Horde only
 - Linen Reagent Bag (1257013): Alliance only
 - Woolen Reagent Bag (1257017): Alliance only
 - Gilded Slippers (1257426): trainers known for Horde only
@@ -1769,12 +1752,13 @@ May be right, or the other faction's source is missing.
 - Black Slippers (1257429): trainers known for Horde only
 - Golden Slippers (1257430): trainers known for Horde only
 - Radiant Slippers (1257431): trainers known for Horde only
+- Faction Banner (1263425): Alliance only
 - Cloudy Stormsewn Cowl (1301532): Horde only
 - Cloudy Stormsewn Epaulets (1301533): Horde only
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-### Missing details (97)
+### Missing details (95)
 
 In the addon, but something about the source is not known.
 
@@ -1786,7 +1770,6 @@ In the addon, but something about the source is not known.
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
 - Flarecore Robe (23666): coordinates (Lokhtos Darkbargainer)
 - Flarecore Leggings (23667): coordinates (Lokhtos Darkbargainer)
-- Faction Banner (1229504): trainer names and places
 - Novice Arcanist's Sash (1257368): trainer names and places
 - Novice Ardent's Sash (1257369): trainer names and places
 - Pristine Boots (1257370): price (Jim'bek, Mivin Shadowweave)
@@ -1858,7 +1841,6 @@ In the addon, but something about the source is not known.
 - Golden Sandals (1257483): price (Jim'bek, Mivin Shadowweave)
 - Radiant Sandals (1257484): price (Jim'bek, Mivin Shadowweave)
 - Mooncloth Reagent Bag (1257492): price (Dala Fairmaw)
-- Faction Banner (1263425): trainer names and places
 - Manaflare Pants (1292941): price (Aisarra Nightmeadow)
 - Manaflare Gloves (1292942): price (Aisarra Nightmeadow)
 - Manaflare Mantle (1292943): price (Aisarra Nightmeadow)

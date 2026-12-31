@@ -12,7 +12,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 
 ## Planned for later versions
 
-- Pins for the 34 recipes whose trainers nobody has recorded yet (see `data/INCOMPLETE.md`).
+- Pins for the 25 recipes whose trainers nobody has recorded yet (see `data/INCOMPLETE.md`).
 
 ## Map pins
 
@@ -22,7 +22,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - For a dungeon or raid, the pin shows the entrance; with several, one of them (the user's decision). `data/entrances.tsv` holds them, under the names the sources use. The classic ones were computed on 2026-12-31 from the game tables: `Corpse_0/1` in `Map` (or the landmark in `AreaPOI` where that is closer to the door), turned into map coordinates with `UiMapAssignment`. A dungeon without an entrance there simply gets no pin. The new dungeons come from ForeverDB (Excavation Site: Wetlands from the user), and so do Blackrock Mountain, Gnomeregan and Dire Maul, where the game's point is the portal inside and not the way in.
 - **Trainers** (`Places.lua`): the pin goes to the nearest trainer who teaches that recipe, not just any of the profession: 25 trainers teach Minor Mana Potion, 4 teach Lesser Invisibility Potion. The distance is a straight line in world coordinates, worked out only on hover and click. Trainers on another continent come last, capital cities first. The same order is used where the game gives no position.
 - A trainer source without a name has `teachers`, the number of its group, in place of `faction`. That keeps the table at four fields: a fifth would double the space for its fields.
-- 383 of 417 unnamed trainer sources have known trainers. For 15 of them only Horde trainers are known, so Alliance characters see no pin there. "Both" was not changed on that evidence alone.
+- 391 of 416 unnamed trainer sources have known trainers. For 15 of them only Horde trainers are known, so Alliance characters see no pin there. "Both" was not changed on that evidence alone.
 - To correct a trainer or who teaches a recipe, edit `data/trainers.tsv` or `data/lessons.tsv` and put "user" in the origin. `fill-gaps.py` then keeps the row and prints `ask` where ForeverDB differs.
 
 ## Skill ranks
@@ -52,6 +52,8 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
 - Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
 - All twelve professions with recipes are supported. `data/professions.tsv` lists them with their skill lines.
+- **A recipe that only one faction can learn is hidden from the other** (the user's decision), in the list and in the search. `build-recipes.sh` reads this from `RaceMasks_0` in `SkillLineAbility` and writes `data/factions.tsv`. In build 1.60.1.71619 these are only the two versions of Faction Banner: 1229504 (Horde) and 1263425 (Alliance).
+- **Order of sources: trainer, vendor, quest, then others** (the user's decision). Within a type, those that get a pin come first.
 - **Hidden recipes are listed in `data/HIDDEN.md`** with the reason (the user's rule). The decision itself is `exclude` in `data/review.tsv`. Run `python tools/list-incomplete.py` after hiding or showing a recipe: it writes the file.
 - **Incomplete recipes go into the addon anyway** (the user's decision). What is missing or doubtful is listed in `data/INCOMPLETE.md`, to be solved later. Do not hold a change up for it. The file is written by `tools/list-incomplete.py`: run it after every data change. When a source's faction is unknown, record it as Both, with "faction unknown, assumed Both" in its origin, so that the list names it.
 

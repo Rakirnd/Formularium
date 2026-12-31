@@ -12,6 +12,7 @@ role == "rank" {
     }
     next
 }
+role == "faction" { only[$1] = $2; next }
 role == "lesson" { if ($1 == slug) lesson[$2] = $3; next }
 
 function quote(s) {
@@ -136,6 +137,7 @@ END {
     print "-- To correct a source, edit data/sources/" slug ".tsv and run the script again."
     print "--"
     print "-- [recipe ID] = {"
+    print "--     faction = the only faction that can learn it. Left out if both can."
     print "--     items   = items that teach the recipe: { item ID, skill needed }"
     print "--     sources = where to get it. Prices are in copper."
     print "--               teachers = the group of trainers who teach it"
@@ -193,6 +195,7 @@ END {
         print "    -- " name[id]
         print "    -- Reagents: " reagents[id] ". Skill thresholds: " low[id] " to " high[id] "."
         print "    [" id "] = {"
+        if (id in only) print "        faction = " quote(only[id]) ","
         write_items(id)
         write_sources(id)
         print "    },"

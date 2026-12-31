@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/cooking.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
@@ -394,7 +395,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood. Skill thresholds: 1 to 5.
     [1229737] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Cooking 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic", faction = "Both" }, -- According to the user: learned together with Cooking. Seen in game by the user, already learned at Cooking 2, 2026-12-31
         },
     },
 

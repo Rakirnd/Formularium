@@ -9,6 +9,7 @@ first-aid	10841	12920,12939	ForeverDB, commit 818581c, accepted in bulk, not rev
 first-aid	18629	12920,12939	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 first-aid	18630	12920,12939	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 first-aid	1230117	5759	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+first-aid	1244431	2326,2327,2329,2798,3181,3373,4211,4591,5150,5759,5939,5943,6094	According to the user: any First Aid trainer teaches it. Trainers from ForeverDB, commit 818581c, without the two doctors who teach only advanced recipes	1.60.1.71619	2026-12-31
 first-aid	1244432	5759	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 first-aid	1244433	5759	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 first-aid	1259342	5759	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -26,6 +27,7 @@ cooking	21175	1355,1382,1430,1699,3026,3067,3087,3399,4210,4552,5159,5482,6286,8
 fishing	7734	1651,1680,1683,1700,2367,2834,3028,3179,3332,3607,4156,4573,5161,5493,5690,5938,5941,7946,12032,12961,14740	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 fishing	1229745	3332	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	2280	1386,2391,2837,3009,3347,3964,4160,4609,4611,4900,5177,5499,7948,11042	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+alchemy	2329	1215,1246,1470,2132,3184,3603,5500,11041,11044,11046,11047	According to the user: any Journeyman Alchemist teaches it. Trainers with that title from ForeverDB, commit 818581c	1.60.1.71619	2026-12-31
 alchemy	2331	1215,1246,1386,1470,2132,2391,2837,3009,3184,3347,3603,3964,4160,4609,4611,4900,5177,5499,5500,7948,11041,11042,11044,11046,11047	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	2332	1215,1246,1386,1470,2132,2391,2837,3009,3184,3347,3603,3964,4160,4609,4611,4900,5177,5499,5500,7948,11041,11042,11044,11046,11047	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	2334	1215,1246,1386,1470,2132,2391,2837,3009,3184,3347,3603,3964,4160,4609,4611,4900,5177,5499,5500,7948,11041,11042,11044,11046,11047	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -57,6 +59,7 @@ alchemy	12609	1386,4160,4611,7948	ForeverDB, commit 818581c, accepted in bulk, n
 alchemy	15833	1386,7948	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	17551	1386,7948	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	22808	1386,4160,4611,7948	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+alchemy	1230564	1215,1246,1470,2132,3184,3603,5500,11041,11044,11046,11047	According to the user: any Journeyman Alchemist teaches it. Trainers with that title from ForeverDB, commit 818581c	1.60.1.71619	2026-12-31
 alchemy	1249630	11044	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 alchemy	1249633	11044	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 blacksmithing	2021	1383,2836,2998,3136,3355,3478,4258,4596,5511,10276	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -139,6 +142,7 @@ blacksmithing	19667	1383,2836,2998,3136,3355,3478,4258,4596,5511,10276	ForeverDB
 blacksmithing	19668	2836,3355,4258	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 blacksmithing	19669	2836	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 blacksmithing	20201	2836	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+blacksmithing	1230171	514,957,1241,3174,3557,4605,6299,10266,10277,10278	According to the user: any Journeyman Blacksmith teaches it. Trainers with that title from ForeverDB, commit 818581c	1.60.1.71619	2026-12-31
 enchanting	7415	1317,3011,3345,4213,4616,5157,7949,11072,11073,11074	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 enchanting	7416	11072,11073,11074	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 enchanting	7420	1317,3011,3345,3606,4213,4616,5157,5695,7949,11065,11066,11067,11068,11070,11071,11072,11073,11074	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -359,6 +363,7 @@ leatherworking	20650	3007,4212,11097,11098	ForeverDB, commit 818581c, accepted i
 leatherworking	22331	11097,11098	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 leatherworking	24654	7866,7867	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 leatherworking	24655	7866,7867	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+leatherworking	1229432	223,1466,1632,3008,3069,3549,3605,5784,5811,11083,11096	According to the user: any Journeyman Leatherworker teaches it. Trainers with that title from ForeverDB, commit 818581c	1.60.1.71619	2026-12-31
 mining	2582	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	2658	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	2659	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -371,6 +376,7 @@ mining	10097	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	Fo
 mining	10098	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	10249	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 mining	16153	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+mining	1230161	1681,1701,3001,3137,3175,3357,3555,4254,4598,5392,5513,6297,8128	According to the user: learned from a mining trainer. Trainers from ForeverDB, commit 818581c, where none has the title Journeyman	1.60.1.71619	2026-12-31
 skinning	8619	1292,6287,6288,6289,6290,6291,6292,6295,6306,6387,7087,7088,7089,8144,12030	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 skinning	8620	1292,6287,6288,6289,6290,6291,6292,6295,6306,6387,7087,7088,7089,8144,12030	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 skinning	10769	1292,6287,6288,6289,6290,6291,6292,6295,6306,6387,7087,7088,7089,8144,12030	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -457,9 +463,11 @@ tailoring	12092	2399,11052,11557	ForeverDB, commit 818581c, accepted in bulk, no
 tailoring	12181	2399,11052,11557	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	18401	2399,11052,11557	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	18402	2399,11052,11557	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+tailoring	1229504	2855,3484,3523,11048,11051	According to the user: any Journeyman Tailor teaches it. Trainers with that title from ForeverDB, commit 818581c. Only Horde trainers, because the game files restrict this version to that faction	1.60.1.71619	2026-12-31
 tailoring	1257426	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1257427	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1257428	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1257429	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1257430	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 tailoring	1257431	3363	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+tailoring	1263425	1103,1300,1703,4193,11050	According to the user: any Journeyman Tailor teaches it. Trainers with that title from ForeverDB, commit 818581c. Only Alliance trainers, because the game files restrict this version to that faction	1.60.1.71619	2026-12-31

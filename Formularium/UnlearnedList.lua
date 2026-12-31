@@ -47,8 +47,9 @@ local function GetUnlearned(data, skillLineID, professionInfo)
     local key = (skillLineID * 1000 + professionInfo.skillLevel) * 1000 + professionInfo.maxSkillLevel
     if unlearnedKey ~= key then
         unlearned, unlearnedKey = { ranks = ns.GetMissingRanks(data, skillLineID, professionInfo) }, key
-        for recipeID in pairs(data.recipes) do
-            local recipeInfo = C_TradeSkillUI.GetRecipeInfo(recipeID)
+        local faction = UnitFactionGroup("player")
+        for recipeID, recipe in pairs(data.recipes) do
+            local recipeInfo = ns.IsForFaction(recipe, faction) and C_TradeSkillUI.GetRecipeInfo(recipeID)
             if recipeInfo and not recipeInfo.learned then
                 table.insert(unlearned, recipeInfo)
                 if recipeInfo.name == "" then

@@ -158,7 +158,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 25954	vendor	Derak Nightfall	2397	Hillsbrad Foothills	63.1	19.5	Horde	5000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 25954	vendor	Kelsey Yance	2664	Stranglethorn Vale	28.2	74.4	Both	5000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 25954	vendor	Micha Yance	2381	Hillsbrad Foothills	49.0	55.1	Alliance	5000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-1229737	trainer						Both	100	Cooking 20	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1229737	automatic						Both			According to the user: learned together with Cooking. Seen in game by the user, already learned at Cooking 2	1.60.1.71619	2026-12-31
 1249957	drop	Frostmane Seer	1397	Dun Morogh	42.3	36.6	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1249958	drop	Windshear Geomancer	4003	Stonetalon Mountains	73.7	59.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1249959	drop	Torn Fin Oracle	2376	Hillsbrad Foothills	42.0	67.8	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30

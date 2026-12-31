@@ -22,9 +22,11 @@ SlashCmdList.FORMULARIUM = function()
             local data = load()
             local recipes, sourced = 0, 0
             for _, recipe in pairs(data.recipes) do
-                recipes = recipes + 1
-                if HasSourceFor(recipe, faction) then
-                    sourced = sourced + 1
+                if ns.IsForFaction(recipe, faction) then
+                    recipes = recipes + 1
+                    if HasSourceFor(recipe, faction) then
+                        sourced = sourced + 1
+                    end
                 end
             end
             print(ns.L.SUMMARY:format(addonName, C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID), recipes, sourced, factionName, data.build))

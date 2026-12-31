@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/tailoring.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
@@ -22,6 +23,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Darkshore"] = 1439,
         ["Darnassus"] = 1457,
         ["Desolace"] = 1443,
+        ["Dun Morogh"] = 1426,
         ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
@@ -45,6 +47,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Stormwind City"] = 1453,
         ["Stranglethorn Vale"] = 1434,
         ["Tanaris"] = 1446,
+        ["Teldrassil"] = 1438,
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thousand Needles"] = 1441,
@@ -121,7 +124,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         { 1346, 3004, 3363, 4159, 4576, 5153, 5567, 11049, 2399, 2627, 3704, 11052, 11557 }, -- 2
         { 1346, 4576, 2399, 11052, 11557 }, -- 3
         { 2399, 11052, 11557 }, -- 4
-        { 3363 }, -- 5
+        { 2855, 11048, 11051, 3484, 3523 }, -- 5
+        { 3363 }, -- 6
+        { 1300, 1703, 11050, 1103, 4193 }, -- 7
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -895,16 +900,26 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Faction Banner
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 20 to 20.
     [1229504] = {
+        faction = "Horde",
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Camping 101: Tailoring", id = 96102, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97937, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97961, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97972, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "trainer", faction = "Horde", teachers = 5, price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction from the race restriction in the game files, 2026-12-30
         },
     },
 
     -- Faction Banner
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 20 to 20.
     [1263425] = {
+        faction = "Alliance",
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Camping 101: Tailoring", id = 96057, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97925, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97950, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", id = 97973, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "trainer", faction = "Alliance", teachers = 7, price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction from the race restriction in the game files, 2026-12-30
         },
     },
 
@@ -3765,7 +3780,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254002, 140 }, -- Pattern: Gilded Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3776,7 +3791,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254004, 140 }, -- Pattern: Frothing Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3787,7 +3802,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254006, 140 }, -- Pattern: Fiery Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3798,7 +3813,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254008, 140 }, -- Pattern: Black Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3809,7 +3824,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254010, 140 }, -- Pattern: Golden Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3820,7 +3835,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254012, 140 }, -- Pattern: Radiant Slippers (needs skill 140)
         },
         sources = {
-            { type = "trainer", teachers = 5, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 6, price = 1450, requires = "Tailoring 140" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

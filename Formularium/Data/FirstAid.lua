@@ -2,6 +2,7 @@
 -- To correct a source, edit data/sources/first-aid.tsv and run the script again.
 --
 -- [recipe ID] = {
+--     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
@@ -343,7 +344,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Empty Vial, 1 Mild Spices, 1 Peacebloom. Skill thresholds: 55 to 95.
     [1244431] = {
         sources = {
-            { type = "trainer", faction = "Both", price = 100, requires = "First Aid 1" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "First Aid 1" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
