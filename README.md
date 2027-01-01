@@ -1,3 +1,5 @@
+<img src="curseforge/logo.png" alt="A flask on an open book" width="140" align="right">
+
 # Formularium
 
 A codex for professions in World of Warcraft: Forever. It shows the recipes your character has not learned, and where to get them, inside the game's own professions window.
@@ -13,6 +15,18 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 - **Map pin** next to each source whose place is known. Click it to see the place on the map. For a dungeon, the pin shows the entrance. For a trainer, it shows the nearest one who teaches the recipe, and its tooltip names the others. The game does not allow this in combat.
 - `/formularium` (or `/fm`) prints a summary of the data for your professions.
 - Only the data of your character's professions stays in memory. After learning a new profession, type `/reload` once.
+
+## Install
+
+1. Download the source code of the newest version from [Tags](https://github.com/Rakirnd/Formularium/tags) and open the zip.
+2. Copy the **inner** `Formularium` folder, the one that contains `Formularium.toc`, into `World of Warcraft\_forever_\Interface\AddOns`.
+3. Restart the game, open a profession and scroll down to **Unlearned**.
+
+It works in World of Warcraft: Forever only.
+
+## Help
+
+Is a source wrong or missing, or does something not work? [Open an issue](https://github.com/Rakirnd/Formularium/issues/new/choose). See also [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## How the data works
 

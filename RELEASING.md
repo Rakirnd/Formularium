@@ -48,13 +48,13 @@ Checked against CurseForge's help pages on 2027-01-01. Things marked *(unverifie
    | Main category | Professions *(unverified)* |
    | Description | The text of `curseforge/description.md`, with the editor set to Markdown |
    | License | GNU General Public License version 3 (GPLv3) |
-   | Source | `https://github.com/Rakirnd/Formularium`. Only if the repository is public. |
+   | Source | `https://github.com/Rakirnd/Formularium` |
 
 3. Add one to three screenshots: an unlearned recipe with its source, the Unlearned list, and a map with a pin. Hide character names and chat.
 4. Create the project, then upload the first file as described above. The project is reviewed together with it.
 5. Write the project ID, shown on the project page, into `Formularium.toc` as `## X-Curse-Project-ID: <number>` for the next version.
 
-The GPL requires that people who get the addon can get its source. The zip itself contains all the Lua code, so this is met even if the repository is private.
+The GPL requires that people who get the addon can get its source. The zip itself contains all the Lua code, and the repository is public.
 
 ## The link to the development folder
 

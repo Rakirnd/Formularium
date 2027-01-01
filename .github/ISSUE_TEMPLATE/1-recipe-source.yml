@@ -1,0 +1,39 @@
+name: Wrong or missing recipe source
+description: A recipe is obtained somewhere else than Formularium says, or its source is unknown.
+title: "[Source] "
+body:
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe
+      placeholder: Smoked Desert Dumplings (Cooking)
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where did you get it?
+      description: The trainer, vendor, quest or creature, with the zone. Coordinates, price and a screenshot help.
+    validations:
+      required: true
+  - type: dropdown
+    id: seen
+    attributes:
+      label: How do you know?
+      options:
+        - I saw it in game
+        - From somewhere else (please say where, above)
+    validations:
+      required: true
+  - type: dropdown
+    id: faction
+    attributes:
+      label: Your faction
+      options:
+        - Alliance
+        - Horde
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Issues are public. Please hide character names and chat in screenshots.

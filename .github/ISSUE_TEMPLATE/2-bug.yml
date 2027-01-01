@@ -1,0 +1,40 @@
+name: Bug
+description: Something does not work, or the game shows an error.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open Blacksmithing
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Type /console scriptErrors 1 in game to see errors, then copy the text here.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Formularium version
+      description: Shown in the addon list of the game, or in Formularium.toc.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: addons
+    attributes:
+      label: Other addons that change the professions window or the map
+  - type: markdown
+    attributes:
+      value: Issues are public. Please hide character names and chat in screenshots.
