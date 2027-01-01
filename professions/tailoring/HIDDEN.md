@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-71 recipes are in the game files, but not in the addon.
+73 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Molten Core (5)
 
@@ -95,3 +95,8 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 
 - Festival Dress (26403), 2027-01-01
 - Festival Suit (26407), 2027-01-01
+
+## Unused, according to the user (2)
+
+- Boots of Darkness (8778), 2027-01-01
+- Green Woolen Robe (7636), 2027-01-01

@@ -549,15 +549,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Onyxia Scale Cloak
-    -- Reagents: 1 Scale of Onyxia, 1 Cindercloth Cloak, 1 Rune Thread. Skill thresholds: 320 to 340.
-    [19093] = {
-        items = {
-            { 15769 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Chromatic Cloak
     -- Reagents: 30 Rugged Leather, 12 Brilliant Chromatic Scale, 30 Black Dragonscale, 30 Red Dragonscale, 5 Cured Rugged Hide, 8 Rune Thread. Skill thresholds: 320 to 340.
     [22926] = {
@@ -4877,15 +4868,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Onyxia Scale Breastplate
-    -- Reagents: 40 Rugged Leather, 12 Scale of Onyxia, 60 Black Dragonscale, 2 Rune Thread. Skill thresholds: 320 to 340.
-    [19106] = {
-        items = {
-            { 15780 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Dreamscale Breastplate
     -- Reagents: 12 Enchanted Leather, 6 Dreamscale, 4 Living Essence, 4 Cured Rugged Hide, 6 Ironweb Spider Silk. Skill thresholds: 320 to 340.
     [24703] = {
@@ -5544,7 +5526,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Gordok Ogre Suit
     -- Reagents: 4 Rugged Leather, 2 Bolt of Runecloth, 1 Ogre Tannin, 1 Rune Thread. Skill thresholds: 285 to 295.
     [22815] = {
-        -- Source: unknown
+        sources = {
+            { type = "quest", name = "The Gordok Ogre Suit", id = 5518, zone = "Dire Maul (North)", faction = "Both" }, -- According to the user; quest, its giver Knot Thimblejack and place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     ---------- Quivers ----------

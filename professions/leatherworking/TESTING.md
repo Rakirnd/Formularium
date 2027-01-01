@@ -25,9 +25,13 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Found in: Large Iron Bound Chest, Shadowfang Keep" and "Found in: Large Solid Chest, Scarlet Monastery", each pin leads to the entrance.
 - [ ] **LW10. Many creatures.** Open Mender's Mail Boots.
       Expect: "Dropped by various creatures: mostly level 40 to 45", without a pin.
-- [ ] **LW11. Source not known.** Open Onyxia Scale Cloak.
-      Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **LW11. Hidden.** Search for "onyxia scale breastplate".
+      Expect: nothing under Unlearned.
 - [ ] **LW12. Event.** Open Winter Boots with a Horde character.
       Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
 - [ ] **LW13. Legendary questline.** Open Drums of Glory.
       Expect: "Quest: Letter of Recommendation: Leatherworking, requires the legendary questline", without a pin.
+- [ ] **LW14. Quest in a dungeon.** Open Gordok Ogre Suit and click its pin.
+      Expect: "Quest: The Gordok Ogre Suit, Dire Maul (North)", the pin leads to the entrance.
+- [ ] **LW15. Hidden until Blackwing Lair opens.** Search for "onyxia scale cloak".
+      Expect: nothing under Unlearned.

@@ -23,7 +23,7 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Found in: Large Battered Chest, Wailing Caverns", the pin leads to the entrance.
 - [ ] **TA9. Many creatures.** Open Frostweave Tunic.
       Expect: "Dropped by various creatures: mostly level 52 to 59", without a pin.
-- [ ] **TA10. Source not known.** Open Green Woolen Robe.
+- [ ] **TA10. Source not known.** Open Mooncloth Boots.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
 - [ ] **TA11. Event.** Open Green Winter Clothes with a Horde character.
       Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
@@ -31,3 +31,9 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: neither Festival Dress nor Festival Suit under Unlearned.
 - [ ] **TA13. Legendary questline.** Open Shroud of Stars.
       Expect: "Quest: Letter of Recommendation: Tailoring, requires the legendary questline", without a pin.
+- [ ] **TA14. Quest in a dungeon.** Open Gordok Ogre Suit and click its pin.
+      Expect: "Quest: The Gordok Ogre Suit, Dire Maul (North)", the pin leads to the entrance.
+- [ ] **TA15. Found on the ground.** Open Felcloth Bag.
+      Expect: "Found in: Jandice Barov's room, Scholomance". If you visit the room, check that the pattern is there.
+- [ ] **TA16. Hidden.** Search for "green woolen", then for "boots of darkness".
+      Expect: neither recipe under Unlearned.

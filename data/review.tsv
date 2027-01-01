@@ -283,8 +283,8 @@ engineering	1319164	exclude	Lunar Festival recipe, not confirmed in Forever yet,
 engineering	1319165	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
 first-aid	30021	exclude	Not in the game, according to the user	2026-12-30
 first-aid	470349	exclude	Not in the game, according to the user	2026-12-30
-leatherworking	19093	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	19106	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	19093	exclude	Closed raid: Blackwing Lair; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	19106	exclude	Not in the game, according to the user	2027-01-01
 leatherworking	20853	exclude	Closed raid: Molten Core	2027-01-01
 leatherworking	20854	exclude	Closed raid: Molten Core	2027-01-01
 leatherworking	20855	exclude	Closed raid: Molten Core	2027-01-01
@@ -396,8 +396,8 @@ leatherworking	1226689	exclude	Looks unused in the game files, and not in Danpie
 leatherworking	1226690	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 mining	22967	exclude	Closed raid: Blackwing Lair, Molten Core	2027-01-01
 mining	1213638	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
-tailoring	7636	include	Included at the user's request, not confirmed to exist	2026-12-30
-tailoring	8778	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	7636	exclude	Unused, according to the user	2027-01-01
+tailoring	8778	exclude	Unused, according to the user	2027-01-01
 tailoring	20848	exclude	Closed raid: Molten Core	2027-01-01
 tailoring	20849	exclude	Closed raid: Molten Core	2027-01-01
 tailoring	22759	exclude	Closed raid: Molten Core	2027-01-01

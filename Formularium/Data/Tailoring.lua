@@ -2517,7 +2517,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Gordok Ogre Suit
     -- Reagents: 2 Bolt of Runecloth, 4 Rugged Leather, 1 Ogre Tannin, 1 Rune Thread. Skill thresholds: 285 to 295.
     [22813] = {
-        -- Source: unknown
+        sources = {
+            { type = "quest", name = "The Gordok Ogre Suit", id = 5518, zone = "Dire Maul (North)", faction = "Both" }, -- According to the user; quest, its giver Knot Thimblejack and place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     ---------- Reagents ----------
@@ -2760,15 +2762,6 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "trainer", teachers = 2, price = 300, requires = "Tailoring 60" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Green Woolen Robe
-    -- Reagents: 3 Bolt of Woolen Cloth, 2 Fine Thread, 1 Green Dye. Skill thresholds: 90 to 125.
-    [7636] = {
-        items = {
-            { 6273 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
     },
 
     -- Blue Overalls
@@ -3597,15 +3590,6 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Boots of Darkness
-    -- Reagents: 3 Bolt of Silk Cloth, 2 Medium Leather, 1 Shadow Protection Potion, 2 Fine Thread. Skill thresholds: 135 to 165.
-    [8778] = {
-        items = {
-            { 7093 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Gilded Slippers
     -- Reagents: 8 Bolt of Mageweave, 4 Heavy Silken Thread, 1 Magenta Dye, 1 Cerulean Dye, 1 Gold Bar. Skill thresholds: 145 to 145.
     [1257426] = {
@@ -4430,7 +4414,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         items = {
             { 21369 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Jandice Barov's room", zone = "Scholomance", faction = "Both" }, -- According to another player, passed on by the user: the pattern lies on the ground there; not confirmed, 2027-01-01
+        },
     },
 
     -- Big Bag of Enchantment

@@ -7,6 +7,7 @@ Usage:
 
 Which raids are closed is in data/instances.tsv. A recipe is hidden (the user's decision) if
   - it can only be obtained there, or from a vendor who waits for that raid (VENDORS), or
+  - the user said that it waits for that raid (RECIPES), or
   - it needs a material that can only be obtained there, also if that is made from such a material.
 Where things come from is read from ForeverDB. In doubt a recipe stays visible. It always stays if
   - it drops in an open raid, whatever materials it needs, or
@@ -36,6 +37,10 @@ MARK, BEFORE = "Closed raid: ", "; before: include, "
 VENDORS = {
     "14921": 309,  # Rin'wosho the Trader: Zul'Gurub, according to the user, 2027-01-01
     "12944": 409,  # Lokhtos Darkbargainer: Molten Core. The user did not find him in the game on 2027-01-01
+}
+# Single recipes that wait for a raid, by map ID of the raid
+RECIPES = {
+    ("leatherworking", "19093"): 469,  # Onyxia Scale Cloak: Blackwing Lair, according to the user, 2027-01-01
 }
 RAID_BOSS = 3  # rank in ForeverDB
 NEW = 200000  # creatures and objects with a higher ID are new in Forever
@@ -91,6 +96,9 @@ def ids(text):
 def find(places, recipes):
     """Recipes to hide, by profession and ID: the raids"""
     makers, materials, hidden = collections.defaultdict(list), {}, {}
+    for key, raid in RECIPES.items():
+        if key in recipes and raid in places.closed:
+            hidden[key] = {places.closed[raid]}
     for key, recipe in recipes.items():
         if recipe["output_id"]:
             makers[recipe["output_id"]].append(key)
@@ -98,7 +106,7 @@ def find(places, recipes):
         taught = [places.raids(item) for item in items]
         other = any(row["type"] in ("trainer", "quest", "automatic", "other") for row in recipe["sources"])
         if taught and all(taught) and not other and not (places.db.get("recipe", key[1]) or {}).get("t"):
-            hidden[key] = set().union(*taught)
+            hidden[key] = hidden.get(key, set()).union(*taught)
         for item in ids(recipe["reagents"]):
             materials.setdefault(item, places.raids(item))
     crafted = {item for item in materials if item in makers}

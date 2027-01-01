@@ -68,6 +68,7 @@ The user wants to be able to work on one profession at a time. Everything about 
 - **A recipe that drops in an open raid stays** (the user's decision), whatever materials it needs. So does one whose line in `data/review.tsv` says "include" with a reason that starts with "Obtainable". The three recipes so far are in the specs of Blacksmithing and Enchanting: ForeverDB lists them only in closed raids, but the user knows better.
 - A boss of a closed raid counts as being there, even if ForeverDB also lists it outside: General Rajaxx stands in Silithus too, which kept seven Ahn'Qiraj enchants visible until the user noticed (2027-01-01).
 - Rin'wosho the Trader in Stranglethorn Vale only sells his recipes once Zul'Gurub opens (according to the user, 2027-01-01). Lokhtos Darkbargainer in Blackrock Depths waits for Molten Core: the user did not find him in the game (2027-01-01). Such vendors are listed in `VENDORS` in `tools/hide-closed.py`.
+- Onyxia Scale Cloak cannot be crafted until Blackwing Lair opens (according to the user, 2027-01-01). Such single recipes are listed in `RECIPES` in `tools/hide-closed.py`.
 - In doubt a recipe stays visible. Major Rejuvenation Potion and Force Reactive Disk drop in Molten Core, but also from creatures that are new in Forever.
 
 ## Decisions

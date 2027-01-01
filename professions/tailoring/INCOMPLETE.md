@@ -2,26 +2,20 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-401 recipes in the addon, 395 with a source. 549 of 553 sources have not been checked in game.
+399 recipes in the addon, 397 with a source. 549 of 555 sources have not been checked in game.
 
-## Not confirmed to exist (3)
+## Not confirmed to exist (1)
 
 In the addon, but the game files suggest that they may be unused.
 
-- Green Woolen Robe (7636): teaching item looks unused
-- Boots of Darkness (8778): teaching item looks unused
-- Felcloth Bag (26086): teaching item looks unused
+- Felcloth Bag (26086): teaching item looks unused, but has a source
 
-## No source (6)
+## No source (2)
 
 The addon says that the source is unknown.
 
-- Green Woolen Robe (7636)
-- Boots of Darkness (8778)
 - Stormcloth Vest (12068), taught by Pattern: Stormcloth Vest
 - Mooncloth Boots (19435)
-- Gordok Ogre Suit (22813)
-- Felcloth Bag (26086)
 
 ## Faction assumed (100)
 
@@ -152,13 +146,14 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-## Missing details (92)
+## Missing details (93)
 
 In the addon, but something about the source is not known.
 
 - Rich Purple Silk Shirt (3872): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Stormcloth Gloves (12063): price (Gorhak, Molkar)
 - Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
+- Gordok Ogre Suit (22813): coordinates (The Gordok Ogre Suit)
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
 - Runed Stygian Belt (24902): zone and coordinates (Decoded True Believer Clippings)
 - Runed Stygian Boots (24903): zone and coordinates (Decoded True Believer Clippings)

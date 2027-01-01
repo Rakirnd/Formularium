@@ -249,6 +249,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 22331	trainer						Both	5000	Leatherworking 225	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 22711	vendor	Rikqiz	2699	Stranglethorn Vale	28.4	76.0	Both	3500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 22727	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+22815	quest	The Gordok Ogre Suit	5518	Dire Maul (North)			Both			According to the user; quest, its giver Knot Thimblejack and place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 22921	drop	Knot Thimblejack	14338	Dire Maul (North)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 22922	drop	Knot Thimblejack	14338	Dire Maul (North)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 22923	drop	Knot Thimblejack	14338	Dire Maul (North)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30

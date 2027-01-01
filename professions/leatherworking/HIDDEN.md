@@ -2,7 +2,11 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-100 recipes are in the game files, but not in the addon.
+102 recipes are in the game files, but not in the addon.
+
+## Closed raid: Blackwing Lair; before: include, Included at the user's request, not confirmed to exist (1)
+
+- Onyxia Scale Cloak (19093), 2027-01-01
 
 ## Closed raid: Molten Core (8)
 
@@ -121,3 +125,7 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Void-Touched Leather Gauntlets (429869), 2026-12-30
 - Void-Touched Leather Gloves (429354), 2026-12-30
 - Wailing Chain Mantle (446190), 2026-12-30
+
+## Not in the game, according to the user (1)
+
+- Onyxia Scale Breastplate (19106), 2027-01-01

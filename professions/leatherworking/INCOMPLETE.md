@@ -2,14 +2,12 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-494 recipes in the addon, 491 with a source. 715 of 717 sources have not been checked in game.
+492 recipes in the addon, 492 with a source. 715 of 718 sources have not been checked in game.
 
-## Not confirmed to exist (11)
+## Not confirmed to exist (9)
 
 In the addon, but the game files suggest that they may be unused.
 
-- Onyxia Scale Cloak (19093): teaching item looks unused
-- Onyxia Scale Breastplate (19106): teaching item looks unused
 - Dreamscale Breastplate (24703): teaching item looks unused, but has a source
 - Spitfire Bracers (24846): teaching item looks unused, but has a source
 - Spitfire Gauntlets (24847): teaching item looks unused, but has a source
@@ -19,14 +17,6 @@ In the addon, but the game files suggest that they may be unused.
 - Sandstalker Breastplate (24851): teaching item looks unused, but has a source
 - Bramblewood Boots (28473): teaching item looks unused, but has a source
 - Bramblewood Belt (28474): teaching item looks unused, but has a source
-
-## No source (3)
-
-The addon says that the source is unknown.
-
-- Onyxia Scale Cloak (19093)
-- Onyxia Scale Breastplate (19106)
-- Gordok Ogre Suit (22815)
 
 ## Faction assumed (175)
 
@@ -226,11 +216,12 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-## Missing details (123)
+## Missing details (124)
 
 In the addon, but something about the source is not known.
 
 - Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
+- Gordok Ogre Suit (22815): coordinates (The Gordok Ogre Suit)
 - Mystic Rugged Armor Kit (1254966): price (Daniel Stitchsong, Pawani)
 - Mender's Mail Belt (1254982): price (Daniel Stitchsong, Pawani)
 - Skirmisher's Mail Belt (1254983): price (Daniel Stitchsong, Pawani)
