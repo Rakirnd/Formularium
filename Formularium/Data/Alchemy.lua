@@ -855,17 +855,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Mageblood Elixir
-    -- Reagents: 1 Dreamfoil, 2 Plaguebloom, 1 Crystal Vial. Skill thresholds: 290 to 330.
-    [24365] = {
-        items = {
-            { 20011, 275 }, -- Recipe: Mageblood Elixir (needs skill 275)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
     -- Elixir of Wicked Regeneration
     -- Reagents: 3 Golden Sansam, 1 Dreamfoil, 1 Crystal Vial. Skill thresholds: 290 to 295.
     [1250785] = {
@@ -910,17 +899,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "world", faction = "Both", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Major Troll's Blood Elixir
-    -- Reagents: 1 Gromsblood, 2 Plaguebloom, 1 Crystal Vial. Skill thresholds: 305 to 345.
-    [24368] = {
-        items = {
-            { 20014, 290 }, -- Recipe: Major Troll's Blood Elixir (needs skill 290)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1183,7 +1161,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 20761, 300 }, -- Recipe: Transmute Elemental Fire (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 120000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 120000, requires = "Thorium Brotherhood - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -1707,17 +1685,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Living Action Potion
-    -- Reagents: 2 Icecap, 2 Mountain Silversage, 2 Heart of the Wild, 1 Crystal Vial. Skill thresholds: 300 to 340.
-    [24367] = {
-        items = {
-            { 20013, 285 }, -- Recipe: Living Action Potion (needs skill 285)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
     -- Greater Fire Protection Potion
     -- Reagents: 1 Elemental Fire, 1 Dreamfoil, 1 Crystal Vial. Skill thresholds: 305 to 345.
     [17574] = {
@@ -1984,17 +1951,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Algernon", id = 4610, zone = "Undercity", x = 51.7, y = 74.7, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Ulthir", id = 4226, zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-        },
-    },
-
-    -- Greater Dreamless Sleep Potion
-    -- Reagents: 2 Dreamfoil, 1 Golden Sansam, 1 Crystal Vial. Skill thresholds: 290 to 330.
-    [24366] = {
-        items = {
-            { 20012, 275 }, -- Recipe: Greater Dreamless Sleep (needs skill 275)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 

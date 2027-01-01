@@ -35,11 +35,11 @@ local function FormatSource(source)
         table.insert(parts, GetMoneyString(source.price))
     end
     if source.minLevel then
-        table.insert(parts, source.minLevel == source.maxLevel and L.LEVEL:format(source.minLevel)
-            or L.LEVELS:format(source.minLevel, source.maxLevel))
+        table.insert(parts, source.minLevel == source.maxLevel and L.DROP_LEVEL:format(source.minLevel)
+            or L.DROP_LEVELS:format(source.minLevel, source.maxLevel))
     end
     if source.requires then
-        table.insert(parts, source.requires)
+        table.insert(parts, L.SOURCE_REQUIRES:format(source.requires))
     end
     local details = table.concat(parts, ", ")
     local label = L.SOURCE_TYPES[source.type]
@@ -222,7 +222,8 @@ end
 
 local UpdateText
 
--- For example "Recipe: Transmute Elemental Fire (300)"
+-- For example "Recipe: Transmute Elemental Fire (300)", and below it "Binds when picked up" if other
+-- players cannot sell it
 local function AddTeachingItems(lines, recipeID, recipe, data)
     for _, teachingItem in ipairs(recipe.items) do
         local itemID, skill = teachingItem[1], teachingItem[2]
@@ -230,6 +231,9 @@ local function AddTeachingItems(lines, recipeID, recipe, data)
         if item:IsItemDataCached() then
             local name = item:GetItemQualityColor().color:WrapTextInColorCode(item:GetItemName())
             table.insert(lines, skill and L.TEACHING_ITEM:format(name, skill) or name)
+            if select(14, C_Item.GetItemInfo(itemID)) == Enum.ItemBind.OnAcquire then
+                table.insert(lines, ITEM_BIND_ON_PICKUP) -- the game's own text, as in the item's tooltip
+            end
         else
             -- Fill in the name when it arrives, unless another recipe is open by then
             item:ContinueOnItemLoad(function()
@@ -296,7 +300,17 @@ function ns.ShowSourceField(form, id, recipe, data, above)
     field:Show()
 end
 
+-- Hides "Optional Target: Select Item to Enchant", which is of no use until the recipe is learned.
+-- Nothing has to be undone: Blizzard's Init hides the part and shows it again where it is needed.
+local function HideEnchantTarget(form, recipeInfo)
+    if recipeInfo and not recipeInfo.learned and not form.isRecraft and Professions.InLocalCraftingMode()
+        and form.enchantSlot and form.enchantSlot:IsShown() then
+        form.OptionalReagents:Hide()
+    end
+end
+
 local function OnRecipeShown(form, recipeInfo)
+    HideEnchantTarget(form, recipeInfo) -- at every refresh, because Blizzard shows it again
     if not recipeInfo or recipeInfo.learned or form.isRecraft
         or ProfessionsUtil.IsCraftingMinimized() or not Professions.InLocalCraftingMode() then
         return HideField()

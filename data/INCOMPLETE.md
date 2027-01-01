@@ -134,7 +134,7 @@ May be right, or the other faction's source is missing.
 
 ## Alchemy
 
-178 recipes in the addon, 168 with a source. 251 of 251 sources have not been checked in game.
+174 recipes in the addon, 164 with a source. 247 of 247 sources have not been checked in game.
 
 ### Not confirmed to exist (2)
 
@@ -576,7 +576,7 @@ In the addon, but something about the source is not known.
 
 ## Enchanting
 
-224 recipes in the addon, 223 with a source. 327 of 329 sources have not been checked in game.
+215 recipes in the addon, 214 with a source. 313 of 325 sources have not been checked in game.
 
 ### No source (1)
 
@@ -1314,7 +1314,7 @@ May be right, or the other faction's source is missing.
 
 ## Tailoring
 
-403 recipes in the addon, 394 with a source. 551 of 551 sources have not been checked in game.
+403 recipes in the addon, 394 with a source. 550 of 552 sources have not been checked in game.
 
 ### Not confirmed to exist (3)
 

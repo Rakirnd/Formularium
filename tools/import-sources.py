@@ -110,6 +110,13 @@ def read_table(build, name):
         return {row["ID"]: row for row in csv.DictReader(file)}
 
 
+def reputation(item, factions):
+    """What a row of ItemSparse asks for, such as "Argent Dawn - Honored", or nothing"""
+    if item.get("MinFactionID", "0") == "0":
+        return ""
+    return f"{factions[item['MinFactionID']]['Name_lang']} - {STANDINGS[int(item['MinReputation'])]}"
+
+
 class Dataset:
     def __init__(self, profession, line, commit, build):
         folder = CACHE / commit
@@ -142,11 +149,7 @@ class Dataset:
         return {"zone": self.zones[str(zone)]["Name_lang"], "x": f"{x * 100:.1f}", "y": f"{y * 100:.1f}"}
 
     def reputation(self, item):
-        row = self.items.get(item, {})
-        if row.get("MinFactionID", "0") == "0":
-            return ""
-        faction = self.factions[row["MinFactionID"]]["Name_lang"]
-        return f"{faction} - {STANDINGS[int(row['MinReputation'])]}"
+        return reputation(self.items.get(item, {}), self.factions)
 
     def sources(self, recipe, profession):
         """Every source the dataset has for a recipe."""

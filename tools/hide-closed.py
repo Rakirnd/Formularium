@@ -6,7 +6,7 @@ Usage:
   hide-closed.py --record    Writes it to data/review.tsv
 
 Which raids are closed is in data/instances.tsv. A recipe is hidden (the user's decision) if
-  - it can only be obtained there, or
+  - it can only be obtained there, or from a vendor who waits for that raid (VENDORS), or
   - it needs a material that can only be obtained there, also if that is made from such a material.
 Where things come from is read from ForeverDB. In doubt a recipe stays visible. It always stays if
   - it drops in an open raid, whatever materials it needs, or
@@ -32,6 +32,9 @@ gaps.TABLES |= {"idrop", "skin"}
 FIELDS = ["profession", "recipe_id", "decision", "reason", "date"]
 KEEP = "Obtainable"
 MARK, BEFORE = "Closed raid: ", "; before: include, "
+# Vendors outside a raid who only sell once it opens, by map ID of the raid
+VENDORS = {"14921": 309}  # Rin'wosho the Trader: Zul'Gurub, according to the user, 2027-01-01
+RAID_BOSS = 3  # rank in ForeverDB
 NEW = 200000  # creatures and objects with a higher ID are new in Forever
 
 
@@ -43,7 +46,11 @@ class Places:
         """The closed raid of "c<creature>" or "o<object>", "" if it is elsewhere, None if unknown"""
         if key not in self.known:
             maps = {spawn.get(1) for spawn in values(self.db.get("spw", key))}
-            if self.db.get("spm", key) or maps - set(self.closed) or self.db.place(key):
+            raid = (maps | {VENDORS.get(key[1:]) if key[0] == "c" else None}) & set(self.closed)
+            if raid and key[0] == "c" and (key[1:] in VENDORS or (self.db.get("npc", key[1:]) or {}).get(5) == RAID_BOSS):
+                # Some also stand elsewhere for an event, such as General Rajaxx in Silithus
+                self.known[key] = self.closed[min(raid)]
+            elif self.db.get("spm", key) or maps - set(self.closed) or self.db.place(key):
                 self.known[key] = ""
             elif maps:
                 self.known[key] = self.closed[min(maps)]

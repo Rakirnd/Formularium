@@ -4,6 +4,10 @@ alchemy	2365	exclude	Looks unused in the game files, and not in Danpiel's Foreve
 alchemy	11447	include	Included at the user's request, not confirmed to exist	2026-12-30
 alchemy	11452	exclude	Not in the game yet, according to the user	2026-12-31
 alchemy	24266	exclude	Closed raid: Zul'Gurub	2027-01-01
+alchemy	24365	exclude	Closed raid: Zul'Gurub	2027-01-01
+alchemy	24366	exclude	Closed raid: Zul'Gurub	2027-01-01
+alchemy	24367	exclude	Closed raid: Zul'Gurub	2027-01-01
+alchemy	24368	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	426607	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 alchemy	435969	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	435971	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -144,8 +148,18 @@ cooking	1225763	exclude	In the Season of Discovery group, hidden at the user's r
 cooking	1255241	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 cooking	1270632	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 enchanting	22749	include	Obtainable, according to the user	2027-01-01
+enchanting	22750	include	Obtainable, according to the user	2027-01-01
 enchanting	25072	exclude	Closed raid: Ahn'Qiraj Temple	2027-01-01
+enchanting	25073	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25074	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25078	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25079	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25080	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25083	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
 enchanting	25084	exclude	Closed raid: Ahn'Qiraj Temple	2027-01-01
+enchanting	25086	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+enchanting	25129	exclude	Closed raid: Zul'Gurub	2027-01-01
+enchanting	25130	exclude	Closed raid: Zul'Gurub	2027-01-01
 enchanting	430409	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 enchanting	435481	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 enchanting	435903	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30

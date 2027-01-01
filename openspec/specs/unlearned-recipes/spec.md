@@ -33,11 +33,19 @@ The player SHALL be able to collapse and expand the Unlearned section, and it SH
 - **THEN** the section stays collapsed
 
 ### Requirement: Open an unlearned recipe
-Selecting an unlearned recipe SHALL show it in the game's own recipe view, with its materials and how many of each the character has. No crafting controls (Create, Create All or the amount box) SHALL be shown for it.
+Selecting an unlearned recipe SHALL show it in the game's own recipe view, with its materials and how many of each the character has. No crafting controls (Create, Create All or the amount box) SHALL be shown for it, and neither SHALL the field that selects an item to enchant.
 
 #### Scenario: Selecting an unlearned recipe
 - **WHEN** the player clicks an unlearned recipe
 - **THEN** it is highlighted in the list and shown on the right with its materials, and no crafting button is shown
+
+#### Scenario: Enchanting
+- **WHEN** the player opens an unlearned Enchanting recipe, and the view refreshes
+- **THEN** "Optional Target: Select Item to Enchant" is not shown, and the Source field is right below the materials
+
+#### Scenario: Learned enchant afterwards
+- **WHEN** the player opens a learned enchant after an unlearned one
+- **THEN** the field that selects an item to enchant is shown and works as without the addon
 
 #### Scenario: List refreshes while it is open
 - **WHEN** the list refreshes while an unlearned recipe is shown
@@ -74,7 +82,7 @@ Everything the addon adds to the professions window SHALL look like Blizzard's o
 
 #### Scenario: Window with the addon
 - **WHEN** the professions window is compared with and without the addon
-- **THEN** the only differences are the Unlearned section at the bottom of the list, and the Source field when an unlearned recipe is open
+- **THEN** the only differences are the Unlearned section at the bottom of the list, the Source field when an unlearned recipe is open, and the missing choice of an item to enchant for unlearned recipes
 
 ### Requirement: Filters are respected
 The Unlearned section SHALL be hidden while a list filter is active that an unlearned recipe cannot satisfy, such as showing only recipes that can be made now.

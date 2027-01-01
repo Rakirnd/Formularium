@@ -2078,7 +2078,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22773, 300 }, -- Pattern: Sylvan Crown (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000, requires = "Cenarion Circle - Honored" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -4280,7 +4280,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22772, 300 }, -- Pattern: Sylvan Shoulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000, requires = "Cenarion Circle - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -4377,6 +4377,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 6000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
             { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -4424,7 +4425,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22308, 230 }, -- Pattern: Enchanted Runecloth Bag (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -4435,7 +4436,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22310, 230 }, -- Pattern: Cenarion Herb Bag (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 20000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 20000, requires = "Cenarion Circle - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -4466,7 +4467,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22312, 255 }, -- Pattern: Satchel of Cenarius (needs skill 255)
         },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000, requires = "Cenarion Circle - Revered" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 

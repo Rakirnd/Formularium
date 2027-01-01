@@ -39,12 +39,34 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 - **WHEN** a recipe has a teaching item and no recorded source
 - **THEN** the field names that item and its required skill, and says that where to get it is unknown
 
+### Requirement: Required reputation
+When the item that a source gives asks for a reputation, the source SHALL name the faction and the standing, also for drops.
+
+#### Scenario: Vendor of a faction
+- **WHEN** Transmute: Elemental Fire is shown, sold by Lokhtos Darkbargainer
+- **THEN** the source ends with "requires Thorium Brotherhood - Friendly"
+
+#### Scenario: Several teaching items
+- **WHEN** a source could give different items, and only some of them ask for a reputation
+- **THEN** no reputation is shown for that source
+
 ### Requirement: Teaching item
 When an item teaches the recipe, the field SHALL name it in the player's language, with the skill it needs in brackets on the same line.
 
 #### Scenario: Recipe taught by a manual
 - **WHEN** Mageweave Bandage is shown
 - **THEN** the field shows "Manual: Mageweave Bandage (210)"
+
+### Requirement: Items that cannot be traded
+When the item that teaches the recipe binds on pickup, the field SHALL say so below its name, in the game's own words. It SHALL say nothing about other items.
+
+#### Scenario: Binds on pickup
+- **WHEN** Powerful Anti-Venom is shown
+- **THEN** "Binds when picked up" is shown below the name of its formula
+
+#### Scenario: Can be traded
+- **WHEN** Greater Arcane Elixir is shown
+- **THEN** nothing is said about binding
 
 ### Requirement: Long source lists stay readable
 When a recipe has more sources than fit, the field SHALL show the first ones and say how many more there are, and SHALL list all of them in its tooltip.

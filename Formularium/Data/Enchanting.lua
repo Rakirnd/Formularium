@@ -738,6 +738,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 300 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
             { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -1032,7 +1033,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 229008, 300 }, -- Formula: Enchant Cloak - Greater Fire Resistance (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Friendly" }, -- Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619, 2027-01-01
         },
     },
 
@@ -1044,29 +1045,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 229009, 300 }, -- Formula: Enchant Cloak - Greater Nature Resistance (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-        },
-    },
-
-    -- Enchant Cloak - Stealth
-    -- Reagents: 3 Nexus Crystal, 8 Large Brilliant Shard, 2 Black Lotus. Skill thresholds: 320 to 360.
-    [25083] = {
-        items = {
-            { 20734, 300 }, -- Formula: Enchant Cloak - Stealth (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Cloak - Dodge
-    -- Reagents: 3 Nexus Crystal, 8 Large Brilliant Shard, 8 Guardian Stone. Skill thresholds: 320 to 360.
-    [25086] = {
-        items = {
-            { 20736, 300 }, -- Formula: Enchant Cloak - Dodge (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Honored" }, -- Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619, 2027-01-01
         },
     },
 
@@ -1288,61 +1267,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-        },
-    },
-
-    -- Enchant Gloves - Shadow Power
-    -- Reagents: 3 Nexus Crystal, 10 Large Brilliant Shard, 6 Essence of Undeath. Skill thresholds: 320 to 360.
-    [25073] = {
-        items = {
-            { 20727, 300 }, -- Formula: Enchant Gloves - Shadow Power (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Gloves - Frost Power
-    -- Reagents: 3 Nexus Crystal, 10 Large Brilliant Shard, 4 Essence of Water. Skill thresholds: 320 to 360.
-    [25074] = {
-        items = {
-            { 20728, 300 }, -- Formula: Enchant Gloves - Frost Power (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Gloves - Fire Power
-    -- Reagents: 2 Nexus Crystal, 10 Large Brilliant Shard, 4 Essence of Fire. Skill thresholds: 320 to 360.
-    [25078] = {
-        items = {
-            { 20729, 300 }, -- Formula: Enchant Gloves - Fire Power (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Gloves - Healing Power
-    -- Reagents: 3 Nexus Crystal, 8 Large Brilliant Shard, 1 Righteous Orb. Skill thresholds: 320 to 360.
-    [25079] = {
-        items = {
-            { 20730, 300 }, -- Formula: Enchant Gloves - Healing Power (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Gloves - Superior Agility
-    -- Reagents: 3 Nexus Crystal, 8 Large Brilliant Shard, 4 Essence of Air. Skill thresholds: 320 to 360.
-    [25080] = {
-        items = {
-            { 20731, 300 }, -- Formula: Enchant Gloves - Superior Agility (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2355,7 +2279,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 19444, 290 }, -- Formula: Enchant Weapon - Strength (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 30000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 30000, requires = "Thorium Brotherhood - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -2435,7 +2359,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 18260, 300 }, -- Formula: Enchant Weapon - Healing Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user, 2027-01-01
         },
     },
 
@@ -2446,7 +2371,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 19448, 300 }, -- Formula: Enchant Weapon - Mighty Spirit (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 80000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 80000, requires = "Thorium Brotherhood - Honored" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -2457,7 +2382,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 19449, 300 }, -- Formula: Enchant Weapon - Mighty Intellect (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 100000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 100000, requires = "Thorium Brotherhood - Revered" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 
@@ -2472,6 +2397,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 500 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
             { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -2485,6 +2411,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 3000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
             { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -2498,6 +2425,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 4000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
             { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
@@ -2510,7 +2438,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20754, 250 }, -- Formula: Lesser Mana Oil (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 10000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -2521,29 +2449,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20755, 275 }, -- Formula: Wizard Oil (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-        },
-    },
-
-    -- Brilliant Wizard Oil
-    -- Reagents: 2 Large Brilliant Shard, 3 Firebloom, 1 Imbued Vial. Skill thresholds: 310 to 330.
-    [25129] = {
-        items = {
-            { 20756, 300 }, -- Formula: Brilliant Wizard Oil (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 40000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Brilliant Mana Oil
-    -- Reagents: 2 Large Brilliant Shard, 3 Purple Lotus, 1 Imbued Vial. Skill thresholds: 310 to 330.
-    [25130] = {
-        items = {
-            { 20757, 300 }, -- Formula: Brilliant Mana Oil (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 40000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 } } end

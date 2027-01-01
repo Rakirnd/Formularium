@@ -343,8 +343,23 @@ def find_sources(db, recipe):
     return list(unique.values())
 
 
-def complete(db, row, items):
-    """Adds the price and place that a recorded source lacks. Returns what was added."""
+def required_reputation(db, row, items):
+    """What the game files ask of who uses the item that this source gives. Nothing if that is not clear:
+    a recipe can be taught by several items."""
+    if row["type"] == "vendor" and row["id"]:
+        items = [item for item in items if int(row["id"]) in values(db.get("vend", item))]
+    elif row["type"] == "drop" and row["id"]:
+        items = [item for item in items if int(row["id"]) in values(db.get("drop", item))[::2]]
+    elif row["type"] in ("world", "zone"):
+        items = [item for item in items if db.get("drop", item)]
+    else:
+        return ""
+    needs = {db.reputations.get(str(item), "") for item in items}
+    return needs.pop() if len(needs) == 1 else ""
+
+
+def complete(db, row, items, build):
+    """Adds the price, place and reputation that a recorded source lacks. Returns what was added."""
     added = []
     if row["type"] == "vendor" and row["id"] and not row["price_copper"]:
         selling = [item for item in items if int(row["id"]) in values(db.get("vend", item))] or items[:1]
@@ -364,6 +379,11 @@ def complete(db, row, items):
         added.append("name")
     if added:
         row["origin"] += f"; {' and '.join(added)} from ForeverDB, commit {COMMIT[:7]}"
+    if not row["requires"]:
+        row["requires"] = required_reputation(db, row, items)
+        if row["requires"]:
+            row["origin"] += f"; reputation from the game files, build {build}"
+            added.append("reputation")
     return added
 
 
@@ -535,6 +555,13 @@ def read_abilities(build):
         return {row["ID"]: row["RequiredAbility"] for row in csv.DictReader(file)}
 
 
+def read_reputations(build):
+    """The reputation that items ask for, by item ID"""
+    factions = sources_tool.read_table(build, "Faction")
+    found = {item: sources_tool.reputation(row, factions) for item, row in sources_tool.read_table(build, "ItemSparse").items()}
+    return {item: text for item, text in found.items() if text}
+
+
 def specializations(db, profession, recipes, sources, abilities, known, build, today):
     """Which recipes need a specialization. In doubt, none: a recipe that can be learned must not be hidden."""
     rows = []
@@ -635,6 +662,7 @@ def main():
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     db = ForeverDB()
+    db.reputations = {}
     today = datetime.date.today().isoformat()
     review = {(row["profession"], row["recipe_id"]): row["decision"] for row in read_tsv(ROOT / "data/review.tsv")}
     known_spells = collections.defaultdict(set)
@@ -649,6 +677,7 @@ def main():
         if not catalogue.exists():
             continue
         build = catalogue.read_text(encoding="utf-8").split("\n", 1)[0].removeprefix("# build ")
+        db.reputations = db.reputations or read_reputations(build)
         recipes = {row["recipe_id"]: {**row, "profession_name": profession["name"]} for row in read_tsv(catalogue)}
         rows = read_tsv(path)
         before += [dict(row) for row in rows]
@@ -658,13 +687,16 @@ def main():
             if sources_tool.from_user(row["origin"]):
                 check_user_source(db, row, items, recipes[row["recipe_id"]]["name"])
             else:
-                count.update(complete(db, row, items))
+                count.update(complete(db, row, items, build))
         new = []
         for key, recipe in recipes.items():
             decision = review.get((slug, key), "" if recipe["flag"] else "include")
             if decision != "include" or key in known:
                 continue
             found = find_sources(db, recipe)
+            for row in found:
+                items = [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]
+                row["requires"] = row.get("requires") or required_reputation(db, {"id": "", **row}, items)
             count["recipes with a new source"] += bool(found)
             count["recipes still without"] += not found
             new += [{**row, "price_copper": row.get("price", ""), "build": build, "date": today} for row in found]

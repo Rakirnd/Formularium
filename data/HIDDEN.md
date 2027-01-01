@@ -2,7 +2,7 @@
 
 Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-371 recipes are in the game files, but not in the addon.
+384 recipes are in the game files, but not in the addon.
 
 ## First Aid
 
@@ -30,9 +30,13 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 
 ## Alchemy
 
-### Closed raid: Zul'Gurub (1)
+### Closed raid: Zul'Gurub (5)
 
+- Greater Dreamless Sleep Potion (24366), 2027-01-01
 - Gurubashi Mojo Madness (24266), 2027-01-01
+- Living Action Potion (24367), 2027-01-01
+- Mageblood Elixir (24365), 2027-01-01
+- Major Troll's Blood Elixir (24368), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (2)
 
@@ -189,6 +193,21 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 
 - Enchant Cloak - Subtlety (25084), 2027-01-01
 - Enchant Gloves - Threat (25072), 2027-01-01
+
+### Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj (7)
+
+- Enchant Cloak - Dodge (25086), 2027-01-01
+- Enchant Cloak - Stealth (25083), 2027-01-01
+- Enchant Gloves - Fire Power (25078), 2027-01-01
+- Enchant Gloves - Frost Power (25074), 2027-01-01
+- Enchant Gloves - Healing Power (25079), 2027-01-01
+- Enchant Gloves - Shadow Power (25073), 2027-01-01
+- Enchant Gloves - Superior Agility (25080), 2027-01-01
+
+### Closed raid: Zul'Gurub (2)
+
+- Brilliant Mana Oil (25130), 2027-01-01
+- Brilliant Wizard Oil (25129), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (16)
 

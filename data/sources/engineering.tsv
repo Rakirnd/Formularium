@@ -180,8 +180,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 23096	drop			Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 23129	drop	Weapon Technician	8920	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 23507	vendor	Zorbin Fandazzle	14637	Feralas	44.8	43.4	Both	5000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-24356	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	120000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-24357	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+24356	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	120000	Zandalar Tribe - Honored	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
+24357	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000	Zandalar Tribe - Friendly	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
 26416	quest	Small Rockets	8876	Moonglade	53.8	35.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 26417	quest	Small Rockets	8876	Moonglade	53.8	35.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 26418	quest	Small Rockets	8876	Moonglade	53.8	35.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31

@@ -392,10 +392,19 @@ db.raw["drop"] = {"9": "{1,5000,2,2000,3,4500,4,1500,5,900,6,1,7,6000,8,7000}", 
 db.raw["seen"] = {"c1": "{[9]={1,2}}", "c2": "{[9]={2,10}}"}
 recipe = {"teach_items": "9:1"}
 print(fill.drop_levels(db, recipe), [npc for npc, _ in fill.best_droppers(db, recipe)])
+# Item 9 asks for a reputation and drops, item 8 asks for none and is also sold by 1
+db.raw["vend"] = {"8": "{1}", "9": "{5}"}
+db.reputations = {"9": "Argent Dawn - Honored"}
+db.parsed = {}
+source = lambda kind, npc="": {"type": kind, "id": npc}
+print("needs", [fill.required_reputation(db, *case) for case in (
+    (source("vendor", "5"), [8, 9]), (source("vendor", "1"), [8, 9]), (source("drop", "2"), [8, 9]),
+    (source("world"), [9]), (source("world"), [8, 9]), (source("quest", "3"), [9]))])
 PY
 )"
 check "leaves outliers and placeholders out of the levels" says "(12, 15, 5, 8)"
 check "names only droppers with a real rate, and no raid boss" says "[2, 4]"
+check "takes the reputation of the item that the source gives" says "needs ['Argent Dawn - Honored', '', 'Argent Dawn - Honored', 'Argent Dawn - Honored', '', '']"
 
 echo "-- closed raids"
 out="$(python -I - "$TOOLS/hide-closed.py" << 'PY' 2>&1
@@ -407,18 +416,23 @@ db = hide.gaps.ForeverDB.__new__(hide.gaps.ForeverDB)
 db.parsed, db.bosses, db.instances, db.zones, db.raids = {}, {3: "Open Raid"}, {}, {}, {"Open Raid"}
 db.raw = {name: {} for name in hide.gaps.TABLES}
 db.borders = hide.collections.defaultdict(list)
-db.raw["spw"] = {"c1": "{{409,1,1}}", "c2": "{{0,1,1}}"}
+db.raw["spw"] = {"c1": "{{409,1,1}}", "c2": "{{0,1,1}}", "c4": "{{409,1,1},{1,2,2}}", "c5": "{{409,1,1},{1,2,2}}"}
+db.raw["npc"] = {"4": '{"Boss",nil,63,63,3}', "5": '{"Trash",nil,60,60,1}'}
 # 50: only in the raid. 51: also outside. 52: also from a new creature. 53: made from 50. 60: taught by a raid drop
-db.raw["drop"] = {"50": "{1,100}", "51": "{1,100,2,100}", "52": "{1,100,250000,100}", "60": "{1,100}", "61": "{1,100,3,100}"}
+# 62: taught by an item of a vendor who waits for the raid. 70: from a raid boss that also stands outside. 71: the same, but not a boss
+db.raw["drop"] = {"50": "{1,100}", "51": "{1,100,2,100}", "52": "{1,100,250000,100}", "60": "{1,100}", "61": "{1,100,3,100}",
+                  "70": "{4,100}", "71": "{5,100}"}
+db.raw["vend"] = {"62": "{6}"}
+hide.VENDORS = {"6": 409}
 def recipe(reagents, output="", teach=""):
     return {"reagents": reagents, "output_id": output, "teach_items": teach, "sources": []}
 recipes = {("x", "1"): recipe("50:2", "53"), ("x", "2"): recipe("51:1"), ("x", "3"): recipe("52:1"),
            ("x", "4"): recipe("53:1"), ("x", "5"): recipe("51:1", "", "60:1"), ("x", "6"): recipe("99:1"),
-           ("x", "7"): recipe("50:1", "", "61:1")}
+           ("x", "7"): recipe("50:1", "", "61:1"), ("x", "8"): recipe("70:1"), ("x", "9"): recipe("71:1"), ("x", "10"): recipe("99:1", "", "62:1")}
 print(sorted(key[1] for key in hide.find(hide.Places(db, {409: "Raid"}), recipes)))
 PY
 )"
-check "hides what depends on a closed raid, but not what drops in an open one" says "['1', '4', '5']"
+check "hides what depends on a closed raid, but not what drops in an open one" says "['1', '10', '4', '5', '8']"
 
 echo "-- fill gaps"
 cp -r "$R/data" "$WORK/data.kept"
@@ -482,6 +496,8 @@ out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/list-incomplete.py" --check 2>&
 check "data/INCOMPLETE.md and data/HIDDEN.md are up to date" ok
 
 echo "-- license"
+check "no text of the addon is defined twice" is \
+    "$(sed -n 's/^    \([A-Z_]*\) = .*/\1/p' "$TOOLS/../Formularium/Locale.lua" | sort | uniq -d)" ""
 for file in LICENSE NOTICE.md; do
     check "the addon folder has the same $file" cmp -s "$TOOLS/../$file" "$TOOLS/../Formularium/$file"
 done

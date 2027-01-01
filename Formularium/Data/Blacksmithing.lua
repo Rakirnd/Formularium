@@ -3935,7 +3935,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 227891 }, -- 
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", requires = "Argent Dawn - Revered", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 

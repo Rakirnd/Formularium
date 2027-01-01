@@ -1,6 +1,6 @@
-# Formularium 1.0.0: still to test in game
+# Formularium 1.1.0: still to test in game
 
-Sections A to C are from 0.5.0, D from 0.6.0 and E from 0.7.0. 1.0.0 changes no code: it is 0.7.0, prepared for CurseForge. Open boxes in the older sections still count.
+Sections A to C are from 0.5.0, D from 0.6.0 and E from 0.7.0. 1.0.0 changes no code: it is 0.7.0, prepared for CurseForge. F is from 1.1.0. Open boxes in the older sections still count.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Before you start: restart the game once, then `/console scriptErrors 1`.
@@ -120,3 +120,35 @@ Memory and CPU, with the two lines from C:
 |---|---|---|
 | Window open, on a recipe | | |
 | 90 seconds after closing | | |
+
+## F. Enchanting (1.1.0)
+
+`/reload` is enough.
+
+- [ ] **F1. Unlearned.** Open an unlearned enchant.
+      Expect: no "Optional Target: Select Item to Enchant". Source is right below the materials.
+- [ ] **F2. After a refresh.** Keep it open and get or move an item in your bags, or wait a few seconds.
+      Expect: the part does not come back.
+- [ ] **F3. Learned.** Open a learned enchant, then an unlearned one, then the learned one again.
+      Expect: the learned one still has "Optional Target", and you can choose an item and enchant it, without an error.
+- [ ] **F4. Ahn'Qiraj.** Search for "shadow power" in Enchanting.
+      Expect: Enchant Gloves - Shadow Power is not found.
+- [ ] **F5. Healing Power.** Open Enchant Weapon - Healing Power.
+      Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps", each with a pin at the entrance.
+- [x] **F6. Kania's goods.** Visit Kania in Silithus (52.0, 39.7).
+      Result: all five recipes in question are for sale, so they stay visible.
+- [ ] **F7. Rin'wosho.** Search for "mageblood" in Alchemy, or "brilliant wizard oil" in Enchanting.
+      Expect: nothing under Unlearned.
+- [ ] **F8. Lokhtos's goods.** Visit Lokhtos Darkbargainer in Blackrock Depths. Write down which of these are for sale,
+      also if they are greyed out or ask for a reputation: Transmute Elemental Fire (Alchemy),
+      Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect, and the two cloaks from F6.
+      What is not for sale will be hidden until Molten Core opens.
+- [ ] **F9. Reputation.** Open Enchant Weapon - Strength (Enchanting), Cenarion Herb Bag (Tailoring)
+      or Dawnbringer Shoulders (Blacksmithing).
+      Expect: at the end of the source, "requires Thorium Brotherhood - Friendly", "requires Cenarion Circle - Friendly"
+      or "requires Argent Dawn - Revered".
+- [ ] **F10. Level of a rank.** Click a missing rank in the Skills group that needs a level.
+      Expect: "level 20" or similar, not "mostly level 20".
+- [x] **F11. Binds when picked up.** Open unlearned recipes that bind and others that do not. (The user saw no errors on 2027-01-01.)
+      Expect: "Binds when picked up" below the recipe item exactly where the item's own tooltip says so, for example
+      at a vendor. Greater Arcane Elixir (Alchemy) has no such line.
