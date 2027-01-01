@@ -478,8 +478,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249885, 25 }, -- Recipe: Venomous Smoothie (needs skill 25)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -490,8 +490,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249886, 100 }, -- Recipe: Slimy Smoothie (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -502,8 +502,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249887, 125 }, -- Recipe: Mrrggl Smrrthle (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -514,8 +514,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249888, 180 }, -- Recipe: Calcified Smoothie (needs skill 180)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -526,8 +526,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249889, 200 }, -- Recipe: Spicy Smoothie (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -538,8 +538,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 249890, 250 }, -- Recipe: Wicked Smoothie (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aza'bek", id = 248198, zone = "The Barrens", x = 49.7, y = 29.4, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Kalsey Sanden", id = 256731, zone = "Redridge Mountains", x = 10.7, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

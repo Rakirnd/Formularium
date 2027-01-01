@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-213 recipes in the addon, 207 with a source. 276 of 280 sources have not been checked in game.
+211 recipes in the addon, 205 with a source. 272 of 276 sources have not been checked in game.
 
 ## Not confirmed to exist (15)
 
@@ -106,39 +106,13 @@ May be right, or the other faction's source is missing.
 - Blue Firework (23067): Alliance only
 - Harvester Override Signalcaster (1302161): Alliance only
 
-## Missing details (32)
+## Missing details (6)
 
 In the addon, but something about the source is not known.
 
 - Goblin Mining Helmet (12717): price (Maximillian "The Greaser")
 - Lifelike Mechanical Toad (19793): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Steam Tonk Controller (28327): price (Gelvas Grimegate)
-- SAF-T Tabs (1266893): price (Fizzlefuse, Fritz Fizzle)
-- SAF-T Dynamite (1266905): price (Fizzlefuse, Fritz Fizzle)
-- SAF-T Copper Bomb (1266906): price (Fizzlefuse, Fritz Fizzle)
-- EZ-Thro Wrap (1266907): price (Fizzlefuse, Fritz Fizzle)
-- EZ-Thro Copper Bomb XL (1266908): price (Fizzlefuse, Fritz Fizzle)
-- No Slip SAF-T Padding (1266909): price (Fizzlefuse, Fritz Fizzle)
-- SAF-T Bell (1266912): price (Fizzlefuse, Fritz Fizzle)
-- EZ-Thro Fireproof Fuse (1266914): price (Fizzlefuse, Fritz Fizzle)
-- Emergency Field Cloak (1266919): price (Fizzlefuse, Fritz Fizzle)
-- Compact Critter Carrier (1266920): price (Fizzlefuse, Fritz Fizzle)
-- SAF-T Disposable Parachute (1266923): price (Fizzlefuse, Fritz Fizzle)
-- Ultrasafe Rechargeable Battery (1266935): price (Fizzlefuse, Fritz Fizzle)
-- Gnomish Poultryizer (1266937): price (Fizzlefuse, Fritz Fizzle)
-- Ultralight Goblin Glider (1266938): price (Fizzlefuse, Fritz Fizzle)
-- Stealthman 52 (1266940): price (Fizzlefuse, Fritz Fizzle)
 - Moongazer's Lens (1277782): zone and coordinates (Letter of Recommendation: Engineering)
 - Centaur Banner Deployment Device (1286792): price (Gorhak, Molkar)
 - Hoof-Shaped Foot Pedal (1286796): price (Gorhak, Molkar)
-- Whimsical Waistwrap (1308178): price (Fizzlefuse, Fritz Fizzle)
-- Gizmo Girdle (1308179): price (Fizzlefuse, Fritz Fizzle)
-- Clanking Cord (1308180): price (Fizzlefuse, Fritz Fizzle)
-- Floppy Goggles (1308183): price (Fizzlefuse, Fritz Fizzle)
-- Bent Goggles (1308184): price (Fizzlefuse, Fritz Fizzle)
-- Stuckbutton Goggles (1308185): price (Fizzlefuse, Fritz Fizzle)
-- Dented Goggles (1308186): price (Fizzlefuse, Fritz Fizzle)
-- Satchel of Copper Bombs (1317958): price (Fizzlefuse, Fritz Fizzle)
-- Satchel of Bronze Bombs (1317959): price (Fizzlefuse, Fritz Fizzle)
-- Satchel of Iron Bombs (1317960): price (Fizzlefuse, Fritz Fizzle)
-- Satchel of Dark Iron Bombs (1317961): price (Fizzlefuse, Fritz Fizzle)

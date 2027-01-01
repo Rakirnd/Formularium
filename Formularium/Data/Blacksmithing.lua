@@ -385,8 +385,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251466, 250 }, -- Plans: Thorium Cestus (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -490,8 +490,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251365, 45 }, -- Plans: Veteran's Chain Belt (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -502,8 +502,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251366, 45 }, -- Plans: Guard's Chain Belt (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -514,8 +514,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251367, 45 }, -- Plans: Protector's Chain Belt (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -526,8 +526,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251368, 45 }, -- Plans: Acolyte's Chain Belt (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -538,8 +538,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251369, 45 }, -- Plans: Crusader's Chain Belt (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -701,8 +701,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251355, 85 }, -- Plans: Veteran's Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -713,8 +713,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251356, 85 }, -- Plans: Guard's Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -725,8 +725,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251357, 85 }, -- Plans: Protector's Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -737,8 +737,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251358, 85 }, -- Plans: Acolyte's Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -749,8 +749,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251359, 85 }, -- Plans: Crusader's Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1062,8 +1062,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251370, 110 }, -- Plans: Veteran's Silvered Chain Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1074,8 +1074,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251371, 110 }, -- Plans: Guard's Silvered Chain Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1086,8 +1086,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251372, 110 }, -- Plans: Protector's Silvered Chain Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1098,8 +1098,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251373, 110 }, -- Plans: Acolyte's Silvered Chain Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1110,8 +1110,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251374, 110 }, -- Plans: Crusader's Silvered Chain Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1257,8 +1257,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Jergosh the Invoker", id = 11518, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1270,8 +1270,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Taragaman the Hungerer", id = 11520, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1284,8 +1284,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Taragaman the Hungerer", id = 11520, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1297,8 +1297,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Taragaman the Hungerer", id = 11520, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1310,8 +1310,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1387,8 +1387,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251418, 175 }, -- Plans: Officer's Gauntlet (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1399,8 +1399,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251419, 175 }, -- Plans: Sentinel's Gauntlet (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1411,8 +1411,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251420, 175 }, -- Plans: Warder's Gauntlet (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1423,8 +1423,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251421, 175 }, -- Plans: Prefect's Gauntlet (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1435,8 +1435,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251422, 175 }, -- Plans: Justicar's Gauntlet (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1462,8 +1462,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Fenrus the Devourer", id = 4274, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Targorr the Dread", id = 1696, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1474,8 +1474,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251381, 95 }, -- Plans: Guard's Silvered Chain Helm (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1488,8 +1488,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Targorr the Dread", id = 1696, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1501,8 +1501,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Lady Sarevess", id = 4831, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1513,8 +1513,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251384, 95 }, -- Plans: Crusader's Silvered Chain Helm (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1799,8 +1799,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Dextren Ward", id = 1663, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1813,8 +1813,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Aku'mai", id = 4829, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Dextren Ward", id = 1663, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1827,8 +1827,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Hamhock", id = 1717, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1841,8 +1841,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Agathelos the Raging", id = 4422, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Aku'mai", id = 4829, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1855,8 +1855,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Kam Deepfury", id = 1666, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Overlord Ramtusk", id = 4420, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2505,8 +2505,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251423, 250 }, -- Plans: Officer's Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2517,8 +2517,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251424, 250 }, -- Plans: Sentinel's Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2529,8 +2529,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251425, 250 }, -- Plans: Warder's Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2541,8 +2541,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251426, 250 }, -- Plans: Prefect's Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2553,8 +2553,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251427, 250 }, -- Plans: Justicar's Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2704,8 +2704,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251413, 240 }, -- Plans: Officer's Sabatons (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2716,8 +2716,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251414, 240 }, -- Plans: Sentinel's Sabatons (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2728,8 +2728,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251415, 240 }, -- Plans: Warder's Sabatons (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2740,8 +2740,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251416, 240 }, -- Plans: Prefect's Sabatons (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2752,8 +2752,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251417, 240 }, -- Plans: Justicar's Sabatons (needs skill 240)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2922,8 +2922,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251433, 225 }, -- Plans: Officer's Wristguard (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2934,8 +2934,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251434, 225 }, -- Plans: Sentinel's Wristguard (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2946,8 +2946,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251435, 225 }, -- Plans: Warder's Wristguard (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2958,8 +2958,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251436, 225 }, -- Plans: Prefect's Wristguard (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2970,8 +2970,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251437, 225 }, -- Plans: Justicar's Wristguards (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3138,8 +3138,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251447, 300 }, -- Plans: Enriched Thorium Breastplate (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3550,8 +3550,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251449, 300 }, -- Plans: Enriched Thorium Helm (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3688,8 +3688,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251448, 300 }, -- Plans: Enriched Thorium Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3807,8 +3807,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251428, 210 }, -- Plans: Officer's Pauldrons (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3819,8 +3819,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251429, 210 }, -- Plans: Sentinel's Pauldrons (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3831,8 +3831,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251430, 210 }, -- Plans: Warder's Pauldrons (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3843,8 +3843,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251431, 210 }, -- Plans: Prefect's Pauldrons (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3855,8 +3855,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251432, 210 }, -- Plans: Justicar's Pauldrons (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4022,8 +4022,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251471, 300 }, -- Plans: Legionite Glaive (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4121,8 +4121,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 285289, 110 }, -- Plans: Cracked Blacksmith Hammer (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4133,8 +4133,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 285290, 195 }, -- Plans: Mithril Blacksmith Hammer (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4145,8 +4145,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 285291, 270 }, -- Plans: Arcanite Blacksmith Hammer (needs skill 270)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4329,8 +4329,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 251465, 250 }, -- Plans: Thorium Greatmace (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

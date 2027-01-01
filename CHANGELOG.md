@@ -2,11 +2,23 @@
 
 ## 1.2.1 (not released yet)
 
+### All professions
+
+- Recipes sold by Durotar Supply and Logistics (Horde, in The Barrens) and the Azeroth Commerce Authority (Alliance, in Redridge Mountains) show their cost in Merchant's Favor: 312 recipes of seven professions.
+
+### Engineering
+
+- Gnomish Army Knife and Loot-A-Rang are hidden: they are not in the game.
+
 ### Leatherworking
 
 - New source for Gordok Ogre Suit: the quest of the same name in Dire Maul (North).
 - Onyxia Scale Cloak is hidden until Blackwing Lair opens: it cannot be crafted before.
 - Onyxia Scale Breastplate is hidden: it is not in the game.
+
+### Mining
+
+- New source for Smelt Dark Iron: the quest The Spectral Chalice in Blackrock Depths.
 
 ### Tailoring
 

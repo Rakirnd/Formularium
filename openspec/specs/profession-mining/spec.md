@@ -16,3 +16,10 @@ The addon SHALL list the recipes for smelting and for camping that the character
 #### Scenario: Drop in a dungeon
 - **WHEN** the player opens Molten Foundry
 - **THEN** the source is Ambassador Flamelash in Blackrock Depths, with a pin at the entrance
+
+### Requirement: Smelt Dark Iron
+The source of Smelt Dark Iron SHALL be the quest The Spectral Chalice in Blackrock Depths, according to the user, and it SHALL say that it requires Mining 230.
+
+#### Scenario: Opening it
+- **WHEN** the player opens Smelt Dark Iron
+- **THEN** the source names the quest, Blackrock Depths and Mining 230, with a pin at the entrance

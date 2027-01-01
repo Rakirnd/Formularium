@@ -341,8 +341,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253926, 85 }, -- Pattern: Pristine Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -353,8 +353,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253928, 85 }, -- Pattern: Silky Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -365,8 +365,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253930, 85 }, -- Pattern: Flame Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -377,8 +377,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253932, 85 }, -- Pattern: Shadow Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -389,8 +389,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253934, 85 }, -- Pattern: Pearly Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -401,8 +401,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253936, 85 }, -- Pattern: Shining Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -571,8 +571,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254082, 215 }, -- Pattern: Gilded Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -583,8 +583,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254084, 215 }, -- Pattern: Frothing Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -595,8 +595,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254086, 215 }, -- Pattern: Fiery Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -607,8 +607,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254088, 215 }, -- Pattern: Black Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -619,8 +619,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254090, 215 }, -- Pattern: Golden Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -631,8 +631,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254092, 215 }, -- Pattern: Radiant Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -774,8 +774,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254062, 205 }, -- Pattern: Nethergeld Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -786,8 +786,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254064, 205 }, -- Pattern: Netherfroth Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -798,8 +798,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254066, 205 }, -- Pattern: Netherflame Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -810,8 +810,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254068, 205 }, -- Pattern: Netherpearl Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -822,8 +822,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254070, 205 }, -- Pattern: Nethershine Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -834,8 +834,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254072, 205 }, -- Pattern: Netherlight Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1200,8 +1200,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253914, 75 }, -- Pattern: Pristine Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1212,8 +1212,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253916, 75 }, -- Pattern: Silky Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1224,8 +1224,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253918, 75 }, -- Pattern: Flame Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1236,8 +1236,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253920, 75 }, -- Pattern: Shadow Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1248,8 +1248,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253922, 75 }, -- Pattern: Pearly Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1260,8 +1260,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253924, 75 }, -- Pattern: Shining Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1347,8 +1347,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254024, 165 }, -- Pattern: Frothing Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1359,8 +1359,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254026, 165 }, -- Pattern: Fiery Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1371,8 +1371,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254028, 165 }, -- Pattern: Black Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1383,8 +1383,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254030, 165 }, -- Pattern: Golden Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1395,8 +1395,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254032, 165 }, -- Pattern: Radiant Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1710,8 +1710,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253950, 100 }, -- Pattern: Pristine Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1722,8 +1722,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253952, 100 }, -- Pattern: Silky Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1734,8 +1734,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253954, 100 }, -- Pattern: Flame Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1746,8 +1746,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253956, 100 }, -- Pattern: Shadow Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1758,8 +1758,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253958, 100 }, -- Pattern: Pearly Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1770,8 +1770,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253960, 100 }, -- Pattern: Shining Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2232,8 +2232,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253988, 125 }, -- Pattern: Pristine Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2244,8 +2244,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253990, 125 }, -- Pattern: Silky Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2256,8 +2256,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253992, 125 }, -- Pattern: Flame Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2268,8 +2268,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253994, 125 }, -- Pattern: Shadow Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2280,8 +2280,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253996, 125 }, -- Pattern: Pearly Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2292,8 +2292,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253998, 125 }, -- Pattern: Shining Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2816,8 +2816,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253962, 110 }, -- Pattern: Pristine Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2828,8 +2828,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253964, 110 }, -- Pattern: Silky Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2840,8 +2840,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253966, 110 }, -- Pattern: Flame Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2852,8 +2852,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253968, 110 }, -- Pattern: Shadow Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2864,8 +2864,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253970, 110 }, -- Pattern: Pearly Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2876,8 +2876,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253972, 110 }, -- Pattern: Shining Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3496,8 +3496,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253890, 60 }, -- Pattern: Pristine Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3508,8 +3508,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253892, 60 }, -- Pattern: Silky Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3520,8 +3520,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253894, 60 }, -- Pattern: Flame Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3532,8 +3532,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253896, 60 }, -- Pattern: Shadow Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3544,8 +3544,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253898, 60 }, -- Pattern: Pearly Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3556,8 +3556,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253900, 60 }, -- Pattern: Shining Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3747,8 +3747,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254108, 235 }, -- Pattern: Gilded Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3759,8 +3759,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254110, 235 }, -- Pattern: Frothing Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3771,8 +3771,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254112, 235 }, -- Pattern: Fiery Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3783,8 +3783,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254114, 235 }, -- Pattern: Black Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3795,8 +3795,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254116, 235 }, -- Pattern: Golden Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3807,8 +3807,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254118, 235 }, -- Pattern: Radiant Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4073,8 +4073,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254050, 195 }, -- Pattern: Nethergeld Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4085,8 +4085,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254052, 195 }, -- Pattern: Netherfroth Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4097,8 +4097,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254054, 195 }, -- Pattern: Netherflame Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4109,8 +4109,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254056, 195 }, -- Pattern: Netherpearl Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4121,8 +4121,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254058, 195 }, -- Pattern: Nethershine Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4133,8 +4133,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254060, 195 }, -- Pattern: Netherlight Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4358,8 +4358,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254036, 190 }, -- Pattern: Mageweave Reagent Bag (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4381,8 +4381,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254080, 215 }, -- Pattern: Runecloth Reagent Bag (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

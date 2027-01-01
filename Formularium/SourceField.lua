@@ -16,6 +16,15 @@ local PIN_SIZE = 16
 local PIN_GAP = 3   -- between a pin and its text
 local PIN_ATLAS = "waypoint-mappin-minimap-untracked"
 
+-- In money, or in the currency that the vendor wants. Nil if the game does not know the currency.
+local function FormatPrice(source)
+    if not source.currency then
+        return GetMoneyString(source.price)
+    end
+    local info = C_CurrencyInfo.GetCurrencyInfo(source.currency)
+    return info and GetCurrencyString(source.currency, source.price) .. " " .. info.name
+end
+
 local field -- created when first needed, then reused
 local shownRecipeID
 
@@ -33,7 +42,7 @@ local function FormatSource(source)
         table.insert(parts, coordinates)
     end
     if source.price then
-        table.insert(parts, GetMoneyString(source.price))
+        table.insert(parts, FormatPrice(source)) -- adds nothing if it is nil
     end
     if source.minLevel then
         table.insert(parts, source.minLevel == source.maxLevel and L.DROP_LEVEL:format(source.minLevel)

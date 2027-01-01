@@ -305,8 +305,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252834, 185 }, -- Pattern: Forceful Thick Armor Kit (needs skill 185)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -350,8 +350,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252941, 235 }, -- Pattern: Mystic Rugged Armor Kit (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -651,8 +651,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252770, 60 }, -- Pattern: Wisdom's Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -663,8 +663,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252769, 60 }, -- Pattern: Stormrider's Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -675,8 +675,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252768, 60 }, -- Pattern: Totemic Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -687,8 +687,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252767, 60 }, -- Pattern: Defender's Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -699,8 +699,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252766, 60 }, -- Pattern: Trapper's Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -711,8 +711,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252765, 60 }, -- Pattern: Brawler's Leather Belt (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -922,8 +922,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252876, 250 }, -- Pattern: Mender's Leather Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -934,8 +934,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252875, 250 }, -- Pattern: Skycaller's Leather Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -946,8 +946,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252874, 250 }, -- Pattern: Warden's Leather Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -958,8 +958,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252873, 250 }, -- Pattern: Skulker's Leather Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -970,8 +970,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252872, 250 }, -- Pattern: Prowler's Leather Waistguard (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1224,8 +1224,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252791, 85 }, -- Pattern: Wisdom's Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1236,8 +1236,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252790, 85 }, -- Pattern: Stormrider's Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1248,8 +1248,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252789, 85 }, -- Pattern: Totemic Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1260,8 +1260,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252788, 85 }, -- Pattern: Defender's Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1272,8 +1272,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252787, 85 }, -- Pattern: Trapper's Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1284,8 +1284,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252786, 85 }, -- Pattern: Brawler's Leather Boots (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1419,8 +1419,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252864, 235 }, -- Pattern: Mender's Leather Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1431,8 +1431,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252863, 235 }, -- Pattern: Skycaller's Leather Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1443,8 +1443,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252862, 235 }, -- Pattern: Warden's Leather Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1455,8 +1455,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252861, 235 }, -- Pattern: Skulker's Leather Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1467,8 +1467,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252860, 235 }, -- Pattern: Prowler's Leather Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1773,8 +1773,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252857, 225 }, -- Pattern: Mender's Leather Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1785,8 +1785,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252856, 225 }, -- Pattern: Skycaller's Leather Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1797,8 +1797,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252855, 225 }, -- Pattern: Warden's Leather Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1809,8 +1809,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252854, 225 }, -- Pattern: Skulker's Leather Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1821,8 +1821,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252853, 225 }, -- Pattern: Prowler's Leather Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2091,8 +2091,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252810, 110 }, -- Pattern: Wisdom's Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2103,8 +2103,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252809, 110 }, -- Pattern: Stormrider's Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2115,8 +2115,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252808, 110 }, -- Pattern: Totemic Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2127,8 +2127,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252807, 110 }, -- Pattern: Defender's Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2139,8 +2139,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252806, 110 }, -- Pattern: Trapper's Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2151,8 +2151,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252805, 110 }, -- Pattern: Brawler's Leather Tunic (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2493,8 +2493,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2508,8 +2508,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { type = "drop", name = "Deviate Faerie Dragon", id = 5912, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Mr. Smite", id = 646, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Oggleflint", id = 11517, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2522,8 +2522,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Bazzalan", id = 11519, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2535,8 +2535,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2548,8 +2548,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2561,8 +2561,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Gilnid", id = 1763, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2716,8 +2716,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252842, 175 }, -- Pattern: Mender's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2728,8 +2728,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252841, 175 }, -- Pattern: Skycaller's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2740,8 +2740,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252840, 175 }, -- Pattern: Skirmisher's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2752,8 +2752,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252839, 175 }, -- Pattern: Warden's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2764,8 +2764,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252838, 175 }, -- Pattern: Stalker's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2776,8 +2776,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252837, 175 }, -- Pattern: Skulker's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2788,8 +2788,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252836, 175 }, -- Pattern: Prowler's Leather Gloves (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3047,8 +3047,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252803, 100 }, -- Pattern: Wisdom's Leather Hood (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 8 creatures, not checked in game, 2027-01-01
         },
     },
@@ -3060,8 +3060,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252802, 100 }, -- Pattern: Stormrider's Leather Hood (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3074,8 +3074,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Edwin VanCleef", id = 639, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Ghamoo-ra", id = 4887, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3087,8 +3087,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Edwin VanCleef", id = 639, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3100,8 +3100,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Edwin VanCleef", id = 639, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3113,8 +3113,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Lady Sarevess", id = 4831, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3548,8 +3548,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Kam Deepfury", id = 1666, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3562,8 +3562,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Aku'mai", id = 4829, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Bazil Thredd", id = 1716, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3575,8 +3575,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Twilight Lord Kelris", id = 4832, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3589,8 +3589,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Bloodmage Thalnos", id = 4543, zone = "Scarlet Monastery - Graveyard", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Twilight Lord Kelris", id = 4832, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3604,8 +3604,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Dextren Ward", id = 1663, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Overlord Ramtusk", id = 4420, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3619,8 +3619,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Aggem Thorncurse", id = 4424, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Dextren Ward", id = 1663, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4008,8 +4008,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252852, 210 }, -- Pattern: Mender's Leather Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4020,8 +4020,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252851, 210 }, -- Pattern: Skycaller's Leather Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4032,8 +4032,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252850, 210 }, -- Pattern: Warden's Leather Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4044,8 +4044,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252849, 210 }, -- Pattern: Skulker's Leather Shoulder (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4056,8 +4056,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252848, 210 }, -- Pattern: Prowler's Leather Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4240,8 +4240,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252925, 250 }, -- Pattern: Mender's Mail Belt (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4252,8 +4252,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252924, 250 }, -- Pattern: Skirmisher's Mail Belt (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4264,8 +4264,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252923, 250 }, -- Pattern: Skycaller's Mail Belt (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4276,8 +4276,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252922, 250 }, -- Pattern: Stalker's Mail Belt (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4413,8 +4413,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252913, 235 }, -- Pattern: Mender's Mail Sabatons (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4425,8 +4425,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252912, 235 }, -- Pattern: Skirmisher's Mail Sabatons (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4437,8 +4437,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252911, 235 }, -- Pattern: Skycaller's Mail Sabatons (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4449,8 +4449,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252910, 235 }, -- Pattern: Stalker's Mail Sabatons (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4592,8 +4592,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252907, 225 }, -- Pattern: Mender's Mail Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4604,8 +4604,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252906, 225 }, -- Pattern: Skirmisher's Mail Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4616,8 +4616,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252905, 225 }, -- Pattern: Skycaller's Mail Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4628,8 +4628,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252904, 225 }, -- Pattern: Stalker's Mail Bracers (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5347,8 +5347,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252903, 210 }, -- Pattern: Mender's Mail Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5359,8 +5359,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252902, 210 }, -- Pattern: Skirmisher's Mail Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5371,8 +5371,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252901, 210 }, -- Pattern: Skycaller's Mail Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5383,8 +5383,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252900, 210 }, -- Pattern: Stalker's Mail Shoulders (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

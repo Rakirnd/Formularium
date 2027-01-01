@@ -8,6 +8,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 3569	trainer						Both	2500	Mining 165	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10097	trainer						Both	5000	Mining 175	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10098	trainer						Both	10000	Mining 230	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+14891	quest	The Spectral Chalice	4083	Blackrock Depths			Both		Mining 230	According to the user; quest and place from ForeverDB, commit 590e946; the skill from the game files	1.60.1.71619	2027-01-01
 16153	trainer						Both	20000	Mining 250	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1230161	quest	Camping 101: Mining	96046	Dun Morogh	46.7	53.9	Alliance			According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game	1.60.1.71619	2026-12-31
 1230161	quest	Camping 101: Mining	97907	Durotar	52.0	47.3	Horde			According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game	1.60.1.71619	2026-12-31

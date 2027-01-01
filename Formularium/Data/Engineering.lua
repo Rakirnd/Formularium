@@ -322,8 +322,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280325, 200 }, -- Schematic: Floppy Goggles (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -588,8 +588,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264232, 300 }, -- Schematic: Ultrasafe Rechargeable Battery (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -677,20 +677,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264217, 225 }, -- Schematic: Compact Critter Carrier (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-        },
-    },
-
-    -- Gnomish Army Knife
-    -- Reagents: 1 Mithril Casing, 1 Gold Power Core, 2 Thorium Widget. Skill thresholds: 250 to 255.
-    [1266924] = {
-        items = {
-            { 264221, 250 }, -- Schematic: Gnomish Army Knife (needs skill 250)
-        },
-        sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 6250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 6250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -710,18 +698,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     [19567] = {
         sources = {
             { type = "trainer", teachers = 4, price = 4000, requires = "Engineering 250" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-        },
-    },
-
-    -- Loot-A-Rang
-    -- Reagents: 5 Thorium Bar, 5 Greater Eternal Essence. Skill thresholds: 275 to 280.
-    [1266925] = {
-        items = {
-            { 264222, 275 }, -- Schematic: Loot-A-Rang (needs skill 275)
-        },
-        sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 6875 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 6875 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -858,8 +834,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264202, 25 }, -- Schematic: SAF-T Dynamite (needs skill 25)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -878,8 +854,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264203, 55 }, -- Schematic: SAF-T Copper Bomb (needs skill 55)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -953,8 +929,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264205, 130 }, -- Schematic: EZ-Thro Copper Bomb XL (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1412,8 +1388,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280321, 175 }, -- Schematic: Whimsical Waistwrap (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1424,8 +1400,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280322, 175 }, -- Schematic: Gizmo Girdle (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1436,8 +1412,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280323, 175 }, -- Schematic: Clanking Cord (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1541,8 +1517,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264216, 225 }, -- Schematic: Emergency Field Cloak (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1589,8 +1565,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264220, 250 }, -- Schematic: SAF-T Disposable Parachute (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1612,8 +1588,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264234, 300 }, -- Schematic: Gnomish Poultryizer (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1624,8 +1600,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264235, 300 }, -- Schematic: Ultralight Goblin Glider (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1636,8 +1612,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264237, 300 }, -- Schematic: Stealthman 52 (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 360, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1650,8 +1626,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280326, 200 }, -- Schematic: Bent Goggles (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1664,8 +1640,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280327, 200 }, -- Schematic: Stuckbutton Goggles (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1686,8 +1662,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264201, 25 }, -- Schematic: SAF-T Tabs (needs skill 25)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1738,8 +1714,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264204, 100 }, -- Schematic: EZ-Thro Wrap (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1798,8 +1774,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264206, 145 }, -- Schematic: No Slip SAF-T Padding (needs skill 145)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1850,8 +1826,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264209, 175 }, -- Schematic: SAF-T Bell (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1862,8 +1838,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 264211, 190 }, -- Schematic: EZ-Thro Fireproof Fuse (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2154,8 +2130,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 280328, 200 }, -- Schematic: Dented Goggles (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2176,8 +2152,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 285285, 85 }, -- Schematic: Satchel of Copper Bombs (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2227,8 +2203,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 285286, 165 }, -- Schematic: Satchel of Bronze Bombs (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2247,8 +2223,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 285287, 230 }, -- Schematic: Satchel of Iron Bombs (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2281,8 +2257,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 285288, 285 }, -- Schematic: Satchel of Dark Iron Bombs (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance", price = 270, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

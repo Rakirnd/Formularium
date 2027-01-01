@@ -37,3 +37,10 @@ Dimensional Ripper - Everlook SHALL be shown in the group of Goblin Engineer, ta
 #### Scenario: Ultrasafe Transporter
 - **WHEN** an engineer without a specialization opens Ultrasafe Transporter - Gadgetzan
 - **THEN** it is in the group of Gnomish Engineer, and its pin leads to Jhordy Lapforge in Tanaris
+
+### Requirement: Engineering recipes that are not in the game
+Gnomish Army Knife and Loot-A-Rang SHALL be hidden, as decided by the user: Fizzlefuse does not sell them, although the datasets say so.
+
+#### Scenario: Search
+- **WHEN** the player searches for "loot-a-rang"
+- **THEN** nothing is found under Unlearned

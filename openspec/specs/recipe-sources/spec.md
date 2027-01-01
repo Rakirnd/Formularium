@@ -20,6 +20,13 @@ A source SHALL hold the details a player needs to find it, where they apply: nam
 - **WHEN** a vendor's name and zone are known but the price is not
 - **THEN** the source is recorded with the price left empty
 
+### Requirement: Prices in a currency
+A price in another currency than money SHALL be recorded per recipe and vendor, with the currency, the amount and the origin, apart from the sources, so that an import cannot change it. It SHALL NOT be assumed for another vendor who sells the same recipe, unless the user says that it is the same.
+
+#### Scenario: Same cost for the other faction
+- **WHEN** the user has seen the cost at Apothecary Durelle, and says that Nina Surefire charges the same
+- **THEN** both sources have the cost, each with its own origin
+
 ### Requirement: Sources are faction-specific
 Every source SHALL state which faction can use it: Alliance, Horde or both. The addon SHALL only count and show sources the player's faction can use, and coverage SHALL be reported per faction.
 

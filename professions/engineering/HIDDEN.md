@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-63 recipes are in the game files, but not in the addon.
+65 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Molten Core (2)
 
@@ -84,3 +84,8 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Goblin "Boom" Box (12720), 2027-01-01
 - Goblin Radio (12722), 2027-01-01
 - Mobile Alarm (12900), 2027-01-01
+
+## Not in the game, according to the user (2)
+
+- Gnomish Army Knife (1266924), 2027-01-01
+- Loot-A-Rang (1266925), 2027-01-01

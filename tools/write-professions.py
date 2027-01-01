@@ -61,6 +61,7 @@ def incomplete(slug, name, decisions, reasons):
     for source in read_tsv(DATA / "sources" / f"{slug}.tsv"):
         if source["recipe_id"] in by_recipe:
             by_recipe[source["recipe_id"]].append(source)
+    other_prices = {(row["recipe_id"], row["vendor_id"]) for row in read_tsv(DATA / "currency-prices.tsv") if row["profession"] == slug}
     waiting = [row for row in read_tsv(DATA / "open" / f"{slug}.tsv") if row["recipe_id"] in recipes]
 
     missing, assumed, one_side, details, unchecked, total = [], [], [], [], 0, 0
@@ -82,7 +83,7 @@ def incomplete(slug, name, decisions, reasons):
             lacks = []
             if kind in ("vendor", "quest", "object") and not source["name"]:
                 lacks.append("name")
-            if kind == "vendor" and not source["price_copper"]:
+            if kind == "vendor" and not source["price_copper"] and (key, source["id"]) not in other_prices:
                 lacks.append("price")
             if kind == "trainer" and not source["name"]:
                 serves = taught.get(key)

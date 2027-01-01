@@ -23,6 +23,14 @@ role == "special" {
 }
 # The recipes that need one of them
 role == "needs" { if ($1 == slug) needs[$2] = $3; next }
+# Prices in another currency than money, by recipe and vendor
+role == "cost" {
+    if ($1 == slug) {
+        if (NF != 10 || $5 !~ /^[0-9]+$/ || $7 !~ /^[1-9][0-9]*$/) { print "ERROR: " FILENAME " line " FNR " is not a price in a currency" > "/dev/stderr"; failed = 1; exit 1 }
+        cost[$2, $3] = $7; currency[$2, $3] = $5
+    }
+    next
+}
 role == "faction" { only[$1] = $2; next }
 # The levels of most of the creatures, for widespread drops
 role == "level" { if ($1 == slug) { min_level[$2] = $3; max_level[$2] = $4 }; next }
@@ -145,6 +153,13 @@ function write_specializations(    n, spell, i, f, id, list, count) {
     print ""
 }
 
+# In copper, or in the currency that the vendor wants
+function price(id, f) {
+    if (f[2] == "vendor" && (id, f[4]) in cost)
+        return number("price", cost[id, f[4]]) number("currency", currency[id, f[4]])
+    return number("price", f[9])
+}
+
 function write_sources(id,    i, f, group_id, faction) {
     if (!(id in source)) {
         print "        -- Source: " (items[id] != "" ? "partial (we know the item that teaches it, not where to get it)" : "unknown")
@@ -157,7 +172,7 @@ function write_sources(id,    i, f, group_id, faction) {
         group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
         faction = group_id != "" && f[8] == "Both" ? "" : f[8]
         print "            { type = " quote(f[2]) text("name", f[3]) number("id", f[4]) text("zone", f[5]) \
-            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) number("price", f[9]) text("requires", f[10]) \
+            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) price(id, f) text("requires", f[10]) \
             (f[2] == "world" ? number("minLevel", min_level[id]) number("maxLevel", max_level[id]) : "") " }, -- " f[11] ", " f[13]
     }
     print "        },"

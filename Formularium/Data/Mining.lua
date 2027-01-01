@@ -202,7 +202,9 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Smelt Dark Iron
     -- Reagents: 8 Dark Iron Ore. Skill thresholds: 230 to 230.
     [14891] = {
-        -- Source: unknown
+        sources = {
+            { type = "quest", name = "The Spectral Chalice", id = 4083, zone = "Blackrock Depths", faction = "Both", requires = "Mining 230" }, -- According to the user; quest and place from ForeverDB, commit 590e946; the skill from the game files, 2027-01-01
+        },
     },
 
     -- Smelt Thorium

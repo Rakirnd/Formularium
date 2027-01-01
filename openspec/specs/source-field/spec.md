@@ -39,6 +39,13 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 - **WHEN** a recipe has a teaching item and no recorded source
 - **THEN** the field names that item and its required skill, and says that where to get it is unknown
 
+### Requirement: Price in another currency
+When a vendor wants a currency instead of money, the source SHALL show the amount with the icon and the name of that currency. If the game does not know the currency, the price SHALL be left out.
+
+#### Scenario: Merchant's Favor
+- **WHEN** Elixir of Lesser Spirit is shown to a Horde character
+- **THEN** the source of Apothecary Durelle shows a price of 45 Merchant's Favor
+
 ### Requirement: Required reputation
 When the item that a source gives asks for a reputation, the source SHALL name the faction and the standing, also for drops.
 

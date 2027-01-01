@@ -346,8 +346,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250381, 65 }, -- Recipe: Elixir of Lesser Spirit (needs skill 65)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -380,8 +380,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250376, 75 }, -- Recipe: Lesser Mageblood Elixir (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -392,8 +392,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250367, 95 }, -- Recipe: Lesser Cleric's Elixir (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -404,8 +404,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250388, 95 }, -- Recipe: Elixir of Lesser Intellect (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -446,8 +446,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250378, 120 }, -- Recipe: Lesser Arcane Elixir (needs skill 120)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -548,8 +548,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250383, 165 }, -- Recipe: Elixir of Greater Spirit (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -571,8 +571,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250377, 175 }, -- Recipe: Greater Mageblood Elixir (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -605,8 +605,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250369, 195 }, -- Recipe: Greater Cleric's Elixir (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -625,8 +625,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250371, 200 }, -- Recipe: Elixir of Greater Fortitude (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -693,8 +693,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250365, 250 }, -- Recipe: Elixir of the Phalanx (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -776,8 +776,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250364, 275 }, -- Recipe: Elixir of Cunning (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -788,8 +788,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250374, 275 }, -- Recipe: Elixir of Sages (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -800,8 +800,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250384, 275 }, -- Recipe: Elixir of the Whale (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -812,8 +812,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250386, 275 }, -- Recipe: Elixir of Ferocity (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -839,8 +839,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250373, 280 }, -- Recipe: Elixir of the Owl (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -862,8 +862,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250372, 285 }, -- Recipe: Elixir of Wicked Regeneration (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -874,8 +874,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250379, 285 }, -- Recipe: Elixir of Nature Power (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -909,8 +909,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250387, 300 }, -- Recipe: Elixir of the Grizzly (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1313,8 +1313,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250990, 130 }, -- Recipe: Mender's Potion (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1325,8 +1325,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250978, 135 }, -- Recipe: Spellblasting Potion (needs skill 135)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1337,8 +1337,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250984, 140 }, -- Recipe: Frenzy Potion (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1544,8 +1544,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250997, 245 }, -- Recipe: Dragonfire Potion (needs skill 245)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1567,8 +1567,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250995, 265 }, -- Recipe: Caustic Smog Potion (needs skill 265)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1590,8 +1590,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250994, 275 }, -- Recipe: Potion of Venomous Blood (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1602,8 +1602,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250993, 280 }, -- Recipe: Major Mender's Potion (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1614,8 +1614,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250998, 280 }, -- Recipe: Potion of Elemental Purging (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1638,8 +1638,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250981, 285 }, -- Recipe: Major Spellblasting Potion (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1661,8 +1661,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250987, 290 }, -- Recipe: Major Frenzy Potion (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

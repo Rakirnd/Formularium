@@ -138,8 +138,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249496, 210 }, -- Formula: Enchant Necklace - Strength (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -150,8 +150,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249502, 210 }, -- Formula: Enchant Necklace - Spell Power (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -162,8 +162,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249503, 210 }, -- Formula: Enchant Necklace - Healing Power (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -174,8 +174,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249504, 210 }, -- Formula: Enchant Necklace - Agility (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -186,8 +186,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249505, 210 }, -- Formula: Enchant Necklace - Deflection (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -285,8 +285,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 289560, 280 }, -- Formula: Enchant Boots - Speed (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -657,8 +657,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274401, 300 }, -- Formula: Enchant Bracer - Greater Spellpower (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -669,8 +669,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249538, 300 }, -- Formula: Enchant Bracer - Superior Intellect (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -681,8 +681,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249539, 300 }, -- Formula: Enchant Bracer - Superior Deflection (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -835,8 +835,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249510, 220 }, -- Formula: Enchant Chest - Absorption (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1056,8 +1056,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274399, 300 }, -- Formula: Enchant Cloak - Agility (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1278,8 +1278,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249536, 300 }, -- Formula: Enchant Gloves - Holy Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1291,8 +1291,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249534, 300 }, -- Formula: Enchant Gloves - Arcane Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1304,8 +1304,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274398, 300 }, -- Formula: Enchant Gloves - Superior Strength (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1316,8 +1316,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249535, 300 }, -- Formula: Enchant Gloves - Natural Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1352,8 +1352,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274393, 300 }, -- Formula: Enchant Off Hand - Wisdom (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1366,8 +1366,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249484, 140 }, -- Formula: Orb of Mystic Insight (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1378,8 +1378,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249485, 140 }, -- Formula: Orb of Souls (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1390,8 +1390,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249508, 220 }, -- Formula: Truesilver Conduit (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1402,8 +1402,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249509, 220 }, -- Formula: Twisting Essence Jar (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1453,8 +1453,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249476, 130 }, -- Formula: Mystic Mushroom (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1465,8 +1465,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249477, 130 }, -- Formula: Tenets of the Silver Hand (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1477,8 +1477,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249478, 130 }, -- Formula: Polished Driftwood Icon (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1489,8 +1489,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249493, 210 }, -- Formula: Talons of Wrath (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1501,8 +1501,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249494, 210 }, -- Formula: Libram of Invocation (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1513,8 +1513,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249495, 210 }, -- Formula: Totem of Ancestral Protection (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1587,8 +1587,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249529, 300 }, -- Formula: Idol of the Dream (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1599,8 +1599,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249530, 300 }, -- Formula: Libram of Holy Alacrity (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1611,8 +1611,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249532, 300 }, -- Formula: Totem of Thunder (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1801,8 +1801,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249482, 140 }, -- Formula: Glimmering Staff (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1813,8 +1813,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249483, 140 }, -- Formula: Soulstaff (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1825,8 +1825,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249506, 220 }, -- Formula: Radiant Staff (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1837,8 +1837,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249507, 220 }, -- Formula: Dreamstaff (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1986,8 +1986,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274394, 300 }, -- Formula: Enchant 2H Weapon - Spellblasting (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1998,8 +1998,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249525, 300 }, -- Formula: Enchant 2H Weapon - Mighty Spell Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2010,8 +2010,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249526, 300 }, -- Formula: Enchant 2H Weapon - Mighty Healing Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2119,8 +2119,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249537, 275 }, -- Formula: Brilliant Wand (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2153,8 +2153,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249479, 140 }, -- Formula: Enchant Weapon - Insight (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2165,8 +2165,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249480, 140 }, -- Formula: Enchant Weapon - Recovery (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2177,8 +2177,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249481, 140 }, -- Formula: Enchant Weapon - Revelation (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

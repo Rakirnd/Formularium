@@ -37,3 +37,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: it teaches Tranquil Mechanical Yeti.
 - [ ] **EG16. Legendary questline.** Open Moongazer's Lens.
       Expect: "Quest: Letter of Recommendation: Engineering, requires the legendary questline", without a pin.
+- [ ] **EG17. Hidden.** Search for "army knife", then for "loot-a-rang".
+      Expect: nothing under Unlearned.
