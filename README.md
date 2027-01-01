@@ -18,8 +18,8 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 
 ## Install
 
-1. Download the source code of the newest version from [Tags](https://github.com/Rakirnd/Formularium/tags) and open the zip.
-2. Copy the **inner** `Formularium` folder, the one that contains `Formularium.toc`, into `World of Warcraft\_forever_\Interface\AddOns`.
+1. Download `Formularium-<version>.zip` from the [newest release](https://github.com/Rakirnd/Formularium/releases/latest) and open it.
+2. Copy the `Formularium` folder into `World of Warcraft\_forever_\Interface\AddOns`.
 3. Restart the game, open a profession and scroll down to **Unlearned**.
 
 It works in World of Warcraft: Forever only.

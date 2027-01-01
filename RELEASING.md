@@ -15,6 +15,7 @@ Checked against CurseForge's help pages on 2027-01-01. Things marked *(unverifie
    git tag -a v1.0.0 -m "Formularium 1.0.0"
    git push origin main v1.0.0
    ```
+   Pushing the tag also creates the [GitHub release](https://github.com/Rakirnd/Formularium/releases), with the zip and the changelog entry (`.github/workflows/release.yml`). If it is missing after a few minutes, look under Actions.
 5. **Make the zip.** It is written to `dist/`, which is not in git:
    ```bash
    python tools/package.py
