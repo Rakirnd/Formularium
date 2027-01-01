@@ -43,8 +43,8 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 When the item that a source gives asks for a reputation, the source SHALL name the faction and the standing, also for drops.
 
 #### Scenario: Vendor of a faction
-- **WHEN** Transmute: Elemental Fire is shown, sold by Lokhtos Darkbargainer
-- **THEN** the source ends with "requires Thorium Brotherhood - Friendly"
+- **WHEN** Enchant Cloak - Greater Fire Resistance is shown, sold by Kania
+- **THEN** the source ends with "requires Cenarion Circle - Friendly"
 
 #### Scenario: Several teaching items
 - **WHEN** a source could give different items, and only some of them ask for a reputation

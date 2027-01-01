@@ -1154,17 +1154,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Transmute: Elemental Fire
-    -- Reagents: 1 Heart of Fire. Skill thresholds: 301 to 310.
-    [25146] = {
-        items = {
-            { 20761, 300 }, -- Recipe: Transmute Elemental Fire (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 120000, requires = "Thorium Brotherhood - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
-        },
-    },
-
     ---------- Miscellaneous ----------
 
     -- Philosopher's Stone

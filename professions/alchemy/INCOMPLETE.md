@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-174 recipes in the addon, 164 with a source. 247 of 247 sources have not been checked in game.
+173 recipes in the addon, 163 with a source. 246 of 246 sources have not been checked in game.
 
 ## Not confirmed to exist (2)
 
@@ -104,12 +104,11 @@ May be right, or the other faction's source is missing.
 - Cerulean Dye (1249630): trainers known for Horde only
 - Sulfuric Acid (1249633): trainers known for Horde only
 
-## Missing details (32)
+## Missing details (31)
 
 In the addon, but something about the source is not known.
 
 - Alchemist's Stone (17632): price (Dala Fairmaw)
-- Transmute: Elemental Fire (25146): coordinates (Lokhtos Darkbargainer)
 - Elixir of Cunning (1250777): price (Apothecary Durelle, Nina Surefire)
 - Elixir of the Phalanx (1250778): price (Apothecary Durelle, Nina Surefire)
 - Lesser Cleric's Elixir (1250780): price (Apothecary Durelle, Nina Surefire)

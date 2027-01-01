@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-215 recipes in the addon, 214 with a source. 313 of 325 sources have not been checked in game.
+212 recipes in the addon, 211 with a source. 310 of 322 sources have not been checked in game.
 
 ## No source (1)
 
@@ -114,13 +114,10 @@ May be right, or the other faction's source is missing.
 - Enchant Chest - Lesser Intellect (7776): Horde only
 - Enchanted Lute (1230643): trainers known for Horde only
 
-## Missing details (47)
+## Missing details (44)
 
 In the addon, but something about the source is not known.
 
-- Enchant Weapon - Strength (23799): coordinates (Lokhtos Darkbargainer)
-- Enchant Weapon - Mighty Spirit (23803): coordinates (Lokhtos Darkbargainer)
-- Enchant Weapon - Mighty Intellect (23804): coordinates (Lokhtos Darkbargainer)
 - Enchant Gloves - Holy Power (1213622): price (Alynsia, Beneris)
 - Enchant Gloves - Arcane Power (1213626): price (Alynsia, Beneris)
 - Enchant Off-Hand - Wisdom (1219579): price (Alynsia, Beneris)

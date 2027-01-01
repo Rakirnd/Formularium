@@ -2,7 +2,11 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-23 recipes are in the game files, but not in the addon.
+24 recipes are in the game files, but not in the addon.
+
+## Closed raid: Molten Core (1)
+
+- Transmute: Elemental Fire (25146), 2027-01-01
 
 ## Closed raid: Zul'Gurub (5)
 

@@ -17,24 +17,22 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps", each with a pin at the entrance.
 - [x] **EN6 (was F6). Kania's goods.** Visit Kania in Silithus (52.0, 39.7).
       Result: all five recipes in question are for sale, so they stay visible.
-- [ ] **EN7 (was F8). Lokhtos's goods.** Visit Lokhtos Darkbargainer in Blackrock Depths. Write down which of these are for sale,
-      also if they are greyed out or ask for a reputation: Transmute Elemental Fire (Alchemy),
-      Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect, and the two cloaks (Greater Fire Resistance and Greater Nature Resistance).
-      What is not for sale will be hidden until Molten Core opens.
+- [x] **EN7 (was F8). Lokhtos's goods.** Visit Lokhtos Darkbargainer in Blackrock Depths.
+      Result (2027-01-01): he does not seem to be in the game yet, so what only he sells is hidden until Molten Core opens.
 - [ ] **EN8 (was F7). Hidden.** Search for "brilliant wizard oil".
       Expect: nothing under Unlearned.
 - [ ] **EN9 (was E9). Open raids.** Open Enchant Weapon - Spell Power.
       Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps". The pins go to the entrances, in Mount Hyjal and Winterspring.
-- [ ] **EN10 (was F9). Reputation.** Open Enchant Weapon - Strength.
-      Expect: at the end of the source, "requires Thorium Brotherhood - Friendly".
+- [ ] **EN10 (was F9). Reputation.** Open Enchant Cloak - Greater Fire Resistance.
+      Expect: at the end of the source, "requires Cenarion Circle - Friendly".
 - [ ] **EN11. The list.** Open Enchanting with a character that lacks some of its recipes.
       Expect: Unlearned at the bottom of the list, sorted into categories. A learned recipe is not in it.
 - [ ] **EN12. Learned automatically.** Look for Enchant Bracer - Minor Deflect.
       Expect: it is not under Unlearned, because it comes with the profession. If it is there, its source says "Learned automatically".
 - [ ] **EN13. Trainer.** Open Enchant Chest - Superior Stamina.
       Expect: "Trainer: 48 silver, requires Enchanting 220", the pin leads to the nearest trainer who teaches it.
-- [ ] **EN14. Vendor.** Open Enchant Weapon - Mighty Spirit.
-      Expect: "Vendor: Lokhtos Darkbargainer, Blackrock Depths, 8 gold, requires Thorium Brotherhood - Honored", the pin leads to the entrance.
+- [ ] **EN14. Vendor.** Open Enchant Weapon - Agility.
+      Expect: "Vendor: Meilosh, Felwood, 3 gold, requires Timbermaw Hold - Honored", the pin leads there.
 - [ ] **EN15. Quest.** Open Enchant Shield - Critical Strike.
       Expect: "Quest: Dust to Dust, Mount Hyjal", the pin leads there.
 - [ ] **EN16. Object.** Open Enchant Bracer - Lesser Spirit.
@@ -43,3 +41,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Dropped by various creatures: mostly level 25 to 30", without a pin.
 - [ ] **EN18. Source not known.** Open Wisplight Lantern.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **EN19. Hidden until Molten Core opens.** Search for "mighty spirit".
+      Expect: Enchant Weapon - Mighty Spirit is not found.

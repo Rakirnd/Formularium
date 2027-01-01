@@ -2272,17 +2272,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Enchant Weapon - Strength
-    -- Reagents: 6 Large Brilliant Shard, 6 Greater Eternal Essence, 4 Illusion Dust, 2 Essence of Earth. Skill thresholds: 310 to 350.
-    [23799] = {
-        items = {
-            { 19444, 290 }, -- Formula: Enchant Weapon - Strength (needs skill 290)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 30000, requires = "Thorium Brotherhood - Friendly" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
-        },
-    },
-
     -- Enchant Weapon - Agility
     -- Reagents: 6 Large Brilliant Shard, 6 Greater Eternal Essence, 4 Illusion Dust, 2 Essence of Air. Skill thresholds: 310 to 350.
     [23800] = {
@@ -2361,28 +2350,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user, 2027-01-01
             { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user, 2027-01-01
-        },
-    },
-
-    -- Enchant Weapon - Mighty Spirit
-    -- Reagents: 10 Large Brilliant Shard, 8 Greater Eternal Essence, 15 Illusion Dust. Skill thresholds: 320 to 360.
-    [23803] = {
-        items = {
-            { 19448, 300 }, -- Formula: Enchant Weapon - Mighty Spirit (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 80000, requires = "Thorium Brotherhood - Honored" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
-        },
-    },
-
-    -- Enchant Weapon - Mighty Intellect
-    -- Reagents: 15 Large Brilliant Shard, 12 Greater Eternal Essence, 20 Illusion Dust. Skill thresholds: 320 to 360.
-    [23804] = {
-        items = {
-            { 19449, 300 }, -- Formula: Enchant Weapon - Mighty Intellect (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 100000, requires = "Thorium Brotherhood - Revered" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619, 2026-12-31
         },
     },
 

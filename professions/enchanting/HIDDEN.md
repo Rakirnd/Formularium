@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-48 recipes are in the game files, but not in the addon.
+51 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Ahn'Qiraj Temple (2)
 
@@ -18,6 +18,12 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Enchant Gloves - Healing Power (25079), 2027-01-01
 - Enchant Gloves - Shadow Power (25073), 2027-01-01
 - Enchant Gloves - Superior Agility (25080), 2027-01-01
+
+## Closed raid: Molten Core (3)
+
+- Enchant Weapon - Mighty Intellect (23804), 2027-01-01
+- Enchant Weapon - Mighty Spirit (23803), 2027-01-01
+- Enchant Weapon - Strength (23799), 2027-01-01
 
 ## Closed raid: Zul'Gurub (2)
 

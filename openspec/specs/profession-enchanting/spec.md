@@ -37,3 +37,10 @@ Enchant Cloak - Greater Fire Resistance and Enchant Cloak - Greater Nature Resis
 #### Scenario: Fire resistance
 - **WHEN** the player opens Enchant Cloak - Greater Fire Resistance
 - **THEN** the source names Kania, the price of 10 gold and Cenarion Circle - Friendly
+
+### Requirement: Recipes of Lokhtos Darkbargainer
+Recipes that only Lokhtos Darkbargainer sells SHALL be hidden until Molten Core opens, such as Enchant Weapon - Mighty Spirit. The user did not find him in the game on 2027-01-01.
+
+#### Scenario: Molten Core is closed
+- **WHEN** the player searches for "mighty spirit"
+- **THEN** Enchant Weapon - Mighty Spirit is not found under Unlearned

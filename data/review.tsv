@@ -8,6 +8,7 @@ alchemy	24365	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	24366	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	24367	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	24368	exclude	Closed raid: Zul'Gurub	2027-01-01
+alchemy	25146	exclude	Closed raid: Molten Core	2027-01-01
 alchemy	426607	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 alchemy	435969	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	435971	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -149,6 +150,9 @@ cooking	1255241	exclude	Looks unused in the game files, and not in Danpiel's For
 cooking	1270632	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 enchanting	22749	include	Obtainable, according to the user	2027-01-01
 enchanting	22750	include	Obtainable, according to the user	2027-01-01
+enchanting	23799	exclude	Closed raid: Molten Core	2027-01-01
+enchanting	23803	exclude	Closed raid: Molten Core	2027-01-01
+enchanting	23804	exclude	Closed raid: Molten Core	2027-01-01
 enchanting	25072	exclude	Closed raid: Ahn'Qiraj Temple	2027-01-01
 enchanting	25073	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
 enchanting	25074	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01

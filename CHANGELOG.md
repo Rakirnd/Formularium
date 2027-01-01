@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.1 (not released yet)
+
+### Alchemy
+
+- Transmute: Elemental Fire is hidden until Molten Core opens: Lokhtos Darkbargainer, who sells it, is not in the game yet.
+
+### Enchanting
+
+- Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect are hidden until Molten Core opens: Lokhtos Darkbargainer, who sells them, is not in the game yet.
+
 ## 1.1.0 (2027-01-01)
 
 ### All professions

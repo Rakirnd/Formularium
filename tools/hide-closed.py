@@ -33,7 +33,10 @@ FIELDS = ["profession", "recipe_id", "decision", "reason", "date"]
 KEEP = "Obtainable"
 MARK, BEFORE = "Closed raid: ", "; before: include, "
 # Vendors outside a raid who only sell once it opens, by map ID of the raid
-VENDORS = {"14921": 309}  # Rin'wosho the Trader: Zul'Gurub, according to the user, 2027-01-01
+VENDORS = {
+    "14921": 309,  # Rin'wosho the Trader: Zul'Gurub, according to the user, 2027-01-01
+    "12944": 409,  # Lokhtos Darkbargainer: Molten Core. The user did not find him in the game on 2027-01-01
+}
 RAID_BOSS = 3  # rank in ForeverDB
 NEW = 200000  # creatures and objects with a higher ID are new in Forever
 

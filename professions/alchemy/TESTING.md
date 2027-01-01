@@ -13,8 +13,8 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: it is not under Unlearned, because it comes with the profession. If it is there, its source says "Learned automatically".
 - [ ] **AL4. Trainer.** Open Elixir of Minor Strength.
       Expect: "Trainer: 50 copper, requires Alchemy 15", the pin leads to the nearest trainer who teaches it.
-- [ ] **AL5. Vendor.** Open Transmute: Elemental Fire.
-      Expect: "Vendor: Lokhtos Darkbargainer, Blackrock Depths, 12 gold, requires Thorium Brotherhood - Friendly", the pin leads to the entrance.
+- [ ] **AL5. Vendor.** Open Transmute: Water to Air.
+      Expect: "Vendor: Magnus Frostwake, Western Plaguelands, 1 gold 50 silver", the pin leads there.
 - [ ] **AL6. Quest.** Open Flask of Natural Aggression.
       Expect: "Quest: A Useful Concoction, Mount Hyjal", the pin leads there.
 - [ ] **AL7. Drop.** Open Flask of the Titans.
@@ -27,3 +27,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Dropped by various creatures: mostly level 40 to 45", without a pin.
 - [ ] **AL11. Source not known.** Open Goblin Rocket Fuel.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **AL12. Hidden until Molten Core opens.** Search for "elemental fire".
+      Expect: Transmute: Elemental Fire is not found.
