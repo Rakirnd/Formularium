@@ -2,7 +2,7 @@
 
 A codex for professions in World of Warcraft: Forever. It shows the recipes your character has not learned, and where to get them, inside the game's own professions window.
 
-**Status:** early development. All professions with recipes: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Herbalism, Leatherworking, Mining, Skinning and Tailoring. Many sources are missing or not yet checked in game: see [data/INCOMPLETE.md](data/INCOMPLETE.md).
+**Status:** see [CHANGELOG.md](CHANGELOG.md). All professions with recipes: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Herbalism, Leatherworking, Mining, Skinning and Tailoring. Many sources are missing or not yet checked in game: see [data/INCOMPLETE.md](data/INCOMPLETE.md).
 
 ## What it does
 
@@ -59,6 +59,10 @@ python tools/import-sources.py first-aid --cross-check
 ```
 
 With Claude Code, use the skills instead: `/update-recipes`, `/add-source`, `/import-sources` and `/check-coverage`.
+
+## Releasing
+
+The steps for CurseForge are in [RELEASING.md](RELEASING.md).
 
 ## License
 

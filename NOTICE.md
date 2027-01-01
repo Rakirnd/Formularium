@@ -27,7 +27,7 @@ Its authors ask for this credit:
 
 ### ForeverDB
 
-Recipe sources, prices and places that were missing, the entrances of WoW Forever's new dungeons and a few others, the list of trainers and which recipes they teach, the ranks of the professions and who teaches them, some of the recipes that need a specialization, the quests and places of the specializations, and the factions of many vendors come from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. In the data files, their origin says "ForeverDB". Changed here: only what we lacked was taken, many creatures that drop the same recipe were combined into one entry, one place was chosen for each creature, and drop chances were left out.
+Recipe sources, prices and places that were missing, the entrances of WoW Forever's new dungeons and a few others, the list of trainers and which recipes they teach, the ranks of the professions and who teaches them, some of the recipes that need a specialization, the quests and places of the specializations, the levels of creatures that drop a recipe, and the factions of many vendors come from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. In the data files, their origin says "ForeverDB". Changed here: only what we lacked was taken, many creatures that drop the same recipe were combined into one entry, one place was chosen for each creature, levels were reduced to the range of the middle half, and drop chances were only used to choose which creatures to name.
 
 ForeverDB itself is built from the work of many others, who deserve the credit for it:
 

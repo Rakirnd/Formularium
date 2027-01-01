@@ -1,6 +1,6 @@
-# Formularium 0.7.0: still to test in game
+# Formularium 1.0.0: still to test in game
 
-Sections A to C are from 0.5.0, D from 0.6.0 and E from 0.7.0. Open boxes in the older sections still count.
+Sections A to C are from 0.5.0, D from 0.6.0 and E from 0.7.0. 1.0.0 changes no code: it is 0.7.0, prepared for CurseForge. Open boxes in the older sections still count.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Before you start: restart the game once, then `/console scriptErrors 1`.
