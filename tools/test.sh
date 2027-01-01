@@ -339,21 +339,44 @@ check "keeps an apostrophe in a name" grep -q "vendor	Ann'qa	2	Durotar" "$R/data
 check "with its origin" grep -q "Ann.*Horde.*Danpiel's Forever Data, commit test" "$R/data/sources/first-aid.tsv"
 check "and nothing else" is "$(wc -l < "$R/data/sources/first-aid.tsv")" 3
 
-list() { out="$(python -I "$TOOLS/list-incomplete.py" "$@" 2>&1)"; code=$?; }
+list() { out="$(python -I "$TOOLS/write-professions.py" "$@" 2>&1)"; code=$?; }
 check "keeps what was not confirmed" grep -q "Boss.*Shadowfang Keep" "$R/data/open/first-aid.tsv"
 list
 check "lists incomplete records" ok
-incomplete="$R/data/INCOMPLETE.md"
+pages="$R/professions"
+incomplete="$pages/first-aid/INCOMPLETE.md"
 check "names a source that was not accepted" grep -q "^- Best Bandage\|^- .*(201): drop Boss, Shadowfang Keep" "$incomplete"
 check "names a recipe without a source" grep -q "^- Plain Bandage (200)" "$incomplete"
 check "names missing details" grep -q "(201): price (.*Ann" "$incomplete"
 check "leaves out excluded recipes there too" [ "$(grep -c "(202)" "$incomplete")" -eq 0 ]
-check "lists hidden recipes with the reason in their own file" is "$(grep -c "(202), " "$R/data/HIDDEN.md")" 1
+check "lists hidden recipes with the reason in their own file" is "$(grep -c "(202), " "$pages/first-aid/HIDDEN.md")" 1
+check "counts recipes, sources and hidden recipes in the overview" grep -qF "| **First Aid** | $(sed -n 's/^\([0-9]*\) recipes.*/\1/p' "$incomplete") | [$(sed -n 's/^## No source (\([0-9]*\)).*/\1/p' "$incomplete")](first-aid/INCOMPLETE.md) | [1](first-aid/HIDDEN.md) | [0](first-aid/TESTING.md)" "$pages/README.md"
 list --check
 check "knows that the list is up to date" ok
+for page in README.md first-aid/INCOMPLETE.md first-aid/HIDDEN.md first-aid/CHANGELOG.md; do
+    list
+    echo "extra" >> "$pages/$page"
+    list --check
+    check "notices that $page is out of date" says "professions/$page is out of date"
+done
+printf -- '- [ ] **FA1. Open.**\n- [x] **FA2. Done.**\n' > "$pages/first-aid/TESTING.md"
+list
+check "counts only open tests" grep -qF "[1](first-aid/TESTING.md)" "$pages/README.md"
+check "never writes the tests" is "$(wc -l < "$pages/first-aid/TESTING.md")" 2
+printf 'cooking\tCooking\t185\tCooking\t1\n' >> "$R/data/professions.tsv"
+printf '# Changelog\n\n## 2.0.0 (today)\n\n### All professions\n\n- For all.\n\n### First Aid\n\n- Bandages.\n- Both.\n\n### Cooking\n\n- Both.\n\n## 1.0.0 (before)\n\n- First.\n' > "$R/CHANGELOG.md"
+list
+check "gives a profession its own changes" is "$(grep '^##\|^- ' "$pages/first-aid/CHANGELOG.md")" $'## 2.0.0 (today)\n- Bandages.\n- Both.'
+check "and the other one its own" is "$(grep '^##\|^- ' "$pages/cooking/CHANGELOG.md")" $'## 2.0.0 (today)\n- Both.'
+check "writes a page for a profession with nothing to list" grep -q "^No recipe is" "$pages/cooking/HIDDEN.md"
+sed -i 's/^### Cooking/### Coking/' "$R/CHANGELOG.md"
 echo "extra" >> "$incomplete"
-list --check
-check "notices an outdated list" says "out of date"
+list
+check "stops at a heading that is not a profession" says "line 14: 'Coking' is not a profession"
+check "and changes nothing" is "$(tail -1 "$incomplete")" "extra"
+sed -i '$d' "$R/data/professions.tsv"
+rm "$R/CHANGELOG.md"
+list
 before="$(snapshot)"
 import
 check "summarises by faction" says "Unknown faction, drop: Boss (Shadowfang Keep)"
@@ -492,8 +515,8 @@ import
 check "stops when a field is missing" says "no field 'npcs'"
 
 echo "-- list of incomplete records"
-out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/list-incomplete.py" --check 2>&1)"; code=$?
-check "data/INCOMPLETE.md and data/HIDDEN.md are up to date" ok
+out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/write-professions.py" --check 2>&1)"; code=$?
+check "the files in professions/ are up to date" ok
 
 echo "-- license"
 check "no text of the addon is defined twice" is \

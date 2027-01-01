@@ -4,8 +4,8 @@ Checked against CurseForge's help pages on 2027-01-01. Things marked *(unverifie
 
 ## Every release
 
-1. **Test in game** with `TESTING.md`, and bring that file up to date.
-2. **Set the version** in `Formularium/Formularium.toc` (rules: "Versioning" in `CLAUDE.md`) and describe it in `CHANGELOG.md`.
+1. **Test in game** with `TESTING.md` and the `TESTING.md` of each profession that changed (see [the overview](professions/README.md)), and bring those files up to date.
+2. **Set the version** in `Formularium/Formularium.toc` (rules: "Versioning" in `CLAUDE.md`) and describe it in `CHANGELOG.md`: first `### All professions`, then `### <Profession>` for what concerns only some, written under each of them. Then run `python tools/write-professions.py`, which copies the changes to the professions.
 3. **Run the checks:**
    ```bash
    bash tools/test.sh

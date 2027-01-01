@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Writes data/INCOMPLETE.md: everything in the knowledge base that is still to be solved,
-and data/HIDDEN.md: every recipe that is hidden from the addon, and why.
+"""Writes the files of each profession in professions/<profession>/:
+  INCOMPLETE.md  everything in the knowledge base that is still to be solved
+  HIDDEN.md      every recipe that is hidden from the addon, and why
+  CHANGELOG.md   its changes by version, taken from the headings of the main CHANGELOG.md
+and the overview of all professions, professions/README.md. TESTING.md is written by hand.
 
-Usage: list-incomplete.py [--check]     (--check only says whether the files are up to date)
+Usage: write-professions.py [--check]     (--check only says whether the files are up to date)
 """
 import csv
 import os
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(os.environ.get("FORMULARIUM_ROOT", Path(__file__).resolve().parent.parent))
 DATA = ROOT / "data"
+PAGES = ROOT / "professions"
+FOR_ALL = "All professions"  # heading in the main changelog
+WRITTEN = "Written by `tools/write-professions.py`. Do not edit"
 
 
 def read_tsv(path):
@@ -22,7 +29,7 @@ def read_tsv(path):
 
 
 def section(title, note, lines):
-    return [f"### {title} ({len(lines)})", "", note, "", *(f"- {line}" for line in lines), ""] if lines else []
+    return [f"## {title} ({len(lines)})", "", note, "", *(f"- {line}" for line in lines), ""] if lines else []
 
 
 def teaching_sides(slug):
@@ -36,7 +43,8 @@ def teaching_sides(slug):
     return sides
 
 
-def profession(slug, name, decisions, reasons):
+def incomplete(slug, name, decisions, reasons):
+    """The page of incomplete records, and how many recipes the addon has and lacks a source for"""
     taught = teaching_sides(slug)
     recipes, undecided, doubtful = {}, [], []
     for row in read_tsv(DATA / "recipes" / f"{slug}.tsv"):
@@ -96,7 +104,8 @@ def profession(slug, name, decisions, reasons):
     doubtful = [f"{row['name'] or 'unnamed'} ({row['recipe_id']}): {row['flag']}"
                 + (", but has a source" if by_recipe[row["recipe_id"]] else "") for row in doubtful]
 
-    lines = [f"## {name}", "",
+    lines = [f"# {name}: incomplete records", "",
+             f"{WRITTEN}: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.", "",
              f"{len(recipes)} recipes in the addon, {len(recipes) - len(missing)} with a source. "
              f"{unchecked} of {total} sources have not been checked in game.", ""]
     lines += section("Undecided recipes", "Not in the addon until someone confirms that they exist in the game.", undecided)
@@ -114,28 +123,66 @@ def profession(slug, name, decisions, reasons):
                      [f"{row['recipe']} ({row['recipe_id']}): {row['type']} {row['name']}, {row['zone'] or 'no zone'}" for row in waiting])
     lines += section("Source for one faction only", "May be right, or the other faction's source is missing.", one_side)
     lines += section("Missing details", "In the addon, but something about the source is not known.", details)
-    return lines
+    return lines, len(recipes), len(missing)
 
 
-def hidden(review):
-    """The recipes that the addon leaves out, by profession and reason"""
-    total = sum(row["decision"] == "exclude" for row in review)
-    lines = ["# Hidden recipes", "",
-             "Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, "
-             "then run the script again.", "",
-             f"{total} recipes are in the game files, but not in the addon.", ""]
-    for profession in read_tsv(DATA / "professions.tsv"):
-        slug = profession["slug"]
-        names = {row["recipe_id"]: row["name"] for row in read_tsv(DATA / "recipes" / f"{slug}.tsv")}
-        reasons = {}
-        for row in review:
-            if row["profession"] == slug and row["decision"] == "exclude":
-                name = names.get(row["recipe_id"], "no longer in the game files") or "unnamed"
-                reasons.setdefault(row["reason"], []).append(f"- {name} ({row['recipe_id']}), {row['date']}")
-        if reasons:
-            lines += [f"## {profession['name']}", ""]
-            for reason, recipes in sorted(reasons.items()):
-                lines += [f"### {reason} ({len(recipes)})", "", *sorted(recipes), ""]
+def hidden(slug, name, review):
+    """The page of recipes that the addon leaves out, by reason, and how many there are"""
+    names = {row["recipe_id"]: row["name"] for row in read_tsv(DATA / "recipes" / f"{slug}.tsv")}
+    reasons = {}
+    for row in review:
+        if row["profession"] == slug and row["decision"] == "exclude":
+            recipe = names.get(row["recipe_id"], "no longer in the game files") or "unnamed"
+            reasons.setdefault(row["reason"], []).append(f"- {recipe} ({row['recipe_id']}), {row['date']}")
+    total = sum(map(len, reasons.values()))
+    count = "No recipe is" if not total else "1 recipe is" if total == 1 else f"{total} recipes are"
+    lines = [f"# {name}: hidden recipes", "",
+             f"{WRITTEN}: hide or show a recipe with `review-recipe.sh`, then run the script again.", "",
+             f"{count} in the game files, but not in the addon.", ""]
+    for reason, recipes in sorted(reasons.items()):
+        lines += [f"## {reason} ({len(recipes)})", "", *sorted(recipes), ""]
+    return lines, total
+
+
+def read_changelog(names):
+    """The versions of the main changelog: the title, and the lines under each heading"""
+    path, versions = ROOT / "CHANGELOG.md", []
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines() if path.exists() else [], 1):
+        if line.startswith("## "):
+            versions.append((line[3:], {}))
+            heading = FOR_ALL
+        elif line.startswith("### "):
+            heading = line[4:].strip()
+            if heading != FOR_ALL and heading not in names:
+                sys.exit(f"ERROR: CHANGELOG.md line {number}: '{heading}' is not a profession. Nothing was changed.")
+        elif versions:
+            versions[-1][1].setdefault(heading, []).append(line)
+    return versions
+
+
+def changelog(name, versions):
+    lines = [f"# {name}: changes", "",
+             f"{WRITTEN}: write a change under \"### {name}\" in [the main changelog](../../CHANGELOG.md), then run the "
+             "script again. Changes that concern all professions are only there.", ""]
+    own = [(title, "\n".join(parts[name]).strip()) for title, parts in versions if name in parts]
+    for title, text in own:
+        lines += [f"## {title}", "", text, ""]
+    return lines if own else lines + ["No changes of its own yet.", ""]
+
+
+def overview(rows):
+    lines = ["# Professions", "",
+             f"{WRITTEN}, except for the tests, which are written by hand.", "",
+             "Everything about one profession is linked here. Tests that concern the whole addon are in "
+             "[TESTING.md](../TESTING.md), and rules for all professions in [the shared specs](../openspec/specs).", "",
+             "| Profession | Recipes | Without a source | Hidden | Open tests | Changes | Rules | Data |",
+             "|---|---|---|---|---|---|---|---|"]
+    for slug, name, lua, recipes, missing, left_out, tests in rows:
+        lines.append(f"| **{name}** | {recipes} | [{missing}]({slug}/INCOMPLETE.md) | [{left_out}]({slug}/HIDDEN.md) "
+                     f"| [{tests}]({slug}/TESTING.md) | [changes]({slug}/CHANGELOG.md) "
+                     f"| [spec](../openspec/specs/profession-{slug}/spec.md) "
+                     f"| [recipes](../data/recipes/{slug}.tsv), [sources](../data/sources/{slug}.tsv), "
+                     f"[in the addon](../Formularium/Data/{lua}.lua) |")
     return lines
 
 
@@ -143,21 +190,31 @@ def main():
     review = read_tsv(DATA / "review.tsv")
     decisions = {(row["profession"], row["recipe_id"]): row["decision"] for row in review}
     reasons = {(row["profession"], row["recipe_id"]): row["reason"] for row in review}
-    lines = ["# Incomplete records", "",
-             "Written by `tools/list-incomplete.py`. Do not edit: solve an entry with `/add-source` or "
-             "`review-recipe.sh`, then run the script again.", ""]
-    for row in read_tsv(DATA / "professions.tsv"):
-        lines += profession(row["slug"], row["name"], decisions, reasons)
-    for name, content in (("INCOMPLETE.md", lines), ("HIDDEN.md", hidden(review))):
-        text = "\n".join(content).rstrip() + "\n"
-        target = DATA / name
-        if "--check" in sys.argv[1:]:
-            if not target.exists() or target.read_text(encoding="utf-8") != text:
-                sys.exit(f"ERROR: data/{name} is out of date. Run tools/list-incomplete.py.")
+    professions = read_tsv(DATA / "professions.tsv")
+    versions = read_changelog({row["name"] for row in professions})
+    pages, rows = {}, []
+    for row in professions:
+        slug, name = row["slug"], row["name"]
+        pages[f"{slug}/INCOMPLETE.md"], recipes, missing = incomplete(slug, name, decisions, reasons)
+        pages[f"{slug}/HIDDEN.md"], left_out = hidden(slug, name, review)
+        pages[f"{slug}/CHANGELOG.md"] = changelog(name, versions)
+        tests = PAGES / slug / "TESTING.md"
+        open_tests = len(re.findall(r"^- \[ \]", tests.read_text(encoding="utf-8"), re.M)) if tests.exists() else 0
+        rows.append((slug, name, row["lua_name"], recipes, missing, left_out, open_tests))
+    pages["README.md"] = overview(rows)
+    written = 0
+    for page, lines in pages.items():
+        text = "\n".join(lines).rstrip() + "\n"
+        target = PAGES / page
+        if target.exists() and target.read_text(encoding="utf-8") == text:
             continue
-        with open(target, "w", encoding="utf-8", newline="\n") as file:
-            file.write(text)
-        print(f"Wrote {target}")
+        if "--check" in sys.argv[1:]:
+            sys.exit(f"ERROR: professions/{page} is out of date. Run tools/write-professions.py.")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8", newline="\n")
+        written += 1
+    if "--check" not in sys.argv[1:]:
+        print(f"professions/: {written} of {len(pages)} files written, the others are up to date")
 
 
 if __name__ == "__main__":

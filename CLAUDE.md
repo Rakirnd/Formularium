@@ -10,6 +10,15 @@ A codex for professions in WoW Forever. The workspace rules in `D:\Dev\CLAUDE.md
 
 The list, recipe view and search are shared code. Each profession's data is its own feature (its own OpenSpec change).
 
+## One folder per profession
+
+The user wants to be able to work on one profession at a time. Everything about one is linked from `professions/README.md`.
+
+- `professions/<slug>/` holds `INCOMPLETE.md`, `HIDDEN.md` and `CHANGELOG.md`, which `tools/write-professions.py` writes together with the overview, and `TESTING.md`, which is written by hand. Run the script after every change to the data, the main changelog or the tests: `tools/test.sh` fails if a file is out of date.
+- **What is special about one profession is in its spec**, `openspec/specs/profession-<slug>/spec.md`, including the user's decisions on single recipes. Read it before working on that profession. Rules for all professions are here and in the other specs. Write each fact in one place only.
+- **A change is written once**, in the main `CHANGELOG.md`: `### All professions` first, then `### <Profession>`, and under each profession if it concerns several.
+- **Tests of one profession are in its `TESTING.md`**, numbered with its code (such as EN1), and those of the whole addon in the main one. Keep both up to date with the current version (the user's rule). Each kind of source that a profession has needs a test.
+
 ## Map pins
 
 - `SourceField.lua` shows a pin next to each source with coordinates. A click sets the game's own map pin and opens the map. APIs, tested in game by the user on 2026-12-30: `C_Map.CanSetUserWaypointOnMap`, `C_Map.SetUserWaypoint`, `UiMapPoint.CreateFromCoordinates` and `OpenWorldMap`. The map is now opened with `C_Map.OpenWorldMap` (tested in game by the user on 2026-12-31, with no errors in the map afterwards): it only sends the `WORLD_MAP_OPEN` event, so that Blizzard's own code opens the map. The global `OpenWorldMap` would run the code of the map, and of every map addon, as ours.
@@ -26,8 +35,7 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - `Ranks.lua` lists the missing ranks (Journeyman to Artisan) in a "Skills" group at the top of the Unlearned section. A rank is missing if `maxSkillLevel` of the window's profession info is below what it gives.
 - A rank is not a recipe: Blizzard's view would ask for its materials. So the row's click is replaced each time Blizzard sets up the row, Blizzard's view is emptied with `Init(nil)`, and a small view of our own is shown. Blizzard selects a recipe at every refresh of the list, so the rank is opened again right after.
 - Sources are in `data/ranks.tsv`, one line per source, and who teaches a rank is in `data/lessons.tsv` under its spell ID.
-- Expert in Cooking, First Aid and Fishing is taught by a book. For those, only the icon and the source with its pin are shown (the user's decision); the icon has the game's tooltip.
-- Artisan in the same three comes from a quest: Clamlette Surprise, Triage, and Nat Pagle, Angler Extreme (confirmed by the user on 2026-12-31).
+- For a rank that a book teaches (Expert in Cooking, First Aid and Fishing), only the icon and the source with its pin are shown (the user's decision); the icon has the game's tooltip. The books and quests are in the specs of these three.
 - ForeverDB's prices for ranks are 10% lower in some professions: a player's discount for reputation. The normal price is recorded.
 
 ## Specializations
@@ -36,7 +44,6 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - Unlearned recipes that need a specialization are in a group of their own, after Skills. Once the character has one, the others and their recipes are hidden in the list, count and search (the user's decision). A Weaponsmith still sees the three Masters until it has one of them.
 - The missing ones are listed in the Skills group, as rows like ranks.
 - `data/specializations.tsv` says which recipe needs which. `fill-gaps.py` reads it from `RequiredAbility` in `ItemSparse` (of the item that teaches it, else of what it makes), else from the trainers. **In doubt a recipe is not assigned**, because a recipe that can be learned must not be hidden. It prints those as `doubt`.
-- Goblin Rocket Boots and Goblin Mining Helmet stay in their normal category for now (the user's decision): a schematic teaches them without asking for Goblin Engineer. Inlaid Mithril Cylinder Plans is taught by trainers of both sides, so it is not assigned either.
 - `data/specialization-sources.tsv` is edited by hand. The user confirmed the quests, and who teaches the three Masters, on 2026-12-31. The skill that each one needs is not known.
 
 ## ForeverDB
@@ -56,8 +63,8 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - `data/instances.tsv` lists every dungeon and raid, and whether it is open to players (asked for by the user on 2027-01-01). On that date: 28 dungeons and 3 raids (The Barrow Deeps, Hyjal Summit, Onyxia's Lair). The six other raids of Classic are closed.
 - It is kept by hand. Recheck it after every game patch and when Blizzard announces an opening: change `status`, `opened`, `origin` and `checked`. Proof is a Blizzard announcement, the user, or player runs in ForeverDB (`dstat`), not fan sites. A line with "user" in its origin is only changed by the user.
 - The addon does not read this file, but `tools/hide-closed.py` does.
-- **Recipes that depend on a closed raid are hidden** (the user's decision on 2027-01-01): those that only drop there, and those that need a material found only there, such as Corehound Belt (Core Leather and Fiery Core from Molten Core). After a raid opens, change its status and run `python tools/hide-closed.py --record`, then `python tools/fill-gaps.py --record` (it leaves out hidden recipes, also in `data/specializations.tsv`), `generate-lua.sh` and `list-incomplete.py`: its recipes come back.
-- **A recipe that drops in an open raid stays** (the user's decision), whatever materials it needs. So does one whose line in `data/review.tsv` says "include" with a reason that starts with "Obtainable": Elemental Sharpening Stone and Enchant Weapon - Spell Power, which drop from trash in Hyjal Summit and The Barrow Deeps according to the user, although ForeverDB only lists them in Molten Core. Enchant Weapon - Healing Power comes from the same two raids, also according to the user.
+- **Recipes that depend on a closed raid are hidden** (the user's decision on 2027-01-01): those that only drop there, and those that need a material found only there, such as Corehound Belt (Core Leather and Fiery Core from Molten Core). After a raid opens, change its status and run `python tools/hide-closed.py --record`, then `python tools/fill-gaps.py --record` (it leaves out hidden recipes, also in `data/specializations.tsv`), `generate-lua.sh` and `write-professions.py`: its recipes come back.
+- **A recipe that drops in an open raid stays** (the user's decision), whatever materials it needs. So does one whose line in `data/review.tsv` says "include" with a reason that starts with "Obtainable". The three recipes so far are in the specs of Blacksmithing and Enchanting: ForeverDB lists them only in closed raids, but the user knows better.
 - A boss of a closed raid counts as being there, even if ForeverDB also lists it outside: General Rajaxx stands in Silithus too, which kept seven Ahn'Qiraj enchants visible until the user noticed (2027-01-01).
 - Rin'wosho the Trader in Stranglethorn Vale only sells his recipes once Zul'Gurub opens (according to the user, 2027-01-01). Such vendors are listed in `VENDORS` in `tools/hide-closed.py`.
 - In doubt a recipe stays visible. Major Rejuvenation Potion and Force Reactive Disk drop in Molten Core, but also from creatures that are new in Forever.
@@ -72,10 +79,10 @@ The list, recipe view and search are shared code. Each profession's data is its 
 - **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
 - Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
 - All twelve professions with recipes are supported. `data/professions.tsv` lists them with their skill lines.
-- **A recipe that only one faction can learn is hidden from the other** (the user's decision), in the list and in the search. `build-recipes.sh` reads this from `RaceMasks_0` in `SkillLineAbility` and writes `data/factions.tsv`. In build 1.60.1.71619 these are only the two versions of Faction Banner: 1229504 (Horde) and 1263425 (Alliance).
+- **A recipe that only one faction can learn is hidden from the other** (the user's decision), in the list and in the search. `build-recipes.sh` reads this from `RaceMasks_0` in `SkillLineAbility` and writes `data/factions.tsv`. In build 1.60.1.71619 this only concerns Tailoring (see its spec).
 - **Order of sources: trainer, vendor, quest, then others** (the user's decision). Within a type, those that get a pin come first.
-- **Hidden recipes are listed in `data/HIDDEN.md`** with the reason (the user's rule). The decision itself is `exclude` in `data/review.tsv`. Run `python tools/list-incomplete.py` after hiding or showing a recipe: it writes the file.
-- **Incomplete recipes go into the addon anyway** (the user's decision). What is missing or doubtful is listed in `data/INCOMPLETE.md`, to be solved later. Do not hold a change up for it. The file is written by `tools/list-incomplete.py`: run it after every data change. When a source's faction is unknown, record it as Both, with "faction unknown, assumed Both" in its origin, so that the list names it.
+- **Hidden recipes are listed in `HIDDEN.md` of their profession** with the reason (the user's rule). The decision itself is `exclude` in `data/review.tsv`. Run `python tools/write-professions.py` after hiding or showing a recipe: it writes the file.
+- **Incomplete recipes go into the addon anyway** (the user's decision). What is missing or doubtful is listed in `INCOMPLETE.md` of its profession, to be solved later. Do not hold a change up for it. The file is written by `tools/write-professions.py`: run it after every data change. When a source's faction is unknown, record it as Both, with "faction unknown, assumed Both" in its origin, so that the list names it.
 
 ## Versioning
 
@@ -101,7 +108,7 @@ Use [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`) with git tag
 
 - **Recipes in the "SEASON OF DISCOVERY" group are hidden, all of them** (the user's decision). They stay in `data/recipes/`, with `exclude` in `data/review.tsv`. None had a source. The catalogue build marks new ones as doubtful: hide those too.
 - Danpiel's data has no Fishing, Herbalism or Skinning. The game tables have three recipes for each, all in the Camping group. The Fishing and Herbalism windows show a recipe list (confirmed by the user on 2026-12-30). Skinning was not checked.
-- 353 recipes look unused in the game files. 254 of them are also missing from Danpiel's data, so they are hidden (the user's decision): `exclude` in `data/review.tsv`. One of them, Basic Campfire, was brought back because the user knows it from the game. Of the remaining 100, the 42 in the Season of Discovery group are hidden too. The others are in the addon and listed as not confirmed. Treat new doubtful recipes the same way.
+- 353 recipes look unused in the game files. 254 of them are also missing from Danpiel's data, so they are hidden (the user's decision): `exclude` in `data/review.tsv`. One of them was brought back because the user knows it from the game (see the spec of Cooking). Of the remaining 100, the 42 in the Season of Discovery group are hidden too. The others are in the addon and listed as not confirmed. Treat new doubtful recipes the same way.
 - **Only the character's own professions keep their data** (the user's decision). The game reads every data file at login, about 0.5 MB by estimate. `Data.lua` drops the others 10 seconds later (`GetProfessions`, once `C_SkillInfo.GetNumSkillLines` is above 0). A profession learned afterwards needs a `/reload`, and the addon says so when its window opens. Load-on-demand addons would avoid the first read, but need a separate addon folder per profession.
 
 ## Data sources

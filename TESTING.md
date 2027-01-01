@@ -1,6 +1,7 @@
 # Formularium 1.1.0: still to test in game
 
-Sections A to C are from 0.5.0, D from 0.6.0 and E from 0.7.0. 1.0.0 changes no code: it is 0.7.0, prepared for CurseForge. F is from 1.1.0. Open boxes in the older sections still count.
+This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Before you start: restart the game once, then `/console scriptErrors 1`.
@@ -80,8 +81,6 @@ Restart the game first: there is a new file. Use a character without a specializ
 - [x] **D5. Collapse.** Collapse a specialization group, then close and reopen the window. Expect: it stays collapsed.
 - [x] **D6. Search.** Type "smith" in Blacksmithing or "tribal" in Leatherworking. Expect: the specializations are found.
 - [x] **D7. Other profession.** Open Alchemy or Cooking. Expect: everything as before.
-- [ ] **D8. With a specialization** (another character, or later).
-      Expect: the others are gone from the groups, Skills, the count and the search. A Weaponsmith still sees the three Masters.
 - [ ] **D9. Memory.** The memory line from C, with the window open and 90 seconds after closing.
 - [ ] **D10. CPU.** The CPU line from C, at the same two moments.
 
@@ -90,27 +89,8 @@ Restart the game first: there is a new file. Use a character without a specializ
 `/reload` is enough if the game was started after the update. Use characters that have not learned the recipe.
 Ticked: confirmed by the user on 2027-01-01.
 
-Drops:
-
-- [x] **E1. Zone drop.** Open Savory Deviate Delight (Cooking) and click its pin.
-      Expect: "Zone Drop: The Barrens". The map of The Barrens opens, and a pin set earlier stays where it was.
-- [x] **E2. Many creatures.** Open Mithril Plate Shoulders (Blacksmithing).
-      Expect: "Dropped by various creatures: mostly level 45 to 56", without a pin.
-- [x] **E3. Best dropper.** Open Green Iron Shoulders (Blacksmithing).
-      Expect: Dark Iron Agent, Gnomeregan first, with a pin at the entrance. Below it "mostly level 30 to 37".
-- [x] **E4. No raid boss.** Open Radiant Belt (Blacksmithing).
-      Expect: "mostly level 50 to 58", without Onyxia and without a pin.
-- [x] **E5. Quest.** Open Smoked Desert Dumplings (Cooking) and click its pin.
-      Expect: the quest Sharing the Knowledge, and a pin at Calandrath in Silithus.
 - [x] **E6. In combat.** Click a pin. Expect: only the red "not in combat" message.
-
-Closed raids:
-
-- [ ] **E7. Hidden.** Search for "corehound" in Leatherworking, or "dark iron reaver" in Blacksmithing.
-      Expect: nothing under Unlearned.
-- [ ] **E8. Not hidden.** Search for another unlearned recipe of the same profession. Expect: it is found as before.
-- [ ] **E9. Open raids.** Open Elemental Sharpening Stone (Blacksmithing) or Enchant Weapon - Spell Power (Enchanting).
-      Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps". The pins go to the entrances, in Mount Hyjal and Winterspring.
+- [ ] **E8. Not hidden.** After a search for a hidden recipe, search for another unlearned recipe of the same profession. Expect: it is found as before.
 
 Memory and CPU, with the two lines from C:
 
@@ -121,32 +101,10 @@ Memory and CPU, with the two lines from C:
 | Window open, on a recipe | | |
 | 90 seconds after closing | | |
 
-## F. Enchanting (1.1.0)
+## F. Ranks and recipe items (1.1.0)
 
 `/reload` is enough.
 
-- [ ] **F1. Unlearned.** Open an unlearned enchant.
-      Expect: no "Optional Target: Select Item to Enchant". Source is right below the materials.
-- [ ] **F2. After a refresh.** Keep it open and get or move an item in your bags, or wait a few seconds.
-      Expect: the part does not come back.
-- [ ] **F3. Learned.** Open a learned enchant, then an unlearned one, then the learned one again.
-      Expect: the learned one still has "Optional Target", and you can choose an item and enchant it, without an error.
-- [ ] **F4. Ahn'Qiraj.** Search for "shadow power" in Enchanting.
-      Expect: Enchant Gloves - Shadow Power is not found.
-- [ ] **F5. Healing Power.** Open Enchant Weapon - Healing Power.
-      Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps", each with a pin at the entrance.
-- [x] **F6. Kania's goods.** Visit Kania in Silithus (52.0, 39.7).
-      Result: all five recipes in question are for sale, so they stay visible.
-- [ ] **F7. Rin'wosho.** Search for "mageblood" in Alchemy, or "brilliant wizard oil" in Enchanting.
-      Expect: nothing under Unlearned.
-- [ ] **F8. Lokhtos's goods.** Visit Lokhtos Darkbargainer in Blackrock Depths. Write down which of these are for sale,
-      also if they are greyed out or ask for a reputation: Transmute Elemental Fire (Alchemy),
-      Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect, and the two cloaks from F6.
-      What is not for sale will be hidden until Molten Core opens.
-- [ ] **F9. Reputation.** Open Enchant Weapon - Strength (Enchanting), Cenarion Herb Bag (Tailoring)
-      or Dawnbringer Shoulders (Blacksmithing).
-      Expect: at the end of the source, "requires Thorium Brotherhood - Friendly", "requires Cenarion Circle - Friendly"
-      or "requires Argent Dawn - Revered".
 - [ ] **F10. Level of a rank.** Click a missing rank in the Skills group that needs a level.
       Expect: "level 20" or similar, not "mostly level 20".
 - [x] **F11. Binds when picked up.** Open unlearned recipes that bind and others that do not. (The user saw no errors on 2027-01-01.)

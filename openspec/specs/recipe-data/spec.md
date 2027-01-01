@@ -126,11 +126,11 @@ Each generated data file SHALL hold the game's map ID for every zone in which on
 - **THEN** the generation stops and names the zone
 
 ### Requirement: List of hidden recipes
-Every recipe that is hidden from the addon SHALL be listed in one file of its own, by profession, with the reason and the date.
+Every recipe that is hidden from the addon SHALL be listed in the file for hidden recipes of its profession, with the reason and the date.
 
 #### Scenario: Recipe hidden by the user
 - **WHEN** the user says that Restorative Potion is not in the game yet
-- **THEN** the addon does not show it, and `data/HIDDEN.md` lists it under Alchemy with that reason
+- **THEN** the addon does not show it, and the list of hidden recipes of Alchemy names it with that reason
 
 ### Requirement: Trainers and what they teach
 Each generated data file SHALL hold the name, zone, coordinates and faction of the trainers its sources need, once per trainer, and which of them teach each recipe. The generation SHALL stop, changing nothing, when a recipe names a trainer that is not recorded.
@@ -141,7 +141,7 @@ Each generated data file SHALL hold the name, zone, coordinates and faction of t
 
 #### Scenario: Teachers not known
 - **WHEN** no trainer is recorded for a recipe that trainers teach
-- **THEN** its source stays without trainers, and `data/INCOMPLETE.md` lists it
+- **THEN** its source stays without trainers, and the list of incomplete records of its profession names it
 
 #### Scenario: Unknown trainer
 - **WHEN** a recipe names a trainer ID that is not in `data/trainers.tsv`

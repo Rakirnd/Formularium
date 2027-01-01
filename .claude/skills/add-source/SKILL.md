@@ -32,7 +32,7 @@ Run everything from the repository root in Git Bash.
 5. **Generate and confirm:**
    ```bash
    bash tools/generate-lua.sh <profession>
-   python tools/list-incomplete.py
+   python tools/write-professions.py
    ```
    Repeat to the user what was recorded and what was left empty.
 

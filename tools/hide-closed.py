@@ -14,7 +14,7 @@ Where things come from is read from ForeverDB. In doubt a recipe stays visible. 
 
 Only lines of data/review.tsv whose reason starts with "Closed raid:" are changed or removed. A recipe
 that has another decision keeps it, unless it is "include": then that is noted in the reason, and comes
-back with the recipe. Run generate-lua.sh and list-incomplete.py afterwards.
+back with the recipe. Run generate-lua.sh and write-professions.py afterwards.
 """
 import argparse
 import collections

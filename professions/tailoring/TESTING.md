@@ -1,0 +1,27 @@
+# Tailoring: to test in game
+
+Tests that concern the whole addon are in [the main list](../../TESTING.md), with how to prepare.
+Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
+"Open" means: click the recipe under Unlearned, with a character that has not learned it.
+The addon also shows coordinates after a zone, which are left out here.
+
+- [ ] **TA1 (was F9). Reputation.** Open Cenarion Herb Bag.
+      Expect: at the end of the source, "requires Cenarion Circle - Friendly".
+- [ ] **TA2. The list.** Open Tailoring with a character that lacks some of its recipes.
+      Expect: Unlearned at the bottom of the list, sorted into categories. A learned recipe is not in it.
+- [ ] **TA3. Learned automatically.** Look for Linen Cloak.
+      Expect: it is not under Unlearned, because it comes with the profession. If it is there, its source says "Learned automatically".
+- [ ] **TA4. Trainer.** Open Green Linen Shirt.
+      Expect: "Trainer: 2 silver, requires Tailoring 40", the pin leads to the nearest trainer who teaches it.
+- [ ] **TA5. Vendor.** Open Felcloth Pants.
+      Expect: "Vendor: Lorelae Wintersong, Moonglade, 1 gold 60 silver", the pin leads there.
+- [ ] **TA6. Quest.** Open Green Holiday Shirt.
+      Expect: "Quest: A Ticking Present, Ironforge", the pin leads there.
+- [ ] **TA7. Drop.** Open Ghostweave Belt.
+      Expect: "Drop: Lingering Highborne, Azshara", the pin leads there.
+- [ ] **TA8. Object.** Open Stylish Green Shirt.
+      Expect: "Found in: Large Battered Chest, Wailing Caverns", the pin leads to the entrance.
+- [ ] **TA9. Many creatures.** Open Frostweave Tunic.
+      Expect: "Dropped by various creatures: mostly level 52 to 59", without a pin.
+- [ ] **TA10. Source not known.** Open Green Woolen Robe.
+      Expect: the recipe and its materials as usual, and the source is shown as unknown.

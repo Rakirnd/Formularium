@@ -11,7 +11,7 @@ Records that come from the user are never changed. Where ForeverDB says otherwis
 starts with "ask" shows both, for the user to decide.
 
 Everything added says "ForeverDB" in its origin, and that nobody has checked it in game.
-The user approved this on 2026-12-31. Run generate-lua.sh and list-incomplete.py afterwards.
+The user approved this on 2026-12-31. Run generate-lua.sh and write-professions.py afterwards.
 """
 import argparse
 import collections

@@ -4,7 +4,7 @@
 
 A codex for professions in World of Warcraft: Forever. It shows the recipes your character has not learned, and where to get them, inside the game's own professions window.
 
-**Status:** see [CHANGELOG.md](CHANGELOG.md). All professions with recipes: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Herbalism, Leatherworking, Mining, Skinning and Tailoring. Many sources are missing or not yet checked in game: see [data/INCOMPLETE.md](data/INCOMPLETE.md).
+**Status:** see [CHANGELOG.md](CHANGELOG.md). All professions with recipes: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Herbalism, Leatherworking, Mining, Skinning and Tailoring. Many sources are missing or not yet checked in game: see [the overview of professions](professions/README.md).
 
 ## What it does
 
@@ -47,8 +47,11 @@ Is a source wrong or missing, or does something not work? [Open an issue](https:
 | `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh`, and `hide-closed.py` for closed raids |
 | `data/sources/` | Where recipes are obtained, and how we know | `add-source.sh`, `import-sources.py` after confirmation, or hand for corrections |
 | `data/open/` | Sources found in a dataset but not accepted yet, if there are any | `import-sources.py` only |
-| `data/INCOMPLETE.md` | **Everything that is still missing or doubtful** | `list-incomplete.py` only |
-| `data/HIDDEN.md` | **Every recipe hidden from the addon, and why** | `list-incomplete.py` only |
+| `professions/README.md` | **The overview of all professions**, with links to everything about each | `write-professions.py` only |
+| `professions/<profession>/INCOMPLETE.md` | Everything that is still missing or doubtful | `write-professions.py` only |
+| `professions/<profession>/HIDDEN.md` | Every recipe hidden from the addon, and why | `write-professions.py` only |
+| `professions/<profession>/CHANGELOG.md` | The changes of this profession, by version | `write-professions.py` only, from `CHANGELOG.md` |
+| `professions/<profession>/TESTING.md` | What to test in game | hand |
 | `Formularium/Data/` | **The readable overview**, and the data the addon loads | `generate-lua.sh` only |
 
 Game tables come from [wago.tools](https://wago.tools). They describe recipes but not who teaches, sells or drops them, so sources are recorded separately, each with its origin, game build and date. An unknown source stays unknown.
@@ -62,7 +65,7 @@ bash tools/fetch-db2.sh 1.60.1.71619
 bash tools/build-recipes.sh 1.60.1.71619
 bash tools/generate-lua.sh
 bash tools/check-coverage.sh
-python tools/list-incomplete.py
+python tools/write-professions.py
 bash tools/test.sh
 ```
 

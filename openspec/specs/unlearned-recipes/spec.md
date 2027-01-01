@@ -32,25 +32,6 @@ The player SHALL be able to collapse and expand the Unlearned section, and it SH
 - **WHEN** the section is collapsed and the list refreshes, for example after crafting
 - **THEN** the section stays collapsed
 
-### Requirement: Open an unlearned recipe
-Selecting an unlearned recipe SHALL show it in the game's own recipe view, with its materials and how many of each the character has. No crafting controls (Create, Create All or the amount box) SHALL be shown for it, and neither SHALL the field that selects an item to enchant.
-
-#### Scenario: Selecting an unlearned recipe
-- **WHEN** the player clicks an unlearned recipe
-- **THEN** it is highlighted in the list and shown on the right with its materials, and no crafting button is shown
-
-#### Scenario: Enchanting
-- **WHEN** the player opens an unlearned Enchanting recipe, and the view refreshes
-- **THEN** "Optional Target: Select Item to Enchant" is not shown, and the Source field is right below the materials
-
-#### Scenario: Learned enchant afterwards
-- **WHEN** the player opens a learned enchant after an unlearned one
-- **THEN** the field that selects an item to enchant is shown and works as without the addon
-
-#### Scenario: List refreshes while it is open
-- **WHEN** the list refreshes while an unlearned recipe is shown
-- **THEN** the same recipe stays shown and highlighted
-
 ### Requirement: Learning a recipe
 When the character learns a recipe, it SHALL leave the Unlearned section without a reload.
 
@@ -120,17 +101,6 @@ The addon SHALL do no work while the professions window is closed, and SHALL giv
 - **WHEN** the window is closed and opened again within a minute
 - **THEN** the recipe data is not built again
 
-### Requirement: Supported professions
-The addon SHALL support First Aid, Cooking and, if its window has a recipe list, Fishing. Each profession SHALL have its own data, and only the open profession's data SHALL be loaded.
-
-#### Scenario: Cooking window
-- **WHEN** the player opens Cooking
-- **THEN** the Unlearned section lists the Cooking recipes the character lacks, and search and the Source field work as for First Aid
-
-#### Scenario: Switching professions
-- **WHEN** the player switches from Cooking to First Aid
-- **THEN** the section shows only First Aid recipes, and the Cooking data is released
-
 ### Requirement: Every profession with recipes
 The addon SHALL have recipe data for every profession that has recipes in the game files, and SHALL release a profession's data when its window closes or another profession opens.
 
@@ -189,3 +159,14 @@ Once the character has a specialization of the profession, the recipes of those 
 #### Scenario: Specialization learned
 - **WHEN** the character learns a specialization and the window refreshes or is opened again
 - **THEN** the recipes of the others are gone
+
+### Requirement: View of an unlearned recipe
+Selecting an unlearned recipe SHALL show it in the game's own recipe view, with its materials and how many of each the character has. No crafting controls (Create, Create All or the amount box) SHALL be shown for it.
+
+#### Scenario: Selecting an unlearned recipe
+- **WHEN** the player clicks an unlearned recipe
+- **THEN** it is highlighted in the list and shown on the right with its materials, and no crafting button is shown
+
+#### Scenario: List refreshes while it is open
+- **WHEN** the list refreshes while an unlearned recipe is shown
+- **THEN** the same recipe stays shown and highlighted

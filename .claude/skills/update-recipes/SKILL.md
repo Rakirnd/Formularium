@@ -28,7 +28,7 @@ Run everything from the repository root in Git Bash.
 4. **Generate the addon data and test:**
    ```bash
    bash tools/generate-lua.sh
-   python tools/list-incomplete.py
+   python tools/write-professions.py
    bash tools/test.sh
    ```
 5. **Finish** with the build, the counts, anything undecided, and the next step: `/reload` in game, then `/formularium`.

@@ -2,12 +2,21 @@
 
 ## 1.1.0 (2027-01-01)
 
-- Enchanting: "Optional Target: Select Item to Enchant" is no longer shown for recipes you have not learned.
-- Seven enchants that only drop in Ahn'Qiraj, such as Enchant Gloves - Shadow Power, are hidden until it opens.
-- Recipes sold by Rin'wosho the Trader are hidden until Zul'Gurub opens.
+### All professions
+
 - Recipe items that bind when picked up now say so: other players cannot sell those on the auction house.
 - Every source that needs a reputation names the faction and the standing, such as "requires Argent Dawn - Honored". Nine recipes did not show it before.
 - Fixed: the level that a skill rank needs was shown as "mostly level 20" instead of "level 20".
+
+### Alchemy
+
+- Recipes sold by Rin'wosho the Trader are hidden until Zul'Gurub opens.
+
+### Enchanting
+
+- "Optional Target: Select Item to Enchant" is no longer shown for recipes you have not learned.
+- Seven enchants that only drop in Ahn'Qiraj, such as Enchant Gloves - Shadow Power, are hidden until it opens.
+- Recipes sold by Rin'wosho the Trader are hidden until Zul'Gurub opens.
 - Enchant Weapon - Healing Power: drops in Hyjal Summit and The Barrow Deeps.
 
 ## 1.0.0 (2027-01-01)

@@ -1,0 +1,355 @@
+# Leatherworking: incomplete records
+
+Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
+
+494 recipes in the addon, 490 with a source. 716 of 716 sources have not been checked in game.
+
+## Not confirmed to exist (11)
+
+In the addon, but the game files suggest that they may be unused.
+
+- Onyxia Scale Cloak (19093): teaching item looks unused
+- Onyxia Scale Breastplate (19106): teaching item looks unused
+- Dreamscale Breastplate (24703): teaching item looks unused, but has a source
+- Spitfire Bracers (24846): teaching item looks unused, but has a source
+- Spitfire Gauntlets (24847): teaching item looks unused, but has a source
+- Spitfire Breastplate (24848): teaching item looks unused, but has a source
+- Sandstalker Bracers (24849): teaching item looks unused, but has a source
+- Sandstalker Gauntlets (24850): teaching item looks unused, but has a source
+- Sandstalker Breastplate (24851): teaching item looks unused, but has a source
+- Bramblewood Boots (28473): teaching item looks unused, but has a source
+- Bramblewood Belt (28474): teaching item looks unused, but has a source
+
+## No source (4)
+
+The addon says that the source is unknown.
+
+- Onyxia Scale Cloak (19093)
+- Onyxia Scale Breastplate (19106)
+- Gordok Ogre Suit (22815)
+- Drums of Glory (1277783), taught by Pattern: Drums of Glory
+
+## Faction assumed (175)
+
+In the addon for both factions, because the real one is not known.
+
+- Dark Leather Shoulders (3769): object Large Iron Bound Chest
+- Dark Leather Shoulders (3769): object Large Solid Chest
+- Guardian Armor (3773): object Solid Chest
+- Murloc Scale Belt (6702): drop Theramore Marine
+- Murloc Scale Breastplate (6703): drop Defias Pirate
+- Fine Leather Pants (7133): drop Bloodhound Runt
+- Fine Leather Pants (7133): drop Haggard Refugee
+- Fine Leather Pants (7133): drop Taragaman the Hungerer
+- Fine Leather Pants (7133): world
+- Deviate Scale Belt (7955): quest Deviate Eradication
+- Black Whelp Cloak (9070): drop Redridge Mongrel
+- Herbalist's Gloves (9146): drop Shadethicket Raincaller
+- Pilferer's Gloves (9148): drop Caverndeep Invader
+- Heavy Earthen Gloves (9149): drop Torn Fin Muckdweller
+- Green Whelp Armor (9197): drop Fallen Mage
+- Comfortable Leather Hat (10490): object Half-Buried Bottle
+- Tough Scorpid Breastplate (10525): drop Wastewander Bandit
+- Tough Scorpid Bracers (10533): drop Wastewander Shadow Mage
+- Tough Scorpid Gloves (10542): drop Wastewander Thief
+- Nightscape Cloak (10550): drop Bristleback Nomad
+- Tough Scorpid Boots (10554): drop Wastewander Rogue
+- Tough Scorpid Shoulders (10564): drop Wastewander Assassin
+- Tough Scorpid Leggings (10568): drop Wastewander Rogue
+- Tough Scorpid Helm (10570): drop Wastewander Assassin
+- Green Dragonscale Breastplate (19050): drop Atal'ai Witch Doctor
+- Heavy Scorpid Vest (19051): drop Portal Seeker
+- Heavy Scorpid Vest (19051): drop Shadowsworn Thug
+- Wicked Leather Bracers (19052): drop Legashi Rogue
+- Red Dragonscale Breastplate (19054): drop General Drakkisath
+- Volcanic Leggings (19059): drop Firegut Brute
+- Green Dragonscale Leggings (19060): drop Sunken Temple
+- Heavy Scorpid Gauntlets (19064): drop Blackrock Soldier
+- Runic Leather Bracers (19065): drop Jaedenar Cultist
+- Warbear Harness (19068): vendor Meilosh
+- Wicked Leather Headband (19071): drop Jadefire Trickster
+- Frostsaber Leggings (19074): drop Winterfall Den Watcher
+- Heavy Scorpid Leggings (19075): drop Blackrock Slayer
+- Volcanic Breastplate (19076): drop Lower Blackrock Spire
+- Living Leggings (19078): drop Deadwood Shaman
+- Stormshroud Armor (19079): drop Arkkoran Oracle
+- Warbear Woolies (19080): vendor Meilosh
+- Black Dragonscale Breastplate (19085): drop Hurley Blackbreath
+- Ironfeather Breastplate (19086): drop Vilebranch Hideskinner
+- Frostsaber Gloves (19087): drop Winterfall Totemic
+- Blue Dragonscale Shoulders (19089): drop Cliff Breaker
+- Stormshroud Shoulders (19090): drop Son of Arkkoroc
+- Runic Leather Pants (19091): drop Frost Elemental
+- Runic Leather Pants (19091): drop Shardtooth Mauler
+- Runic Leather Pants (19091): drop War Master Voone
+- Runic Leather Pants (19091): world
+- Wicked Leather Belt (19092): drop Stratholme (Main Gate)
+- Wicked Leather Belt (19092): drop Stratholme (Service Gate)
+- Black Dragonscale Shoulders (19094): drop Blackrock Depths
+- Living Breastplate (19095): drop Decaying Horror
+- Devilsaur Leggings (19097): drop Cloned Ooze
+- Devilsaur Leggings (19097): drop Glutinous Ooze
+- Devilsaur Leggings (19097): drop Muculent Ooze
+- Devilsaur Leggings (19097): drop Primal Ooze
+- Wicked Leather Armor (19098): drop Scholomance
+- Heavy Scorpid Shoulders (19100): drop Blackrock Battlemaster
+- Volcanic Shoulders (19101): drop Lower Blackrock Spire
+- Runic Leather Armor (19102): drop Scholomance
+- Runic Leather Shoulders (19103): drop Stratholme (Main Gate)
+- Runic Leather Shoulders (19103): drop Stratholme (Service Gate)
+- Frostsaber Tunic (19104): drop Winterfall Ursa
+- Black Dragonscale Leggings (19107): drop Blackrock Depths
+- Gloves of the Greatfather (21943): drop Southsea Freebooter
+- Gloves of the Greatfather (21943): quest A Ticking Present
+- Girdle of Insight (22921): drop Knot Thimblejack
+- Mongoose Boots (22922): drop Knot Thimblejack
+- Swift Flight Bracers (22923): drop Knot Thimblejack
+- Chromatic Cloak (22926): drop Knot Thimblejack
+- Hide of the Wild (22927): drop Knot Thimblejack
+- Shifting Cloak (22928): drop Knot Thimblejack
+- Heavy Timbermaw Belt (23628): vendor Meilosh
+- Heavy Timbermaw Boots (23629): vendor Meilosh
+- Might of the Timbermaw (23703): vendor Meilosh
+- Timbermaw Brawlers (23704): vendor Meilosh
+- Black Whelp Tunic (24940): drop Black Dragon Whelp
+- Stormshroud Gloves (26279): drop Princess Tempestria
+- Stormshroud Gloves (26279): drop The Windreaver
+- Pristine Scorpid Leggings (1254967): drop Scholomance
+- Black Dragonscale Helm (1254968): drop Upper Blackrock Spire
+- Red Dragonscale Leggings (1254970): drop Stratholme (Main Gate)
+- Red Dragonscale Leggings (1254970): drop Stratholme (Service Gate)
+- Charged Scorpid Boots (1254971): drop Deadwind Ogre Mage
+- Supple Scorpid Sabatons (1254972): drop Plaguehound
+- Charged Scorpid Leggings (1254973): drop Unliving Mossflayer
+- Charged Scorpid Vest (1254975): drop Spitelash Siren
+- Supple Scorpid Helm (1254976): drop Shadowsworn Adept
+- Charged Scorpid Gauntlets (1254977): drop Skeletal Sorcerer
+- Supple Scorpid Belt (1254978): drop Blood Elf Defender
+- Supple Scorpid Belt (1254978): drop Blood Elf Reclaimer
+- Supple Scorpid Belt (1254978): drop Blood Elf Surveyor
+- Heavy Scorpid Boots (1254979): drop Shadowsworn Cultist
+- Charged Scorpid Bracers (1254980): drop Tar Creeper
+- Supple Scorpid Shoulders (1254981): drop Jaedenar Adept
+- Stalker's Mail Gauntlets (1254989): drop Rotgrip
+- Charged Scorpid Shoulders (1254990): drop Swamp Talker
+- Supple Scorpid Bracers (1254991): drop Groddoc Thunderer
+- Charged Scorpid Helm (1254992): drop Incendosaur
+- Supple Scorpid Leggings (1254993): drop Ravasaur
+- Charged Scorpid Belt (1254998): drop Rage Scar Yeti
+- Supple Scorpid Boots (1254999): drop Dunemaul Ogre
+- Ironfeather Leggings (1255012): drop Firebrand Invoker
+- Warbear Helm (1255013): drop Eldreth Seether
+- Timbermaw Tunic (1255014): drop Blackmaw Hold
+- Dawn Armor (1255015): drop Gordok Ogre-Mage
+- Living Crown (1255016): drop Warpwood Treant
+- Blue Suede Hat (1255017): drop Winterfall Den Watcher
+- Tooled Leather Pants (1255018): drop Sky Shadow
+- Blue Suede Bracers (1255019): drop Blackrock Soldier
+- Tooled Leather Epaulets (1255020): drop Flamekin Sprite
+- Blue Suede Belt (1255021): drop Spitelash Battlemaster
+- Tooled Leather Bracers (1255022): drop Putrid Gargoyle
+- Wicked Leather Shoulders (1255023): drop Scourge Soldier
+- Blue Suede Armor (1255024): drop Shadowsworn Thug
+- Blue Suede Armor (1255024): quest Leather Technique
+- Tooled Leather Crown (1255025): drop Scorching Elemental
+- Blue Suede Shoulders (1255026): drop Scarlet Hunter
+- Tooled Leather Gauntlets (1255027): drop Carrion Vulture
+- Wicked Leather Boots (1255028): drop Entropic Beast
+- Blue Suede Pants (1255029): drop Primal Ooze
+- Mender's Leather Gauntlets (1255036): drop Hukku
+- Skycaller's Leather Gauntlets (1255037): drop Archaedas
+- Skulker's Leather Gauntlets (1255039): drop Hukku
+- Blue Suede Gloves (1255041): drop Deadwood Warrior
+- Tooled Leather Boots (1255042): drop Deadwood Shaman
+- Blue Suede Shoes (1255048): drop Dark Iron Taskmaster
+- Tooled Leather Belt (1255049): drop Highborne Apparition
+- Prowler's Leather Shoes (1255064): drop Ancient Stone Keeper
+- Mystic Thick Armor Kit (1255074): quest Leather Technique
+- Mystic Thick Armor Kit (1255074): vendor Gorhak
+- Wisdom's Leather Leggings (1255082): drop Blackfathom Deeps
+- Wisdom's Leather Leggings (1255082): drop Kam Deepfury
+- Stormrider's Leather Kilt (1255083): drop Aku'mai
+- Stormrider's Leather Kilt (1255083): drop Bazil Thredd
+- Totemic Leather Leggings (1255084): drop Twilight Lord Kelris
+- Defender's Leather Kilt (1255085): drop Bloodmage Thalnos
+- Defender's Leather Kilt (1255085): drop Twilight Lord Kelris
+- Trapper's Leather Legguards (1255086): drop Blackfathom Deeps
+- Trapper's Leather Legguards (1255086): drop Dextren Ward
+- Trapper's Leather Legguards (1255086): drop Overlord Ramtusk
+- Brawler's Leather Legguards (1255087): drop Blackfathom Deeps
+- Brawler's Leather Legguards (1255087): drop Aggem Thorncurse
+- Brawler's Leather Legguards (1255087): drop Dextren Ward
+- Brawler's Leather Helm (1255093): drop Interrogator Vishas
+- Hillman's Leather Boots (1255103): drop Shadowhorn Stag
+- Totemic Leather Hood (1255106): drop Edwin VanCleef
+- Totemic Leather Hood (1255106): drop Ghamoo-ra
+- Defender's Leather Hood (1255107): drop Edwin VanCleef
+- Trapper's Leather Hood (1255108): drop Edwin VanCleef
+- Brawler's Leather Hood (1255109): drop Lady Sarevess
+- Totemic Leather Pants (1255112): drop Odo the Blindwatcher
+- Wisdom's Leather Gloves (1255125): drop Deadmines
+- Wisdom's Leather Gloves (1255125): drop Ragefire Chasm
+- Stormrider's Leather Gloves (1255126): drop Deviate Faerie Dragon
+- Stormrider's Leather Gloves (1255126): drop Mr. Smite
+- Stormrider's Leather Gloves (1255126): drop Oggleflint
+- Totemic Leather Gloves (1255127): drop Deadmines
+- Totemic Leather Gloves (1255127): drop Bazzalan
+- Defender's Leather Gloves (1255128): drop Deadmines
+- Trapper's Leather Gloves (1255129): drop Deadmines
+- Brawler's Leather Gloves (1255130): drop Gilnid
+- Tanning Rack (1263031): drop Razorclaw the Butcher
+- Sewing Machine (1263079): drop Vectus
+- Centaur Hoofwarmers (1294289): vendor Gorhak
+- Elderwild Waistcord (1306526): drop Fel Imp
+- Outlaw's Collar (1306527): drop Deepscar Brute
+- Outlaw's Collar (1306527): drop Druid of the Talon
+- Outlaw's Collar (1306527): drop Frost Elemental
+- Tranquil Wristguards (1306530): drop Blackmaw Augur
+- Tranquil Wristguards (1306530): drop Blackmaw Shaman
+- Tranquil Wristguards (1306530): drop Frost Elemental
+- Tranquil Wristguards (1306530): drop Fungal Abomination
+
+## Source for one faction only (13)
+
+May be right, or the other faction's source is missing.
+
+- Raptor Hide Harness (4096): Horde only
+- Raptor Hide Belt (4097): Alliance only
+- Kodo Hide Bag (5244): Horde only
+- Moonglow Vest (8322): Alliance only
+- Red Whelp Gloves (9072): Alliance only
+- Cloudy Gustwoven Hood (1301528): Horde only
+- Cloudy Gustwoven Spaulders (1301529): Horde only
+- Cloudy Windraveled Cover (1301530): Horde only
+- Cloudy Windraveled Drapes (1301531): Horde only
+- Azure Gustwoven Hood (1301536): Alliance only
+- Azure Gustwoven Spaulders (1301537): Alliance only
+- Azure Windraveled Cover (1301538): Alliance only
+- Azure Windraveled Drapes (1301539): Alliance only
+
+## Missing details (122)
+
+In the addon, but something about the source is not known.
+
+- Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
+- Mystic Rugged Armor Kit (1254966): price (Daniel Stitchsong, Pawani)
+- Mender's Mail Belt (1254982): price (Daniel Stitchsong, Pawani)
+- Skirmisher's Mail Belt (1254983): price (Daniel Stitchsong, Pawani)
+- Skycaller's Mail Belt (1254984): price (Daniel Stitchsong, Pawani)
+- Stalker's Mail Belt (1254985): price (Daniel Stitchsong, Pawani)
+- Mender's Mail Sabatons (1254994): price (Daniel Stitchsong, Pawani)
+- Skirmisher's Mail Sabatons (1254995): price (Daniel Stitchsong, Pawani)
+- Skycaller's Mail Sabatons (1254996): price (Daniel Stitchsong, Pawani)
+- Stalker's Mail Sabatons (1254997): price (Daniel Stitchsong, Pawani)
+- Mender's Mail Bracers (1255000): price (Daniel Stitchsong, Pawani)
+- Skirmisher's Mail Bracers (1255001): price (Daniel Stitchsong, Pawani)
+- Skycaller's Mail Bracers (1255002): price (Daniel Stitchsong, Pawani)
+- Stalker's Mail Bracers (1255003): price (Daniel Stitchsong, Pawani)
+- Mender's Mail Shoulders (1255004): price (Daniel Stitchsong, Pawani)
+- Skirmisher's Mail Shoulders (1255005): price (Daniel Stitchsong, Pawani)
+- Skycaller's Mail Shoulders (1255006): price (Daniel Stitchsong, Pawani)
+- Stalker's Mail Shoulders (1255007): price (Daniel Stitchsong, Pawani)
+- Mender's Leather Waistguard (1255031): price (Daniel Stitchsong, Pawani)
+- Skycaller's Leather Waistguard (1255032): price (Daniel Stitchsong, Pawani)
+- Warden's Leather Waistguard (1255033): price (Daniel Stitchsong, Pawani)
+- Skulker's Leather Waistguard (1255034): price (Daniel Stitchsong, Pawani)
+- Prowler's Leather Waistguard (1255035): price (Daniel Stitchsong, Pawani)
+- Mender's Leather Boots (1255043): price (Daniel Stitchsong, Pawani)
+- Skycaller's Leather Boots (1255044): price (Daniel Stitchsong, Pawani)
+- Warden's Leather Boots (1255045): price (Daniel Stitchsong, Pawani)
+- Skulker's Leather Boots (1255046): price (Daniel Stitchsong, Pawani)
+- Prowler's Leather Boots (1255047): price (Daniel Stitchsong, Pawani)
+- Mender's Leather Bracers (1255050): price (Daniel Stitchsong, Pawani)
+- Skycaller's Leather Bracers (1255051): price (Daniel Stitchsong, Pawani)
+- Warden's Leather Bracers (1255052): price (Daniel Stitchsong, Pawani)
+- Skulker's Leather Bracers (1255053): price (Daniel Stitchsong, Pawani)
+- Prowler's Leather Bracers (1255054): price (Daniel Stitchsong, Pawani)
+- Mender's Leather Shoulders (1255055): price (Daniel Stitchsong, Pawani)
+- Skycaller's Leather Shoulders (1255056): price (Daniel Stitchsong, Pawani)
+- Warden's Leather Shoulders (1255057): price (Daniel Stitchsong, Pawani)
+- Skulker's Leather Shoulders (1255058): price (Daniel Stitchsong, Pawani)
+- Prowler's Leather Shoulders (1255059): price (Daniel Stitchsong, Pawani)
+- Mender's Leather Gloves (1255065): price (Daniel Stitchsong, Pawani)
+- Skycaller's Leather Gloves (1255066): price (Daniel Stitchsong, Pawani)
+- Skirmisher's Leather Gloves (1255067): price (Daniel Stitchsong, Pawani)
+- Warden's Leather Gloves (1255068): price (Daniel Stitchsong, Pawani)
+- Stalker's Leather Gloves (1255069): price (Daniel Stitchsong, Pawani)
+- Skulker's Leather Gloves (1255070): price (Daniel Stitchsong, Pawani)
+- Prowler's Leather Gloves (1255071): price (Daniel Stitchsong, Pawani)
+- Forceful Thick Armor Kit (1255073): price (Daniel Stitchsong, Pawani)
+- Mystic Thick Armor Kit (1255074): price (Gorhak, Molkar)
+- Wisdom's Leather Leggings (1255082): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Kilt (1255083): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Leggings (1255084): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Kilt (1255085): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Legguards (1255086): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Legguards (1255087): price (Daniel Stitchsong, Pawani)
+- Wisdom's Leather Tunic (1255097): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Tunic (1255098): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Tunic (1255099): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Tunic (1255100): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Tunic (1255101): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Tunic (1255102): price (Daniel Stitchsong, Pawani)
+- Wisdom's Leather Hood (1255104): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Hood (1255105): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Hood (1255106): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Hood (1255107): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Hood (1255108): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Hood (1255109): price (Daniel Stitchsong, Pawani)
+- Wisdom's Leather Boots (1255116): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Boots (1255117): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Boots (1255118): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Boots (1255119): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Boots (1255120): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Boots (1255121): price (Daniel Stitchsong, Pawani)
+- Wisdom's Leather Gloves (1255125): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Gloves (1255126): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Gloves (1255127): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Gloves (1255128): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Gloves (1255129): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Gloves (1255130): price (Daniel Stitchsong, Pawani)
+- Wisdom's Leather Belt (1255137): price (Daniel Stitchsong, Pawani)
+- Stormrider's Leather Belt (1255138): price (Daniel Stitchsong, Pawani)
+- Totemic Leather Belt (1255139): price (Daniel Stitchsong, Pawani)
+- Defender's Leather Belt (1255140): price (Daniel Stitchsong, Pawani)
+- Trapper's Leather Belt (1255141): price (Daniel Stitchsong, Pawani)
+- Brawler's Leather Belt (1255142): price (Daniel Stitchsong, Pawani)
+- Grovekeeper Trousers (1292920): price (Aisarra Nightmeadow)
+- Grovekeeper Grips (1292921): price (Aisarra Nightmeadow)
+- Grovekeeper Shoulderpads (1292923): price (Aisarra Nightmeadow)
+- Grovekeeper Stompers (1292924): price (Aisarra Nightmeadow)
+- Grovekeeper Kilt (1292925): price (Aisarra Nightmeadow)
+- Grovekeeper Mitts (1292926): price (Aisarra Nightmeadow)
+- Grovekeeper Mantle (1292927): price (Aisarra Nightmeadow)
+- Grovekeeper Sandals (1292928): price (Aisarra Nightmeadow)
+- Grovekeeper Legguards (1292929): price (Aisarra Nightmeadow)
+- Grovekeeper Handguards (1292930): price (Aisarra Nightmeadow)
+- Grovekeeper Pauldrons (1292931): price (Aisarra Nightmeadow)
+- Grovekeeper Boots (1292932): price (Aisarra Nightmeadow)
+- Grovekeeper Leggings (1292933): price (Aisarra Nightmeadow)
+- Grovekeeper Gauntlets (1292934): price (Aisarra Nightmeadow)
+- Grovekeeper Spaulders (1292935): price (Aisarra Nightmeadow)
+- Grovekeeper Treads (1292936): price (Aisarra Nightmeadow)
+- Wildstalker's Legguards (1292937): price (Aisarra Nightmeadow)
+- Wildstalker's Gauntlets (1292938): price (Aisarra Nightmeadow)
+- Wildstalker's Spaulders (1292939): price (Aisarra Nightmeadow)
+- Wildstalker's Greaves (1292940): price (Aisarra Nightmeadow)
+- Grimstitch Pants (1292965): price (Aisarra Nightmeadow)
+- Grimstitch Gloves (1292966): price (Aisarra Nightmeadow)
+- Grimstitch Spaulders (1292967): price (Aisarra Nightmeadow)
+- Grimstitch Boots (1292968): price (Aisarra Nightmeadow)
+- Spiritcaller Leggings (1292969): price (Aisarra Nightmeadow)
+- Spiritcaller Grips (1292970): price (Aisarra Nightmeadow)
+- Spiritcaller Spaulders (1292971): price (Aisarra Nightmeadow)
+- Spiritcaller Treads (1292972): price (Aisarra Nightmeadow)
+- Spiritcaller Pants (1292973): price (Aisarra Nightmeadow)
+- Spiritcaller Gauntlets (1292974): price (Aisarra Nightmeadow)
+- Spiritcaller Epaulets (1292975): price (Aisarra Nightmeadow)
+- Spiritcaller Greaves (1292976): price (Aisarra Nightmeadow)
+- Centaur Hoofwarmers (1294289): price (Gorhak, Molkar)
+- Spiritcaller Kilt (1299914): price (Aisarra Nightmeadow)
+- Spiritcaller Gloves (1299915): price (Aisarra Nightmeadow)
+- Spiritcaller Mantle (1299916): price (Aisarra Nightmeadow)
+- Spiritcaller Boots (1299917): price (Aisarra Nightmeadow)
+- Outlaw's Collar (1306527): zone and coordinates (Deepscar Brute, Frost Elemental)
+- Tranquil Wristguards (1306530): zone and coordinates (Blackmaw Augur, Blackmaw Shaman, Frost Elemental, Fungal Abomination)

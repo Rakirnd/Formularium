@@ -21,14 +21,14 @@ Run everything from the repository root in Git Bash. The profession must already
    ```bash
    python tools/import-sources.py <profession> --record
    bash tools/generate-lua.sh <profession>
-   python tools/list-incomplete.py
+   python tools/write-professions.py
    bash tools/check-coverage.sh <profession>
    bash tools/test.sh
    ```
 4. **Fill the remaining gaps** from ForeverDB, for all professions at once. The user approved this on 2026-12-31. It never replaces a fact, and marks everything as not checked in game:
    ```bash
    python tools/fill-gaps.py            # shows what it would add
-   python tools/fill-gaps.py --record   # then generate-lua.sh, list-incomplete.py and test.sh
+   python tools/fill-gaps.py --record   # then generate-lua.sh, write-professions.py and test.sh
    ```
    Look at the `compared` and `differs` lines first: many differences mean that the format changed. When the user corrects a record, use `/add-source` with their evidence.
 5. **Finish** with the new coverage per faction, and what is still missing.
