@@ -24,6 +24,7 @@ Run everything from the repository root in Git Bash.
        --name "<npc>" --id <npc id> --zone "<zone>" --x <x> --y <y> --price <copper> --requires "<requirement>"
    ```
    - Types: `trainer`, `vendor`, `drop` (a creature, or a dungeon as the zone), `zone` (many creatures, all in one zone: give only the zone), `world` (many creatures in several zones, no name), `object` (such as a chest), `quest`, `automatic` (known without learning it), `other`.
+   - If it is only there during an event, give the event as `--requires`, named as in the game, for example "Feast of Winter Veil".
    - Price is in copper: 1 gold = 10000, 1 silver = 100.
    - Never replace a record that came from the user because another source disagrees. Ask them first. The origin of what they tell you must contain "user": the scripts protect it by that word.
    - `--origin` says how we know, for example "Seen in game by the user" or "Wowhead, looked up by the user". No personal or character names.

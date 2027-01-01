@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-69 recipes are in the game files, but not in the addon.
+71 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Molten Core (5)
 
@@ -90,3 +90,8 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Vampiric Cowl (1213527), 2026-12-30
 - Vampiric Robe (1213532), 2026-12-30
 - Vampiric Shawl (1213530), 2026-12-30
+
+## Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request (2)
+
+- Festival Dress (26403), 2027-01-01
+- Festival Suit (26407), 2027-01-01

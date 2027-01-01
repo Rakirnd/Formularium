@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-403 recipes in the addon, 394 with a source. 550 of 552 sources have not been checked in game.
+401 recipes in the addon, 392 with a source. 547 of 550 sources have not been checked in game.
 
 ## Not confirmed to exist (3)
 
@@ -26,7 +26,7 @@ The addon says that the source is unknown.
 - Felcloth Bag (26086)
 - Shroud of Stars (1277784), taught by Pattern: Shroud of Stars
 
-## Faction assumed (102)
+## Faction assumed (100)
 
 In the addon for both factions, because the real one is not known.
 
@@ -100,8 +100,6 @@ In the addon for both factions, because the real one is not known.
 - Wisdom of the Timbermaw (23662): vendor Meilosh
 - Mantle of the Timbermaw (23663): vendor Meilosh
 - Runed Stygian Leggings (24901): drop Twilight Geolord
-- Festival Dress (26403): quest Festive Recipes
-- Festival Suit (26407): quest Festive Recipes
 - Big Bag of Enchantment (27660): drop Magister Kalendris
 - Phoenix Bindings (428424): drop Burning Blade Augur
 - Silk Reagent Bag (1257412): quest I Need a Tailor

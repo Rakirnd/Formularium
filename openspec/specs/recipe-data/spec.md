@@ -165,3 +165,14 @@ Recipes that can only be obtained in a raid that is not open to players, or that
 #### Scenario: The raid opens
 - **WHEN** Molten Core is marked as open and the script runs again
 - **THEN** the recipes that were hidden only for that reason are in the addon again
+
+### Requirement: Recipes of events that are not confirmed
+Recipes that are only obtainable during an event that is not confirmed to be in Forever SHALL be hidden, with their sources kept in the knowledge base. This applies to the Lunar Festival, as decided by the user on 2027-01-01.
+
+#### Scenario: Lunar Festival
+- **WHEN** the player searches for "rocket cluster" in Engineering, or "festival" in Tailoring
+- **THEN** no recipe of the Lunar Festival is found under Unlearned
+
+#### Scenario: The event is confirmed
+- **WHEN** the user confirms the event and its recipes are included again
+- **THEN** they are in the addon with the sources recorded before, which name the event

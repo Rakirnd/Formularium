@@ -2,4 +2,6 @@
 
 Written by `tools/write-professions.py`. Do not edit: write a change under "### Tailoring" in [the main changelog](../../CHANGELOG.md), then run the script again. Changes that concern all professions are only there.
 
-No changes of its own yet.
+## 1.1.1 (not released yet)
+
+- Festival Dress and Festival Suit are hidden: the Lunar Festival is not confirmed in Forever yet.

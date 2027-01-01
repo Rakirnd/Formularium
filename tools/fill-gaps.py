@@ -40,6 +40,10 @@ LEVEL_FIELDS = ["profession", "recipe_id", "min_level", "max_level", "origin", "
 BEST = 1000  # per 10000: creatures of a widespread drop with at least this rate are named
 BEST_DROPS = 2  # if the item was recorded from them at least this often: 1 of 2 is luck, not 50%
 IN_ONE_ZONE = 0.9  # or as a zone drop, if at least this share of them is in one zone
+# Who is only there during an event, by title in ForeverDB. The events are named as in the game's HolidayNames table
+EVENT_TITLES = {"Smokywood Pastures": "Feast of Winter Veil", "Coin of Ancestry Collector": "Lunar Festival",
+                "Darkmoon Faire Ticket Redemption": "Darkmoon Faire"}
+EVENT_QUESTS = {"8769": "Feast of Winter Veil"}  # A Ticking Present: no giver is known, but it is at the stand in Ironforge
 TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "drop", "seen", "odrop", "rew", "iprice",
           "nfac", "spm", "spw", "zbord", "umaa", "inst", "recipe", "trainer",
           "prank", "ptrn", "tspell"}
@@ -358,8 +362,20 @@ def required_reputation(db, row, items):
     return needs.pop() if len(needs) == 1 else ""
 
 
+def required_event(db, row):
+    """The event during which a vendor or quest is there, by the title of the vendor or quest giver"""
+    if row["type"] == "quest":
+        if row["id"] in EVENT_QUESTS:
+            return EVENT_QUESTS[row["id"]]
+        people = [str(key)[1:] for key in values(db.get("qg", row["id"])) if str(key).startswith("c")]
+    else:
+        people = [row["id"]] if row["type"] == "vendor" and row["id"] else []
+    events = {EVENT_TITLES.get((db.get("npc", person) or {}).get(2), "") for person in people}
+    return events.pop() if len(events) == 1 else ""
+
+
 def complete(db, row, items, build):
-    """Adds the price, place and reputation that a recorded source lacks. Returns what was added."""
+    """Adds the price, place, reputation and event that a recorded source lacks. Returns what was added."""
     added = []
     if row["type"] == "vendor" and row["id"] and not row["price_copper"]:
         selling = [item for item in items if int(row["id"]) in values(db.get("vend", item))] or items[:1]
@@ -384,6 +400,11 @@ def complete(db, row, items, build):
         if row["requires"]:
             row["origin"] += f"; reputation from the game files, build {build}"
             added.append("reputation")
+    event = required_event(db, row)
+    if event and event not in row["requires"]:
+        row["requires"] = ", ".join(filter(None, [event, row["requires"]]))
+        row["origin"] += "; event worked out from who offers it, named as in the game files"
+        added.append("event")
     return added
 
 
@@ -697,6 +718,7 @@ def main():
             for row in found:
                 items = [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]
                 row["requires"] = row.get("requires") or required_reputation(db, {"id": "", **row}, items)
+                row["requires"] = ", ".join(filter(None, [required_event(db, {"id": "", **row}), row["requires"]]))
             count["recipes with a new source"] += bool(found)
             count["recipes still without"] += not found
             new += [{**row, "price_copper": row.get("price", ""), "build": build, "date": today} for row in found]

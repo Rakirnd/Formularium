@@ -16,7 +16,7 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **TA5. Vendor.** Open Felcloth Pants.
       Expect: "Vendor: Lorelae Wintersong, Moonglade, 1 gold 60 silver", the pin leads there.
 - [ ] **TA6. Quest.** Open Green Holiday Shirt.
-      Expect: "Quest: A Ticking Present, Ironforge", the pin leads there.
+      Expect: "Quest: A Ticking Present, Ironforge, requires Feast of Winter Veil", the pin leads there.
 - [ ] **TA7. Drop.** Open Ghostweave Belt.
       Expect: "Drop: Lingering Highborne, Azshara", the pin leads there.
 - [ ] **TA8. Object.** Open Stylish Green Shirt.
@@ -25,3 +25,7 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Dropped by various creatures: mostly level 52 to 59", without a pin.
 - [ ] **TA10. Source not known.** Open Green Woolen Robe.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **TA11. Event.** Open Green Winter Clothes with a Horde character.
+      Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
+- [ ] **TA12. Lunar Festival.** Search for "festival".
+      Expect: neither Festival Dress nor Festival Suit under Unlearned.

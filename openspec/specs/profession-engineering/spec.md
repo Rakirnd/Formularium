@@ -19,3 +19,21 @@ Goblin Rocket Boots and Goblin Mining Helmet SHALL stay in their normal category
 #### Scenario: Gnomish Engineer
 - **WHEN** a Gnomish Engineer opens Engineering without having learned Goblin Rocket Boots
 - **THEN** the recipe is listed in its normal category
+
+### Requirement: Gadgets that nobody found
+Explosive Arrow, Goblin "Boom" Box, Goblin Radio, Mobile Alarm and Gnomish Ham Radio SHALL be hidden, as decided by the user: no source is known, and the user found nothing on them. Goblin Mortar SHALL be shown with an unknown source, because a master engineer might teach it.
+
+#### Scenario: Hidden gadget
+- **WHEN** the player searches for "goblin radio"
+- **THEN** Goblin Radio is not found under Unlearned
+
+#### Scenario: Goblin Mortar
+- **WHEN** the player opens Goblin Mortar
+- **THEN** the source is shown as unknown
+
+### Requirement: Transporters
+Dimensional Ripper - Everlook SHALL be shown in the group of Goblin Engineer, taught by Zap Farflayer in Winterspring, and Ultrasafe Transporter - Gadgetzan in that of Gnomish Engineer, taught by Jhordy Lapforge in Tanaris, as confirmed by the user.
+
+#### Scenario: Ultrasafe Transporter
+- **WHEN** an engineer without a specialization opens Ultrasafe Transporter - Gadgetzan
+- **THEN** it is in the group of Gnomish Engineer, and its pin leads to Jhordy Lapforge in Tanaris

@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-244 recipes in the addon, 216 with a source. 289 of 289 sources have not been checked in game.
+213 recipes in the addon, 206 with a source. 276 of 279 sources have not been checked in game.
 
 ## Not confirmed to exist (15)
 
@@ -24,40 +24,19 @@ In the addon, but the game files suggest that they may be unused.
 - Goblin Dragon Gun (12908): teaching item looks unused, but has a source
 - 9-60 Battery Pack (1293088): teaching item looks unused, but has a source
 
-## No source (28)
+## No source (7)
 
 The addon says that the source is unknown.
 
 - Goblin Mortar (12716)
-- Explosive Arrow (12719)
-- Goblin "Boom" Box (12720)
-- Goblin Radio (12722)
-- Mobile Alarm (12900)
-- Gnomish Ham Radio (12904)
-- Field Repair Bot 74A (22704), taught by Schematic: Field Repair Bot 74A
-- Dimensional Ripper - Everlook (23486)
-- Ultrasafe Transporter - Gadgetzan (23489)
-- Tranquil Mechanical Yeti (26011)
 - Gnomish Weather Machine (1266939), taught by Schematic: Gnomish Weather Machine
 - SAF-T Nitro Boosts (1266941), taught by Schematic: SAF-T Nitro Boosts
 - EZ-Thro Magnetic Displacer (1266942), taught by Schematic: EZ-Thro Magnetic Displacer
 - SAF-T Teleport (1266943), taught by Schematic: SAF-T Teleport
 - Moongazer's Lens (1277782), taught by Schematic: Moongazer's Lens
 - Serrated Strap (1308182), taught by Schematic: Serrated Strap
-- Small Purple Rocket (1319154), taught by Schematic: Small Purple Rocket
-- Small White Rocket (1319155), taught by Schematic: Small White Rocket
-- Small Yellow Rocket (1319156), taught by Schematic: Small Yellow Rocket
-- Large Purple Rocket (1319157), taught by Schematic: Large Purple Rocket
-- Large White Rocket (1319158), taught by Schematic: Large White Rocket
-- Large Yellow Rocket (1319159), taught by Schematic: Large Yellow Rocket
-- Purple Rocket Cluster (1319160), taught by Schematic: Purple Rocket Cluster
-- White Rocket Cluster (1319161), taught by Schematic: White Rocket Cluster
-- Yellow Rocket Cluster (1319162), taught by Schematic: Yellow Rocket Cluster
-- Large Purple Rocket Cluster (1319163), taught by Schematic: Large Purple Rocket Cluster
-- Large White Rocket Cluster (1319164), taught by Schematic: Large White Rocket Cluster
-- Large Yellow Rocket Cluster (1319165), taught by Schematic: Large Yellow Rocket Cluster
 
-## Faction assumed (59)
+## Faction assumed (57)
 
 In the addon for both factions, because the real one is not known.
 
@@ -90,8 +69,6 @@ In the addon for both factions, because the real one is not known.
 - Ultra-Flash Shadow Reflector (23082): drop Crimson Inquisitor
 - Alarm-O-Bot (23096): drop Blackrock Depths
 - World Enlarger (23129): drop Weapon Technician
-- Firework Launcher (26442): quest Firework Launcher
-- Firework Cluster Launcher (26443): quest Cluster Launcher
 - Shredder Autosalvage Unit (424641): drop Sneed
 - Repair Bot (1263034): drop Sneed
 - Anarchist's Workbench (1263083): drop Ezra Grimm

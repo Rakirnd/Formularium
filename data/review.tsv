@@ -202,6 +202,9 @@ enchanting	1231139	exclude	In the Season of Discovery group, hidden at the user'
 enchanting	1231164	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 enchanting	1232172	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	12718	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12719	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+engineering	12720	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+engineering	12722	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 engineering	12754	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12755	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12758	include	Included at the user's request, not confirmed to exist	2026-12-30
@@ -209,8 +212,10 @@ engineering	12759	include	Included at the user's request, not confirmed to exist
 engineering	12760	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12897	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12899	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12900	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 engineering	12902	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12903	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	12904	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 engineering	12905	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12906	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12907	include	Included at the user's request, not confirmed to exist	2026-12-30
@@ -219,6 +224,20 @@ engineering	22793	exclude	Closed raid: Molten Core	2027-01-01
 engineering	22795	exclude	Closed raid: Molten Core	2027-01-01
 engineering	24356	exclude	Closed raid: Zul'Gurub	2027-01-01
 engineering	24357	exclude	Closed raid: Zul'Gurub	2027-01-01
+engineering	26416	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26417	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26418	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26420	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26421	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26422	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26423	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26424	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26425	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26426	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26427	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26428	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26442	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	26443	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
 engineering	431362	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	435956	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	435958	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -248,6 +267,18 @@ engineering	1226212	exclude	In the Season of Discovery group, hidden at the user
 engineering	1226213	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 engineering	1228088	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	1293088	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	1319154	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319155	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319156	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319157	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319158	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319159	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319160	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319161	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319162	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319163	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319164	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+engineering	1319165	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
 first-aid	30021	exclude	Not in the game, according to the user	2026-12-30
 first-aid	470349	exclude	Not in the game, according to the user	2026-12-30
 leatherworking	19093	include	Included at the user's request, not confirmed to exist	2026-12-30
@@ -375,6 +406,8 @@ tailoring	24092	exclude	Closed raid: Zul'Gurub	2027-01-01
 tailoring	24093	exclude	Closed raid: Zul'Gurub	2027-01-01
 tailoring	26086	include	Included at the user's request, not confirmed to exist	2026-12-30
 tailoring	26087	exclude	Closed raid: Molten Core, Zul'Gurub	2027-01-01
+tailoring	26403	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
+tailoring	26407	exclude	Lunar Festival recipe, not confirmed in Forever yet, hidden at the user's request	2027-01-01
 tailoring	28205	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
 tailoring	28207	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
 tailoring	28208	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01

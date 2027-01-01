@@ -2,6 +2,10 @@
 
 ## 1.1.1 (not released yet)
 
+### All professions
+
+- Recipes that you can only get during an event say so, such as "requires Feast of Winter Veil". This covers the Feast of Winter Veil and the Darkmoon Faire.
+
 ### Alchemy
 
 - Transmute: Elemental Fire is hidden until Molten Core opens: Lokhtos Darkbargainer, who sells it, is not in the game yet.
@@ -9,6 +13,16 @@
 ### Enchanting
 
 - Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect are hidden until Molten Core opens: Lokhtos Darkbargainer, who sells them, is not in the game yet.
+
+### Engineering
+
+- New sources for Field Repair Bot 74A, Dimensional Ripper - Everlook, Ultrasafe Transporter - Gadgetzan and Tranquil Mechanical Yeti.
+- All rockets and both firework launchers are hidden: the Lunar Festival is not confirmed in Forever yet.
+- Five gadgets that nobody has found in the game are hidden: Explosive Arrow, Goblin "Boom" Box, Goblin Radio, Mobile Alarm and Gnomish Ham Radio.
+
+### Tailoring
+
+- Festival Dress and Festival Suit are hidden: the Lunar Festival is not confirmed in Forever yet.
 
 ## 1.1.0 (2027-01-01)
 

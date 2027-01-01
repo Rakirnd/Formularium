@@ -208,7 +208,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 20897	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	220000	Thorium Brotherhood - Honored	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
 21161	drop	Hurley Blackbreath	9537	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 21913	drop	Redridge Alpha	445	Redridge Mountains	21.4	21.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-21913	quest	A Ticking Present	8769	Ironforge	33.8	66.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+21913	quest	A Ticking Present	8769	Ironforge	33.8	66.7	Both		Feast of Winter Veil	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files	1.60.1.71619	2026-12-31
 22757	drop			Hyjal Summit			Both			According to the user: drops from trash	1.60.1.71619	2027-01-01
 22757	drop			The Barrow Deeps			Both			According to the user: drops from trash	1.60.1.71619	2027-01-01
 23632	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both	22000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30

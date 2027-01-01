@@ -420,6 +420,13 @@ db.raw["vend"] = {"8": "{1}", "9": "{5}"}
 db.reputations = {"9": "Argent Dawn - Honored"}
 db.parsed = {}
 source = lambda kind, npc="": {"type": kind, "id": npc}
+db.raw["npc"]["20"] = '{"Seller","Smokywood Pastures",30,30,0}'
+db.raw["npc"]["21"] = '{"Giver","Coin of Ancestry Collector",60,60,0}'
+db.raw["qg"] = {"500": '{"c21"}', "501": '{"c1"}'}
+print("events", [fill.required_event(db, source(*case)) for case in (
+    ("vendor", "20"), ("vendor", "1"), ("vendor", ""), ("quest", "500"), ("quest", "501"), ("drop", "20"))])
+row = {"type": "vendor", "id": "20", "zone": "Here", "name": "Seller", "price_copper": "1", "requires": "", "origin": "test"}
+print("added", fill.complete(db, row, [], "1"), fill.complete(db, row, [], "1"), row["requires"])
 print("needs", [fill.required_reputation(db, *case) for case in (
     (source("vendor", "5"), [8, 9]), (source("vendor", "1"), [8, 9]), (source("drop", "2"), [8, 9]),
     (source("world"), [9]), (source("world"), [8, 9]), (source("quest", "3"), [9]))])
@@ -427,6 +434,8 @@ PY
 )"
 check "leaves outliers and placeholders out of the levels" says "(12, 15, 5, 8)"
 check "names only droppers with a real rate, and no raid boss" says "[2, 4]"
+check "knows the event of a vendor or quest giver" says "events ['Feast of Winter Veil', '', '', 'Lunar Festival', '', '']"
+check "adds the event to a recorded source once" says "added ['event'] [] Feast of Winter Veil"
 check "takes the reputation of the item that the source gives" says "needs ['Argent Dawn - Honored', '', 'Argent Dawn - Honored', 'Argent Dawn - Honored', '', '']"
 
 echo "-- closed raids"

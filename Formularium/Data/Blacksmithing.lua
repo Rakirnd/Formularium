@@ -2204,7 +2204,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Redridge Alpha", id = 445, zone = "Redridge Mountains", x = 21.4, y = 21.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both", requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
         },
     },
 

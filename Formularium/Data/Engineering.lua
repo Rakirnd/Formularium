@@ -33,7 +33,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         ["Hillsbrad Foothills"] = 1424,
         ["Ironforge"] = 1455,
         ["Loch Modan"] = 1432,
-        ["Moonglade"] = 1450,
         ["Mount Hyjal"] = 2482,
         ["Mulgore"] = 1412,
         ["Orgrimmar"] = 1454,
@@ -189,12 +188,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "trainer", teachers = 3, price = 1700, requires = "Engineering 210" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Explosive Arrow
-    -- Reagents: 100 Razor Arrow, 2 Solid Blasting Powder, 2 Mithril Bar. Skill thresholds: 210 to 250.
-    [12719] = {
-        -- Source: unknown
     },
 
     -- Mithril Gyro-Shot
@@ -549,7 +542,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         items = {
             { 18235, 300 }, -- Schematic: Field Repair Bot 74A (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Schematic: Field Repair Bot 74A", zone = "Blackrock Depths", faction = "Both" }, -- Confirmed by the user (on the floor near Golem Lord Argelmach), 2027-01-01
+        },
     },
 
     -- EZ-Thro Field Transporter: Gadgetzan
@@ -658,7 +653,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 17720, 190 }, -- Schematic: Snowmaster 9000 (needs skill 190)
         },
         sources = {
-            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both", requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
         },
     },
 
@@ -685,18 +680,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { type = "vendor", name = "Fizzlefuse", id = 248200, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Fritz Fizzle", id = 256733, zone = "Redridge Mountains", x = 10.4, y = 74.4, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Goblin "Boom" Box
-    -- Reagents: 1 Mithril Casing, 2 Solid Blasting Powder, 1 Gold Power Core, 2 Mithril Bar. Skill thresholds: 235 to 255.
-    [12720] = {
-        -- Source: unknown
-    },
-
-    -- Goblin Radio
-    -- Reagents: 1 Mithril Casing, 2 Mithril Bar, 1 Gyrochronatom, 1 Unstable Trigger. Skill thresholds: 240 to 260.
-    [12722] = {
-        -- Source: unknown
     },
 
     -- Gnomish Army Knife
@@ -778,13 +761,17 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     -- Dimensional Ripper - Everlook
     -- Reagents: 10 Mithril Bar, 1 Truesilver Transformer, 4 Heart of Fire, 2 Star Ruby, 1 The Big One. Skill thresholds: 285 to 305.
     [23486] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Zap Farflayer", zone = "Winterspring", faction = "Both" }, -- Confirmed by the user (in Everlook), 2027-01-01
+        },
     },
 
     -- Ultrasafe Transporter - Gadgetzan
     -- Reagents: 12 Mithril Bar, 2 Truesilver Transformer, 4 Core of Earth, 2 Globe of Water, 4 Aquamarine, 1 Inlaid Mithril Cylinder. Skill thresholds: 285 to 305.
     [23489] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Jhordy Lapforge", id = 14743, zone = "Tanaris", x = 52.3, y = 26.9, faction = "Both" }, -- Confirmed by the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Steam Tonk Controller
@@ -794,7 +781,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 22729, 275 }, -- Schematic: Steam Tonk Controller (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Gelvas Grimegate", id = 14828, zone = "Elwynn Forest", x = 41.5, y = 69.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gelvas Grimegate", id = 14828, zone = "Elwynn Forest", x = 41.5, y = 69.0, faction = "Both", requires = "Darkmoon Faire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; event worked out from who offers it, named as in the game files, 2026-12-30
         },
     },
 
@@ -1313,66 +1300,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
 
     ---------- Fireworks ----------
 
-    -- Small Blue Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [26416] = {
-        items = {
-            { 21724, 125 }, -- Schematic: Small Blue Rocket (needs skill 125)
-        },
-        sources = {
-            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Small Green Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [26417] = {
-        items = {
-            { 21725, 125 }, -- Schematic: Small Green Rocket (needs skill 125)
-        },
-        sources = {
-            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Small Red Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [26418] = {
-        items = {
-            { 21726, 125 }, -- Schematic: Small Red Rocket (needs skill 125)
-        },
-        sources = {
-            { type = "quest", name = "Small Rockets", id = 8876, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Small Purple Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [1319154] = {
-        items = {
-            { 286076, 125 }, -- Schematic: Small Purple Rocket (needs skill 125)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Small White Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [1319155] = {
-        items = {
-            { 286077, 125 }, -- Schematic: Small White Rocket (needs skill 125)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Small Yellow Rocket
-    -- Reagents: 1 Coarse Blasting Powder, 1 Medium Leather. Skill thresholds: 125 to 150.
-    [1319156] = {
-        items = {
-            { 286078, 125 }, -- Schematic: Small Yellow Rocket (needs skill 125)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Red Firework
     -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 150 to 175.
     [23066] = {
@@ -1408,137 +1335,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Large Blue Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [26420] = {
-        items = {
-            { 21727, 175 }, -- Schematic: Large Blue Rocket (needs skill 175)
-        },
-        sources = {
-            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Green Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [26421] = {
-        items = {
-            { 21728, 175 }, -- Schematic: Large Green Rocket (needs skill 175)
-        },
-        sources = {
-            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Red Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [26422] = {
-        items = {
-            { 21729, 175 }, -- Schematic: Large Red Rocket (needs skill 175)
-        },
-        sources = {
-            { type = "quest", name = "Large Rockets", id = 8879, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Purple Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [1319157] = {
-        items = {
-            { 286079, 175 }, -- Schematic: Large Purple Rocket (needs skill 175)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Large White Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [1319158] = {
-        items = {
-            { 286080, 175 }, -- Schematic: Large White Rocket (needs skill 175)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Large Yellow Rocket
-    -- Reagents: 1 Heavy Blasting Powder, 1 Heavy Leather. Skill thresholds: 175 to 200.
-    [1319159] = {
-        items = {
-            { 286081, 175 }, -- Schematic: Large Yellow Rocket (needs skill 175)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Blue Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [26423] = {
-        items = {
-            { 21730, 225 }, -- Schematic: Blue Rocket Cluster (needs skill 225)
-        },
-        sources = {
-            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Green Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [26424] = {
-        items = {
-            { 21731, 225 }, -- Schematic: Green Rocket Cluster (needs skill 225)
-        },
-        sources = {
-            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Red Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [26425] = {
-        items = {
-            { 21732, 225 }, -- Schematic: Red Rocket Cluster (needs skill 225)
-        },
-        sources = {
-            { type = "quest", name = "Cluster Rockets", id = 8880, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Purple Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [1319160] = {
-        items = {
-            { 286082, 225 }, -- Schematic: Purple Rocket Cluster (needs skill 225)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- White Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [1319161] = {
-        items = {
-            { 286083, 225 }, -- Schematic: White Rocket Cluster (needs skill 225)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Yellow Rocket Cluster
-    -- Reagents: 1 Solid Blasting Powder, 1 Thick Leather. Skill thresholds: 225 to 250.
-    [1319162] = {
-        items = {
-            { 286084, 225 }, -- Schematic: Yellow Rocket Cluster (needs skill 225)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Firework Launcher
-    -- Reagents: 2 Inlaid Mithril Cylinder, 2 Goblin Rocket Fuel, 2 Unstable Trigger, 1 Mithril Casing. Skill thresholds: 245 to 265.
-    [26442] = {
-        items = {
-            { 21738, 225 }, -- Schematic: Firework Launcher (needs skill 225)
-        },
-        sources = {
-            { type = "quest", name = "Firework Launcher", id = 8877, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
-        },
-    },
-
     -- Snake Burst Firework
     -- Reagents: 2 Dense Blasting Powder, 2 Runecloth, 1 Deeprock Salt. Skill thresholds: 250 to 270.
     [23507] = {
@@ -1547,77 +1343,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "vendor", name = "Zorbin Fandazzle", id = 14637, zone = "Feralas", x = 44.8, y = 43.4, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-        },
-    },
-
-    -- Large Blue Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [26426] = {
-        items = {
-            { 21733, 275 }, -- Schematic: Large Blue Rocket Cluster (needs skill 275)
-        },
-        sources = {
-            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Green Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [26427] = {
-        items = {
-            { 21734, 275 }, -- Schematic: Large Green Rocket Cluster (needs skill 275)
-        },
-        sources = {
-            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Red Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [26428] = {
-        items = {
-            { 21735, 275 }, -- Schematic: Large Red Rocket Cluster (needs skill 275)
-        },
-        sources = {
-            { type = "quest", name = "Large Cluster Rockets", id = 8881, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Large Purple Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [1319163] = {
-        items = {
-            { 286085, 275 }, -- Schematic: Large Purple Rocket Cluster (needs skill 275)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Large White Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [1319164] = {
-        items = {
-            { 286086, 275 }, -- Schematic: Large White Rocket Cluster (needs skill 275)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Large Yellow Rocket Cluster
-    -- Reagents: 1 Dense Blasting Powder, 1 Rugged Leather. Skill thresholds: 275 to 285.
-    [1319165] = {
-        items = {
-            { 286087, 275 }, -- Schematic: Large Yellow Rocket Cluster (needs skill 275)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
-    -- Firework Cluster Launcher
-    -- Reagents: 3 Inlaid Mithril Cylinder, 3 Goblin Rocket Fuel, 1 Truesilver Transformer, 1 Mithril Casing. Skill thresholds: 295 to 315.
-    [26443] = {
-        items = {
-            { 21737, 275 }, -- Schematic: Cluster Launcher (needs skill 275)
-        },
-        sources = {
-            { type = "quest", name = "Cluster Launcher", id = 8882, zone = "Moonglade", x = 53.8, y = 35.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1771,12 +1496,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { type = "trainer", name = "Oglethorpe Obnoticus", id = 7406, zone = "Stranglethorn Vale", x = 28.3, y = 76.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             { type = "trainer", name = "Tinkmaster Overspark", id = 7944, zone = "Ironforge", x = 69.7, y = 50.3, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
-    },
-
-    -- Gnomish Ham Radio
-    -- Reagents: 1 Mithril Casing, 2 Mithril Bar, 1 Gyrochronatom, 1 Unstable Trigger. Skill thresholds: 240 to 260.
-    [12904] = {
-        -- Source: unknown
     },
 
     -- Goblin Rocket Boots
@@ -2325,12 +2044,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Mobile Alarm
-    -- Reagents: 1 Mithril Tube, 1 Unstable Trigger, 4 Mithril Bar. Skill thresholds: 205 to 245.
-    [12900] = {
-        -- Source: unknown
-    },
-
     -- Pet Bombling
     -- Reagents: 1 Big Iron Bomb, 1 Heart of Fire, 1 Fused Wiring, 6 Mithril Bar. Skill thresholds: 205 to 210.
     [15628] = {
@@ -2425,7 +2138,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     -- Tranquil Mechanical Yeti
     -- Reagents: 1 Cured Rugged Hide, 4 Thorium Widget, 2 Globe of Water, 2 Truesilver Transformer, 1 Gold Power Core. Skill thresholds: 320 to 340.
     [26011] = {
-        -- Source: unknown
+        sources = {
+            { type = "quest", name = "A Yeti of Your Own", id = 8798, zone = "Winterspring", x = 60.9, y = 37.7, faction = "Both" }, -- Quest and giver from ForeverDB, commit 590e946; likely according to the user, reward not checked in game, 2027-01-01
+        },
     },
 
     ---------- Plate Headgear ----------

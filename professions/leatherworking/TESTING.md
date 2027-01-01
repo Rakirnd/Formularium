@@ -27,3 +27,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Dropped by various creatures: mostly level 40 to 45", without a pin.
 - [ ] **LW11. Source not known.** Open Onyxia Scale Cloak.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **LW12. Event.** Open Winter Boots with a Horde character.
+      Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.

@@ -50,6 +50,17 @@ When the item that a source gives asks for a reputation, the source SHALL name t
 - **WHEN** a source could give different items, and only some of them ask for a reputation
 - **THEN** no reputation is shown for that source
 
+### Requirement: Required event
+When a source is only there during an event, it SHALL name the event as the game does, like a required reputation. When nothing but the event is known, the source SHALL start with "Requires".
+
+#### Scenario: Vendor of an event
+- **WHEN** Egg Nog is shown to a Horde character
+- **THEN** the source of Penney Copperpinch ends with "requires Feast of Winter Veil"
+
+#### Scenario: Only the event is known
+- **WHEN** a recipe is known to come from an event, but not from whom
+- **THEN** the source says "Requires" and the name of the event, without a pin
+
 ### Requirement: Teaching item
 When an item teaches the recipe, the field SHALL name it in the player's language, with the skill it needs in brackets on the same line.
 

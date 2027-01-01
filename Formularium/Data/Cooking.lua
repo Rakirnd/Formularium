@@ -1537,9 +1537,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 17200, 1 }, -- Recipe: Gingerbread Cookie (needs skill 1)
         },
         sources = {
-            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 25, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 25, requires = "Feast of Winter Veil" }, -- Seen in game by the user (screenshots of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 25, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
         },
     },
 
@@ -1550,9 +1550,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 17201, 35 }, -- Recipe: Egg Nog (needs skill 35)
         },
         sources = {
-            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 240 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 240, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 240, requires = "Feast of Winter Veil" }, -- Seen in game by the user (screenshots of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 240, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
         },
     },
 } } end

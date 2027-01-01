@@ -25,3 +25,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Dropped by various creatures: mostly level 59 to 61", without a pin.
 - [ ] **CO10. Source not known.** Open Spinefin Halibut.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [x] **CO11. Event.** (No errors, the user, 2027-01-01.) Open Egg Nog with a Horde character.
+      Expect: "Vendor: Penney Copperpinch, Orgrimmar, 2 silver 40 copper, requires Feast of Winter Veil" among the sources, with a pin.

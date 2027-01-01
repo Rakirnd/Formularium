@@ -21,6 +21,7 @@ local shownRecipeID
 
 -- For example "Vendor: Balai Lok'Wein, Dustwallow Marsh (36.6, 30.6), 47s 64c"
 local function FormatSource(source)
+    local label = L.SOURCE_TYPES[source.type]
     local parts = {}
     if source.name then
         table.insert(parts, source.name)
@@ -39,10 +40,11 @@ local function FormatSource(source)
             or L.DROP_LEVELS:format(source.minLevel, source.maxLevel))
     end
     if source.requires then
-        table.insert(parts, L.SOURCE_REQUIRES:format(source.requires))
+        -- At the start of the line if nothing else is known: "Requires Lunar Festival"
+        local text = (label or #parts > 0) and L.SOURCE_REQUIRES or L.REQUIRES
+        table.insert(parts, text:format(source.requires))
     end
     local details = table.concat(parts, ", ")
-    local label = L.SOURCE_TYPES[source.type]
     if not label then
         return details ~= "" and details or UNKNOWN
     end
