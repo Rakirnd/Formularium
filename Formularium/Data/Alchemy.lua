@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -39,7 +40,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         ["Mulgore"] = 1412,
         ["Orgrimmar"] = 1454,
         ["Redridge Mountains"] = 1433,
-        ["Riverglades"] = 2548,
         ["Searing Gorge"] = 1427,
         ["Silverpine Forest"] = 1421,
         ["Stonetalon Mountains"] = 1442,
@@ -63,16 +63,12 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
 
     -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
-        ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Ruins of Lordaeron"] = { 1458, 72.4, 11.4 }, -- Undercity
         ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
-        ["Stormwind Stockades"] = { 1453, 50.4, 66.2 }, -- Stormwind City
         ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
-        ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
-        ["Zul'Farrak"] = { 1446, 38.7, 19.9 }, -- Tanaris
     },
 
     -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
@@ -218,7 +214,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3832, 195 }, -- Recipe: Elixir of Detect Lesser Invisibility (needs skill 195)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -253,7 +249,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9297, 240 }, -- Recipe: Draught of Dream Vision (needs skill 240)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 45, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -373,7 +369,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 2553, 50 }, -- Recipe: Elixir of Minor Agility (needs skill 50)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -428,7 +424,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6663, 90 }, -- Recipe: Elixir of Giant Growth (needs skill 90)
         },
         sources = {
-            { type = "drop", name = "Stormhide", id = 3238, zone = "The Barrens", x = 47.1, y = 77.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "zone", zone = "The Barrens", faction = "Both" }, -- ForeverDB, commit 818581c, 39 of the 40 creatures it lists are in this zone, not checked in game, 2027-01-01
         },
     },
 
@@ -473,7 +469,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3394, 120 }, -- Recipe: Potion of Poison Cleansing (needs skill 120)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -533,7 +529,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3396, 140 }, -- Recipe: Elixir of Lesser Agility (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Twilight Loreseeker", id = 4812, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 24, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -564,7 +560,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6211, 150 }, -- Recipe: Elixir of Ogre's Strength (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Defias Inmate", id = 1708, zone = "Stormwind Stockades", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 23, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -598,7 +594,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3831, 180 }, -- Recipe: Troll's Blood Elixir (needs skill 180)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -709,7 +705,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9298, 245 }, -- Recipe: Elixir of Giants (needs skill 245)
         },
         sources = {
-            { type = "drop", name = "Sandfury Blood Drinker", id = 5649, zone = "Zul'Farrak", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -913,7 +909,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13493, 285 }, -- Recipe: Greater Arcane Elixir (needs skill 285)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -949,7 +945,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13518, 300 }, -- Recipe: Flask of Petrification (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1143,7 +1139,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13486, 275 }, -- Recipe: Transmute Undeath to Water (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 50, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1154,7 +1150,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13487, 275 }, -- Recipe: Transmute Water to Undeath (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 51, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1165,7 +1161,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13488, 275 }, -- Recipe: Transmute Life to Earth (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1176,7 +1172,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13489, 275 }, -- Recipe: Transmute Earth to Life (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 51, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1213,12 +1209,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
-    },
-
-    -- Gurubashi Mojo Madness
-    -- Reagents: 1 Blood of Heroes, 1 Massive Mojo, 6 Powerful Mojo, 1 Black Lotus. Skill thresholds: 315 to 330.
-    [24266] = {
-        -- Source: unknown
     },
 
     ---------- Potions ----------
@@ -1277,7 +1267,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 2555, 60 }, -- Recipe: Swiftness Potion (needs skill 60)
         },
         sources = {
-            { type = "drop", name = "Hogger", id = 448, zone = "Elwynn Forest", x = 26.3, y = 89.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 10, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1345,8 +1335,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3393, 110 }, -- Recipe: Minor Magic Resistance Potion (needs skill 110)
         },
         sources = {
-            { type = "drop", name = "Bristleback Hunter", id = 3258, zone = "The Barrens", x = 45.0, y = 53.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Starving Mountain Lion", id = 2384, zone = "Hillsbrad Foothills", x = 52.5, y = 35.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1519,7 +1508,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9293, 210 }, -- Recipe: Magic Resistance Potion (needs skill 210)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1574,8 +1563,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9295, 235 }, -- Recipe: Invisibility Potion (needs skill 235)
         },
         sources = {
-            { type = "drop", name = "Saturated Ooze", id = 5228, zone = "Sunken Temple", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Twilight Mauler", id = 260968, zone = "Riverglades", x = 75.6, y = 27.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 51 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1621,7 +1609,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3395, 250 }, -- Recipe: Limited Invulnerability Potion (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Venture Co. Strip Miner", id = 674, zone = "Stranglethorn Vale", x = 41.6, y = 43.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 44, maxLevel = 49 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1692,8 +1680,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13490, 280 }, -- Recipe: Greater Stoneshield Potion (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Gorishi Wasp", id = 6551, zone = "Un'Goro Crater", x = 50.1, y = 82.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Tar Lord", id = 6519, zone = "Un'Goro Crater", x = 46.5, y = 19.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1716,7 +1703,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13492, 285 }, -- Recipe: Purification Potion (needs skill 285)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1970,8 +1957,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9294, 225 }, -- Recipe: Wildvine Potion (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Vilebranch Scalper", id = 4466, zone = "The Hinterlands", x = 65.8, y = 47.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Vilebranch Soothsayer", id = 4467, zone = "The Hinterlands", x = 48.4, y = 65.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 41, maxLevel = 47 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2040,7 +2026,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 18257, 300 }, -- Recipe: Major Rejuvenation Potion (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 

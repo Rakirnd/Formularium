@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Darkshore"] = 1439,
         ["Dun Morogh"] = 1426,
@@ -226,11 +227,5 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "trainer", teachers = 1, price = 50000, requires = "Mining 300" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Smelt Elementium
-    -- Reagents: 1 Elementium Ore, 10 Arcanite Bar, 1 Fiery Core, 3 Elemental Flux. Skill thresholds: 310 to 320.
-    [22967] = {
-        -- Source: unknown
     },
 } } end

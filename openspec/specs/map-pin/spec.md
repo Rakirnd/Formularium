@@ -28,6 +28,13 @@ For a source in a dungeon or raid whose entrance is known, the pin SHALL be plac
 - **WHEN** a recipe drops in a dungeon whose entrance is not recorded
 - **THEN** the source is shown without an icon
 
+### Requirement: Zone drop
+Clicking the icon of a zone drop SHALL open the map of that zone. It SHALL NOT set a map pin or change one that is set.
+
+#### Scenario: Savory Deviate Delight
+- **WHEN** the player clicks the icon of this recipe's zone drop, outside combat
+- **THEN** the map of The Barrens opens, and a pin set earlier stays where it was
+
 ### Requirement: Combat
 In combat, a click SHALL NOT try to open the map or change the pin, and SHALL show the game's message that this is not possible in combat.
 

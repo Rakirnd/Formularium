@@ -2,49 +2,44 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 2149	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2152	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2153	trainer						Both	50	Leatherworking 15	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-2158	drop	Dustwind Savage	3117	Durotar	53.5	24.2	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-2158	drop	Kul Tiras Marine	3129	Durotar	59.3	57.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-2158	drop	Stonetusk Boar	113	Elwynn Forest	38.5	86.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+2158	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 2159	trainer						Both	250	Leatherworking 50	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2160	trainer						Both	100	Leatherworking 35	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2161	trainer						Both	100	Leatherworking 50	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2162	trainer						Both	100	Leatherworking 40	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2163	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-2164	drop	Highlands Bandit	251918	Zephras Isle	49.1	36.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-2164	drop	Searing Blade Cultist	11322	Ragefire Chasm			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+2164	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 2165	trainer						Both	250	Leatherworking 75	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2166	trainer						Both	450	Leatherworking 95	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2167	trainer						Both	350	Leatherworking 75	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2168	trainer						Both	350	Leatherworking 85	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-2169	drop	Greater Plainstrider	3244	The Barrens	52.8	28.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-2169	drop	Razormane Geomancer	3269	The Barrens	59.0	24.6	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+2169	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 2881	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3753	trainer						Both	75	Leatherworking 25	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3756	trainer						Both	150	Leatherworking 40	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3759	trainer						Both	200	Leatherworking 50	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3760	trainer						Both	600	Leatherworking 125	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3761	trainer						Both	350	Leatherworking 60	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3762	drop	Skeletal Soldier	250626	Ruins of Lordaeron			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+3762	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 3763	trainer						Both	300	Leatherworking 55	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3764	trainer						Both	500	Leatherworking 120	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3765	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3766	trainer						Both	400	Leatherworking 100	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3767	drop	Mosshide Gnoll	1007	Wetlands	61.8	70.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+3767	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 3768	trainer						Both	500	Leatherworking 105	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3769	object	Large Iron Bound Chest	75295	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3769	object	Large Solid Chest	75299	Scarlet Monastery			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3770	trainer						Both	500	Leatherworking 110	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3771	drop	Deviate Shambler	5761	Wailing Caverns			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+3771	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 3772	vendor	George Candarte	2698	Hillsbrad Foothills	92.0	38.6	Horde	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3772	vendor	Vendor-Tron 1000	12245	Desolace	60.3	38.1	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3772	vendor	Wenna Silkbeard	2679	Wetlands	25.7	25.9	Alliance	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-3773	drop	Razorfen Quilguard	4436	Razorfen Kraul			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 3773	object	Solid Chest	2855	Stranglethorn Vale	33.6	15.8	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+3773	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 3774	trainer						Both	1000	Leatherworking 135	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 3775	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3776	trainer						Both	1200	Leatherworking 155	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-3777	drop	Death's Head Sage	4518	Razorfen Kraul			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-3777	drop	Mountain Yeti	2250	Alterac Mountains	39.1	71.2	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+3777	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 3778	vendor	Rikqiz	2699	Stranglethorn Vale	28.4	76.0	Both	3000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 3779	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 3780	trainer						Both	750	Leatherworking 125	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -79,7 +74,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 7149	vendor	Keena	2821	Arathi Highlands	74.0	32.7	Horde	650		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7149	vendor	Lardan	3958	Ashenvale	34.8	49.8	Alliance	650		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7151	trainer						Both	1200	Leatherworking 150	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-7153	drop	Withered Quilguard	7329	Razorfen Downs			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+7153	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 7156	trainer						Both	2400	Leatherworking 165	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 7953	vendor	Kalldan Felmoon	5783	Kalimdor	51.9	55.4	Both	550		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7954	vendor	Kalldan Felmoon	5783	Kalimdor	51.9	55.4	Both	1500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -100,12 +95,15 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 9146	drop	Shadethicket Raincaller	3783	Ashenvale	33.2	67.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 9146	vendor	Harlown Darkweave	6731	Ashenvale	18.2	60.0	Alliance	1800		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 9147	vendor	Zixil	3537	Hillsbrad Foothills	60.6	20.3	Both	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+9148	drop	Caverndeep Invader	6208	Dun Morogh	21.7	34.0	Both			ForeverDB, commit 818581c, 2 drops from 3 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
 9148	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-9149	drop	Baron Silverlaine	3887	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+9149	drop	Torn Fin Muckdweller	2374	Hillsbrad Foothills	27.0	71.0	Both			ForeverDB, commit 818581c, rate 15%, sample unknown, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+9149	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 9193	trainer						Both	500	Leatherworking 125	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9194	trainer						Both	500	Leatherworking 125	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-9195	drop	Stranglethorn Tiger	682	Stranglethorn Vale	34.8	13.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+9195	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 9196	trainer						Both	1500	Leatherworking 150	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+9197	drop	Fallen Mage	255066	City of Dalaran			Both			ForeverDB, commit 818581c, 2 drops from 16 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
 9197	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 9198	trainer						Both	2000	Leatherworking 155	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9201	trainer						Both	2000	Leatherworking 160	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -114,7 +112,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 9202	vendor	Saenorion	4225	Darnassus	63.6	22.6	Alliance	2800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 9206	trainer						Both	2500	Leatherworking 170	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9207	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-9208	drop	Eric "The Swift"	6907	Uldaman			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+9208	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 10482	trainer						Both	2000	Leatherworking 175	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10487	trainer						Both	2000	Leatherworking 175	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10490	object	Half-Buried Bottle	2560	Stranglethorn Vale	36.0	71.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -131,7 +129,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 10525	drop	Wastewander Bandit	5618	Tanaris	63.3	32.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 10529	quest	Wild Leather Shoulders	2848	Feralas	30.6	42.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10529	quest	Wild Leather Shoulders	2855	Feralas	74.5	43.0	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-10531	drop	Rog'mar Trainee	256749	Riverglades	60.9	35.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+10531	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 10533	drop	Wastewander Shadow Mage	5617	Tanaris	61.8	36.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 10542	drop	Wastewander Thief	5616	Tanaris	63.5	31.8	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 10544	quest	Wild Leather Vest	2849	Feralas	30.6	42.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -145,8 +143,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 10556	trainer						Both	4500	Leatherworking 210	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10558	trainer						Both	4500	Leatherworking 210	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10560	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-10562	drop	Profane Necromancer	263196	The Drowned City			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-10562	drop	Sandfury Blood Drinker	5649	Zul'Farrak			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+10562	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 10564	drop	Wastewander Assassin	5623	Tanaris	63.1	37.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 10566	quest	Wild Leather Boots	2851	Feralas	30.6	42.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10566	quest	Wild Leather Boots	2858	Feralas	74.5	43.0	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -173,7 +170,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 16650	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 16661	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both	40000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 16728	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-16746	drop	Goraluk Anvilcrack	10899	Lower Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+16746	world						Both			ForeverDB, commit 818581c, lists 35 creatures, not checked in game	1.60.1.71619	2027-01-01
 19047	trainer						Both	5000	Leatherworking 225	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 19048	vendor	Zannok Hidepiercer	12956	Silithus	81.8	17.8	Both	12000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 19049	vendor	Leonard Porter	12942	Western Plaguelands	43.0	84.3	Alliance	12000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -201,8 +198,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 19068	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	16000	Timbermaw Hold - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 19070	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 19071	drop	Jadefire Trickster	7107	Felwood	42.5	17.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-19072	drop	Vilebranch Berserker	2643	The Hinterlands	64.5	71.2	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-19073	drop	Spire Spiderling	10375	Lower Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+19072	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
+19073	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 19074	drop	Winterfall Den Watcher	7440	Winterspring	67.1	35.4	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 19075	drop	Blackrock Slayer	7027	Burning Steppes	43.0	53.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 19076	drop			Lower Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
@@ -212,7 +209,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 19080	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	20000	Timbermaw Hold - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 19081	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 19082	vendor	Jase Farlane	12941	Eastern Plaguelands	70.8	48.1	Both	22000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-19083	drop	Wailing Banshee	10464	Stratholme (Service Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+19083	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 19084	vendor	Nergal	12959	Un'Goro Crater	43.3	7.9	Both	22000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 19085	drop	Hurley Blackbreath	9537	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 19085	vendor	Plugger Spazzring	9499	Blackrock Depths			Both	22000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -341,11 +338,11 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1254984	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1254985	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1254985	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1254986	drop	Gahz'rilla	7273	Zul'Farrak			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1254987	drop	Archaedas	2748	Uldaman			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1254986	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
+1254987	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
 1254988	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1254989	drop			Uldaman			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1254989	drop	Ribbly Screwspigot	9543	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1254989	drop	Rotgrip	13596	Maraudon			Both			ForeverDB, commit 818581c, 2 drops from 6 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+1254989	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
 1254990	drop	Swamp Talker	950	Swamp of Sorrows	63.0	81.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1254991	drop	Groddoc Thunderer	5262	Feralas	45.0	23.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1254992	drop	Incendosaur	9318	Searing Gorge	49.0	27.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -377,7 +374,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255007	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255007	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255008	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255009	drop	Mordresh Fire Eye	7357	Razorfen Downs			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255009	world						Both			ForeverDB, commit 818581c, lists 25 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255010	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255011	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255012	drop	Firebrand Invoker	9262	Blackrock Spire			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -411,12 +408,13 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255034	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255035	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255035	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1255036	drop	Hukku	5715	Sunken Temple			Both			ForeverDB, commit 818581c, rate 15%, sample unknown, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
 1255036	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255037	drop			Maraudon			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255037	drop			Zul'Farrak			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255037	drop	Noxxion	13282	Maraudon			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-1255038	drop	Atal'alarion	8580	Sunken Temple			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255039	drop	Shade of Eranikus	5709	Sunken Temple			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255037	drop	Archaedas	2748	Uldaman			Both			ForeverDB, commit 818581c, 2 drops from 7 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+1255037	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255038	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255039	drop	Hukku	5715	Sunken Temple			Both			ForeverDB, commit 818581c, 2 drops from 4 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+1255039	world						Both			ForeverDB, commit 818581c, lists 34 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255040	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255041	drop	Deadwood Warrior	7153	Felwood	48.4	91.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1255042	drop	Deadwood Shaman	7158	Felwood	62.7	8.4	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -452,13 +450,12 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255058	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255059	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255059	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1255060	drop	High Inquisitor Fairbanks	4542	Scarlet Monastery - Cathedral			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255061	drop	High Inquisitor Whitemane	3977	Scarlet Monastery - Cathedral			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255062	drop			Scarlet Monastery - Cathedral			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255062	drop			Uldaman			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255062	drop	Eric "The Swift"	6907	Uldaman			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+1255060	world						Both			ForeverDB, commit 818581c, lists 25 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255061	world						Both			ForeverDB, commit 818581c, lists 25 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255062	world						Both			ForeverDB, commit 818581c, lists 25 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255063	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255064	drop	Mordresh Fire Eye	7357	Razorfen Downs			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255064	drop	Ancient Stone Keeper	7206	Uldaman			Both			ForeverDB, commit 818581c, 2 drops from 8 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+1255064	world						Both			ForeverDB, commit 818581c, lists 25 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255065	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255065	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255066	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -521,7 +518,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255089	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255090	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255091	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255092	drop	Aku'mai	4829	Blackfathom Deeps			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255092	world						Both			ForeverDB, commit 818581c, lists 32 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255093	drop	Interrogator Vishas	3983	Scarlet Monastery			Both			ForeverDB, commit 818581c, 2 drops from 10 corpses, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
 1255093	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255095	vendor	Jangdor Swiftstrider	7854	Feralas	74.5	43.0	Horde	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1255095	vendor	Mahu	3005	Thunder Bluff	43.7	44.8	Horde	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -542,9 +540,9 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255102	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255102	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255103	drop	Shadowhorn Stag	3817	Ashenvale	43.0	61.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1255104	drop	Edwin VanCleef	639	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1255104	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255104	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1255104	world						Both			ForeverDB, commit 818581c, lists 8 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255105	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255105	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255106	drop	Edwin VanCleef	639	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
@@ -562,10 +560,11 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255109	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255110	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1255111	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255112	drop	Deathsworn Captain	3872	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255112	drop	Odo the Blindwatcher	4279	Shadowfang Keep			Both			ForeverDB, commit 818581c, rate 10.71%, sample unknown, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
+1255112	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255113	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1255114	drop	Edwin VanCleef	639	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255115	drop	Lord Pythas	3670	Wailing Caverns			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255114	world						Both			ForeverDB, commit 818581c, lists 18 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255115	world						Both			ForeverDB, commit 818581c, lists 18 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255116	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255116	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255117	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -606,12 +605,12 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255130	drop	Gilnid	1763	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1255130	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255130	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1255131	drop	Oggleflint	11517	Ragefire Chasm			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255132	drop	Fel Steed	3864	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255133	drop	Captain Greenskin	647	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255134	drop	Oggleflint	11517	Ragefire Chasm			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255135	drop	Jergosh the Invoker	11518	Ragefire Chasm			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1255136	drop	Bazzalan	11519	Ragefire Chasm			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1255131	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255132	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255133	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255134	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255135	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
+1255136	world						Both			ForeverDB, commit 818581c, lists 19 creatures, not checked in game	1.60.1.71619	2027-01-01
 1255137	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255137	vendor	Pawani	248201	The Barrens	49.6	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1255138	vendor	Daniel Stitchsong	256734	Redridge Mountains	10.1	72.7	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

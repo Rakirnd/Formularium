@@ -24,6 +24,8 @@ role == "special" {
 # The recipes that need one of them
 role == "needs" { if ($1 == slug) needs[$2] = $3; next }
 role == "faction" { only[$1] = $2; next }
+# The levels of most of the creatures, for widespread drops
+role == "level" { if ($1 == slug) { min_level[$2] = $3; max_level[$2] = $4 }; next }
 role == "lesson" { if ($1 == slug) lesson[$2] = $3; next }
 
 function quote(s) {
@@ -50,6 +52,13 @@ function add_place(label, place, x,    e) {
     if (map_count[place] != 1)
         fail(label ": the zone \"" place "\" matches " map_count[place] + 0 " maps in data/maps.tsv, expected 1")
     return 1
+}
+
+# Notes the zone of a zone drop: its map is opened without a pin, so it has no coordinates
+function add_zone(label, zone) {
+    if (map_count[zone] != 1)
+        fail(label ": the zone \"" zone "\" matches " map_count[zone] + 0 " maps in data/maps.tsv, expected 1")
+    zones[zone] = 1
 }
 
 # The group of trainers who teach the recipe. Recipes with the same trainers share one. Trainers in
@@ -148,7 +157,8 @@ function write_sources(id,    i, f, group_id, faction) {
         group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
         faction = group_id != "" && f[8] == "Both" ? "" : f[8]
         print "            { type = " quote(f[2]) text("name", f[3]) number("id", f[4]) text("zone", f[5]) \
-            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) number("price", f[9]) text("requires", f[10]) " }, -- " f[11] ", " f[13]
+            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) number("price", f[9]) text("requires", f[10]) \
+            (f[2] == "world" ? number("minLevel", min_level[id]) number("maxLevel", max_level[id]) : "") " }, -- " f[11] ", " f[13]
     }
     print "        },"
 }
@@ -161,7 +171,8 @@ END {
         if (status[id] != "include") continue
         for (i = 1; i <= source_count[id]; i++) {
             split(source[id][i], f, "\t")
-            add_place("recipe " id, f[5], f[6])
+            if (f[2] == "zone") add_zone("recipe " id, f[5])
+            else add_place("recipe " id, f[5], f[6])
             if (f[2] == "trainer" && f[3] == "" && id in lesson) add_group(id)
         }
     }
@@ -190,6 +201,7 @@ END {
     print "--     items   = items that teach the recipe: { item ID, skill needed }"
     print "--     sources = where to get it. Prices are in copper."
     print "--               teachers = the group of trainers who teach it"
+    print "--               minLevel, maxLevel = of the middle half of the creatures that drop it"
     print "-- }"
     print "local _, ns = ..."
     print "ns.DataLoaders = ns.DataLoaders or {}"
@@ -197,7 +209,7 @@ END {
     print "ns.DataLoaders[" skill_line "] = function() return { build = " quote(build) ","
     print ""
     PROCINFO["sorted_in"] = "@ind_str_asc"
-    print "    -- Map ID of each zone where a source or trainer has coordinates"
+    print "    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop"
     print "    maps = {"
     for (zone in zones) print "        [" quote(zone) "] = " map_id[zone] ","
     print "    },"

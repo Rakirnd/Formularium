@@ -4,7 +4,8 @@
 #        [--name NPC] [--id NPC_ID] [--zone ZONE] [--x 12.3 --y 45.6]
 #        [--price COPPER] [--requires "Argent Dawn - Honored"]
 # Factions: Alliance, Horde, Both (who can use this source)
-# Types: trainer, vendor, drop (a creature or a dungeon), world (many creatures), object (such as a
+# Types: trainer, vendor, drop (a creature or a dungeon), zone (many creatures, all in one zone), world (many
+# creatures in several zones), object (such as a
 # chest), quest, automatic, other. import-sources.py has the same rules.
 source "$(dirname "${BASH_SOURCE[0]}")/lib/common.sh"
 
@@ -26,7 +27,8 @@ profession_field "$slug" 1 > /dev/null
 need_catalogue "$slug"
 check_build "${v[build]}"
 
-case "${v[type]}" in trainer|vendor|drop|world|object|quest|automatic|other) ;; *) die "unsupported type '${v[type]}' (use trainer, vendor, drop, world, object, quest, automatic or other)" ;; esac
+case "${v[type]}" in trainer|vendor|drop|zone|world|object|quest|automatic|other) ;; *) die "unsupported type '${v[type]}' (use trainer, vendor, drop, zone, world, object, quest, automatic or other)" ;; esac
+[ "${v[type]}" != zone ] || [[ -n "${v[zone]}" && -z "${v[name]}${v[id]}${v[x]}" ]] || die "a zone drop needs --zone, and no name, id or coordinates"
 case "${v[faction]}" in Alliance|Horde|Both) ;; *) die "faction must be Alliance, Horde or Both" ;; esac
 [[ "${v[id]}" =~ ^[0-9]*$ ]] || die "id must be a number"
 [[ "${v[price]}" =~ ^[0-9]*$ ]] || die "price must be a whole number of copper"

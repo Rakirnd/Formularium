@@ -3,6 +3,7 @@ alchemy	2334	include	Included at the user's request, not confirmed to exist	2026
 alchemy	2365	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	11447	include	Included at the user's request, not confirmed to exist	2026-12-30
 alchemy	11452	exclude	Not in the game yet, according to the user	2026-12-31
+alchemy	24266	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	426607	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 alchemy	435969	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	435971	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -32,8 +33,37 @@ blacksmithing	16967	include	Included at the user's request, not confirmed to exi
 blacksmithing	16980	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 blacksmithing	16986	include	Included at the user's request, not confirmed to exist	2026-12-30
 blacksmithing	16987	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	27585	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	27588	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	20872	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	20873	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	20874	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	20876	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	20890	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	20897	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	21161	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	22757	include	Obtainable, according to the user	2027-01-01
+blacksmithing	23636	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23637	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23638	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23639	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23650	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23652	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	23653	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	24136	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24137	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24138	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24139	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24140	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24141	exclude	Closed raid: Zul'Gurub	2027-01-01
+blacksmithing	24399	exclude	Closed raid: Molten Core	2027-01-01
+blacksmithing	27585	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+blacksmithing	27586	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+blacksmithing	27587	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+blacksmithing	27588	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+blacksmithing	27589	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+blacksmithing	27590	exclude	Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj	2027-01-01
+blacksmithing	28242	exclude	Closed raid: Naxxramas	2027-01-01
+blacksmithing	28243	exclude	Closed raid: Naxxramas	2027-01-01
+blacksmithing	28244	exclude	Closed raid: Naxxramas	2027-01-01
 blacksmithing	28461	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 blacksmithing	28462	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 blacksmithing	28463	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -113,6 +143,9 @@ cooking	1225762	exclude	In the Season of Discovery group, hidden at the user's r
 cooking	1225763	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 cooking	1255241	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 cooking	1270632	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+enchanting	22749	include	Obtainable, according to the user	2027-01-01
+enchanting	25072	exclude	Closed raid: Ahn'Qiraj Temple	2027-01-01
+enchanting	25084	exclude	Closed raid: Ahn'Qiraj Temple	2027-01-01
 enchanting	430409	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 enchanting	435481	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 enchanting	435903	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
@@ -164,6 +197,10 @@ engineering	12905	include	Included at the user's request, not confirmed to exist
 engineering	12906	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12907	include	Included at the user's request, not confirmed to exist	2026-12-30
 engineering	12908	include	Included at the user's request, not confirmed to exist	2026-12-30
+engineering	22793	exclude	Closed raid: Molten Core	2027-01-01
+engineering	22795	exclude	Closed raid: Molten Core	2027-01-01
+engineering	24356	exclude	Closed raid: Zul'Gurub	2027-01-01
+engineering	24357	exclude	Closed raid: Zul'Gurub	2027-01-01
 engineering	431362	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	435956	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30
 engineering	435958	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -197,6 +234,19 @@ first-aid	30021	exclude	Not in the game, according to the user	2026-12-30
 first-aid	470349	exclude	Not in the game, according to the user	2026-12-30
 leatherworking	19093	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	19106	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	20853	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	20854	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	20855	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	22727	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	23707	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	23708	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	23709	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	23710	exclude	Closed raid: Molten Core	2027-01-01
+leatherworking	24121	exclude	Closed raid: Zul'Gurub	2027-01-01
+leatherworking	24122	exclude	Closed raid: Zul'Gurub	2027-01-01
+leatherworking	24123	exclude	Closed raid: Zul'Gurub	2027-01-01
+leatherworking	24124	exclude	Closed raid: Zul'Gurub	2027-01-01
+leatherworking	24125	exclude	Closed raid: Zul'Gurub	2027-01-01
 leatherworking	24703	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	24846	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	24847	include	Included at the user's request, not confirmed to exist	2026-12-30
@@ -204,13 +254,13 @@ leatherworking	24848	include	Included at the user's request, not confirmed to ex
 leatherworking	24849	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	24850	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	24851	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28219	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28220	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28221	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28222	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28223	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28224	include	Included at the user's request, not confirmed to exist	2026-12-30
-leatherworking	28472	include	Included at the user's request, not confirmed to exist	2026-12-30
+leatherworking	28219	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28220	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28221	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28222	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28223	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28224	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+leatherworking	28472	exclude	Closed raid: Zul'Gurub; before: include, Included at the user's request, not confirmed to exist	2027-01-01
 leatherworking	28473	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	28474	include	Included at the user's request, not confirmed to exist	2026-12-30
 leatherworking	429354	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
@@ -293,14 +343,26 @@ leatherworking	1224629	exclude	Looks unused in the game files, and not in Danpie
 leatherworking	1224630	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 leatherworking	1226689	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 leatherworking	1226690	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
+mining	22967	exclude	Closed raid: Blackwing Lair, Molten Core	2027-01-01
 mining	1213638	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 tailoring	7636	include	Included at the user's request, not confirmed to exist	2026-12-30
 tailoring	8778	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	20848	exclude	Closed raid: Molten Core	2027-01-01
+tailoring	20849	exclude	Closed raid: Molten Core	2027-01-01
+tailoring	22759	exclude	Closed raid: Molten Core	2027-01-01
+tailoring	23666	exclude	Closed raid: Molten Core	2027-01-01
+tailoring	23667	exclude	Closed raid: Molten Core	2027-01-01
+tailoring	24091	exclude	Closed raid: Zul'Gurub	2027-01-01
+tailoring	24092	exclude	Closed raid: Zul'Gurub	2027-01-01
+tailoring	24093	exclude	Closed raid: Zul'Gurub	2027-01-01
 tailoring	26086	include	Included at the user's request, not confirmed to exist	2026-12-30
-tailoring	28205	include	Included at the user's request, not confirmed to exist	2026-12-30
-tailoring	28207	include	Included at the user's request, not confirmed to exist	2026-12-30
-tailoring	28208	include	Included at the user's request, not confirmed to exist	2026-12-30
-tailoring	28209	include	Included at the user's request, not confirmed to exist	2026-12-30
+tailoring	26087	exclude	Closed raid: Molten Core, Zul'Gurub	2027-01-01
+tailoring	28205	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+tailoring	28207	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+tailoring	28208	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+tailoring	28209	exclude	Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist	2027-01-01
+tailoring	28210	exclude	Closed raid: Zul'Gurub	2027-01-01
+tailoring	28480	exclude	Closed raid: Zul'Gurub	2027-01-01
 tailoring	429351	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 tailoring	435610	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 tailoring	435827	exclude	In the Season of Discovery group, hidden at the user's request	2026-12-30

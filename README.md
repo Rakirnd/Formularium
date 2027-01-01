@@ -23,12 +23,14 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 | `data/maps.tsv` | The game's map ID of each zone | `build-recipes.sh` only |
 | `data/factions.tsv` | Recipes that only one faction can learn | `build-recipes.sh` only |
 | `data/entrances.tsv` | One entrance for each dungeon | `fill-gaps.py`, or by hand |
+| `data/instances.tsv` | Dungeons and raids, and whether players can enter them yet | hand |
 | `data/trainers.tsv` | Every trainer and where they are | `fill-gaps.py`, or by hand |
 | `data/lessons.tsv` | Which trainers teach each recipe, by NPC ID | `fill-gaps.py`, or by hand |
+| `data/drop-levels.tsv` | The levels of most creatures that drop a recipe, for widespread drops | `fill-gaps.py`, or by hand |
 | `data/ranks.tsv` | How to learn Journeyman, Expert and Artisan in each profession | `fill-gaps.py`, or by hand |
 | `data/specializations.tsv` | Which recipes need a specialization, such as Goblin Engineer | `fill-gaps.py`, or by hand |
 | `data/specialization-sources.tsv` | Each specialization and where to learn it | hand |
-| `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh` |
+| `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh`, and `hide-closed.py` for closed raids |
 | `data/sources/` | Where recipes are obtained, and how we know | `add-source.sh`, `import-sources.py` after confirmation, or hand for corrections |
 | `data/open/` | Sources found in a dataset but not accepted yet, if there are any | `import-sources.py` only |
 | `data/INCOMPLETE.md` | **Everything that is still missing or doubtful** | `list-incomplete.py` only |

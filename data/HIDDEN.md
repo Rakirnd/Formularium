@@ -2,7 +2,7 @@
 
 Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-298 recipes are in the game files, but not in the addon.
+371 recipes are in the game files, but not in the addon.
 
 ## First Aid
 
@@ -29,6 +29,10 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 - Critter Cookie (1270632), 2026-12-30
 
 ## Alchemy
+
+### Closed raid: Zul'Gurub (1)
+
+- Gurubashi Mojo Madness (24266), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (2)
 
@@ -58,6 +62,51 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 - Restorative Potion (11452), 2026-12-31
 
 ## Blacksmithing
+
+### Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj (4)
+
+- Black Grasp of the Destroyer (27589), 2027-01-01
+- Jagged Obsidian Shield (27586), 2027-01-01
+- Obsidian Mail Tunic (27590), 2027-01-01
+- Thick Obsidian Breastplate (27587), 2027-01-01
+
+### Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj; before: include, Included at the user's request, not confirmed to exist (2)
+
+- Heavy Obsidian Belt (27585), 2027-01-01
+- Light Obsidian Belt (27588), 2027-01-01
+
+### Closed raid: Molten Core (15)
+
+- Black Amnesty (23638), 2027-01-01
+- Blackfury (23639), 2027-01-01
+- Blackguard (23652), 2027-01-01
+- Dark Iron Boots (24399), 2027-01-01
+- Dark Iron Bracers (20874), 2027-01-01
+- Dark Iron Destroyer (20897), 2027-01-01
+- Dark Iron Gauntlets (23637), 2027-01-01
+- Dark Iron Helm (23636), 2027-01-01
+- Dark Iron Leggings (20876), 2027-01-01
+- Dark Iron Reaver (20890), 2027-01-01
+- Ebon Hand (23650), 2027-01-01
+- Fiery Chain Girdle (20872), 2027-01-01
+- Fiery Chain Shoulders (20873), 2027-01-01
+- Nightfall (23653), 2027-01-01
+- Sulfuron Hammer (21161), 2027-01-01
+
+### Closed raid: Naxxramas (3)
+
+- Icebane Bracers (28244), 2027-01-01
+- Icebane Breastplate (28242), 2027-01-01
+- Icebane Gauntlets (28243), 2027-01-01
+
+### Closed raid: Zul'Gurub (6)
+
+- Bloodsoul Breastplate (24136), 2027-01-01
+- Bloodsoul Gauntlets (24138), 2027-01-01
+- Bloodsoul Shoulders (24137), 2027-01-01
+- Darksoul Breastplate (24139), 2027-01-01
+- Darksoul Leggings (24140), 2027-01-01
+- Darksoul Shoulders (24141), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (3)
 
@@ -136,6 +185,11 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 
 ## Enchanting
 
+### Closed raid: Ahn'Qiraj Temple (2)
+
+- Enchant Cloak - Subtlety (25084), 2027-01-01
+- Enchant Gloves - Threat (25072), 2027-01-01
+
 ### In the Season of Discovery group, hidden at the user's request (16)
 
 - Conductive Shield Coating (463869), 2026-12-30
@@ -181,6 +235,16 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 
 ## Engineering
 
+### Closed raid: Molten Core (2)
+
+- Biznicks 247x128 Accurascope (22793), 2027-01-01
+- Core Marksman Rifle (22795), 2027-01-01
+
+### Closed raid: Zul'Gurub (2)
+
+- Bloodvine Goggles (24356), 2027-01-01
+- Bloodvine Lens (24357), 2027-01-01
+
 ### In the Season of Discovery group, hidden at the user's request (8)
 
 - Ez-Thro Radiation Bomb (435966), 2026-12-30
@@ -216,6 +280,38 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 - Whirling Truesilver Gearwall (435958), 2026-12-30
 
 ## Leatherworking
+
+### Closed raid: Molten Core (8)
+
+- Black Dragonscale Boots (20855), 2027-01-01
+- Chromatic Gauntlets (23708), 2027-01-01
+- Core Armor Kit (22727), 2027-01-01
+- Corehound Belt (23709), 2027-01-01
+- Corehound Boots (20853), 2027-01-01
+- Lava Belt (23707), 2027-01-01
+- Molten Belt (23710), 2027-01-01
+- Molten Helm (20854), 2027-01-01
+
+### Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist (6)
+
+- Icy Scale Bracers (28224), 2027-01-01
+- Icy Scale Breastplate (28222), 2027-01-01
+- Icy Scale Gauntlets (28223), 2027-01-01
+- Polar Bracers (28221), 2027-01-01
+- Polar Gloves (28220), 2027-01-01
+- Polar Tunic (28219), 2027-01-01
+
+### Closed raid: Zul'Gurub (5)
+
+- Blood Tiger Breastplate (24124), 2027-01-01
+- Blood Tiger Shoulders (24125), 2027-01-01
+- Primal Batskin Bracers (24123), 2027-01-01
+- Primal Batskin Gloves (24122), 2027-01-01
+- Primal Batskin Jerkin (24121), 2027-01-01
+
+### Closed raid: Zul'Gurub; before: include, Included at the user's request, not confirmed to exist (1)
+
+- Bramblewood Helm (28472), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (2)
 
@@ -305,11 +401,42 @@ Written by `tools/list-incomplete.py`. Do not edit: hide or show a recipe with `
 
 ## Mining
 
+### Closed raid: Blackwing Lair, Molten Core (1)
+
+- Smelt Elementium (22967), 2027-01-01
+
 ### Looks unused in the game files, and not in Danpiel's Forever Data (1)
 
 - Smelt Obsidian-Infused Thorium Bar (1213638), 2026-12-30
 
 ## Tailoring
+
+### Closed raid: Molten Core (5)
+
+- Flarecore Gloves (20849), 2027-01-01
+- Flarecore Leggings (23667), 2027-01-01
+- Flarecore Mantle (20848), 2027-01-01
+- Flarecore Robe (23666), 2027-01-01
+- Flarecore Wraps (22759), 2027-01-01
+
+### Closed raid: Molten Core, Zul'Gurub (1)
+
+- Core Felcloth Bag (26087), 2027-01-01
+
+### Closed raid: Naxxramas; before: include, Included at the user's request, not confirmed to exist (4)
+
+- Glacial Cloak (28208), 2027-01-01
+- Glacial Gloves (28205), 2027-01-01
+- Glacial Vest (28207), 2027-01-01
+- Glacial Wrists (28209), 2027-01-01
+
+### Closed raid: Zul'Gurub (5)
+
+- Bloodvine Boots (24093), 2027-01-01
+- Bloodvine Leggings (24092), 2027-01-01
+- Bloodvine Vest (24091), 2027-01-01
+- Gaea's Embrace (28210), 2027-01-01
+- Sylvan Vest (28480), 2027-01-01
 
 ### In the Season of Discovery group, hidden at the user's request (4)
 

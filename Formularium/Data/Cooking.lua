@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -39,6 +40,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
         ["Orgrimmar"] = 1454,
         ["Redridge Mountains"] = 1433,
         ["Riverglades"] = 2548,
+        ["Silithus"] = 1451,
         ["Silverpine Forest"] = 1421,
         ["Stonetalon Mountains"] = 1442,
         ["Stormwind City"] = 1453,
@@ -764,9 +766,8 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 2698, 85 }, -- Recipe: Cooked Crab Claw (needs skill 85)
         },
         sources = {
-            { type = "drop", name = "Harvest Watcher", id = 114, zone = "Westfall", x = 44.3, y = 36.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Young Goretusk", id = 454, zone = "Westfall", x = 53.5, y = 41.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "vendor", name = "Kendor Kabonka", id = 340, zone = "Stormwind City", x = 77.4, y = 52.9, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 16 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -871,7 +872,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 250183, 275 }, -- Recipe: Prehistoric Pulled Raptor (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 59, maxLevel = 61 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -944,8 +945,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 6661, 85 }, -- Recipe: Savory Deviate Delight (needs skill 85)
         },
         sources = {
-            { type = "drop", name = "Southsea Brigand", id = 3381, zone = "The Barrens", x = 63.8, y = 46.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Sunscale Scytheclaw", id = 3256, zone = "The Barrens", x = 52.6, y = 46.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "zone", zone = "The Barrens", faction = "Both" }, -- ForeverDB, commit 818581c, 39 of the 40 creatures it lists are in this zone, not checked in game, 2027-01-01
         },
     },
 
@@ -956,7 +956,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 251526, 85 }, -- Recipe: Savory Whimsyfin Delight (needs skill 85)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "zone", zone = "Redridge Mountains", faction = "Both" }, -- ForeverDB, commit 818581c, 39 of the 39 creatures it lists are in this zone, not checked in game, 2027-01-01
         },
     },
 
@@ -1523,7 +1523,9 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Smoked Desert Dumplings
     -- Reagents: 1 Sandworm Meat, 1 Soothing Spices. Skill thresholds: 325 to 365.
     [24801] = {
-        -- Source: unknown
+        sources = {
+            { type = "quest", name = "Sharing the Knowledge", id = 8313, zone = "Silithus", x = 51.9, y = 39.3, faction = "Both", requires = "Cooking 285" }, -- Confirmed by the user (this quest teaches it); quest and place of the quest giver from ForeverDB, commit 818581c, not checked in game, 2027-01-01
+        },
     },
 
     ---------- Winter Veil Treats ----------

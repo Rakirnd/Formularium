@@ -104,8 +104,36 @@ Missing or doubtful information SHALL NOT keep an included recipe out of the add
 - **THEN** the tests report that the list is out of date
 
 ### Requirement: Objects and widespread drops
-The system SHALL support sources that are objects, and drops of many creatures without a name or place. The Source field SHALL label both.
+The system SHALL support sources that are objects, and drops of many creatures without a name or place. The Source field SHALL label both. A drop of more than five creatures, of which at least 90% are in one zone, SHALL be recorded as one zone drop, without the creatures.
 
 #### Scenario: Widespread drop
 - **WHEN** a recipe is dropped by many creatures and none is known by name
 - **THEN** the Source field says that various creatures drop it
+
+#### Scenario: Levels of the creatures
+- **WHEN** the levels of at least half of those creatures are known
+- **THEN** the Source field adds the range of the middle half of them, for example "Dropped by various creatures: mostly level 14 to 20"
+
+#### Scenario: One creature far above the others
+- **WHEN** 39 creatures are between level 11 and 29, and one is level 58
+- **THEN** the level 58 does not widen the range
+
+#### Scenario: Best dropper
+- **WHEN** a creature of a widespread drop has a drop rate of at least 10%, recorded from at least two drops
+- **THEN** it is also shown as a source of its own, with its place
+
+#### Scenario: Raid boss
+- **WHEN** both a raid boss and other creatures drop a recipe
+- **THEN** the raid boss is not named, whatever its drop rate
+
+#### Scenario: High rate from a single drop
+- **WHEN** a creature dropped the item once in two recorded corpses
+- **THEN** it is not named
+
+#### Scenario: Levels mostly unknown
+- **WHEN** fewer than half of the levels are known
+- **THEN** no level is shown
+
+#### Scenario: Zone drop
+- **WHEN** many creatures drop a recipe and 39 of the 40 known ones are in The Barrens
+- **THEN** the Source field shows "Zone Drop: The Barrens" and names no creature

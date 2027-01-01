@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -31,7 +32,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         ["Feralas"] = 1444,
         ["Hillsbrad Foothills"] = 1424,
         ["Ironforge"] = 1455,
-        ["Kalimdor"] = 1414,
         ["Loch Modan"] = 1432,
         ["Moonglade"] = 1450,
         ["Mount Hyjal"] = 2482,
@@ -44,7 +44,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         ["Stormwind City"] = 1453,
         ["Stranglethorn Vale"] = 1434,
         ["Tanaris"] = 1446,
-        ["Teldrassil"] = 1438,
         ["The Barrens"] = 1413,
         ["The Hinterlands"] = 1425,
         ["Thousand Needles"] = 1441,
@@ -62,18 +61,14 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
         ["Dire Maul (North)"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
-        ["Krol'dok Stronghold"] = { 2548, 37.4, 37.3 }, -- Riverglades
-        ["Ragefire Chasm"] = { 1454, 53.0, 48.9 }, -- Orgrimmar
-        ["Ruins of Lordaeron"] = { 1458, 72.4, 11.4 }, -- Undercity
+        ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
         ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
-        ["Shadowfang Keep"] = { 1421, 44.7, 67.8 }, -- Silverpine Forest
         ["Stratholme"] = { 1423, 26.5, 10.4 }, -- Eastern Plaguelands
         ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["The Barrow Deeps"] = { 1452, 49.8, 47.1 }, -- Winterspring
         ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
-        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
     },
 
     -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
@@ -217,7 +212,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 16051, 285 }, -- Schematic: Thorium Shells (needs skill 285)
         },
         sources = {
-            { type = "drop", name = "Bloated Grizzly", id = 258329, zone = "Blackmaw Hold", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -292,10 +287,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4410, 120 }, -- Schematic: Shadow Goggles (needs skill 120)
         },
         sources = {
-            { type = "drop", name = "Deviate Coiler", id = 3630, zone = "Kalimdor", x = 51.9, y = 55.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Deviate Venomwing", id = 5756, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Skeletal Mage", id = 250624, zone = "Ruins of Lordaeron", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 18, maxLevel = 24 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -314,7 +306,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 10601, 175 }, -- Schematic: Bright-Eye Goggles (needs skill 175)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Withered Quilguard", id = 7329, zone = "Razorfen Downs", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 16 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 29, maxLevel = 37 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -325,7 +318,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4415, 185 }, -- Schematic: Craftsman's Monocle (needs skill 185)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -393,7 +386,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 10603, 220 }, -- Schematic: Catseye Ultra Goggles (needs skill 220)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -404,7 +397,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 10605, 225 }, -- Schematic: Spellpower Goggles Xtreme (needs skill 225)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 51 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -478,28 +471,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-        },
-    },
-
-    -- Bloodvine Goggles
-    -- Reagents: 4 Bloodvine, 5 Souldarite, 2 Delicate Arcanite Converter, 8 Powerful Mojo, 4 Enchanted Leather. Skill thresholds: 320 to 340.
-    [24356] = {
-        items = {
-            { 20000, 300 }, -- Schematic: Bloodvine Goggles (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 120000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Bloodvine Lens
-    -- Reagents: 5 Bloodvine, 5 Souldarite, 1 Delicate Arcanite Converter, 8 Powerful Mojo, 4 Enchanted Leather. Skill thresholds: 320 to 340.
-    [24357] = {
-        items = {
-            { 20001, 300 }, -- Schematic: Bloodvine Lens (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -956,10 +927,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 6716, 100 }, -- Schematic: EZ-Thro Dynamite (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Dustwind Savage", id = 3117, zone = "Durotar", x = 53.5, y = 24.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Haunted Servitor", id = 3875, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Webwood Lurker", id = 1998, zone = "Teldrassil", x = 60.1, y = 58.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Scarlet Neophyte", id = 1539, zone = "Tirisfal Glades", x = 79.0, y = 28.5, faction = "Both" }, -- ForeverDB, commit 818581c, rate 11.61%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 12, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -986,9 +955,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4409, 100 }, -- Schematic: Small Seaforium Charge (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Deviate Stinglash", id = 3631, zone = "Kalimdor", x = 52.5, y = 54.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Flatland Prowler", id = 3566, zone = "Mulgore", x = 47.9, y = 22.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 12, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 39 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1065,7 +1032,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4414, 165 }, -- Schematic: Portable Bronze Mortar (needs skill 165)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 31, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1096,7 +1063,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4417, 200 }, -- Schematic: Large Seaforium Charge (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1164,7 +1131,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4416, 195 }, -- Schematic: Goblin Land Mine (needs skill 195)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1318,7 +1285,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 16055, 300 }, -- Schematic: Arcane Bomb (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1832,7 +1799,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 215157 }, -- 
         },
         sources = {
-            { type = "drop", name = "Saltscale Warrior", id = 871, zone = "Stranglethorn Vale", x = 25.0, y = 24.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 41, maxLevel = 44 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2338,10 +2305,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4408, 75 }, -- Schematic: Mechanical Squirrel (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Razormane Scout", id = 3112, zone = "Durotar", x = 47.8, y = 49.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Searing Blade Enforcer", id = 11323, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Thunder Lizard", id = 3130, zone = "Durotar", x = 39.5, y = 28.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2431,7 +2395,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "object", name = "Large Mithril Bound Chest", id = 153465, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
             { type = "object", name = "Large Solid Chest", id = 153462, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 51, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2535,7 +2499,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 4412, 145 }, -- Schematic: Moonsight Rifle (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2578,7 +2542,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 10604, 220 }, -- Schematic: Mithril Heavy-bore Rifle (needs skill 220)
         },
         sources = {
-            { type = "drop", name = "Death's Head Geomancer", id = 7335, zone = "Kalimdor", x = 52.9, y = 71.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 39, maxLevel = 46 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2589,7 +2553,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 16043, 260 }, -- Schematic: Thorium Rifle (needs skill 260)
         },
         sources = {
-            { type = "drop", name = "Krol'dok Brute", id = 258687, zone = "Krol'dok Stronghold", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2623,7 +2587,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 279322, 300 }, -- Schematic: Hyper Deluxe Sniper Rifle Mk XVII (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 61, maxLevel = 61 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2635,17 +2599,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Mossflayer Shadowhunter", id = 8561, zone = "Eastern Plaguelands", x = 61.0, y = 11.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-        },
-    },
-
-    -- Core Marksman Rifle
-    -- Reagents: 4 Fiery Core, 2 Lava Core, 6 Arcanite Bar, 2 Delicate Arcanite Converter, 2 Thorium Tube. Skill thresholds: 320 to 340.
-    [22795] = {
-        items = {
-            { 18292, 300 }, -- Schematic: Core Marksman Rifle (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2706,7 +2659,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 10608, 240 }, -- Schematic: Sniper Scope (needs skill 240)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2715,17 +2668,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     [1306546] = {
         items = {
             { 279321, 300 }, -- Schematic: SAF-T Ultra Precision Scope (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Biznicks 247x128 Accurascope
-    -- Reagents: 2 Lava Core, 2 Essence of Earth, 4 Delicate Arcanite Converter, 6 Dark Iron Bar, 1 Thorium Tube. Skill thresholds: 320 to 340.
-    [22793] = {
-        items = {
-            { 18290, 300 }, -- Schematic: Biznicks 247x128 Accurascope (needs skill 300)
         },
         sources = {
             { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31

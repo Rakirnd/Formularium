@@ -24,6 +24,7 @@ new_root() {
     printf 'dungeon\tzone\tx\ty\torigin\tbuild\tdate\nThe Cave\tDurotar\t30.5\t40\ttest\t1\t1\n' > "$R/data/entrances.tsv"
     printf 'profession\tid\tname\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/trainers.tsv"
     printf 'profession\trecipe_id\ttrainer_ids\torigin\tbuild\tdate\n' > "$R/data/lessons.tsv"
+    printf 'profession\trecipe_id\tmin_level\tmax_level\torigin\tbuild\tdate\n' > "$R/data/drop-levels.tsv"
     printf 'profession\tmax_skill\tspell_id\ttype\tname\tid\tzone\tx\ty\tfaction\tprice_copper\tskill\tlevel\titem_id\torigin\tbuild\tdate\n' > "$R/data/ranks.tsv"
     printf 'profession\tspell_id\tparent\tlabel\tlevel\ttype\tname\tid\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/specialization-sources.tsv"
     printf 'profession\trecipe_id\tspell_id\torigin\tbuild\tdate\n' > "$R/data/specializations.tsv"
@@ -163,6 +164,20 @@ source_for 200 drop --origin test --name Boss --zone "Unknown Cave"
 run generate-lua.sh first-aid
 check "holds the entrance of a dungeon, but not of one it does not know" \
     is "$(grep -A2 "entrances = {" "$lua" | tail -2 | tr -d " \n")" '["TheCave"]={1411,30.5,40},--Durotar},'
+cp "$WORK/sources.kept" "$R/data/sources/first-aid.tsv"
+run generate-lua.sh first-aid
+source_for 200 zone --origin test --name Murloc --zone Durotar
+check "rejects a zone drop that names a creature" says "a zone drop needs"
+rm "$R/data/sources/first-aid.tsv" # so that no other source brings in the map
+source_for 201 zone --origin test --zone Durotar
+run generate-lua.sh first-aid
+check "holds the map of a zone drop" grep -Fq '["Durotar"] = 1411,' "$lua"
+source_for 200 world --origin test
+printf 'first-aid\t200\t14\t29\ttest\t1\t1\n' >> "$R/data/drop-levels.tsv"
+run generate-lua.sh first-aid
+check "holds the levels of a widespread drop" grep -Fq '{ type = "world", faction = "Horde", minLevel = 14, maxLevel = 29 }' "$lua"
+sed -i '/^first-aid/d' "$R/data/drop-levels.tsv"
+check "and the zone without coordinates" grep -Fq '{ type = "zone", zone = "Durotar", faction = "Horde" }' "$lua"
 cp "$WORK/sources.kept" "$R/data/sources/first-aid.tsv"
 run generate-lua.sh first-aid
 source_for 200 vendor --origin test --name Ann --zone Durotarr --x 1 --y 2
@@ -358,6 +373,52 @@ import --cross-check
 check "shows a lead for a recipe without a source" says "lead     200 Plain Bandage: trainer Doctor (77), unconfirmed"
 check "shows disagreement" says "disagree 201"
 check "the cross-check changes nothing" is "$(snapshot)" "$before"
+
+echo "-- widespread drops"
+out="$(python -I - "$TOOLS/fill-gaps.py" << 'PY' 2>&1
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location("fill_gaps", sys.argv[1])
+fill = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fill)
+db = fill.ForeverDB.__new__(fill.ForeverDB)
+db.parsed, db.rates, db.bosses, db.raids = {}, None, {7: "Raid"}, {"Raid"}
+levels = {1: (10, 11), 2: (12, 12), 3: (13, 14), 4: (14, 15), 5: (57, 58)}
+db.raw = {name: {} for name in fill.TABLES}
+db.raw["npc"] = {str(n): f'{{"N{n}",nil,{low},{high},0}}' for n, (low, high) in levels.items()}
+db.raw["npc"]["6"] = '{"Placeholder",nil,1,1,1}'
+db.raw["npc"]["7"] = '{"Raid Boss",nil,nil,nil,3}'
+db.raw["npc"]["8"] = '{"World Boss",nil,nil,nil,3}'
+db.raw["drop"] = {"9": "{1,5000,2,2000,3,4500,4,1500,5,900,6,1,7,6000,8,7000}", "8": "{3,4500}"}
+db.raw["seen"] = {"c1": "{[9]={1,2}}", "c2": "{[9]={2,10}}"}
+recipe = {"teach_items": "9:1"}
+print(fill.drop_levels(db, recipe), [npc for npc, _ in fill.best_droppers(db, recipe)])
+PY
+)"
+check "leaves outliers and placeholders out of the levels" says "(12, 15, 5, 8)"
+check "names only droppers with a real rate, and no raid boss" says "[2, 4]"
+
+echo "-- closed raids"
+out="$(python -I - "$TOOLS/hide-closed.py" << 'PY' 2>&1
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location("hide_closed", sys.argv[1])
+hide = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(hide)
+db = hide.gaps.ForeverDB.__new__(hide.gaps.ForeverDB)
+db.parsed, db.bosses, db.instances, db.zones, db.raids = {}, {3: "Open Raid"}, {}, {}, {"Open Raid"}
+db.raw = {name: {} for name in hide.gaps.TABLES}
+db.borders = hide.collections.defaultdict(list)
+db.raw["spw"] = {"c1": "{{409,1,1}}", "c2": "{{0,1,1}}"}
+# 50: only in the raid. 51: also outside. 52: also from a new creature. 53: made from 50. 60: taught by a raid drop
+db.raw["drop"] = {"50": "{1,100}", "51": "{1,100,2,100}", "52": "{1,100,250000,100}", "60": "{1,100}", "61": "{1,100,3,100}"}
+def recipe(reagents, output="", teach=""):
+    return {"reagents": reagents, "output_id": output, "teach_items": teach, "sources": []}
+recipes = {("x", "1"): recipe("50:2", "53"), ("x", "2"): recipe("51:1"), ("x", "3"): recipe("52:1"),
+           ("x", "4"): recipe("53:1"), ("x", "5"): recipe("51:1", "", "60:1"), ("x", "6"): recipe("99:1"),
+           ("x", "7"): recipe("50:1", "", "61:1")}
+print(sorted(key[1] for key in hide.find(hide.Places(db, {409: "Raid"}), recipes)))
+PY
+)"
+check "hides what depends on a closed raid, but not what drops in an open one" says "['1', '4', '5']"
 
 echo "-- fill gaps"
 cp -r "$R/data" "$WORK/data.kept"

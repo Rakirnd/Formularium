@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -39,7 +40,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Mulgore"] = 1412,
         ["Orgrimmar"] = 1454,
         ["Redridge Mountains"] = 1433,
-        ["Riverglades"] = 2548,
         ["Searing Gorge"] = 1427,
         ["Shen'dralas"] = 2652,
         ["Silithus"] = 1451,
@@ -68,6 +68,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Blackmaw Hold"] = { 1447, 38.6, 33.2 }, -- Azshara
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
+        ["City of Dalaran"] = { 1416, 8.5, 59.2 }, -- Alterac Mountains
         ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
         ["Dire Maul"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Dire Maul (North)"] = { 1444, 59.2, 45.1 }, -- Feralas
@@ -76,11 +77,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Maraudon"] = { 1443, 29.1, 62.9 }, -- Desolace
         ["Ragefire Chasm"] = { 1454, 53.0, 48.9 }, -- Orgrimmar
-        ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
         ["Razorfen Kraul"] = { 1413, 42.3, 89.9 }, -- The Barrens
-        ["Ruins of Lordaeron"] = { 1458, 72.4, 11.4 }, -- Undercity
         ["Scarlet Monastery"] = { 1420, 82.6, 33.8 }, -- Tirisfal Glades
-        ["Scarlet Monastery - Cathedral"] = { 1420, 85.1, 31.4 }, -- Tirisfal Glades
         ["Scarlet Monastery - Graveyard"] = { 1420, 85.1, 31.4 }, -- Tirisfal Glades
         ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
         ["Shadowfang Keep"] = { 1421, 44.7, 67.8 }, -- Silverpine Forest
@@ -89,11 +87,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
         ["The Barrow Deeps"] = { 1452, 49.8, 47.1 }, -- Winterspring
-        ["The Drowned City"] = { 1434, 21.2, 27.8 }, -- Stranglethorn Vale
         ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
-        ["Zul'Farrak"] = { 1446, 38.7, 19.9 }, -- Tanaris
     },
 
     -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
@@ -168,7 +164,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
                 { type = "quest", name = "Dragonscale Leatherworking", id = 5141, zone = "Azshara", x = 37.6, y = 65.4, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
                 { type = "quest", name = "Dragonscale Leatherworking", id = 5145, zone = "Badlands", x = 63.0, y = 57.0, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
             },
-            recipes = { 10619, 10650, 19050, 19054, 19060, 19077, 19085, 19089, 19094, 19107, 20855, 22926, 23708, 24654, 24655 },
+            recipes = { 10619, 10650, 19050, 19054, 19060, 19077, 19085, 19089, 19094, 19107, 22926, 24654, 24655 },
         },
         { -- Elemental Leatherworking
             spell = 10658, level = 40,
@@ -176,7 +172,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
                 { type = "quest", name = "Elemental Leatherworking", id = 5144, zone = "Searing Gorge", x = 65.0, y = 75.0, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
                 { type = "quest", name = "Elemental Leatherworking", id = 5146, zone = "Arathi Highlands", x = 28.3, y = 45.1, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
             },
-            recipes = { 10630, 10632, 16661, 16746, 19059, 19061, 19067, 19076, 19078, 19079, 19090, 19095, 19101, 20854, 22928, 23710, 26279 },
+            recipes = { 10630, 10632, 16661, 16746, 19059, 19061, 19067, 19076, 19078, 19079, 19090, 19095, 19101, 22928, 26279 },
         },
         { -- Tribal Leatherworking
             spell = 10660, level = 40,
@@ -184,7 +180,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
                 { type = "quest", name = "Tribal Leatherworking", id = 5143, zone = "Feralas", x = 89.4, y = 46.6, faction = "Alliance" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
                 { type = "quest", name = "Tribal Leatherworking", id = 5148, zone = "Stranglethorn Vale", x = 36.6, y = 34.2, faction = "Horde" }, -- Confirmed by the user (this quest leads to the specialization); quest, giver and place from ForeverDB, commit 818581c, not checked, 2026-12-31
             },
-            recipes = { 10621, 10647, 16650, 16728, 19053, 19062, 19063, 19066, 19068, 19073, 19074, 19080, 19081, 19084, 19086, 19087, 19097, 19104, 20853, 22927, 23709 },
+            recipes = { 10621, 10647, 16650, 16728, 19053, 19062, 19063, 19066, 19068, 19073, 19074, 19080, 19081, 19084, 19086, 19087, 19097, 19104, 22927 },
         },
     },
 
@@ -366,18 +362,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279307, 300 }, -- Pattern: Wild Leather Armor Kit (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Core Armor Kit
-    -- Reagents: 3 Core Leather, 2 Rune Thread. Skill thresholds: 320 to 340.
-    [22727] = {
-        items = {
-            { 18252, 300 }, -- Pattern: Core Armor Kit (needs skill 300)
-        },
-        sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 61, maxLevel = 62 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -526,7 +511,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 5974, 160 }, -- Pattern: Guardian Cloak (needs skill 160)
         },
         sources = {
-            { type = "drop", name = "Withered Quilguard", id = 7329, zone = "Razorfen Downs", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 37, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -548,8 +533,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 8390, 215 }, -- Pattern: Big Voodoo Cloak (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Profane Necromancer", id = 263196, zone = "The Drowned City", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Sandfury Blood Drinker", id = 5649, zone = "Zul'Farrak", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 44, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -781,7 +765,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4294, 95 }, -- Pattern: Hillman's Belt (needs skill 95)
         },
         sources = {
-            { type = "drop", name = "Mosshide Gnoll", id = 1007, zone = "Wetlands", x = 61.8, y = 70.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 24 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -895,7 +879,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4298, 145 }, -- Pattern: Guardian Belt (needs skill 145)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 35 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -925,7 +909,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4301, 175 }, -- Pattern: Barbaric Belt (needs skill 175)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 35, maxLevel = 44 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1007,7 +991,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15745, 255 }, -- Pattern: Runic Leather Belt (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Vilebranch Berserker", id = 2643, zone = "The Hinterlands", x = 64.5, y = 71.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1086,39 +1070,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Fel Imp", id = 271418, zone = "The Barrow Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-        },
-    },
-
-    -- Lava Belt
-    -- Reagents: 5 Lava Core, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [23707] = {
-        items = {
-            { 19330, 300 }, -- Pattern: Lava Belt (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 60000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Corehound Belt
-    -- Reagents: 8 Fiery Core, 12 Core Leather, 10 Enchanted Leather, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [23709] = {
-        items = {
-            { 19332, 300 }, -- Pattern: Corehound Belt (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 90000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Molten Belt
-    -- Reagents: 2 Fiery Core, 7 Lava Core, 6 Essence of Earth, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [23710] = {
-        items = {
-            { 19333, 300 }, -- Pattern: Molten Belt (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 90000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1263,9 +1214,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 2406, 65 }, -- Pattern: Fine Leather Boots (needs skill 65)
         },
         sources = {
-            { type = "drop", name = "Dustwind Savage", id = 3117, zone = "Durotar", x = 53.5, y = 24.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Kul Tiras Marine", id = 3129, zone = "Durotar", x = 59.3, y = 57.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Stonetusk Boar", id = 113, zone = "Elwynn Forest", x = 38.5, y = 86.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1381,7 +1330,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 215151 }, -- 
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 34, maxLevel = 39 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1392,7 +1341,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7453, 175 }, -- Pattern: Swift Boots (needs skill 175)
         },
         sources = {
-            { type = "drop", name = "Eric \"The Swift\"", id = 6907, zone = "Uldaman", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1403,7 +1352,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252847, 200 }, -- Pattern: Mender's Leather Shoes (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "High Inquisitor Fairbanks", id = 4542, zone = "Scarlet Monastery - Cathedral", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1414,7 +1363,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252846, 200 }, -- Pattern: Skycaller's Leather Shoes (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "High Inquisitor Whitemane", id = 3977, zone = "Scarlet Monastery - Cathedral", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1425,9 +1374,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252845, 200 }, -- Pattern: Warden's Leather Shoes (needs skill 200)
         },
         sources = {
-            { type = "drop", zone = "Scarlet Monastery - Cathedral", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Uldaman", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Eric \"The Swift\"", id = 6907, zone = "Uldaman", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1438,7 +1385,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252844, 200 }, -- Pattern: Skulker's Leather Shoes (needs skill 200)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1449,7 +1396,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252843, 200 }, -- Pattern: Prowler's Leather Shoes (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Mordresh Fire Eye", id = 7357, zone = "Razorfen Downs", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Ancient Stone Keeper", id = 7206, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 8 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1562,7 +1510,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15737, 250 }, -- Pattern: Chimeric Boots (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 52, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1632,17 +1580,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-        },
-    },
-
-    -- Corehound Boots
-    -- Reagents: 20 Core Leather, 6 Fiery Core, 2 Lava Core, 2 Rune Thread. Skill thresholds: 315 to 335.
-    [20853] = {
-        items = {
-            { 17022, 295 }, -- Pattern: Corehound Boots (needs skill 295)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 150000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1834,8 +1771,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4300, 170 }, -- Pattern: Guardian Leather Bracers (needs skill 170)
         },
         sources = {
-            { type = "drop", name = "Death's Head Sage", id = 4518, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Mountain Yeti", id = 2250, zone = "Alterac Mountains", x = 39.1, y = 71.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1943,26 +1879,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Primal Batskin Bracers
-    -- Reagents: 8 Primal Bat Leather, 3 Cured Rugged Hide, 4 Living Essence, 3 Rune Thread. Skill thresholds: 320 to 340.
-    [24123] = {
-        items = {
-            { 19771, 300 }, -- Pattern: Primal Batskin Bracers (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Polar Bracers
-    -- Reagents: 4 Frozen Rune, 12 Enchanted Leather, 2 Essence of Water, 2 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28221] = {
-        items = {
-            { 22695 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Leather Chestguards ----------
 
     -- Handstitched Leather Vest
@@ -2032,7 +1948,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 2407, 40 }, -- Pattern: White Leather Jerkin (needs skill 40)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2043,7 +1959,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252776, 75 }, -- Pattern: Wisdom's Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Oggleflint", id = 11517, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2054,7 +1970,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252775, 75 }, -- Pattern: Stormrider's Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Fel Steed", id = 3864, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2065,7 +1981,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252774, 75 }, -- Pattern: Totemic Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Captain Greenskin", id = 647, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2076,7 +1992,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252773, 75 }, -- Pattern: Defender's Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Oggleflint", id = 11517, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2087,7 +2003,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252772, 75 }, -- Pattern: Trapper's Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Jergosh the Invoker", id = 11518, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2098,7 +2014,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252771, 75 }, -- Pattern: Brawler's Leather Armor (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Bazzalan", id = 11519, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2128,8 +2044,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 2409, 75 }, -- Pattern: Dark Leather Tunic (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Greater Plainstrider", id = 3244, zone = "The Barrens", x = 52.8, y = 28.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Razormane Geomancer", id = 3269, zone = "The Barrens", x = 59.0, y = 24.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 16, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2140,7 +2055,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4293, 75 }, -- Pattern: Hillman's Leather Vest (needs skill 75)
         },
         sources = {
-            { type = "drop", name = "Skeletal Soldier", id = 250626, zone = "Ruins of Lordaeron", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 15, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2294,8 +2209,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4299, 150 }, -- Pattern: Guardian Armor (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Razorfen Quilguard", id = 4436, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "object", name = "Solid Chest", id = 2855, zone = "Stranglethorn Vale", x = 33.6, y = 15.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 30, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2314,7 +2229,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7450, 150 }, -- Pattern: Green Whelp Armor (needs skill 150)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Fallen Mage", id = 255066, zone = "City of Dalaran", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 16 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 31, maxLevel = 35 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2341,7 +2257,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 8386, 190 }, -- Pattern: Big Voodoo Robe (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2419,7 +2335,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15755, 265 }, -- Pattern: Chimeric Vest (needs skill 265)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2488,37 +2404,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "drop", name = "Winterfall Ursa", id = 7438, zone = "Winterspring", x = 66.9, y = 37.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
-    },
-
-    -- Primal Batskin Jerkin
-    -- Reagents: 14 Primal Bat Leather, 5 Cured Rugged Hide, 4 Living Essence, 4 Rune Thread. Skill thresholds: 320 to 340.
-    [24121] = {
-        items = {
-            { 19769, 300 }, -- Pattern: Primal Batskin Jerkin (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Blood Tiger Breastplate
-    -- Reagents: 35 Primal Tiger Leather, 2 Bloodvine, 3 Cured Rugged Hide, 3 Rune Thread. Skill thresholds: 320 to 340.
-    [24124] = {
-        items = {
-            { 19772, 300 }, -- Pattern: Blood Tiger Breastplate (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Polar Tunic
-    -- Reagents: 7 Frozen Rune, 16 Enchanted Leather, 2 Essence of Water, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28219] = {
-        items = {
-            { 22692 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
     },
 
     -- Timbermaw Tunic
@@ -2604,8 +2489,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 2408, 50 }, -- Pattern: Fine Leather Gloves (needs skill 50)
         },
         sources = {
-            { type = "drop", name = "Highlands Bandit", id = 251918, zone = "Zephras Isle", x = 49.1, y = 36.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Searing Blade Cultist", id = 11322, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2756,7 +2640,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7360, 95 }, -- Pattern: Dark Leather Gloves (needs skill 95)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 24, maxLevel = 29 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2767,7 +2651,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7363, 115 }, -- Pattern: Pilferer's Gloves (needs skill 115)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Caverndeep Invader", id = 6208, zone = "Dun Morogh", x = 21.7, y = 34.0, faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 3 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 24, maxLevel = 30 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2786,7 +2671,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7364, 120 }, -- Pattern: Heavy Earthen Gloves (needs skill 120)
         },
         sources = {
-            { type = "drop", name = "Baron Silverlaine", id = 3887, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Torn Fin Muckdweller", id = 2374, zone = "Hillsbrad Foothills", x = 27.0, y = 71.0, faction = "Both" }, -- ForeverDB, commit 818581c, rate 15%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 24, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2797,7 +2683,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 4297, 125 }, -- Pattern: Barbaric Gloves (needs skill 125)
         },
         sources = {
-            { type = "drop", name = "Deviate Shambler", id = 5761, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 23, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2944,7 +2830,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252871, 250 }, -- Pattern: Mender's Leather Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Hukku", id = 5715, zone = "Sunken Temple", faction = "Both" }, -- ForeverDB, commit 818581c, rate 15%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 47, maxLevel = 52 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2955,9 +2842,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252870, 250 }, -- Pattern: Skycaller's Leather Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", zone = "Maraudon", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Zul'Farrak", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Noxxion", id = 13282, zone = "Maraudon", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Archaedas", id = 2748, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 7 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2968,7 +2854,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252869, 250 }, -- Pattern: Warden's Leather Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Atal'alarion", id = 8580, zone = "Sunken Temple", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2979,7 +2865,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252868, 250 }, -- Pattern: Skulker's Leather Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Shade of Eranikus", id = 5709, zone = "Sunken Temple", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Hukku", id = 5715, zone = "Sunken Temple", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 4 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2990,7 +2877,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252867, 250 }, -- Pattern: Prowler's Leather Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3023,7 +2910,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15731, 245 }, -- Pattern: Runic Leather Gauntlets (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 52, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3105,26 +2992,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Primal Batskin Gloves
-    -- Reagents: 10 Primal Bat Leather, 4 Cured Rugged Hide, 4 Living Essence, 3 Rune Thread. Skill thresholds: 320 to 340.
-    [24122] = {
-        items = {
-            { 19770, 300 }, -- Pattern: Primal Batskin Gloves (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Polar Gloves
-    -- Reagents: 5 Frozen Rune, 12 Enchanted Leather, 2 Essence of Water, 3 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28220] = {
-        items = {
-            { 22694 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Grovekeeper Grips
     -- Reagents: 3 Malleable Essence of Nature, 2 Cured Rugged Hide, 18 Fel Leather, 8 Rune Thread. Skill thresholds: 320 to 330.
     [1292921] = {
@@ -3189,9 +3056,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252803, 100 }, -- Pattern: Wisdom's Leather Hood (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Edwin VanCleef", id = 639, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "vendor", name = "Daniel Stitchsong", id = 256734, zone = "Redridge Mountains", x = 10.1, y = 72.7, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Pawani", id = 248201, zone = "The Barrens", x = 49.6, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 8 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3267,7 +3134,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252819, 125 }, -- Pattern: Wisdom's Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3278,7 +3145,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252818, 125 }, -- Pattern: Stormrider's Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3289,7 +3156,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252817, 125 }, -- Pattern: Totemic Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3300,7 +3167,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252816, 125 }, -- Pattern: Defender's Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3311,7 +3178,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252815, 125 }, -- Pattern: Trapper's Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "drop", name = "Aku'mai", id = 4829, zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 27, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 32 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3322,7 +3189,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252814, 125 }, -- Pattern: Brawler's Leather Helm (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Interrogator Vishas", id = 3983, zone = "Scarlet Monastery", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 10 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3378,7 +3246,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "object", name = "Half-Buried Bottle", id = 2560, zone = "Stranglethorn Vale", x = 36.0, y = 71.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 35, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3397,7 +3265,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 8387, 195 }, -- Pattern: Big Voodoo Mask (needs skill 195)
         },
         sources = {
-            { type = "drop", name = "Rog'mar Trainee", id = 256749, zone = "Riverglades", x = 60.9, y = 35.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 38, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3488,28 +3356,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Molten Helm
-    -- Reagents: 15 Core Leather, 3 Fiery Core, 6 Lava Core, 2 Rune Thread. Skill thresholds: 320 to 340.
-    [20854] = {
-        items = {
-            { 17023, 300 }, -- Pattern: Molten Helm (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 160000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Bramblewood Helm
-    -- Reagents: 12 Enchanted Leather, 2 Bloodvine, 2 Living Essence, 2 Cured Rugged Hide. Skill thresholds: 320 to 340.
-    [28472] = {
-        items = {
-            { 22771 }, -- 
-        },
-        sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
     -- Warbear Helm
     -- Reagents: 20 Rugged Leather, 20 Warbear Leather, 4 Rune Thread, 2 Cured Rugged Hide, 10 Pristine Scale, 20 Fel Leather. Skill thresholds: 320 to 340.
     [1255013] = {
@@ -3549,7 +3395,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7288, 30 }, -- Pattern: Rugged Leather Pants (needs skill 30)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3623,7 +3469,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { type = "drop", name = "Bloodhound Runt", id = 263470, zone = "Hall of Thanes", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Haggard Refugee", id = 2053, zone = "Silverpine Forest", x = 45.6, y = 83.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Taragaman the Hungerer", id = 11520, zone = "Ragefire Chasm", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "world", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 18, maxLevel = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -3634,7 +3480,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252797, 100 }, -- Pattern: Wisdom's Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3645,7 +3491,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252796, 100 }, -- Pattern: Stormrider's Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3656,7 +3502,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252795, 100 }, -- Pattern: Totemic Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Deathsworn Captain", id = 3872, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Odo the Blindwatcher", id = 4279, zone = "Shadowfang Keep", faction = "Both" }, -- ForeverDB, commit 818581c, rate 10.71%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3667,7 +3514,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252794, 100 }, -- Pattern: Defender's Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3678,7 +3525,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252793, 100 }, -- Pattern: Trapper's Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Edwin VanCleef", id = 639, zone = "Deadmines", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3689,7 +3536,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252792, 100 }, -- Pattern: Brawler's Leather Pants (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Lord Pythas", id = 3670, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3801,7 +3648,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 7449, 140 }, -- Pattern: Dusky Leather Leggings (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Stranglethorn Tiger", id = 682, zone = "Stranglethorn Vale", x = 34.8, y = 13.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 29, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3833,7 +3680,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 8389, 215 }, -- Pattern: Big Voodoo Pants (needs skill 215)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3879,7 +3726,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15746, 255 }, -- Pattern: Chimeric Leggings (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Spire Spiderling", id = 10375, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3934,7 +3781,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15757, 265 }, -- Pattern: Wicked Leather Pants (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Wailing Banshee", id = 10464, zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3948,7 +3795,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { type = "drop", name = "Frost Elemental", id = 260152, zone = "The Barrow Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Shardtooth Mauler", id = 7443, zone = "Winterspring", x = 59.1, y = 38.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "War Master Voone", id = 9237, zone = "Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
-            { type = "world", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 58, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -4327,17 +4174,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Blood Tiger Shoulders
-    -- Reagents: 25 Primal Tiger Leather, 2 Bloodvine, 3 Cured Rugged Hide, 3 Rune Thread. Skill thresholds: 320 to 340.
-    [24125] = {
-        items = {
-            { 19773, 300 }, -- Pattern: Blood Tiger Shoulders (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Rin'wosho the Trader", id = 14921, zone = "Stranglethorn Vale", x = 15.1, y = 16.0, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
     -- Grovekeeper Shoulderpads
     -- Reagents: 3 Malleable Essence of Nature, 2 Cured Rugged Hide, 18 Fel Leather, 8 Rune Thread. Skill thresholds: 320 to 330.
     [1292923] = {
@@ -4461,7 +4297,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15743, 255 }, -- Pattern: Heavy Scorpid Belt (needs skill 255)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4520,7 +4356,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252899, 200 }, -- Pattern: Mender's Mail Boots (needs skill 200)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4531,7 +4367,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252898, 200 }, -- Pattern: Skirmisher's Mail Boots (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Mordresh Fire Eye", id = 7357, zone = "Razorfen Downs", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -4542,7 +4378,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252897, 200 }, -- Pattern: Skycaller's Mail Boots (needs skill 200)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4553,7 +4389,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252896, 200 }, -- Pattern: Stalker's Mail Boots (needs skill 200)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4690,17 +4526,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "drop", name = "Plaguehound", id = 8597, zone = "Eastern Plaguelands", x = 53.2, y = 51.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-        },
-    },
-
-    -- Black Dragonscale Boots
-    -- Reagents: 6 Enchanted Leather, 30 Black Dragonscale, 4 Fiery Core, 3 Lava Core, 2 Rune Thread. Skill thresholds: 320 to 340.
-    [20855] = {
-        items = {
-            { 17025, 300 }, -- Pattern: Black Dragonscale Boots (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 160000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4897,15 +4722,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Icy Scale Bracers
-    -- Reagents: 4 Frozen Rune, 16 Heavy Scorpid Scale, 2 Essence of Water, 2 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28224] = {
-        items = {
-            { 22698 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Mail Chestguards ----------
 
     -- Turtle Scale Breastplate
@@ -4967,7 +4783,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 12691, 245 }, -- Pattern: Wildthorn Mail (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 53, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -5024,7 +4840,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 12728, 295 }, -- Pattern: Invulnerable Mail (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Goraluk Anvilcrack", id = 10899, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, lists 35 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -5081,15 +4897,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Icy Scale Breastplate
-    -- Reagents: 7 Frozen Rune, 24 Heavy Scorpid Scale, 2 Essence of Water, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28222] = {
-        items = {
-            { 22696 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Mail Gauntlets ----------
 
     -- Turtle Scale Gloves
@@ -5131,7 +4938,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252921, 250 }, -- Pattern: Mender's Mail Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Gahz'rilla", id = 7273, zone = "Zul'Farrak", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -5142,7 +4949,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252920, 250 }, -- Pattern: Skirmisher's Mail Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Archaedas", id = 2748, zone = "Uldaman", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -5153,7 +4960,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252919, 250 }, -- Pattern: Skycaller's Mail Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -5164,8 +4971,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 252918, 250 }, -- Pattern: Stalker's Mail Gauntlets (needs skill 250)
         },
         sources = {
-            { type = "drop", zone = "Uldaman", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Ribbly Screwspigot", id = 9543, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Rotgrip", id = 13596, zone = "Maraudon", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 6 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -5266,26 +5073,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Chromatic Gauntlets
-    -- Reagents: 5 Fiery Core, 2 Lava Core, 4 Core Leather, 4 Brilliant Chromatic Scale, 4 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [23708] = {
-        items = {
-            { 19331, 300 }, -- Pattern: Chromatic Gauntlets (needs skill 300)
-        },
-        sources = {
-            { type = "vendor", name = "Lokhtos Darkbargainer", id = 12944, zone = "Blackrock Depths", faction = "Both", price = 90000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Icy Scale Gauntlets
-    -- Reagents: 5 Frozen Rune, 16 Heavy Scorpid Scale, 2 Essence of Water, 3 Cured Rugged Hide, 4 Ironweb Spider Silk. Skill thresholds: 320 to 340.
-    [28223] = {
-        items = {
-            { 22697 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Wildstalker's Gauntlets
     -- Reagents: 3 Malleable Essence of Nature, 2 Cured Rugged Hide, 18 Fel Leather, 8 Rune Thread. Skill thresholds: 320 to 330.
     [1292938] = {
@@ -5380,7 +5167,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 12716, 290 }, -- Pattern: Helm of the Great Chief (needs skill 290)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 60, maxLevel = 62 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 

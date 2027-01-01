@@ -9,9 +9,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 2543	quest	Westfall Stew	38	Westfall	56.4	30.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2543	vendor	Kendor Kabonka	340	Stormwind City	77.4	52.9	Alliance	200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 2544	trainer						Both	200	Cooking 75	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-2545	drop	Harvest Watcher	114	Westfall	44.3	36.2	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-2545	drop	Young Goretusk	454	Westfall	53.5	41.4	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 2545	vendor	Kendor Kabonka	340	Stormwind City	77.4	52.9	Alliance	400		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+2545	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 2546	trainer						Both	150	Cooking 80	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2547	quest	Redridge Goulash	92	Redridge Mountains	17.6	43.9	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 2547	vendor	Kendor Kabonka	340	Stormwind City	77.4	52.9	Alliance	800		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -82,8 +81,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 7828	vendor	Kelsey Yance	2664	Stranglethorn Vale	28.2	74.4	Both	2200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7828	vendor	Lindea Rabonne	2383	Hillsbrad Foothills	50.6	61.0	Alliance	2200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 7828	vendor	Stuart Fleming	3178	Wetlands	8.1	58.4	Alliance	2200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-8238	drop	Southsea Brigand	3381	The Barrens	63.8	46.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-8238	drop	Sunscale Scytheclaw	3256	The Barrens	52.6	46.2	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+8238	zone			The Barrens			Both			ForeverDB, commit 818581c, 39 of the 40 creatures it lists are in this zone, not checked in game	1.60.1.71619	2027-01-01
 8604	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 8607	vendor	Andrew Hilbert	3556	Silverpine Forest	43.2	40.8	Horde	250		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 8607	vendor	Drac Roughcut	1465	Loch Modan	35.6	48.9	Alliance	250		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -151,6 +149,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 22480	vendor	Truk Wildbeard	4782	The Hinterlands	14.4	42.3	Alliance	12000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 22761	drop	Pusillin	14354	Dire Maul (East)			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 24418	vendor	Ogg'marr	4879	Dustwallow Marsh	36.6	31.0	Horde	2000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+24801	quest	Sharing the Knowledge	8313	Silithus	51.9	39.3	Both		Cooking 285	Confirmed by the user (this quest teaches it); quest and place of the quest giver from ForeverDB, commit 818581c, not checked in game	1.60.1.71619	2027-01-01
 25659	quest	Dirge's Kickin' Chimaerok Chops	8586	Tanaris	52.6	28.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25704	vendor	Derak Nightfall	2397	Hillsbrad Foothills	63.1	19.5	Horde	500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 25704	vendor	Kelsey Yance	2664	Stranglethorn Vale	28.2	74.4	Both	500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
@@ -196,7 +195,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1250156	drop	Sunscale Screecher	3255	The Barrens	54.3	28.0	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1250157	drop	Dire Condor	428	Redridge Mountains	51.6	74.8	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1250158	drop	Spitelash Enchantress	7886	Azshara	69.0	85.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1252566	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1252566	zone			Redridge Mountains			Both			ForeverDB, commit 818581c, 39 of the 39 creatures it lists are in this zone, not checked in game	1.60.1.71619	2027-01-01
 1262978	drop	Cookie	645	Deadmines			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263067	drop	Quartermaster Zigris	9736	Lower Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1270633	quest	Restocking the Larders	92553	Zephras Isle	43.9	43.9	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30

@@ -1,0 +1,38 @@
+instance	kind	status	opened	min_level	map_id	origin	checked
+City of Dalaran	dungeon	open			2959	7 player runs in ForeverDB, commit 818581c	2027-01-01
+Deadmines	dungeon	open		10	36	9 player runs in ForeverDB, commit 818581c	2027-01-01
+Wailing Caverns	dungeon	open		10	43	9 player runs in ForeverDB, commit 818581c	2027-01-01
+Hall of Thanes	dungeon	open		13	3065	3 player runs in ForeverDB, commit 818581c	2027-01-01
+Ragefire Chasm	dungeon	open		13	389	9 player runs in ForeverDB, commit 818581c	2027-01-01
+Shadowfang Keep	dungeon	open		14	33	16 player runs in ForeverDB, commit 818581c	2027-01-01
+Ruins of Lordaeron	dungeon	open		15	2999	12 player runs in ForeverDB, commit 818581c	2027-01-01
+Stormwind Stockades	dungeon	open		15	34	6 player runs in ForeverDB, commit 818581c	2027-01-01
+Razorfen Kraul	dungeon	open		17	47	3 player runs in ForeverDB, commit 818581c	2027-01-01
+Blackfathom Deeps	dungeon	open		19	48	5 player runs in ForeverDB, commit 818581c	2027-01-01
+Gnomeregan	dungeon	open		19	90	boss loot recorded by players in ForeverDB, commit 818581c	2027-01-01
+Excavation Site: Wetlands	dungeon	open		23	2998	8 player runs in ForeverDB, commit 818581c	2027-01-01
+Scarlet Monastery	dungeon	open		25	189	34 player runs in ForeverDB, commit 818581c	2027-01-01
+Razorfen Downs	dungeon	open		35	129	5 player runs in ForeverDB, commit 818581c	2027-01-01
+The Drowned City	dungeon	open		35	2970	3 player runs in ForeverDB, commit 818581c	2027-01-01
+Uldaman	dungeon	open		35	70	7 player runs in ForeverDB, commit 818581c	2027-01-01
+Zul'Farrak	dungeon	open		39	209	12 player runs in ForeverDB, commit 818581c	2027-01-01
+Krol'dok Stronghold	dungeon	open		40	3039	4 player runs in ForeverDB, commit 818581c	2027-01-01
+Maraudon	dungeon	open		41	349	6 player runs in ForeverDB, commit 818581c	2027-01-01
+Blackrock Depths	dungeon	open		42	230	21 player runs in ForeverDB, commit 818581c	2027-01-01
+Dire Maul	dungeon	open		44	429	14 player runs in ForeverDB, commit 818581c	2027-01-01
+Sunken Temple	dungeon	open		45	109	11 player runs in ForeverDB, commit 818581c	2027-01-01
+Alcaz Prison	dungeon	open		48	2994	3 player runs in ForeverDB, commit 818581c	2027-01-01
+Stratholme	dungeon	open		48	329	36 player runs in ForeverDB, commit 818581c	2027-01-01
+Blackrock Spire	dungeon	open		50	229	39 player runs in ForeverDB, commit 818581c	2027-01-01
+Blackmaw Hold	dungeon	open		55	2974	4 player runs in ForeverDB, commit 818581c	2027-01-01
+Scholomance	dungeon	open		55	289	23 player runs in ForeverDB, commit 818581c	2027-01-01
+The Shaper's Terrace	dungeon	open		58	3001	4 player runs in ForeverDB, commit 818581c	2027-01-01
+Hyjal Summit	raid	open	2026-12-09	60	2981	Blizzard news 24320506 (raids go live on December 9); 12 player runs in ForeverDB, commit 818581c	2027-01-01
+Onyxia's Lair	raid	open	2026-12-09	60	249	Blizzard news 24320506 (raids go live on December 9); 8 player runs in ForeverDB, commit 818581c	2027-01-01
+The Barrow Deeps	raid	open	2026-12-09	60	3052	Blizzard news 24320506 (raids go live on December 9); 11 player runs in ForeverDB, commit 818581c	2027-01-01
+Ahn'Qiraj Temple	raid	closed			531	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01
+Blackwing Lair	raid	closed			469	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01
+Molten Core	raid	closed			409	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01
+Naxxramas	raid	closed			533	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01
+Ruins of Ahn'Qiraj	raid	closed			509	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01
+Zul'Gurub	raid	closed			309	not among the three raids that Blizzard opened (news 24320506); no player runs in ForeverDB, commit 818581c	2027-01-01

@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -24,7 +25,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Darnassus"] = 1457,
         ["Deadwind Pass"] = 1430,
         ["Desolace"] = 1443,
-        ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
         ["Eastern Plaguelands"] = 1423,
         ["Elwynn Forest"] = 1429,
@@ -32,7 +32,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Feralas"] = 1444,
         ["Hillsbrad Foothills"] = 1424,
         ["Ironforge"] = 1455,
-        ["Loch Modan"] = 1432,
         ["Moonglade"] = 1450,
         ["Mount Hyjal"] = 2482,
         ["Orgrimmar"] = 1454,
@@ -58,10 +57,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
 
     -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
     entrances = {
+        ["Blackfathom Deeps"] = { 1440, 16.5, 11.0 }, -- Ashenvale
         ["Blackrock Depths"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["City of Dalaran"] = { 1416, 8.5, 59.2 }, -- Alterac Mountains
-        ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
-        ["Hall of Thanes"] = { 1455, 27.6, 47.8 }, -- Ironforge
         ["Hyjal Summit"] = { 2482, 89.7, 32.6 }, -- Mount Hyjal
         ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Razorfen Kraul"] = { 1413, 42.3, 89.9 }, -- The Barrens
@@ -70,10 +68,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
+        ["The Barrow Deeps"] = { 1452, 49.8, 47.1 }, -- Winterspring
         ["The Shaper's Terrace"] = { 1449, 48.0, 6.0 }, -- Un'Goro Crater
         ["Uldaman"] = { 1418, 44.2, 12.2 }, -- Badlands
         ["Upper Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
-        ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
     },
 
     -- Trainers by NPC ID: { name, faction, zone, x, y }. Those in a dungeon have no x and y.
@@ -241,7 +239,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11167, 190 }, -- Formula: Enchant Boots - Lesser Spirit (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -276,7 +274,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16215, 260 }, -- Formula: Enchant Boots - Greater Stamina (needs skill 260)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -299,7 +297,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16220, 275 }, -- Formula: Enchant Boots - Spirit (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -310,7 +308,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16245, 295 }, -- Formula: Enchant Boots - Greater Agility (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Blackmaw Thrall", id = 250023, zone = "Azshara", x = 40.6, y = 36.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -347,8 +345,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6344, 60 }, -- Formula: Enchant Bracer - Minor Spirit (needs skill 60)
         },
         sources = {
-            { type = "drop", name = "Dark Iron Looter", id = 263396, zone = "Hall of Thanes", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Skeletal Soldier", id = 250626, zone = "Ruins of Lordaeron", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 14, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -379,8 +376,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6347, 80 }, -- Formula: Enchant Bracer - Minor Strength (needs skill 80)
         },
         sources = {
-            { type = "drop", name = "Moonstalker", id = 2069, zone = "Darkshore", x = 40.7, y = 60.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Mountain Boar", id = 1190, zone = "Loch Modan", x = 36.1, y = 37.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 12, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -522,7 +518,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11204, 220 }, -- Formula: Enchant Bracer - Greater Spirit (needs skill 220)
         },
         sources = {
-            { type = "drop", name = "Stonevault Bonesnapper", id = 2893, zone = "Badlands", x = 51.2, y = 69.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 38, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -564,8 +560,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11225, 245 }, -- Formula: Enchant Bracer - Greater Stamina (needs skill 245)
         },
         sources = {
-            { type = "drop", name = "Greater Rock Elemental", id = 2736, zone = "Badlands", x = 13.5, y = 85.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Woodpaw Mystic", id = 5254, zone = "Feralas", x = 71.4, y = 55.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 44, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -587,7 +582,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16218, 270 }, -- Formula: Enchant Bracer - Superior Spirit (needs skill 270)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 49, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -637,7 +632,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { type = "drop", name = "Crimson Defender", id = 10421, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Crimson Gallant", id = 10424, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "drop", name = "Seeping Slime", id = 262684, zone = "The Shaper's Terrace", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "world", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Wormwing Fledgling", id = 249223, zone = "Mount Hyjal", x = 52.0, y = 58.4, faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 15 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 58, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -896,7 +892,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16253, 300 }, -- Formula: Enchant Chest - Greater Stats (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -928,10 +924,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11039, 110 }, -- Formula: Enchant Cloak - Minor Agility (needs skill 110)
         },
         sources = {
-            { type = "drop", name = "Druid of the Fang", id = 3840, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Stormsnout", id = 3240, zone = "The Barrens", x = 46.3, y = 53.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
             { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
             { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -958,7 +953,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11098, 135 }, -- Formula: Enchant Cloak - Lesser Shadow Resistance (needs skill 135)
         },
         sources = {
-            { type = "drop", name = "Agam'ar", id = 4511, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1060,18 +1055,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20734, 300 }, -- Formula: Enchant Cloak - Stealth (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-        },
-    },
-
-    -- Enchant Cloak - Subtlety
-    -- Reagents: 4 Nexus Crystal, 6 Large Brilliant Shard, 2 Black Diamond. Skill thresholds: 320 to 360.
-    [25084] = {
-        items = {
-            { 20735, 300 }, -- Formula: Enchant Cloak - Subtlety (needs skill 300)
-        },
-        sources = {
-            { type = "drop", name = "Emperor Vek'lor", id = 15276, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1082,7 +1066,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20736, 300 }, -- Formula: Enchant Cloak - Dodge (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1251,7 +1235,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11226, 250 }, -- Formula: Enchant Gloves - Riding Skill (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 54 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1307,17 +1291,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Enchant Gloves - Threat
-    -- Reagents: 4 Nexus Crystal, 6 Large Brilliant Shard, 8 Larval Acid. Skill thresholds: 320 to 360.
-    [25072] = {
-        items = {
-            { 20726, 300 }, -- Formula: Enchant Gloves - Threat (needs skill 300)
-        },
-        sources = {
-            { type = "drop", name = "Emperor Vek'nilash", id = 15275, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-        },
-    },
-
     -- Enchant Gloves - Shadow Power
     -- Reagents: 3 Nexus Crystal, 10 Large Brilliant Shard, 6 Essence of Undeath. Skill thresholds: 320 to 360.
     [25073] = {
@@ -1325,7 +1298,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20727, 300 }, -- Formula: Enchant Gloves - Shadow Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1336,7 +1309,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20728, 300 }, -- Formula: Enchant Gloves - Frost Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1347,7 +1320,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20729, 300 }, -- Formula: Enchant Gloves - Fire Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1358,7 +1331,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20730, 300 }, -- Formula: Enchant Gloves - Healing Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1369,7 +1342,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20731, 300 }, -- Formula: Enchant Gloves - Superior Agility (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1779,7 +1752,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11081, 115 }, -- Formula: Enchant Shield - Lesser Protection (needs skill 115)
         },
         sources = {
-            { type = "drop", name = "Venture Co. Enforcer", id = 3283, zone = "The Barrens", x = 60.7, y = 3.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1814,7 +1787,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11168, 195 }, -- Formula: Enchant Shield - Lesser Block (needs skill 195)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 35, maxLevel = 43 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1825,7 +1798,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11202, 210 }, -- Formula: Enchant Shield - Stamina (needs skill 210)
         },
         sources = {
-            { type = "drop", name = "Syndicate Pathstalker", id = 2587, zone = "Arathi Highlands", x = 31.9, y = 28.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1844,7 +1817,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11224, 235 }, -- Formula: Enchant Shield - Frost Resistance (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 46, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1973,7 +1946,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11038, 110 }, -- Formula: Enchant 2H Weapon - Lesser Spirit (needs skill 110)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2234,8 +2207,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6348, 90 }, -- Formula: Enchant Weapon - Minor Beastslayer (needs skill 90)
         },
         sources = {
-            { type = "drop", name = "Razormane Geomancer", id = 3269, zone = "The Barrens", x = 59.0, y = 24.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Southsea Brigand", id = 3381, zone = "The Barrens", x = 63.8, y = 46.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Argent Guard Thaelrid", id = 4787, zone = "Blackfathom Deeps", faction = "Both" }, -- ForeverDB, commit 818581c, rate 15.38%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 17, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2298,8 +2271,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11164, 175 }, -- Formula: Enchant Weapon - Lesser Beastslayer (needs skill 175)
         },
         sources = {
-            { type = "drop", name = "Skeletal Warder", id = 785, zone = "Duskwood", x = 16.1, y = 33.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Thistlefur Den Watcher", id = 3923, zone = "Ashenvale", x = 40.1, y = 32.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Stormscale Warrior", id = 2183, zone = "Darkshore", x = 61.2, y = 19.8, faction = "Both" }, -- ForeverDB, commit 818581c, 3 drops from 23 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 36 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2310,7 +2283,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11165, 175 }, -- Formula: Enchant Weapon - Lesser Elemental Slayer (needs skill 175)
         },
         sources = {
-            { type = "drop", name = "Caverndeep Burrower", id = 6206, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 28, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2341,7 +2314,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 215140 }, -- 
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 45, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2450,7 +2423,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 18259, 300 }, -- Formula: Enchant Weapon - Spell Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user: drops from trash, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user: drops from trash, 2027-01-01
         },
     },
 
@@ -2461,7 +2435,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 18260, 300 }, -- Formula: Enchant Weapon - Healing Power (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 

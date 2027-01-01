@@ -28,25 +28,20 @@ May be right, or the other faction's source is missing.
 
 ## Cooking
 
-124 recipes in the addon, 121 with a source. 207 of 209 sources have not been checked in game.
+124 recipes in the addon, 122 with a source. 206 of 208 sources have not been checked in game.
 
-### No source (3)
+### No source (2)
 
 The addon says that the source is unknown.
 
-- Smoked Desert Dumplings (24801)
 - Spinefin Halibut (1247741)
 - Soaring Pamplona (1250143), taught by Recipe: Soaring Pamplona
 
-### Faction assumed (36)
+### Faction assumed (32)
 
 In the addon for both factions, because the real one is not known.
 
-- Cooked Crab Claw (2545): drop Harvest Watcher
-- Cooked Crab Claw (2545): drop Young Goretusk
 - Barbecued Buzzard Wing (4094): quest Barbecued Buzzard Wings
-- Savory Deviate Delight (8238): drop Southsea Brigand
-- Savory Deviate Delight (8238): drop Sunscale Scytheclaw
 - Dragonbreath Chili (15906): drop Searing Hatchling
 - Runn Tum Tuber Surprise (22761): drop Pusillin
 - Peace Tea (1249957): drop Frostmane Seer
@@ -139,7 +134,7 @@ May be right, or the other faction's source is missing.
 
 ## Alchemy
 
-179 recipes in the addon, 168 with a source. 255 of 255 sources have not been checked in game.
+178 recipes in the addon, 168 with a source. 251 of 251 sources have not been checked in game.
 
 ### Not confirmed to exist (2)
 
@@ -148,14 +143,13 @@ In the addon, but the game files suggest that they may be unused.
 - Elixir of Minor Fortitude (2334): teaching item looks unused, but has a source
 - Draught of Water Walking (11447): teaching item looks unused, but has a source
 
-### No source (11)
+### No source (10)
 
 The addon says that the source is unknown.
 
 - Goblin Rocket Fuel (11456), taught by Recipe: Goblin Rocket Fuel
 - Greater Holy Protection Potion (17579), taught by Recipe: Greater Holy Protection Potion
 - Refined Scale of Onyxia (22430)
-- Gurubashi Mojo Madness (24266)
 - Major Discolored Healing Potion (1231583), taught by Recipe: Major Discolored Healing Potion
 - Lesser Discolored Healing Potion (1244645)
 - Discolored Healing Potion (1244646)
@@ -164,26 +158,14 @@ The addon says that the source is unknown.
 - Greater Mender's Potion (1251744), taught by Recipe: Greater Mender's Potion
 - Blessed Moonwell Water (1277779), taught by Recipe: Blessed Moonwell Water
 
-### Faction assumed (80)
+### Faction assumed (66)
 
 In the addon for both factions, because the real one is not known.
 
-- Elixir of Lesser Agility (2333): drop Twilight Loreseeker
-- Swiftness Potion (2335): drop Hogger
-- Minor Magic Resistance Potion (3172): drop Bristleback Hunter
-- Minor Magic Resistance Potion (3172): drop Starving Mountain Lion
-- Limited Invulnerability Potion (3175): drop Venture Co. Strip Miner
-- Elixir of Ogre Strength (3188): drop Defias Inmate
 - Lesser Stoneshield Potion (4942): quest Liquid Stone
-- Elixir of Giant Growth (8240): drop Stormhide
 - Draught of Water Walking (11447): object Fishing Bobber
-- Wildvine Potion (11458): drop Vilebranch Scalper
-- Wildvine Potion (11458): drop Vilebranch Soothsayer
-- Invisibility Potion (11464): drop Saturated Ooze
-- Invisibility Potion (11464): drop Twilight Mauler
 - Gift of Arthas (11466): drop Skeletal Flayer
 - Gift of Arthas (11466): drop Slavering Ghoul
-- Elixir of Greater Strength (11472): drop Sandfury Blood Drinker
 - Mighty Rage Potion (17552): drop Blackrock Slayer
 - Elixir of the Sages (17555): drop Scarlet Archmage
 - Elixir of the Sages (17555): drop Scarlet Cleric
@@ -192,8 +174,6 @@ In the addon for both factions, because the real one is not known.
 - Elixir of the Sages (17555): drop Scarlet Inquisitor
 - Transmute: Fire to Earth (17560): drop Hurley Blackbreath
 - Transmute: Earth to Water (17561): vendor Meilosh
-- Greater Stoneshield Potion (17570): drop Gorishi Wasp
-- Greater Stoneshield Potion (17570): drop Tar Lord
 - Elixir of the Mongoose (17571): drop Jadefire Rogue
 - Elixir of the Mongoose (17571): drop Legashi Rogue
 - Greater Fire Protection Potion (17574): drop Lower Blackrock Spire
@@ -295,9 +275,9 @@ In the addon, but something about the source is not known.
 
 ## Blacksmithing
 
-438 recipes in the addon, 417 with a source. 568 of 568 sources have not been checked in game.
+408 recipes in the addon, 390 with a source. 530 of 532 sources have not been checked in game.
 
-### Not confirmed to exist (14)
+### Not confirmed to exist (12)
 
 In the addon, but the game files suggest that they may be unused.
 
@@ -313,10 +293,8 @@ In the addon, but the game files suggest that they may be unused.
 - Inlaid Thorium Hammer (16967): teaching item looks unused
 - Blood Talon (16986): teaching item looks unused
 - Darkspear (16987): teaching item looks unused
-- Heavy Obsidian Belt (27585): teaching item looks unused, but has a source
-- Light Obsidian Belt (27588): teaching item looks unused, but has a source
 
-### No source (21)
+### No source (18)
 
 The addon says that the source is unknown.
 
@@ -336,49 +314,27 @@ The addon says that the source is unknown.
 - Darkrune Gauntlets (24912), taught by Plans: Darkrune Gauntlets
 - Darkrune Helm (24913), taught by Plans: Darkrune Helm
 - Darkrune Breastplate (24914), taught by Plans: Darkrune Breastplate
-- Icebane Breastplate (28242), taught by Plans: Icebane Breastplate
-- Icebane Gauntlets (28243), taught by Plans: Icebane Gauntlets
-- Icebane Bracers (28244), taught by Plans: Icebane Bracers
 - Champion's Legplates (1252347), taught by Plans: Champion's Legplates
 - Dark Iron Brazier (1277780), taught by Plans: Dark Iron Brazier
 
-### Faction assumed (188)
+### Faction assumed (140)
 
 In the addon for both factions, because the real one is not known.
 
-- Silvered Bronze Breastplate (2673): drop Deviate Adder
-- Gemmed Copper Gauntlets (3325): drop Vile Fin Muckdweller
-- Green Iron Boots (3334): drop Blackrock Shadowcaster
-- Green Iron Boots (3334): drop Deviate Guardian
-- Green Iron Boots (3334): drop Hillsbrad Miner
-- Green Iron Gauntlets (3336): drop Blackrock Scout
-- Jade Serpentblade (3493): drop Dalaran Shield Guard
-- Golden Iron Destroyer (3495): drop Caverndeep Ambusher
-- Golden Iron Destroyer (3495): drop Defias Captive
-- Shadow Crescent Axe (3500): drop Drysnap Crawler
-- Golden Scale Shoulders (3505): drop Razorfen Battleguard
-- Golden Scale Leggings (3507): drop Dark Iron Tunneler
-- Polished Steel Boots (3513): drop Witherbark Headhunter
+- Green Iron Shoulders (3504): drop Dark Iron Agent
 - Golden Scale Boots (3515): object Half-Buried Bottle
-- Iron Shield Spike (7221): drop Snapjaw
-- Steel Weapon Chain (7224): drop Bladetooth Frenzy
 - Ornate Mithril Pants (9945): quest Smelt On, Smelt Off
 - Ornate Mithril Gloves (9950): quest The Great Silver Deceiver
 - Ornate Mithril Shoulders (9952): quest The Art of the Imbue
-- Mithril Spurs (9964): drop Deeprot Tangler
-- Mithril Plate Shoulders (9966): drop Onyxia
 - Dark Iron Pulverizer (15292): drop Gorosh the Dervish
 - Dark Iron Mail (15293): drop Blackrock Depths
 - Dark Iron Sunderer (15294): drop Blackrock Depths
 - Dark Iron Shoulders (15295): drop Blackrock Depths
 - Dark Iron Plate (15296): drop Ribbly Screwspigot
 - Searing Golden Blade (15973): object Half-Buried Bottle
-- Thorium Armor (16642): drop Unliving Atal'ai
-- Thorium Bracers (16644): drop Defias Bounty Hunter
 - Imperial Plate Shoulders (16646): quest Imperial Plate Shoulders
 - Imperial Plate Belt (16647): quest Imperial Plate Belt
 - Imperial Plate Bracers (16649): quest Imperial Plate Bracer
-- Thorium Boots (16652): drop Spirestone Warlord
 - Fiery Plate Gauntlets (16655): quest Fiery Plate Gauntlets
 - Imperial Plate Boots (16657): quest Imperial Plate Boots
 - Imperial Plate Helm (16658): quest Imperial Plate Helm
@@ -412,39 +368,15 @@ In the addon for both factions, because the real one is not known.
 - Masterwork Stormhammer (16993): drop Goraluk Anvilcrack
 - Arcanite Reaper (16994): drop Bannok Grimaxe
 - Heartseeker (16995): drop Cannon Master Willey
-- Sulfuron Hammer (21161): drop Hurley Blackbreath
 - Edge of Winter (21913): drop Redridge Alpha
 - Edge of Winter (21913): quest A Ticking Present
-- Thick Obsidian Breastplate (27587): drop The Prophet Skeram
-- Black Grasp of the Destroyer (27589): drop Moam
 - Sterling Silver Boots (1252232): drop Syndicate Watchman
 - Sterling Silver Leggings (1252233): drop Skeletal Warrior
 - Sterling Silver Gauntlet (1252234): drop Wrathtail Myrmidon
 - Sterling Silver Shoulders (1252235): drop Shadowhide Gnoll
 - Sterling Silver Breastplate (1252236): drop Grimtotem Bandit
-- Veteran's Chain Shirt (1252237): drop Rhahk'Zor
-- Guard's Chain Shirt (1252238): drop Lady Anacondra
-- Acolyte's Chain Shirt (1252240): drop Shadowfang Keep
-- Acolyte's Chain Shirt (1252240): drop Oggleflint
-- Acolyte's Chain Shirt (1252240): drop Rethilgore
-- Crusader's Chain Shirt (1252241): drop Shadowfang Keep
-- Crusader's Chain Shirt (1252241): drop Wailing Caverns
-- Crusader's Chain Shirt (1252241): drop Kresh
-- Veteran's Chain Leggings (1252242): drop Wailing Caverns
-- Veteran's Chain Leggings (1252242): drop Razorclaw the Butcher
-- Veteran's Chain Leggings (1252242): drop Verdan the Everliving
-- Guard's Chain Leggings (1252243): drop Commander Springvale
-- Protector's Chain Leggings (1252244): drop Commander Springvale
-- Acolyte's Chain Leggings (1252245): drop Edwin VanCleef
-- Crusader's Chain Leggings (1252246): drop Shadowfang Keep
-- Crusader's Chain Leggings (1252246): drop Wailing Caverns
-- Crusader's Chain Leggings (1252246): drop Archmage Arugal
-- Crusader's Chain Leggings (1252246): drop Skum
-- Veteran's Chain Helm (1252247): drop Aggem Thorncurse
-- Veteran's Chain Helm (1252247): drop Crowd Pummeler 9-60
-- Veteran's Chain Helm (1252247): drop Overlord Ramtusk
-- Protector's Chain Helm (1252249): drop Bloodmage Thalnos
-- Acolyte's Chain Helm (1252250): drop Charlga Razorflank
+- Veteran's Chain Leggings (1252242): drop Archmage Arugal
+- Veteran's Chain Helm (1252247): drop Charlga Razorflank
 - Veteran's Gloves (1252257): drop Deadmines
 - Veteran's Gloves (1252257): drop Jergosh the Invoker
 - Guard's Gloves (1252258): drop Taragaman the Hungerer
@@ -481,14 +413,9 @@ In the addon for both factions, because the real one is not known.
 - Shining Mithril Helm (1252292): drop Naga Explorer
 - Shining Mithril Pants (1252293): drop Witherbark Sadist
 - Shining Mithril Gauntlet (1252294): drop Southsea Pirate
-- Officer's Boots (1252295): drop Obsidian Sentinel
-- Prefect's Boots (1252298): drop Amnennar the Coldbringer
-- Justicar's Boots (1252299): drop Grimlok
-- Officer's Gloves (1252300): drop Maraudon
-- Officer's Gloves (1252300): drop Lord Roccor
-- Officer's Gloves (1252300): drop Razorlash
-- Sentinel's Gloves (1252301): drop High Interrogator Gerstahn
-- Prefect's Gloves (1252303): drop Dreamscythe
+- Prefect's Boots (1252298): drop Ironaya
+- Justicar's Boots (1252299): drop Tuten'kash
+- Warder's Gloves (1252302): drop Witch Doctor Zum'rah
 - Blessed Plate Pauldrons (1252335): drop Highborne Apparition
 - Blessed Plate Pauldrons (1252335): drop Highborne Lichling
 - Blessed Plate Boots (1252336): drop Dark Iron Lookout
@@ -553,31 +480,13 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-### Missing details (107)
+### Missing details (89)
 
 In the addon, but something about the source is not known.
 
 - Enchanted Thorium Helm (16742): coordinates (Enchanted Thorium Platemail: Volume III)
 - Enchanted Thorium Leggings (16744): coordinates (Enchanted Thorium Platemail: Volume II)
 - Enchanted Thorium Breastplate (16745): coordinates (Enchanted Thorium Platemail: Volume I)
-- Fiery Chain Girdle (20872): coordinates (Lokhtos Darkbargainer)
-- Fiery Chain Shoulders (20873): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Bracers (20874): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Leggings (20876): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Reaver (20890): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Destroyer (20897): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Helm (23636): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Gauntlets (23637): coordinates (Lokhtos Darkbargainer)
-- Black Amnesty (23638): coordinates (Lokhtos Darkbargainer)
-- Blackfury (23639): coordinates (Lokhtos Darkbargainer)
-- Ebon Hand (23650): coordinates (Lokhtos Darkbargainer)
-- Blackguard (23652): coordinates (Lokhtos Darkbargainer)
-- Nightfall (23653): coordinates (Lokhtos Darkbargainer)
-- Dark Iron Boots (24399): coordinates (Lokhtos Darkbargainer)
-- Jagged Obsidian Shield (27586): zone and coordinates (Lieutenant General Andorov)
-- Thick Obsidian Breastplate (27587): zone and coordinates (The Prophet Skeram)
-- Black Grasp of the Destroyer (27589): zone and coordinates (Moam)
-- Obsidian Mail Tunic (27590): zone and coordinates (Lieutenant General Andorov)
 - Veteran's Boots (1252252): price (Gor'mak, Stondry Darkhammer)
 - Guard's Boots (1252253): price (Gor'mak, Stondry Darkhammer)
 - Protector's Boots (1252254): price (Gor'mak, Stondry Darkhammer)
@@ -667,7 +576,7 @@ In the addon, but something about the source is not known.
 
 ## Enchanting
 
-226 recipes in the addon, 225 with a source. 333 of 333 sources have not been checked in game.
+224 recipes in the addon, 223 with a source. 327 of 329 sources have not been checked in game.
 
 ### No source (1)
 
@@ -675,21 +584,12 @@ The addon says that the source is unknown.
 
 - Wisplight Lantern (1277781), taught by Formula: Wisplight Lantern
 
-### Faction assumed (109)
+### Faction assumed (92)
 
 In the addon for both factions, because the real one is not known.
 
-- Enchant Bracer - Minor Spirit (7766): drop Dark Iron Looter
-- Enchant Bracer - Minor Spirit (7766): drop Skeletal Soldier
-- Enchant Bracer - Minor Strength (7782): drop Moonstalker
-- Enchant Bracer - Minor Strength (7782): drop Mountain Boar
-- Enchant Weapon - Minor Beastslayer (7786): drop Razormane Geomancer
-- Enchant Weapon - Minor Beastslayer (7786): drop Southsea Brigand
+- Enchant Weapon - Minor Beastslayer (7786): drop Argent Guard Thaelrid
 - Enchant Bracer - Lesser Spirit (7859): object Solid Chest
-- Enchant Cloak - Minor Agility (13419): drop Druid of the Fang
-- Enchant Cloak - Minor Agility (13419): drop Stormsnout
-- Enchant Shield - Lesser Protection (13464): drop Venture Co. Enforcer
-- Enchant Cloak - Lesser Shadow Resistance (13522): drop Agam'ar
 - Enchant Gloves - Mining (13612): drop Balgaras the Foul
 - Enchant Gloves - Mining (13612): drop Dark Iron Demolitionist
 - Enchant Gloves - Mining (13612): drop Dark Iron Dwarf
@@ -701,17 +601,13 @@ In the addon for both factions, because the real one is not known.
 - Enchant Gloves - Herbalism (13617): drop Vengeful Ancient
 - Enchant Gloves - Herbalism (13617): drop Withered Ancient
 - Enchant Gloves - Fishing (13620): drop Torn Fin Oracle
-- Enchant Weapon - Lesser Beastslayer (13653): drop Skeletal Warder
-- Enchant Weapon - Lesser Beastslayer (13653): drop Thistlefur Den Watcher
-- Enchant Weapon - Lesser Elemental Slayer (13655): drop Caverndeep Burrower
+- Enchant Weapon - Lesser Beastslayer (13653): drop Stormscale Warrior
 - Enchant Gloves - Skinning (13698): drop Nimar the Slayer
 - Enchant Gloves - Skinning (13698): drop Witherbark Berserker
 - Enchant Gloves - Skinning (13698): drop Witherbark Headhunter
 - Enchant Gloves - Skinning (13698): drop Witherbark Shadow Hunter
 - Enchant Gloves - Skinning (13698): drop Zalas Witherbark
-- Enchant Shield - Stamina (13817): drop Syndicate Pathstalker
 - Enchant Gloves - Advanced Mining (13841): drop Venture Co. Strip Miner
-- Enchant Bracer - Greater Spirit (13846): drop Stonevault Bonesnapper
 - Enchant Gloves - Advanced Herbalism (13868): drop Mire Lord
 - Enchant Gloves - Advanced Herbalism (13868): drop Molt Thorn
 - Enchant Gloves - Advanced Herbalism (13868): drop Swampwalker
@@ -721,20 +617,18 @@ In the addon for both factions, because the real one is not known.
 - Enchant Cloak - Lesser Agility (13882): drop Wastewander Assassin
 - Enchant Cloak - Lesser Agility (13882): drop Wastewander Scofflaw
 - Enchant Weapon - Fiery Weapon (13898): drop Pyromancer Loregrain
-- Enchant Bracer - Greater Stamina (13945): drop Greater Rock Elemental
-- Enchant Bracer - Greater Stamina (13945): drop Woodpaw Mystic
 - Smoking Heart of the Mountain (15596): drop Lord Roccor
 - Enchant Bracer - Greater Intellect (20008): drop Vilebranch Shadowcaster
 - Enchant Bracer - Superior Strength (20010): drop Deadwind Warlock
 - Enchant Bracer - Superior Stamina (20011): drop Crimson Defender
 - Enchant Bracer - Superior Stamina (20011): drop Crimson Gallant
 - Enchant Bracer - Superior Stamina (20011): drop Seeping Slime
+- Enchant Bracer - Superior Stamina (20011): drop Wormwing Fledgling
 - Enchant Bracer - Superior Stamina (20011): world
 - Enchant Gloves - Greater Agility (20012): drop Legashi Rogue
 - Enchant Gloves - Greater Strength (20013): drop Lower Blackrock Spire
 - Enchant Cloak - Greater Resistance (20014): drop Atal'ai Witch Doctor
 - Enchant Shield - Superior Spirit (20016): drop Scarlet Warder
-- Enchant Boots - Greater Agility (20023): drop Blackmaw Thrall
 - Enchant Chest - Major Intellect (20028): drop Scarlet Enchanter
 - Enchant Weapon - Icy Chill (20029): drop Anguished Highborne
 - Enchant 2H Weapon - Superior Impact (20030): drop Upper Blackrock Spire
@@ -750,8 +644,6 @@ In the addon for both factions, because the real one is not known.
 - Enchant 2H Weapon - Major Intellect (20036): drop Stratholme (Service Gate)
 - Enchant Weapon - Winter's Might (21931): quest A Ticking Present
 - Enchant Weapon - Agility (23800): vendor Meilosh
-- Enchant Gloves - Threat (25072): drop Emperor Vek'nilash
-- Enchant Cloak - Subtlety (25084): drop Emperor Vek'lor
 - Enchant 2H Weapon - Agility (27837): vendor Meilosh
 - Enchant Bracer - Minor Intellect (1248458): drop Coastal Frenzy
 - Enchant Bracer - Minor Intellect (1248458): drop Vile Fin Tidehunter
@@ -796,15 +688,13 @@ May be right, or the other faction's source is missing.
 - Enchant Chest - Lesser Intellect (7776): Horde only
 - Enchanted Lute (1230643): trainers known for Horde only
 
-### Missing details (49)
+### Missing details (47)
 
 In the addon, but something about the source is not known.
 
 - Enchant Weapon - Strength (23799): coordinates (Lokhtos Darkbargainer)
 - Enchant Weapon - Mighty Spirit (23803): coordinates (Lokhtos Darkbargainer)
 - Enchant Weapon - Mighty Intellect (23804): coordinates (Lokhtos Darkbargainer)
-- Enchant Gloves - Threat (25072): zone and coordinates (Emperor Vek'nilash)
-- Enchant Cloak - Subtlety (25084): zone and coordinates (Emperor Vek'lor)
 - Enchant Gloves - Holy Power (1213622): price (Alynsia, Beneris)
 - Enchant Gloves - Arcane Power (1213626): price (Alynsia, Beneris)
 - Enchant Off-Hand - Wisdom (1219579): price (Alynsia, Beneris)
@@ -852,7 +742,7 @@ In the addon, but something about the source is not known.
 
 ## Engineering
 
-248 recipes in the addon, 220 with a source. 302 of 302 sources have not been checked in game.
+244 recipes in the addon, 216 with a source. 289 of 289 sources have not been checked in game.
 
 ### Not confirmed to exist (15)
 
@@ -907,47 +797,25 @@ The addon says that the source is unknown.
 - Large White Rocket Cluster (1319164), taught by Schematic: Large White Rocket Cluster
 - Large Yellow Rocket Cluster (1319165), taught by Schematic: Large Yellow Rocket Cluster
 
-### Faction assumed (81)
+### Faction assumed (59)
 
 In the addon for both factions, because the real one is not known.
 
-- Mechanical Squirrel (3928): drop Mekgineer Thermaplugg
-- Mechanical Squirrel (3928): drop Razormane Scout
-- Mechanical Squirrel (3928): drop Searing Blade Enforcer
-- Mechanical Squirrel (3928): drop Thunder Lizard
-- Small Seaforium Charge (3933): drop Deviate Stinglash
-- Small Seaforium Charge (3933): drop Flatland Prowler
-- Small Seaforium Charge (3933): drop Mekgineer Thermaplugg
-- Shadow Goggles (3940): drop Deviate Coiler
-- Shadow Goggles (3940): drop Deviate Venomwing
-- Shadow Goggles (3940): drop Mekgineer Thermaplugg
-- Shadow Goggles (3940): drop Skeletal Mage
 - Flame Deflector (3944): drop Mekgineer Thermaplugg
-- Moonsight Rifle (3954): drop Mekgineer Thermaplugg
 - Discombobulator Ray (3959): drop Mekgineer Thermaplugg
-- Portable Bronze Mortar (3960): drop Mekgineer Thermaplugg
-- Craftsman's Monocle (3966): drop Mekgineer Thermaplugg
-- Goblin Land Mine (3968): drop Mekgineer Thermaplugg
 - Gnomish Cloaking Device (3971): drop Mekgineer Thermaplugg
-- Large Seaforium Charge (3972): drop Mekgineer Thermaplugg
 - Flash Bomb (8243): drop Mekgineer Thermaplugg
 - Flash Bomb (8243): quest Flash Bomb Recipe
-- EZ-Thro Dynamite (8339): drop Dustwind Savage
-- EZ-Thro Dynamite (8339): drop Haunted Servitor
-- EZ-Thro Dynamite (8339): drop Mekgineer Thermaplugg
-- EZ-Thro Dynamite (8339): drop Webwood Lurker
+- EZ-Thro Dynamite (8339): drop Scarlet Neophyte
 - Goblin Rocket Boots (8895): drop Mekgineer Thermaplugg
-- Mithril Heavy-bore Rifle (12614): drop Death's Head Geomancer
-- Parachute Cloak (12616): drop Saltscale Warrior
+- Bright-Eye Goggles (12587): drop Withered Quilguard
 - Pet Bombling (15628): drop Mekgineer Thermaplugg
 - Lil' Smoky (15633): drop Gnomeregan
-- Thorium Rifle (19792): drop Krol'dok Brute
 - Lifelike Mechanical Toad (19793): object Large Mithril Bound Chest
 - Lifelike Mechanical Toad (19793): object Large Solid Chest
 - Spellpower Goggles Xtreme Plus (19794): drop Spitelash Siren
 - Dark Iron Rifle (19796): drop Blackrock Depths
 - Dark Iron Bomb (19799): drop Weapon Technician
-- Thorium Shells (19800): drop Bloated Grizzly
 - Voice Amplification Modulator (19819): drop Stratholme (Main Gate)
 - Voice Amplification Modulator (19819): drop Stratholme (Service Gate)
 - Master Engineer's Goggles (19825): drop Blackrock Depths
@@ -1057,9 +925,9 @@ May be right, or the other faction's source is missing.
 
 ## Leatherworking
 
-514 recipes in the addon, 504 with a source. 731 of 731 sources have not been checked in game.
+494 recipes in the addon, 490 with a source. 716 of 716 sources have not been checked in game.
 
-### Not confirmed to exist (18)
+### Not confirmed to exist (11)
 
 In the addon, but the game files suggest that they may be unused.
 
@@ -1072,77 +940,46 @@ In the addon, but the game files suggest that they may be unused.
 - Sandstalker Bracers (24849): teaching item looks unused, but has a source
 - Sandstalker Gauntlets (24850): teaching item looks unused, but has a source
 - Sandstalker Breastplate (24851): teaching item looks unused, but has a source
-- Polar Tunic (28219): teaching item looks unused
-- Polar Gloves (28220): teaching item looks unused
-- Polar Bracers (28221): teaching item looks unused
-- Icy Scale Breastplate (28222): teaching item looks unused
-- Icy Scale Gauntlets (28223): teaching item looks unused
-- Icy Scale Bracers (28224): teaching item looks unused
-- Bramblewood Helm (28472): teaching item looks unused, but has a source
 - Bramblewood Boots (28473): teaching item looks unused, but has a source
 - Bramblewood Belt (28474): teaching item looks unused, but has a source
 
-### No source (10)
+### No source (4)
 
 The addon says that the source is unknown.
 
 - Onyxia Scale Cloak (19093)
 - Onyxia Scale Breastplate (19106)
 - Gordok Ogre Suit (22815)
-- Polar Tunic (28219)
-- Polar Gloves (28220)
-- Polar Bracers (28221)
-- Icy Scale Breastplate (28222)
-- Icy Scale Gauntlets (28223)
-- Icy Scale Bracers (28224)
 - Drums of Glory (1277783), taught by Pattern: Drums of Glory
 
-### Faction assumed (216)
+### Faction assumed (175)
 
 In the addon for both factions, because the real one is not known.
 
-- Fine Leather Boots (2158): drop Dustwind Savage
-- Fine Leather Boots (2158): drop Kul Tiras Marine
-- Fine Leather Boots (2158): drop Stonetusk Boar
-- Fine Leather Gloves (2164): drop Highlands Bandit
-- Fine Leather Gloves (2164): drop Searing Blade Cultist
-- Dark Leather Tunic (2169): drop Greater Plainstrider
-- Dark Leather Tunic (2169): drop Razormane Geomancer
-- Hillman's Leather Vest (3762): drop Skeletal Soldier
-- Hillman's Belt (3767): drop Mosshide Gnoll
 - Dark Leather Shoulders (3769): object Large Iron Bound Chest
 - Dark Leather Shoulders (3769): object Large Solid Chest
-- Barbaric Gloves (3771): drop Deviate Shambler
-- Guardian Armor (3773): drop Razorfen Quilguard
 - Guardian Armor (3773): object Solid Chest
-- Guardian Leather Bracers (3777): drop Death's Head Sage
-- Guardian Leather Bracers (3777): drop Mountain Yeti
 - Murloc Scale Belt (6702): drop Theramore Marine
 - Murloc Scale Breastplate (6703): drop Defias Pirate
 - Fine Leather Pants (7133): drop Bloodhound Runt
 - Fine Leather Pants (7133): drop Haggard Refugee
 - Fine Leather Pants (7133): drop Taragaman the Hungerer
 - Fine Leather Pants (7133): world
-- Guardian Cloak (7153): drop Withered Quilguard
 - Deviate Scale Belt (7955): quest Deviate Eradication
 - Black Whelp Cloak (9070): drop Redridge Mongrel
 - Herbalist's Gloves (9146): drop Shadethicket Raincaller
-- Heavy Earthen Gloves (9149): drop Baron Silverlaine
-- Dusky Leather Leggings (9195): drop Stranglethorn Tiger
-- Swift Boots (9208): drop Eric "The Swift"
+- Pilferer's Gloves (9148): drop Caverndeep Invader
+- Heavy Earthen Gloves (9149): drop Torn Fin Muckdweller
+- Green Whelp Armor (9197): drop Fallen Mage
 - Comfortable Leather Hat (10490): object Half-Buried Bottle
 - Tough Scorpid Breastplate (10525): drop Wastewander Bandit
-- Big Voodoo Mask (10531): drop Rog'mar Trainee
 - Tough Scorpid Bracers (10533): drop Wastewander Shadow Mage
 - Tough Scorpid Gloves (10542): drop Wastewander Thief
 - Nightscape Cloak (10550): drop Bristleback Nomad
 - Tough Scorpid Boots (10554): drop Wastewander Rogue
-- Big Voodoo Cloak (10562): drop Profane Necromancer
-- Big Voodoo Cloak (10562): drop Sandfury Blood Drinker
 - Tough Scorpid Shoulders (10564): drop Wastewander Assassin
 - Tough Scorpid Leggings (10568): drop Wastewander Rogue
 - Tough Scorpid Helm (10570): drop Wastewander Assassin
-- Invulnerable Mail (16746): drop Goraluk Anvilcrack
 - Green Dragonscale Breastplate (19050): drop Atal'ai Witch Doctor
 - Heavy Scorpid Vest (19051): drop Portal Seeker
 - Heavy Scorpid Vest (19051): drop Shadowsworn Thug
@@ -1154,15 +991,12 @@ In the addon for both factions, because the real one is not known.
 - Runic Leather Bracers (19065): drop Jaedenar Cultist
 - Warbear Harness (19068): vendor Meilosh
 - Wicked Leather Headband (19071): drop Jadefire Trickster
-- Runic Leather Belt (19072): drop Vilebranch Berserker
-- Chimeric Leggings (19073): drop Spire Spiderling
 - Frostsaber Leggings (19074): drop Winterfall Den Watcher
 - Heavy Scorpid Leggings (19075): drop Blackrock Slayer
 - Volcanic Breastplate (19076): drop Lower Blackrock Spire
 - Living Leggings (19078): drop Deadwood Shaman
 - Stormshroud Armor (19079): drop Arkkoran Oracle
 - Warbear Woolies (19080): vendor Meilosh
-- Wicked Leather Pants (19083): drop Wailing Banshee
 - Black Dragonscale Breastplate (19085): drop Hurley Blackbreath
 - Ironfeather Breastplate (19086): drop Vilebranch Hideskinner
 - Frostsaber Gloves (19087): drop Winterfall Totemic
@@ -1219,17 +1053,13 @@ In the addon for both factions, because the real one is not known.
 - Heavy Scorpid Boots (1254979): drop Shadowsworn Cultist
 - Charged Scorpid Bracers (1254980): drop Tar Creeper
 - Supple Scorpid Shoulders (1254981): drop Jaedenar Adept
-- Mender's Mail Gauntlets (1254986): drop Gahz'rilla
-- Skirmisher's Mail Gauntlets (1254987): drop Archaedas
-- Stalker's Mail Gauntlets (1254989): drop Uldaman
-- Stalker's Mail Gauntlets (1254989): drop Ribbly Screwspigot
+- Stalker's Mail Gauntlets (1254989): drop Rotgrip
 - Charged Scorpid Shoulders (1254990): drop Swamp Talker
 - Supple Scorpid Bracers (1254991): drop Groddoc Thunderer
 - Charged Scorpid Helm (1254992): drop Incendosaur
 - Supple Scorpid Leggings (1254993): drop Ravasaur
 - Charged Scorpid Belt (1254998): drop Rage Scar Yeti
 - Supple Scorpid Boots (1254999): drop Dunemaul Ogre
-- Skirmisher's Mail Boots (1255009): drop Mordresh Fire Eye
 - Ironfeather Leggings (1255012): drop Firebrand Invoker
 - Warbear Helm (1255013): drop Eldreth Seether
 - Timbermaw Tunic (1255014): drop Blackmaw Hold
@@ -1249,21 +1079,14 @@ In the addon for both factions, because the real one is not known.
 - Tooled Leather Gauntlets (1255027): drop Carrion Vulture
 - Wicked Leather Boots (1255028): drop Entropic Beast
 - Blue Suede Pants (1255029): drop Primal Ooze
-- Skycaller's Leather Gauntlets (1255037): drop Maraudon
-- Skycaller's Leather Gauntlets (1255037): drop Zul'Farrak
-- Skycaller's Leather Gauntlets (1255037): drop Noxxion
-- Warden's Leather Gauntlets (1255038): drop Atal'alarion
-- Skulker's Leather Gauntlets (1255039): drop Shade of Eranikus
+- Mender's Leather Gauntlets (1255036): drop Hukku
+- Skycaller's Leather Gauntlets (1255037): drop Archaedas
+- Skulker's Leather Gauntlets (1255039): drop Hukku
 - Blue Suede Gloves (1255041): drop Deadwood Warrior
 - Tooled Leather Boots (1255042): drop Deadwood Shaman
 - Blue Suede Shoes (1255048): drop Dark Iron Taskmaster
 - Tooled Leather Belt (1255049): drop Highborne Apparition
-- Mender's Leather Shoes (1255060): drop High Inquisitor Fairbanks
-- Skycaller's Leather Shoes (1255061): drop High Inquisitor Whitemane
-- Warden's Leather Shoes (1255062): drop Scarlet Monastery - Cathedral
-- Warden's Leather Shoes (1255062): drop Uldaman
-- Warden's Leather Shoes (1255062): drop Eric "The Swift"
-- Prowler's Leather Shoes (1255064): drop Mordresh Fire Eye
+- Prowler's Leather Shoes (1255064): drop Ancient Stone Keeper
 - Mystic Thick Armor Kit (1255074): quest Leather Technique
 - Mystic Thick Armor Kit (1255074): vendor Gorhak
 - Wisdom's Leather Leggings (1255082): drop Blackfathom Deeps
@@ -1279,17 +1102,14 @@ In the addon for both factions, because the real one is not known.
 - Brawler's Leather Legguards (1255087): drop Blackfathom Deeps
 - Brawler's Leather Legguards (1255087): drop Aggem Thorncurse
 - Brawler's Leather Legguards (1255087): drop Dextren Ward
-- Trapper's Leather Helm (1255092): drop Aku'mai
+- Brawler's Leather Helm (1255093): drop Interrogator Vishas
 - Hillman's Leather Boots (1255103): drop Shadowhorn Stag
-- Wisdom's Leather Hood (1255104): drop Edwin VanCleef
 - Totemic Leather Hood (1255106): drop Edwin VanCleef
 - Totemic Leather Hood (1255106): drop Ghamoo-ra
 - Defender's Leather Hood (1255107): drop Edwin VanCleef
 - Trapper's Leather Hood (1255108): drop Edwin VanCleef
 - Brawler's Leather Hood (1255109): drop Lady Sarevess
-- Totemic Leather Pants (1255112): drop Deathsworn Captain
-- Trapper's Leather Pants (1255114): drop Edwin VanCleef
-- Brawler's Leather Pants (1255115): drop Lord Pythas
+- Totemic Leather Pants (1255112): drop Odo the Blindwatcher
 - Wisdom's Leather Gloves (1255125): drop Deadmines
 - Wisdom's Leather Gloves (1255125): drop Ragefire Chasm
 - Stormrider's Leather Gloves (1255126): drop Deviate Faerie Dragon
@@ -1300,12 +1120,6 @@ In the addon for both factions, because the real one is not known.
 - Defender's Leather Gloves (1255128): drop Deadmines
 - Trapper's Leather Gloves (1255129): drop Deadmines
 - Brawler's Leather Gloves (1255130): drop Gilnid
-- Wisdom's Leather Armor (1255131): drop Oggleflint
-- Stormrider's Leather Armor (1255132): drop Fel Steed
-- Totemic Leather Armor (1255133): drop Captain Greenskin
-- Defender's Leather Armor (1255134): drop Oggleflint
-- Trapper's Leather Armor (1255135): drop Jergosh the Invoker
-- Brawler's Leather Armor (1255136): drop Bazzalan
 - Tanning Rack (1263031): drop Razorclaw the Butcher
 - Sewing Machine (1263079): drop Vectus
 - Centaur Hoofwarmers (1294289): vendor Gorhak
@@ -1336,18 +1150,11 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-### Missing details (129)
+### Missing details (122)
 
 In the addon, but something about the source is not known.
 
 - Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
-- Corehound Boots (20853): coordinates (Lokhtos Darkbargainer)
-- Molten Helm (20854): coordinates (Lokhtos Darkbargainer)
-- Black Dragonscale Boots (20855): coordinates (Lokhtos Darkbargainer)
-- Lava Belt (23707): coordinates (Lokhtos Darkbargainer)
-- Chromatic Gauntlets (23708): coordinates (Lokhtos Darkbargainer)
-- Corehound Belt (23709): coordinates (Lokhtos Darkbargainer)
-- Molten Belt (23710): coordinates (Lokhtos Darkbargainer)
 - Mystic Rugged Armor Kit (1254966): price (Daniel Stitchsong, Pawani)
 - Mender's Mail Belt (1254982): price (Daniel Stitchsong, Pawani)
 - Skirmisher's Mail Belt (1254983): price (Daniel Stitchsong, Pawani)
@@ -1472,14 +1279,13 @@ In the addon, but something about the source is not known.
 
 ## Mining
 
-17 recipes in the addon, 15 with a source. 22 of 22 sources have not been checked in game.
+16 recipes in the addon, 15 with a source. 22 of 22 sources have not been checked in game.
 
-### No source (2)
+### No source (1)
 
 The addon says that the source is unknown.
 
 - Smelt Dark Iron (14891)
-- Smelt Elementium (22967)
 
 ### Faction assumed (2)
 
@@ -1508,21 +1314,17 @@ May be right, or the other faction's source is missing.
 
 ## Tailoring
 
-418 recipes in the addon, 405 with a source. 578 of 578 sources have not been checked in game.
+403 recipes in the addon, 394 with a source. 551 of 551 sources have not been checked in game.
 
-### Not confirmed to exist (7)
+### Not confirmed to exist (3)
 
 In the addon, but the game files suggest that they may be unused.
 
 - Green Woolen Robe (7636): teaching item looks unused
 - Boots of Darkness (8778): teaching item looks unused
 - Felcloth Bag (26086): teaching item looks unused
-- Glacial Gloves (28205): teaching item looks unused
-- Glacial Vest (28207): teaching item looks unused
-- Glacial Cloak (28208): teaching item looks unused
-- Glacial Wrists (28209): teaching item looks unused
 
-### No source (13)
+### No source (9)
 
 The addon says that the source is unknown.
 
@@ -1534,23 +1336,19 @@ The addon says that the source is unknown.
 - Runed Stygian Belt (24902), taught by Pattern: Runed Stygian Belt
 - Runed Stygian Boots (24903), taught by Pattern: Runed Stygian Boots
 - Felcloth Bag (26086)
-- Glacial Gloves (28205)
-- Glacial Vest (28207)
-- Glacial Cloak (28208), taught by 
-- Glacial Wrists (28209)
 - Shroud of Stars (1277784), taught by Pattern: Shroud of Stars
 
-### Faction assumed (161)
+### Faction assumed (102)
 
 In the addon for both factions, because the real one is not known.
 
 - Red Linen Robe (2389): object Battered Chest
-- Heavy Woolen Cloak (3844): drop Moonrage Watcher
-- Red Woolen Boots (3847): drop Dalaran Mage
 - Phoenix Pants (3851): drop Venture Co. Logger
 - Phoenix Pants (3851): drop Venture Co. Operator
 - Phoenix Pants (3851): object Solid Chest
 - Phoenix Pants (3851): world
+- Spider Silk Slippers (3856): drop Tor'gan
+- Spider Silk Slippers (3856): drop Zaruk
 - Boots of the Enchanter (3860): drop Caverndeep Ambusher
 - Boots of the Enchanter (3860): drop Haunted Servitor
 - Boots of the Enchanter (3860): drop Plague Spreader
@@ -1561,49 +1359,31 @@ In the addon for both factions, because the real one is not known.
 - Rich Purple Silk Shirt (3872): object Large Mithril Bound Chest
 - Rich Purple Silk Shirt (3872): object Large Solid Chest
 - Robes of Arcana (6692): drop Defias Enchanter
-- Green Silk Pack (6693): drop Saltstone Gazer
-- Green Silk Pack (6693): drop Screeching Windcaller
 - Black Silk Pack (6695): drop Theramore Infiltrator
-- Red Linen Vest (7629): drop Mottled Worg
 - Stylish Green Shirt (7893): object Large Battered Chest
-- Hands of Darkness (8780): drop Razorfen Servitor
-- Green Silk Armor (8784): drop Twilight Shadowmage
-- Crimson Silk Shoulders (8793): drop Mature Paletusk
-- Earthen Silk Belt (8797): drop Dalaran Shield Guard
-- Earthen Silk Belt (8797): drop Saltscale Hunter
-- Earthen Silk Belt (8797): drop Scarlet Chaplain
-- Red Mageweave Vest (12056): drop Jungle Stalker
-- White Bandit Mask (12059): drop Withered Quilguard
-- Red Mageweave Pants (12060): drop Steeljaw Snapper
 - Stormcloth Pants (12062): drop Maraudine Stormer
 - Stormcloth Gloves (12063): quest I Need a Tailor
 - Stormcloth Gloves (12063): vendor Gorhak
-- Red Mageweave Gloves (12066): drop Scarlet Myrmidon
 - Stormcloth Headband (12083): drop Firemane Flamecaller
 - Shadoweave Mask (12086): quest The Undermarket
 - Stormcloth Shoulders (12087): drop Glassweb Spider
 - Stormcloth Boots (12090): drop Hatecrest Serpent Guard
-- Frostweave Tunic (18403): drop Onyxia
 - Runecloth Bag (18405): drop Ice Thistle Yeti
 - Cindercloth Vest (18408): drop Twilight Fire Guard
 - Ghostweave Belt (18410): drop Lingering Highborne
 - Cindercloth Gloves (18412): drop Twilight Fire Guard
 - Ghostweave Gloves (18413): drop Lingering Highborne
 - Ghostweave Gloves (18413): drop Unseen Servant
+- Brightcloth Robe (18414): drop Noxxion
 - Ghostweave Vest (18416): drop Unseen Servant
 - Cindercloth Cloak (18418): drop Thaurissan Firewalker
 - Wizardweave Leggings (18421): drop Dark Summoner
 - Cloak of Fire (18422): drop Overmaster Pyron
 - Cindercloth Pants (18434): drop Thaurissan Firewalker
 - Robe of Winter Night (18436): drop Cobalt Mageweaver
-- Runecloth Pants (18438): drop Risen Protector
-- Brightcloth Pants (18439): drop Anvilrage Soldier
-- Brightcloth Pants (18439): drop Blackmaw Champion
-- Brightcloth Pants (18439): drop Firebrand Pyromancer
+- Runecloth Pants (18438): drop Hakkari Frostwing
 - Ghostweave Pants (18441): drop Stratholme (Main Gate)
 - Ghostweave Pants (18441): drop Stratholme (Service Gate)
-- Runecloth Headband (18444): drop Thuzadin Shadowcaster
-- Mooncloth Bag (18445): drop Wildspawn Rogue
 - Wizardweave Robe (18446): drop Dark Caster
 - Mooncloth Shoulders (18448): object Fel Iron Chest
 - Mooncloth Shoulders (18448): object Large Mithril Bound Chest
@@ -1615,7 +1395,6 @@ In the addon for both factions, because the real one is not known.
 - Runecloth Shoulders (18449): drop Warbringer Construct
 - Runecloth Shoulders (18449): world
 - Wizardweave Turban (18450): drop Dark Caster
-- Felcloth Robe (18451): drop Spirestone Ogre Magus
 - Felcloth Shoulders (18453): drop Blackhand Elite
 - Felcloth Shoulders (18453): drop Skeletal Guardian
 - Felcloth Shoulders (18453): drop Thuzadin Acolyte
@@ -1637,36 +1416,9 @@ In the addon for both factions, because the real one is not known.
 - Festival Suit (26407): quest Festive Recipes
 - Big Bag of Enchantment (27660): drop Magister Kalendris
 - Phoenix Bindings (428424): drop Burning Blade Augur
-- Filigreed Pristine Gown (1257376): drop Sneed
-- Filigreed Silky Gown (1257377): drop Gilnid
-- Filigreed Flame Gown (1257378): drop Deadmines
-- Filigreed Flame Gown (1257378): drop Jergosh the Invoker
-- Filigreed Shadow Gown (1257379): drop Taragaman the Hungerer
-- Filigreed Pearly Gown (1257380): drop Bazzalan
-- Filigreed Pearly Gown (1257380): drop Cookie
-- Filigreed Pearly Gown (1257380): drop Jergosh the Invoker
-- Filigreed Shining Gown (1257381): drop Deadmines
-- Filigreed Shining Gown (1257381): drop Shadowfang Keep
-- Filigreed Shining Gown (1257381): drop Rethilgore
-- Filigreed Pristine Leggings (1257394): drop Deadmines
-- Filigreed Pristine Leggings (1257394): drop Ghamoo-ra
-- Filigreed Silky Leggings (1257395): drop Blackfathom Deeps
-- Filigreed Silky Leggings (1257395): drop Targorr the Dread
-- Filigreed Flame Leggings (1257396): drop Ghamoo-ra
-- Filigreed Flame Leggings (1257396): drop Targorr the Dread
-- Filigreed Shadow Leggings (1257397): drop Lady Sarevess
-- Filigreed Shining Leggings (1257399): drop Edwin VanCleef
 - Silk Reagent Bag (1257412): quest I Need a Tailor
 - Silk Reagent Bag (1257412): vendor Gorhak
-- Filigreed Pristine Circlet (1257413): drop Bazil Thredd
-- Filigreed Pristine Circlet (1257413): drop Ironspine
-- Filigreed Silky Circlet (1257414): drop Blackfathom Deeps
-- Filigreed Silky Circlet (1257414): drop Dextren Ward
 - Filigreed Flame Circlet (1257415): drop Blackfathom Deeps
-- Filigreed Shadow Circlet (1257416): drop Blackfathom Deeps
-- Filigreed Shadow Circlet (1257416): drop Grubbis
-- Filigreed Pearly Circlet (1257417): drop Aku'mai
-- Filigreed Shining Circlet (1257418): drop Bazil Thredd
 - Earthen Leggings (1257425): drop Gravelsnout Surveyor
 - Earthen Silk Slippers (1257432): drop Witherbark Troll
 - Earthen Silk Hood (1257433): drop Slitherblade Sea Witch
@@ -1674,24 +1426,11 @@ In the addon for both factions, because the real one is not known.
 - Earthen Silk Cuffs (1257435): drop Mirefin Murloc
 - Gilded Handwraps (1257436): drop Saltscale Oracle
 - Earthen Silk Shoulders (1257442): drop Dustbelcher Mystic
-- Gilded Cord (1257444): drop Zerillis
 - Frothing Cord (1257445): drop Razorfen Downs
-- Fiery Cord (1257446): drop Razorfen Downs
-- Fiery Cord (1257446): drop Scarlet Monastery - Cathedral
-- Fiery Cord (1257446): drop Uldaman
-- Fiery Cord (1257446): drop Scarlet Commander Mograine
-- Golden Cord (1257448): drop Uldaman
-- Golden Cord (1257448): drop Revelosh
-- Radiant Cord (1257449): drop High Inquisitor Whitemane
 - Ghostweave Cord (1257462): drop Haldarr Trickster
 - Earthenweave Gloves (1257463): drop Inferno Elemental
 - Earthenweave Cord (1257464): drop Vilebranch Soothsayer
 - Earthenweave Boots (1257472): drop Elder Rage Scar
-- Gilded Gloves (1257473): drop Hurley Blackbreath
-- Frothing Gloves (1257474): drop Meshlok the Harvester
-- Fiery Gloves (1257475): drop Pyromancer Loregrain
-- Black Gloves (1257476): drop Fineous Darkvire
-- Golden Gloves (1257477): drop Nekrum Gutchewer
 - Earthenweave Mantle (1257485): drop Skeletal Terror
 - Earthenweave Vest (1257486): drop Suffering Highborne
 - Earthenweave Leggings (1257488): drop Irontree Stomper
@@ -1730,18 +1469,14 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-### Missing details (93)
+### Missing details (89)
 
 In the addon, but something about the source is not known.
 
 - Rich Purple Silk Shirt (3872): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Stormcloth Gloves (12063): price (Gorhak, Molkar)
 - Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
-- Flarecore Mantle (20848): coordinates (Lokhtos Darkbargainer)
-- Flarecore Gloves (20849): coordinates (Lokhtos Darkbargainer)
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
-- Flarecore Robe (23666): coordinates (Lokhtos Darkbargainer)
-- Flarecore Leggings (23667): coordinates (Lokhtos Darkbargainer)
 - Pristine Boots (1257370): price (Jim'bek, Mivin Shadowweave)
 - Silky Boots (1257371): price (Jim'bek, Mivin Shadowweave)
 - Flame Boots (1257372): price (Jim'bek, Mivin Shadowweave)

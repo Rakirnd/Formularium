@@ -34,6 +34,10 @@ local function FormatSource(source)
     if source.price then
         table.insert(parts, GetMoneyString(source.price))
     end
+    if source.minLevel then
+        table.insert(parts, source.minLevel == source.maxLevel and L.LEVEL:format(source.minLevel)
+            or L.LEVELS:format(source.minLevel, source.maxLevel))
+    end
     if source.requires then
         table.insert(parts, source.requires)
     end
@@ -46,13 +50,14 @@ local function FormatSource(source)
 end
 
 -- By type: trainers, vendors, quests, then all others. Within a type, those with coordinates or
--- known trainers come first, then dungeons whose entrance is known, so that pins are not pushed out.
+-- known trainers come first, then zones and dungeons whose entrance is known, so that pins are not
+-- pushed out.
 local function GetUsableSources(recipe, faction, data)
     local groups = {}
     for _, source in ipairs(recipe.sources or {}) do
         if ns.IsForFaction(source, faction) then
             local hasPlace = source.x or source.teachers and ns.HasTrainer(data, source.teachers, faction)
-            local place = hasPlace and 1 or data.entrances[source.zone] and 2 or 3
+            local place = hasPlace and 1 or (source.type == "zone" or data.entrances[source.zone]) and 2 or 3
             local order = ((TYPE_ORDER[source.type] or OTHER_TYPES) - 1) * 3 + place
             groups[order] = groups[order] or {}
             table.insert(groups[order], source)
@@ -91,8 +96,10 @@ local function OnPinClick(self)
             return
         end
     end
-    C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(place.mapID, place.x / 100, place.y / 100))
-    PlaySound(SOUNDKIT.UI_MAP_WAYPOINT_CONTROL_CLICK)
+    if place.x then -- a zone drop has no point: then only the map opens
+        C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(place.mapID, place.x / 100, place.y / 100))
+        PlaySound(SOUNDKIT.UI_MAP_WAYPOINT_CONTROL_CLICK)
+    end
     -- Not the global OpenWorldMap: that would run all of the map's code as part of this addon
     C_Map.OpenWorldMap(place.mapID)
 end
@@ -115,7 +122,8 @@ local function OnPinEnter(self)
             GameTooltip_AddDisabledLine(GameTooltip, L.SOURCE_MORE:format(#trainers - MAX_TRAINERS))
         end
     else
-        GameTooltip:SetText(self.isEntrance and L.SHOW_ENTRANCE_ON_MAP or L.SHOW_ON_MAP)
+        GameTooltip:SetText(not self.x and L.SHOW_ZONE_ON_MAP or self.isEntrance and L.SHOW_ENTRANCE_ON_MAP
+            or L.SHOW_ON_MAP)
     end
     GameTooltip:Show()
 end
@@ -176,6 +184,9 @@ local function HasPlace(source, faction, data)
     if source.teachers then
         return ns.HasTrainer(data, source.teachers, faction)
     end
+    if source.type == "zone" then
+        return data.maps[source.zone] ~= nil
+    end
     return ns.FindPlace(data, source.zone, source.x, source.y) ~= nil
 end
 
@@ -200,7 +211,9 @@ local function SetPin(frame, i, source, faction, data)
         frame.Pins[i] = pin
     end
     pin.teachers = source.teachers -- only the number of the group, so that no data is kept
-    if not source.teachers then
+    if source.type == "zone" then
+        pin.mapID, pin.x, pin.y = data.maps[source.zone], nil, nil
+    elseif not source.teachers then
         pin.mapID, pin.x, pin.y = ns.FindPlace(data, source.zone, source.x, source.y)
         pin.isEntrance = not source.x
     end

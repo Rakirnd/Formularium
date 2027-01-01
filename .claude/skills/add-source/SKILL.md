@@ -23,7 +23,7 @@ Run everything from the repository root in Git Bash.
    bash tools/add-source.sh --profession first-aid --recipe <id> --type <type> --faction <Alliance|Horde|Both> --origin "<where the user saw it>" --build <build> \
        --name "<npc>" --id <npc id> --zone "<zone>" --x <x> --y <y> --price <copper> --requires "<requirement>"
    ```
-   - Types: `trainer`, `vendor`, `drop` (a creature, or a dungeon as the zone), `world` (many creatures, no name), `object` (such as a chest), `quest`, `automatic` (known without learning it), `other`.
+   - Types: `trainer`, `vendor`, `drop` (a creature, or a dungeon as the zone), `zone` (many creatures, all in one zone: give only the zone), `world` (many creatures in several zones, no name), `object` (such as a chest), `quest`, `automatic` (known without learning it), `other`.
    - Price is in copper: 1 gold = 10000, 1 silver = 100.
    - Never replace a record that came from the user because another source disagrees. Ask them first. The origin of what they tell you must contain "user": the scripts protect it by that word.
    - `--origin` says how we know, for example "Seen in game by the user" or "Wowhead, looked up by the user". No personal or character names.

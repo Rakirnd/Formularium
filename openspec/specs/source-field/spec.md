@@ -54,7 +54,7 @@ When a recipe has more sources than fit, the field SHALL show the first ones and
 - **THEN** three are shown with "3 more", and the tooltip lists all six
 
 ### Requirement: Icon for sources with a location
-Each shown source with coordinates, with a known trainer for the player's faction, or in a dungeon with a known entrance, in a zone that accepts map pins SHALL have a map pin icon. Other sources SHALL have none.
+Each shown source with coordinates, with a known trainer for the player's faction, or in a dungeon with a known entrance, in a zone that accepts map pins SHALL have a map pin icon. So SHALL a zone drop. Other sources SHALL have none.
 
 #### Scenario: Trainer
 - **WHEN** a recipe is taught by trainers without a recorded place
@@ -69,7 +69,7 @@ Each shown source with coordinates, with a known trainer for the player's factio
 - **THEN** the source is shown without an icon
 
 ### Requirement: Order of sources
-The field SHALL list trainers first, then vendors, then quests, then all other sources. Within each of these, sources with coordinates or known trainers SHALL come first, then those in dungeons with a known entrance, then the rest.
+The field SHALL list trainers first, then vendors, then quests, then all other sources. Within each of these, sources with coordinates or known trainers SHALL come first, then zone drops and those in dungeons with a known entrance, then the rest.
 
 #### Scenario: Several types
 - **WHEN** a recipe comes from a drop, a quest, a vendor and a trainer

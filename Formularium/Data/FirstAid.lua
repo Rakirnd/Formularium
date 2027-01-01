@@ -6,13 +6,14 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
+--               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
 local _, ns = ...
 ns.DataLoaders = ns.DataLoaders or {}
 
 ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
 
-    -- Map ID of each zone where a source or trainer has coordinates
+    -- Map ID of each zone where a source or trainer has coordinates, or with a zone drop
     maps = {
         ["Alterac Mountains"] = 1416,
         ["Arathi Highlands"] = 1417,
@@ -26,7 +27,6 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         ["Eastern Plaguelands"] = 1423,
         ["Elwynn Forest"] = 1429,
         ["Feralas"] = 1444,
-        ["Hillsbrad Foothills"] = 1424,
         ["Ironforge"] = 1455,
         ["Mount Hyjal"] = 2482,
         ["Mulgore"] = 1412,
@@ -255,7 +255,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 6454, 130 }, -- Manual: Strong Anti-Venom (needs skill 130)
         },
         sources = {
-            { type = "drop", name = "Syndicate Watchman", id = 2261, zone = "Hillsbrad Foothills", x = 77.7, y = 43.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "world", faction = "Both", minLevel = 25, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 

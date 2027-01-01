@@ -146,3 +146,22 @@ Each generated data file SHALL hold the name, zone, coordinates and faction of t
 #### Scenario: Unknown trainer
 - **WHEN** a recipe names a trainer ID that is not in `data/trainers.tsv`
 - **THEN** the generation stops and names the recipe and the ID
+
+### Requirement: Recipes of closed raids
+Recipes that can only be obtained in a raid that is not open to players, or that need a material found only there, SHALL be hidden. They SHALL come back when the raid is marked as open, with the decision they had before. When it is not certain that something comes only from there, the recipe SHALL stay visible.
+
+#### Scenario: Material from a closed raid
+- **WHEN** Molten Core is closed
+- **THEN** Corehound Belt is not in the addon, because Core Leather and Fiery Core only drop there
+
+#### Scenario: Also found elsewhere
+- **WHEN** a recipe drops in Molten Core and from a creature that is not in a closed raid
+- **THEN** it stays in the addon
+
+#### Scenario: Drops in an open raid
+- **WHEN** a recipe drops in a raid that is open
+- **THEN** it stays in the addon, whatever materials it needs
+
+#### Scenario: The raid opens
+- **WHEN** Molten Core is marked as open and the script runs again
+- **THEN** the recipes that were hidden only for that reason are in the addon again

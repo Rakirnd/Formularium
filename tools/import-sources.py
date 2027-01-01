@@ -48,7 +48,7 @@ CAPITALS = {"Stormwind City": "Alliance", "Ironforge": "Alliance", "Darnassus": 
             "Orgrimmar": "Horde", "Thunder Bluff": "Horde", "Undercity": "Horde"}
 
 # Same rules as add-source.sh
-TYPES = {"trainer", "vendor", "drop", "world", "object", "quest", "automatic", "other"}
+TYPES = {"trainer", "vendor", "drop", "zone", "world", "object", "quest", "automatic", "other"}
 FACTIONS = {"Alliance", "Horde", "Both"}
 FACTS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price", "requires"]
 
@@ -254,6 +254,10 @@ def propose(args, profession, line):
             same = [r for r in recorded.get(key, [])
                     if r["type"] == source["type"] and r["name"] == source.get("name", "")
                     and (r["name"] or (r["id"], r["zone"]) == (source.get("id", ""), source.get("zone", "")))]
+            if source["type"] in ("drop", "world") and any(
+                    r["type"] == "world" or r["type"] == "zone" and source.get("zone", r["zone"]) == r["zone"] for r in recorded.get(key, [])):
+                count += 1  # its creatures are not listed one by one
+                continue
             label = " ".join(filter(None, [source["type"], source.get("name") or source.get("zone")]))
             if same:
                 count += 1

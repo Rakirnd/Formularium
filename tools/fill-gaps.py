@@ -36,7 +36,11 @@ UNDERGROUND = {0: ("1455", "1458")}  # by continent: Ironforge, Undercity
 # Dungeons that our other sources name differently, by instance map ID
 RENAMED = {34: "Stormwind Stockades", 36: "Deadmines", 109: "Sunken Temple", 3065: "Hall of Thanes"}
 MANY = 5  # with more creatures than this, a drop is recorded as "widespread"
-TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "drop", "odrop", "rew", "iprice",
+LEVEL_FIELDS = ["profession", "recipe_id", "min_level", "max_level", "origin", "build", "date"]
+BEST = 1000  # per 10000: creatures of a widespread drop with at least this rate are named
+BEST_DROPS = 2  # if the item was recorded from them at least this often: 1 of 2 is luck, not 50%
+IN_ONE_ZONE = 0.9  # or as a zone drop, if at least this share of them is in one zone
+TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "drop", "seen", "odrop", "rew", "iprice",
           "nfac", "spm", "spw", "zbord", "umaa", "inst", "recipe", "trainer",
           "prank", "ptrn", "tspell"}
 SOURCE_FIELDS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price_copper", "requires",
@@ -100,6 +104,7 @@ def values(table):
 class ForeverDB:
     def __init__(self):
         self.raw, self.parsed = {name: {} for name in TABLES}, {}
+        self.rates = None  # worked out when first needed
         table = None
         for name in sources_tool.CHECK_FILES:
             path = sources_tool.download(sources_tool.CHECK_URL.format(COMMIT, name), CACHE / COMMIT / name)
@@ -130,6 +135,7 @@ class ForeverDB:
                 self.instances[key]["n"] = name
         self.bosses = {npc: instance["n"] for instance in self.instances.values()
                        for boss in values(instance.get("b")) for npc in values(boss.get("n"))}
+        self.raids = {instance["n"] for instance in self.instances.values() if instance.get("raid")}
 
     def get(self, table, key):
         key = str(key)
@@ -137,6 +143,23 @@ class ForeverDB:
             text = self.raw[table].get(key)
             self.parsed[table, key] = parse(text) if text else None
         return self.parsed[table, key]
+
+    def is_raid_boss(self, npc):
+        """A boss in a raid, or a world boss (rank 3, and not in a dungeon)"""
+        if npc in self.bosses:
+            return self.bosses[npc] in self.raids
+        return (self.get("npc", npc) or {}).get(5) == 3
+
+    def same_rate(self, npc, rate):
+        """How many items have exactly this drop rate from the creature, without a sample"""
+        if self.rates is None:
+            self.rates = collections.Counter()
+            for item, text in self.raw["drop"].items():
+                flat = [int(number) for number in re.findall(r"\d+", text)]
+                for creature, chance in zip(flat[::2], flat[1::2]):
+                    if chance >= BEST and int(item) not in (self.get("seen", f"c{creature}") or {}):
+                        self.rates[creature, chance] += 1
+        return self.rates[npc, rate]
 
     def name(self, table, key):
         return (self.get(table, key) or {}).get(1) or ""
@@ -199,6 +222,57 @@ class ForeverDB:
         return str(listed[1]) if listed.get(1) and not (seen and seen[1] == 0) else ""
 
 
+def droppers(db, recipe):
+    """The creatures that drop the items which teach the recipe, by ID"""
+    found = {}
+    for item in [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]:
+        vendors = values(db.get("vend", item))
+        found.update((npc, None) for npc in values(db.get("drop", item))[::2]
+                     if npc not in vendors and db.name("npc", npc))
+    return list(found)
+
+
+def drop_levels(db, recipe):
+    """The middle half of the levels of those creatures (from the 25th to the 75th percentile), and how
+    many levels are known. None if that is less than half of them: the range would say too little."""
+    creatures = droppers(db, recipe)
+    levels = []
+    for npc in creatures:
+        entry = db.get("npc", npc)
+        low, high, rank = entry.get(3), entry.get(4), entry.get(5)
+        # An elite of level 1 is a placeholder in the data
+        if low and high and not (high == 1 and rank):
+            levels.append((low, high))
+    if not levels or 2 * len(levels) < len(creatures):
+        return None
+    cut = (len(levels) - 1) // 4  # as many are left out at both ends
+    return sorted(low for low, _ in levels)[cut], sorted(high for _, high in levels)[-1 - cut], len(levels), len(creatures)
+
+
+def best_droppers(db, recipe):
+    """The creatures worth naming next to a widespread drop, best first: ID and why.
+    Never a raid boss: other creatures are easier to reach."""
+    found = {}
+    for item in [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]:
+        flat = values(db.get("drop", item))
+        vendors = values(db.get("vend", item))
+        for npc, rate in zip(flat[::2], flat[1::2]):
+            if rate < BEST or npc in vendors or not db.name("npc", npc) or db.is_raid_boss(npc):
+                continue
+            sample = (db.get("seen", f"c{npc}") or {}).get(item)
+            if sample:
+                if sample[1] < BEST_DROPS:
+                    continue
+                why = f"{sample[1]} drops from {sample[2]} corpses"
+            elif db.same_rate(npc, rate) > 1:
+                continue  # the rate of a whole group of items, not of this one
+            else:
+                why = f"rate {rate / 100:g}%, sample unknown"
+            if rate > found.get(npc, (0,))[0]:
+                found[npc] = rate, why
+    return [(npc, why) for npc, (_, why) in sorted(found.items(), key=lambda entry: (-entry[1][0], entry[0]))]
+
+
 def assume(faction, origin=ORIGIN):
     return (faction, origin) if faction else ("Both", f"{origin}, {ASSUMED}")
 
@@ -218,10 +292,13 @@ def find_sources(db, recipe):
             for k, name in named:
                 add(kind, "", id=str(k), name=name, **db.place(f"{prefix}{k}"))
             return
-        zones = {db.place(f"{prefix}{k}").get("zone", "") for k, _ in named}
+        zones = collections.Counter(db.place(f"{prefix}{k}").get("zone", "") for k, _ in named)
+        zone, number = zones.most_common(1)[0]
         dungeons = {instance["n"] for instance in db.instances.values()}
-        if len(zones) == 1 and zones <= dungeons:
-            add("drop", "", zone=zones.pop())
+        if len(zones) == 1 and zone in dungeons:
+            add("drop", "", zone=zone)
+        elif kind == "drop" and zone in db.zones.values() and number >= IN_ONE_ZONE * len(named):
+            add("zone", "Both", zone=zone)
         else:
             add("world", "Both")
 
@@ -528,6 +605,8 @@ def keep_user_rows(path, key, rows, label):
                 mine, theirs = row.get("trainer_ids", ""), new.get("trainer_ids", "")
                 if set(mine.split(",")) != set(theirs.split(",")):
                     conflict.append(f"trainers {mine} / {theirs}")
+                if row.get("min_level") and (row["min_level"], row["max_level"]) != (new["min_level"], new["max_level"]):
+                    conflict.append(f"levels {row['min_level']} to {row['max_level']} / {new['min_level']} to {new['max_level']}")
                 if row.get("spell_id", "") != new.get("spell_id", ""):
                     conflict.append(f"specialization {row['spell_id']} / {new['spell_id']}")
                 ask(f"{label} {row.get('name') or row[key]}", conflict)
@@ -562,6 +641,7 @@ def main():
     for row in read_tsv(ROOT / "data/specialization-sources.tsv"):
         known_spells[row["profession"]].add(row["spell_id"])
     writes, everyone, taught, steps, special, before, build, abilities = [], [], [], [], [], [], "", {}
+    levels = []
     for profession in read_tsv(ROOT / "data/professions.tsv"):
         slug = profession["slug"]
         catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
@@ -588,11 +668,26 @@ def main():
             count["recipes with a new source"] += bool(found)
             count["recipes still without"] += not found
             new += [{**row, "price_copper": row.get("price", ""), "build": build, "date": today} for row in found]
+        widespread = [row["recipe_id"] for row in rows + new if row["type"] == "world"]
+        named = {(row["recipe_id"], row["id"]) for row in rows + new if row.get("id")}
+        for key in dict.fromkeys(widespread):
+            for npc, why in best_droppers(db, recipes[key]):
+                if (key, str(npc)) not in named:
+                    faction, origin = assume("", f"ForeverDB, commit {COMMIT[:7]}, {why}, not checked in game")
+                    new.append({"recipe_id": key, "type": "drop", "name": db.name("npc", npc), "id": str(npc), "faction": faction,
+                                "origin": origin, "build": build, "date": today, **db.place(f"c{npc}")})
+                    count["best droppers"] += 1
         rows += new
         rows.sort(key=lambda row: (int(row["recipe_id"]),
                                    "\t".join(row.get(field, "") for field in SOURCE_FIELDS[1:]).encode()))
         print(f"{slug}: {len(new)} new sources, " + ", ".join(f"{n} {what}" for what, n in sorted(count.items())))
         writes.append((path, SOURCE_FIELDS, rows))
+        for key in dict.fromkeys(row["recipe_id"] for row in rows if row["type"] == "world"):
+            found = drop_levels(db, recipes[key])
+            if found:
+                levels.append({"profession": slug, "recipe_id": key, "min_level": str(found[0]), "max_level": str(found[1]),
+                               "origin": f"ForeverDB, commit {COMMIT[:7]}, middle half, levels of {found[2]} of the {found[3]} creatures it lists",
+                               "build": build, "date": today})
         everyone += trainers(db, slug, profession["skill_line"], build, today)
         taught += lessons(db, slug, recipes, build, today)
         rank_rows, rank_lessons = ranks(db, slug, profession["skill_line"], build, today)
@@ -607,6 +702,8 @@ def main():
     trainers_path, lessons_path = ROOT / "data/trainers.tsv", ROOT / "data/lessons.tsv"
     everyone = keep_user_rows(trainers_path, "id", everyone, "trainer")
     taught = keep_user_rows(lessons_path, "recipe_id", taught, "who teaches recipe")
+    levels_path = ROOT / "data/drop-levels.tsv"
+    levels = keep_user_rows(levels_path, "recipe_id", levels, "levels of the creatures that drop recipe")
     ranks_path = ROOT / "data/ranks.tsv"
     steps = keep_user_ranks(ranks_path, steps)
     special_path = ROOT / "data/specializations.tsv"
@@ -614,10 +711,12 @@ def main():
     path, rows, count = entrances(db, build, today)
     writes += [(path, ["dungeon", "zone", "x", "y", "origin", "build", "date"], rows),
                (trainers_path, TRAINER_FIELDS, everyone), (lessons_path, LESSON_FIELDS, taught),
+               (levels_path, LEVEL_FIELDS, levels),
                (ranks_path, RANK_FIELDS, steps), (special_path, SPECIALIZATION_FIELDS, special)]
     print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place, "
           f"{len(taught)} recipes and ranks that they teach, {len(steps)} sources of ranks, "
-          f"{len(special)} recipes that need a specialization")
+          f"{len(special)} recipes that need a specialization, "
+          f"{len(levels)} widespread drops with levels")
     if not args.record:
         print("Nothing was changed. Use --record to add this.")
         return
