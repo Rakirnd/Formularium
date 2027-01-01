@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-213 recipes in the addon, 206 with a source. 276 of 279 sources have not been checked in game.
+213 recipes in the addon, 207 with a source. 276 of 280 sources have not been checked in game.
 
 ## Not confirmed to exist (15)
 
@@ -24,7 +24,7 @@ In the addon, but the game files suggest that they may be unused.
 - Goblin Dragon Gun (12908): teaching item looks unused, but has a source
 - 9-60 Battery Pack (1293088): teaching item looks unused, but has a source
 
-## No source (7)
+## No source (6)
 
 The addon says that the source is unknown.
 
@@ -33,7 +33,6 @@ The addon says that the source is unknown.
 - SAF-T Nitro Boosts (1266941), taught by Schematic: SAF-T Nitro Boosts
 - EZ-Thro Magnetic Displacer (1266942), taught by Schematic: EZ-Thro Magnetic Displacer
 - SAF-T Teleport (1266943), taught by Schematic: SAF-T Teleport
-- Moongazer's Lens (1277782), taught by Schematic: Moongazer's Lens
 - Serrated Strap (1308182), taught by Schematic: Serrated Strap
 
 ## Faction assumed (57)
@@ -107,7 +106,7 @@ May be right, or the other faction's source is missing.
 - Blue Firework (23067): Alliance only
 - Harvester Override Signalcaster (1302161): Alliance only
 
-## Missing details (31)
+## Missing details (32)
 
 In the addon, but something about the source is not known.
 
@@ -129,6 +128,7 @@ In the addon, but something about the source is not known.
 - Gnomish Poultryizer (1266937): price (Fizzlefuse, Fritz Fizzle)
 - Ultralight Goblin Glider (1266938): price (Fizzlefuse, Fritz Fizzle)
 - Stealthman 52 (1266940): price (Fizzlefuse, Fritz Fizzle)
+- Moongazer's Lens (1277782): zone and coordinates (Letter of Recommendation: Engineering)
 - Centaur Banner Deployment Device (1286792): price (Gorhak, Molkar)
 - Hoof-Shaped Foot Pedal (1286796): price (Gorhak, Molkar)
 - Whimsical Waistwrap (1308178): price (Fizzlefuse, Fritz Fizzle)

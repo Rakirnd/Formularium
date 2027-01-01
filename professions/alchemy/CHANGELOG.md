@@ -5,6 +5,7 @@ Written by `tools/write-professions.py`. Do not edit: write a change under "### 
 ## 1.1.1 (not released yet)
 
 - Transmute: Elemental Fire is hidden until Molten Core opens: Lokhtos Darkbargainer, who sells it, is not in the game yet.
+- Goblin Rocket Fuel: its recipe is made with Engineering.
 
 ## 1.1.0 (2027-01-01)
 

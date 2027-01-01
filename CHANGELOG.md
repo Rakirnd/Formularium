@@ -5,10 +5,19 @@
 ### All professions
 
 - Recipes that you can only get during an event say so, such as "requires Feast of Winter Veil". This covers the Feast of Winter Veil and the Darkmoon Faire.
+- The six recipes of the legendary questline name their source, the Letter of Recommendation of each profession: Blessed Moonwell Water, Dark Iron Brazier, Wisplight Lantern, Moongazer's Lens, Drums of Glory and Shroud of Stars.
 
 ### Alchemy
 
 - Transmute: Elemental Fire is hidden until Molten Core opens: Lokhtos Darkbargainer, who sells it, is not in the game yet.
+- Goblin Rocket Fuel: its recipe is made with Engineering.
+
+### Blacksmithing
+
+- Inlaid Mithril Cylinder: its plans are made with Engineering.
+- New source for Ornate Mithril Breastplate, Boots and Helm: the quest The Mithril Order.
+- Nine old recipes that nobody has found in the game are hidden, such as Bleakwood Hew and Blood Talon.
+- New source for the three Darkrune recipes: Decoded True Believer Clippings.
 
 ### Enchanting
 
@@ -22,6 +31,7 @@
 
 ### Tailoring
 
+- New source for Runed Stygian Belt and Runed Stygian Boots: Decoded True Believer Clippings.
 - Festival Dress and Festival Suit are hidden: the Lunar Festival is not confirmed in Forever yet.
 
 ## 1.1.0 (2027-01-01)

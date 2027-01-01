@@ -26,3 +26,17 @@ Recipes that need Fiery Core, Lava Core or Core Leather SHALL be hidden until Mo
 #### Scenario: Dark Iron Reaver
 - **WHEN** the player searches for "dark iron reaver" while Molten Core is closed
 - **THEN** nothing is found under Unlearned
+
+### Requirement: Old recipes that nobody found
+Rough Bronze Bracers, Ironforge Chain, Ironforge Gauntlets, Mithril Plate Gloves, Thorium Greatsword, Bleakwood Hew, Inlaid Thorium Hammer, Blood Talon and Darkspear SHALL be hidden, as decided by the user: the game files mark their plans as unused, and nobody found them.
+
+#### Scenario: Search
+- **WHEN** the player searches for "bleakwood"
+- **THEN** Bleakwood Hew is not found under Unlearned
+
+### Requirement: Ornate Mithril recipes
+Ornate Mithril Breastplate, Boots and Helm SHALL name the quest The Mithril Order as their source, as the user wants. The recipes come from the quests of Galvan the Ancient that follow it, so the pin leads to him.
+
+#### Scenario: Opening one
+- **WHEN** the player opens Ornate Mithril Helm
+- **THEN** the source says "Quest: The Mithril Order", and its pin leads to Galvan the Ancient in Stranglethorn Vale

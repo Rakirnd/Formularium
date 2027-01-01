@@ -109,7 +109,10 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 9966	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 9968	trainer						Both	20000	Blacksmithing 210	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9970	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+9972	quest	The Mithril Order		Stranglethorn Vale	50.7	20.5	Both			According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 9974	trainer						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+9979	quest	The Mithril Order		Stranglethorn Vale	50.7	20.5	Both			According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+9980	quest	The Mithril Order		Stranglethorn Vale	50.7	20.5	Both			According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 9983	trainer						Both	100	Blacksmithing 25	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9985	trainer						Both	250	Blacksmithing 100	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 9986	trainer						Both	500	Blacksmithing 105	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -125,6 +128,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 10011	trainer						Both	13500	Blacksmithing 225	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 10013	vendor	Magnus Frostwake	11278	Western Plaguelands	68.1	77.6	Both	10000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 10015	trainer						Both	13500	Blacksmithing 235	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+11454	other	Made with Engineering: Inlaid Mithril Cylinder Plans					Both			Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it	1.60.1.71619	2027-01-01
 11643	quest	The Origins of Smithing	2758	Stormwind City	63.0	36.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 12259	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 12260	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -231,6 +235,9 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 24140	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000	Zandalar Tribe - Honored	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
 24141	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	50000	Zandalar Tribe - Friendly	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
 24399	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	80000	Thorium Brotherhood - Exalted	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
+24912	object	Decoded True Believer Clippings					Both			ForeverDB, commit 590e946, drop from this item, not checked in game	1.60.1.71619	2027-01-01
+24913	object	Decoded True Believer Clippings					Both			ForeverDB, commit 590e946, drop from this item, not checked in game	1.60.1.71619	2027-01-01
+24914	object	Decoded True Believer Clippings					Both			ForeverDB, commit 590e946, drop from this item, not checked in game	1.60.1.71619	2027-01-01
 27585	vendor	Vargus	15176	Silithus	51.1	38.8	Both	50000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 27586	vendor	Lieutenant General Andorov	15471				Both	50000	Cenarion Circle - Revered	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
 27587	drop	The Prophet Skeram	15263				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -501,6 +508,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1252368	vendor	Stondry Darkhammer	256730	Redridge Mountains	10.4	74.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1263041	drop	Gilnid	1763	Deadmines			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263073	drop	Golem Lord Argelmach	8983	Blackrock Depths			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1277780	quest	Letter of Recommendation: Blacksmithing	95357				Both		the legendary questline	According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files	1.60.1.71619	2027-01-01
 1292945	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1292946	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1292947	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

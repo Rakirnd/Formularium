@@ -4,4 +4,5 @@ Written by `tools/write-professions.py`. Do not edit: write a change under "### 
 
 ## 1.1.1 (not released yet)
 
+- New source for Runed Stygian Belt and Runed Stygian Boots: Decoded True Believer Clippings.
 - Festival Dress and Festival Suit are hidden: the Lunar Festival is not confirmed in Forever yet.

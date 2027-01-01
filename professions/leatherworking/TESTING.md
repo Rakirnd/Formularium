@@ -29,3 +29,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
 - [ ] **LW12. Event.** Open Winter Boots with a Horde character.
       Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
+- [ ] **LW13. Legendary questline.** Open Drums of Glory.
+      Expect: "Quest: Letter of Recommendation: Leatherworking, requires the legendary questline", without a pin.

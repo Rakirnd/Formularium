@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-173 recipes in the addon, 163 with a source. 246 of 246 sources have not been checked in game.
+173 recipes in the addon, 165 with a source. 246 of 248 sources have not been checked in game.
 
 ## Not confirmed to exist (2)
 
@@ -11,11 +11,10 @@ In the addon, but the game files suggest that they may be unused.
 - Elixir of Minor Fortitude (2334): teaching item looks unused, but has a source
 - Draught of Water Walking (11447): teaching item looks unused, but has a source
 
-## No source (10)
+## No source (8)
 
 The addon says that the source is unknown.
 
-- Goblin Rocket Fuel (11456), taught by Recipe: Goblin Rocket Fuel
 - Greater Holy Protection Potion (17579), taught by Recipe: Greater Holy Protection Potion
 - Refined Scale of Onyxia (22430)
 - Major Discolored Healing Potion (1231583), taught by Recipe: Major Discolored Healing Potion
@@ -24,7 +23,6 @@ The addon says that the source is unknown.
 - Greater Discolored Healing Potion (1244647)
 - Superior Discolored Healing Potion (1244648)
 - Greater Mender's Potion (1251744), taught by Recipe: Greater Mender's Potion
-- Blessed Moonwell Water (1277779), taught by Recipe: Blessed Moonwell Water
 
 ## Faction assumed (66)
 
@@ -104,7 +102,7 @@ May be right, or the other faction's source is missing.
 - Cerulean Dye (1249630): trainers known for Horde only
 - Sulfuric Acid (1249633): trainers known for Horde only
 
-## Missing details (31)
+## Missing details (32)
 
 In the addon, but something about the source is not known.
 
@@ -139,3 +137,4 @@ In the addon, but something about the source is not known.
 - Caustic Smog Potion (1251749): price (Apothecary Durelle, Nina Surefire)
 - Dragonfire Potion (1251751): price (Apothecary Durelle, Nina Surefire)
 - Potion of Elemental Purging (1251752): price (Apothecary Durelle, Nina Surefire)
+- Blessed Moonwell Water (1277779): zone and coordinates (Letter of Recommendation: Alchemy)

@@ -633,6 +633,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1255146	vendor	Granny Finespindle	258306	Ironforge	39.3	33.9	Alliance	500		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1263031	drop	Razorclaw the Butcher	3886	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263079	drop	Vectus	10432	Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1277783	quest	Letter of Recommendation: Leatherworking	95360				Both		the legendary questline	According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files	1.60.1.71619	2027-01-01
 1292920	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1292921	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1292923	vendor	Aisarra Nightmeadow	264797	Mount Hyjal	71.0	51.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

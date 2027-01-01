@@ -2,13 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-212 recipes in the addon, 211 with a source. 310 of 322 sources have not been checked in game.
-
-## No source (1)
-
-The addon says that the source is unknown.
-
-- Wisplight Lantern (1277781), taught by Formula: Wisplight Lantern
+212 recipes in the addon, 212 with a source. 310 of 323 sources have not been checked in game.
 
 ## Faction assumed (92)
 
@@ -114,7 +108,7 @@ May be right, or the other faction's source is missing.
 - Enchant Chest - Lesser Intellect (7776): Horde only
 - Enchanted Lute (1230643): trainers known for Horde only
 
-## Missing details (44)
+## Missing details (45)
 
 In the addon, but something about the source is not known.
 
@@ -159,6 +153,7 @@ In the addon, but something about the source is not known.
 - Idol of the Dream (1249128): price (Alynsia, Beneris)
 - Libram of Holy Alacrity (1249152): price (Alynsia, Beneris)
 - Totem of Thunder (1249154): price (Alynsia, Beneris)
+- Wisplight Lantern (1277781): zone and coordinates (Letter of Recommendation: Enchanting)
 - Steadfast Libram (1306521): zone and coordinates (Blackmaw Augur, Blackmaw Warrior, Frost Elemental)
 - Totem of Urgency (1306523): zone and coordinates (Deathvenom Crawler, Frost Elemental)
 - Enchant Boots - Speed (1328948): price (Alynsia, Beneris)

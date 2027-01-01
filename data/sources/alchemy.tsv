@@ -61,6 +61,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 11450	trainer						Both	7500	Alchemy 195	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11451	trainer						Both	8000	Alchemy 205	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 11453	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+11456	other	Made with Engineering: Goblin Rocket Fuel Recipe					Both			Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it	1.60.1.71619	2027-01-01
 11458	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 11459	vendor	Alchemist Pestlezugg	5594	Tanaris	50.9	27.0	Both	8000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 11460	trainer						Both	5000	Alchemy 230	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -244,6 +245,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1251753	quest	Gettin' Buzzed	91608	Azshara	21.9	52.1	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1263005	drop	Rath'mael	250657	Ruins of Lordaeron			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263078	drop	Ras Frostwhisper	10508	Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1277779	quest	Letter of Recommendation: Alchemy	95356				Both		the legendary questline	According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files	1.60.1.71619	2027-01-01
 1293559	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1293560	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1293561	quest	A Useful Concoction	96404	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31

@@ -2,47 +2,13 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-408 recipes in the addon, 390 with a source. 530 of 532 sources have not been checked in game.
+399 recipes in the addon, 398 with a source. 533 of 540 sources have not been checked in game.
 
-## Not confirmed to exist (12)
-
-In the addon, but the game files suggest that they may be unused.
-
-- Rough Bronze Bracers (2671): teaching item looks unused
-- Ironforge Chain (8366): teaching item looks unused
-- Ironforge Gauntlets (8368): teaching item looks unused
-- Mithril Plate Gloves (9942): teaching item looks unused
-- Ornate Mithril Breastplate (9972): teaching item looks unused
-- Ornate Mithril Boots (9979): teaching item looks unused
-- Ornate Mithril Helm (9980): teaching item looks unused
-- Thorium Greatsword (16960): teaching item looks unused
-- Bleakwood Hew (16965): teaching item looks unused
-- Inlaid Thorium Hammer (16967): teaching item looks unused
-- Blood Talon (16986): teaching item looks unused
-- Darkspear (16987): teaching item looks unused
-
-## No source (18)
+## No source (1)
 
 The addon says that the source is unknown.
 
-- Rough Bronze Bracers (2671)
-- Ironforge Chain (8366)
-- Ironforge Gauntlets (8368)
-- Mithril Plate Gloves (9942)
-- Ornate Mithril Breastplate (9972)
-- Ornate Mithril Boots (9979)
-- Ornate Mithril Helm (9980)
-- Inlaid Mithril Cylinder (11454), taught by Plans: Inlaid Mithril Cylinder
-- Thorium Greatsword (16960)
-- Bleakwood Hew (16965)
-- Inlaid Thorium Hammer (16967)
-- Blood Talon (16986)
-- Darkspear (16987)
-- Darkrune Gauntlets (24912), taught by Plans: Darkrune Gauntlets
-- Darkrune Helm (24913), taught by Plans: Darkrune Helm
-- Darkrune Breastplate (24914), taught by Plans: Darkrune Breastplate
 - Champion's Legplates (1252347), taught by Plans: Champion's Legplates
-- Dark Iron Brazier (1277780), taught by Plans: Dark Iron Brazier
 
 ## Faction assumed (140)
 
@@ -207,13 +173,16 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-## Missing details (89)
+## Missing details (93)
 
 In the addon, but something about the source is not known.
 
 - Enchanted Thorium Helm (16742): coordinates (Enchanted Thorium Platemail: Volume III)
 - Enchanted Thorium Leggings (16744): coordinates (Enchanted Thorium Platemail: Volume II)
 - Enchanted Thorium Breastplate (16745): coordinates (Enchanted Thorium Platemail: Volume I)
+- Darkrune Gauntlets (24912): zone and coordinates (Decoded True Believer Clippings)
+- Darkrune Helm (24913): zone and coordinates (Decoded True Believer Clippings)
+- Darkrune Breastplate (24914): zone and coordinates (Decoded True Believer Clippings)
 - Veteran's Boots (1252252): price (Gor'mak, Stondry Darkhammer)
 - Guard's Boots (1252253): price (Gor'mak, Stondry Darkhammer)
 - Protector's Boots (1252254): price (Gor'mak, Stondry Darkhammer)
@@ -277,6 +246,7 @@ In the addon, but something about the source is not known.
 - Thorium Greatmace (1252362): price (Gor'mak, Stondry Darkhammer)
 - Thorium Cestus (1252363): price (Gor'mak, Stondry Darkhammer)
 - Legionite Glaive (1252368): price (Gor'mak, Stondry Darkhammer)
+- Dark Iron Brazier (1277780): zone and coordinates (Letter of Recommendation: Blacksmithing)
 - Justice Leggings (1292945): price (Aisarra Nightmeadow)
 - Justice Gauntlets (1292946): price (Aisarra Nightmeadow)
 - Justice Spaulders (1292947): price (Aisarra Nightmeadow)

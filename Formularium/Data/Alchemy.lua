@@ -1788,7 +1788,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 10644, 210 }, -- Recipe: Goblin Rocket Fuel (needs skill 210)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "other", name = "Made with Engineering: Goblin Rocket Fuel Recipe", faction = "Both" }, -- Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it, 2027-01-01
+        },
     },
 
     -- Viridian Dye
@@ -1831,7 +1833,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 266132, 300 }, -- Recipe: Blessed Moonwell Water (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Letter of Recommendation: Alchemy", id = 95356, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+        },
     },
 
     ---------- Recovery Potions ----------

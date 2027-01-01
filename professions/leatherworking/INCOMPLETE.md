@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-494 recipes in the addon, 490 with a source. 715 of 716 sources have not been checked in game.
+494 recipes in the addon, 491 with a source. 715 of 717 sources have not been checked in game.
 
 ## Not confirmed to exist (11)
 
@@ -20,14 +20,13 @@ In the addon, but the game files suggest that they may be unused.
 - Bramblewood Boots (28473): teaching item looks unused, but has a source
 - Bramblewood Belt (28474): teaching item looks unused, but has a source
 
-## No source (4)
+## No source (3)
 
 The addon says that the source is unknown.
 
 - Onyxia Scale Cloak (19093)
 - Onyxia Scale Breastplate (19106)
 - Gordok Ogre Suit (22815)
-- Drums of Glory (1277783), taught by Pattern: Drums of Glory
 
 ## Faction assumed (175)
 
@@ -227,7 +226,7 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-## Missing details (122)
+## Missing details (123)
 
 In the addon, but something about the source is not known.
 
@@ -314,6 +313,7 @@ In the addon, but something about the source is not known.
 - Defender's Leather Belt (1255140): price (Daniel Stitchsong, Pawani)
 - Trapper's Leather Belt (1255141): price (Daniel Stitchsong, Pawani)
 - Brawler's Leather Belt (1255142): price (Daniel Stitchsong, Pawani)
+- Drums of Glory (1277783): zone and coordinates (Letter of Recommendation: Leatherworking)
 - Grovekeeper Trousers (1292920): price (Aisarra Nightmeadow)
 - Grovekeeper Grips (1292921): price (Aisarra Nightmeadow)
 - Grovekeeper Shoulderpads (1292923): price (Aisarra Nightmeadow)

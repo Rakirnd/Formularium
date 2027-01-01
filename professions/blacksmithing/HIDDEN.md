@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-99 recipes are in the game files, but not in the addon.
+108 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Ahn'Qiraj Temple, Ruins of Ahn'Qiraj (4)
 
@@ -123,3 +123,15 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Thick Obsidian Breastplate (1215507), 2026-12-30
 - Tranquility (461718), 2026-12-30
 - Warcrest of the Great Chief (461739), 2026-12-30
+
+## Nobody found it in the game, hidden at the user's request (9)
+
+- Bleakwood Hew (16965), 2027-01-01
+- Blood Talon (16986), 2027-01-01
+- Darkspear (16987), 2027-01-01
+- Inlaid Thorium Hammer (16967), 2027-01-01
+- Ironforge Chain (8366), 2027-01-01
+- Ironforge Gauntlets (8368), 2027-01-01
+- Mithril Plate Gloves (9942), 2027-01-01
+- Rough Bronze Bracers (2671), 2027-01-01
+- Thorium Greatsword (16960), 2027-01-01

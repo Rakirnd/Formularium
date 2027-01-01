@@ -261,6 +261,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1266938	vendor	Fritz Fizzle	256733	Redridge Mountains	10.4	74.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1266940	vendor	Fizzlefuse	248200	The Barrens	49.8	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1266940	vendor	Fritz Fizzle	256733	Redridge Mountains	10.4	74.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1277782	quest	Letter of Recommendation: Engineering	95359				Both		the legendary questline	According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files	1.60.1.71619	2027-01-01
 1286792	quest	Gizmo for Warug	1371	Desolace	74.8	68.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1286792	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1286792	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

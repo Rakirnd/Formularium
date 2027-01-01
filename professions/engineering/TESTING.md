@@ -35,3 +35,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: nothing under Unlearned.
 - [ ] **EG15. Reward of the Yeti quest.** Look at "A Yeti of Your Own" from Umi Rumplesnicker in Everlook.
       Expect: it teaches Tranquil Mechanical Yeti.
+- [ ] **EG16. Legendary questline.** Open Moongazer's Lens.
+      Expect: "Quest: Letter of Recommendation: Engineering, requires the legendary questline", without a pin.

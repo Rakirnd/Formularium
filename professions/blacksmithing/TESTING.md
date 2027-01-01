@@ -29,5 +29,15 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Vendor: Vargus, Silithus, 7 gold 50 silver, requires Cenarion Circle - Honored", the pin leads there.
 - [ ] **BS12. Quest.** Open Barbaric Iron Shoulders.
       Expect: "Quest: On Iron Pauldrons, Orgrimmar" (Horde only), the pin leads there.
-- [ ] **BS13. Source not known.** Open Rough Bronze Bracers.
+- [ ] **BS13. Source not known.** Open Champion's Legplates.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **BS14. Made by another profession.** Open Inlaid Mithril Cylinder.
+      Expect: "Made with Engineering: Inlaid Mithril Cylinder Plans", without a pin.
+- [ ] **BS15. Object.** Open Darkrune Helm.
+      Expect: "Found in: Decoded True Believer Clippings", without a pin.
+- [ ] **BS16. Legendary questline.** Open Dark Iron Brazier.
+      Expect: "Quest: Letter of Recommendation: Blacksmithing, requires the legendary questline", without a pin.
+- [ ] **BS17. Galvan.** Open Ornate Mithril Helm and click its pin.
+      Expect: "Quest: The Mithril Order, Stranglethorn Vale", the pin leads there.
+- [ ] **BS18. Hidden old recipes.** Search for "bleakwood".
+      Expect: nothing under Unlearned.

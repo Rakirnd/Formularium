@@ -29,3 +29,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
 - [ ] **TA12. Lunar Festival.** Search for "festival".
       Expect: neither Festival Dress nor Festival Suit under Unlearned.
+- [ ] **TA13. Legendary questline.** Open Shroud of Stars.
+      Expect: "Quest: Letter of Recommendation: Tailoring, requires the legendary questline", without a pin.

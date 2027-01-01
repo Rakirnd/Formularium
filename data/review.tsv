@@ -25,19 +25,19 @@ alchemy	1213563	exclude	Looks unused in the game files, and not in Danpiel's For
 alchemy	1213565	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	1213571	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	1250775	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
-blacksmithing	2671	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	8366	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	8368	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	9942	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	9972	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	9979	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	9980	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	16960	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	16965	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	16967	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	2671	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	8366	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	8368	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	9942	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	9972	include	Exists, according to the user: from the quests of Galvan the Ancient	2027-01-01
+blacksmithing	9979	include	Exists, according to the user: from the quests of Galvan the Ancient	2027-01-01
+blacksmithing	9980	include	Exists, according to the user: from the quests of Galvan the Ancient	2027-01-01
+blacksmithing	16960	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	16965	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	16967	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 blacksmithing	16980	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
-blacksmithing	16986	include	Included at the user's request, not confirmed to exist	2026-12-30
-blacksmithing	16987	include	Included at the user's request, not confirmed to exist	2026-12-30
+blacksmithing	16986	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
+blacksmithing	16987	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 blacksmithing	20872	exclude	Closed raid: Molten Core	2027-01-01
 blacksmithing	20873	exclude	Closed raid: Molten Core	2027-01-01
 blacksmithing	20874	exclude	Closed raid: Molten Core	2027-01-01

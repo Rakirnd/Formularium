@@ -686,7 +686,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         items = {
             { 20548, 285 }, -- Pattern: Runed Stygian Belt (needs skill 285)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+        },
     },
 
     -- Belt of the Archmage
@@ -2577,7 +2579,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         items = {
             { 266137, 300 }, -- Pattern: Shroud of Stars (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Letter of Recommendation: Tailoring", id = 95361, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+        },
     },
 
     ---------- Robes and Vests ----------
@@ -3894,7 +3898,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         items = {
             { 20547, 285 }, -- Pattern: Runed Stygian Boots (needs skill 285)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+        },
     },
 
     -- Rime-encrusted Boots

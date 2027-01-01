@@ -111,3 +111,10 @@ The field SHALL list trainers first, then vendors, then quests, then all other s
 #### Scenario: Two vendors, one with coordinates
 - **WHEN** a vendor without coordinates comes before one with coordinates in the data
 - **THEN** the vendor with coordinates is shown first, with its icon
+
+### Requirement: Recipes of the legendary questline
+The six recipes for the ritual components of Elaren Stargrove, one each in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking and Tailoring, SHALL name the Letter of Recommendation of their profession as the source and the legendary questline as what it requires, according to the user.
+
+#### Scenario: Dark Iron Brazier
+- **WHEN** Dark Iron Brazier is shown
+- **THEN** the source is the quest "Letter of Recommendation: Blacksmithing", and says that it requires the legendary questline

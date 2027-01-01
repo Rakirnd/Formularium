@@ -1439,7 +1439,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 266134, 300 }, -- Formula: Wisplight Lantern (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Letter of Recommendation: Enchanting", id = 95358, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+        },
     },
 
     ---------- Relics ----------

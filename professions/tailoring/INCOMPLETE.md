@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-401 recipes in the addon, 392 with a source. 547 of 550 sources have not been checked in game.
+401 recipes in the addon, 395 with a source. 549 of 553 sources have not been checked in game.
 
 ## Not confirmed to exist (3)
 
@@ -12,7 +12,7 @@ In the addon, but the game files suggest that they may be unused.
 - Boots of Darkness (8778): teaching item looks unused
 - Felcloth Bag (26086): teaching item looks unused
 
-## No source (9)
+## No source (6)
 
 The addon says that the source is unknown.
 
@@ -21,10 +21,7 @@ The addon says that the source is unknown.
 - Stormcloth Vest (12068), taught by Pattern: Stormcloth Vest
 - Mooncloth Boots (19435)
 - Gordok Ogre Suit (22813)
-- Runed Stygian Belt (24902), taught by Pattern: Runed Stygian Belt
-- Runed Stygian Boots (24903), taught by Pattern: Runed Stygian Boots
 - Felcloth Bag (26086)
-- Shroud of Stars (1277784), taught by Pattern: Shroud of Stars
 
 ## Faction assumed (100)
 
@@ -155,7 +152,7 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-## Missing details (89)
+## Missing details (92)
 
 In the addon, but something about the source is not known.
 
@@ -163,6 +160,8 @@ In the addon, but something about the source is not known.
 - Stormcloth Gloves (12063): price (Gorhak, Molkar)
 - Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
+- Runed Stygian Belt (24902): zone and coordinates (Decoded True Believer Clippings)
+- Runed Stygian Boots (24903): zone and coordinates (Decoded True Believer Clippings)
 - Pristine Boots (1257370): price (Jim'bek, Mivin Shadowweave)
 - Silky Boots (1257371): price (Jim'bek, Mivin Shadowweave)
 - Flame Boots (1257372): price (Jim'bek, Mivin Shadowweave)
@@ -232,6 +231,7 @@ In the addon, but something about the source is not known.
 - Golden Sandals (1257483): price (Jim'bek, Mivin Shadowweave)
 - Radiant Sandals (1257484): price (Jim'bek, Mivin Shadowweave)
 - Mooncloth Reagent Bag (1257492): price (Dala Fairmaw)
+- Shroud of Stars (1277784): zone and coordinates (Letter of Recommendation: Tailoring)
 - Manaflare Pants (1292941): price (Aisarra Nightmeadow)
 - Manaflare Gloves (1292942): price (Aisarra Nightmeadow)
 - Manaflare Mantle (1292943): price (Aisarra Nightmeadow)

@@ -39,7 +39,7 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Found in: Solid Chest, Redridge Mountains", the pin leads there.
 - [ ] **EN17. Many creatures.** Open Enchant Cloak - Lesser Shadow Resistance.
       Expect: "Dropped by various creatures: mostly level 25 to 30", without a pin.
-- [ ] **EN18. Source not known.** Open Wisplight Lantern.
-      Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **EN18. Legendary questline.** Open Wisplight Lantern.
+      Expect: "Quest: Letter of Recommendation: Enchanting, requires the legendary questline", without a pin.
 - [ ] **EN19. Hidden until Molten Core opens.** Search for "mighty spirit".
       Expect: Enchant Weapon - Mighty Spirit is not found.

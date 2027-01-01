@@ -2012,7 +2012,9 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         items = {
             { 266135, 300 }, -- Schematic: Moongazer's Lens (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Letter of Recommendation: Engineering", id = 95359, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+        },
     },
 
     ---------- Pets and Guardians ----------

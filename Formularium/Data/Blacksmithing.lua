@@ -401,15 +401,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Blood Talon
-    -- Reagents: 10 Enchanted Thorium Bar, 10 Arcanite Bar, 8 Demonic Rune, 10 Star Ruby, 2 Dense Grinding Stone. Skill thresholds: 325 to 350.
-    [16986] = {
-        items = {
-            { 12831 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Inert Enchanting Rods ----------
 
     -- Copper Rod
@@ -878,15 +869,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Rough Bronze Bracers
-    -- Reagents: 4 Bronze Bar. Skill thresholds: 115 to 145.
-    [2671] = {
-        items = {
-            { 5577 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Patterned Bronze Bracers
     -- Reagents: 5 Bronze Bar, 2 Coarse Grinding Stone. Skill thresholds: 125 to 155.
     [2672] = {
@@ -975,15 +957,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "quest", name = "Supplying the Front", id = 1578, zone = "Ironforge", x = 48.5, y = 43.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Ironforge Chain
-    -- Reagents: 12 Copper Bar, 2 Malachite, 2 Rough Grinding Stone. Skill thresholds: 80 to 120.
-    [8366] = {
-        items = {
-            { 6734 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
     },
 
     -- Veteran's Chain Shirt
@@ -1361,15 +1334,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Ironforge Gauntlets
-    -- Reagents: 8 Bronze Bar, 3 Shadowgem, 4 Coarse Grinding Stone. Skill thresholds: 140 to 170.
-    [8368] = {
-        items = {
-            { 6736 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Green Iron Gauntlets
     -- Reagents: 4 Iron Bar, 2 Small Lustrous Pearl, 2 Coarse Grinding Stone, 1 Green Dye. Skill thresholds: 155 to 185.
     [3336] = {
@@ -1474,15 +1438,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { type = "vendor", name = "Gor'mak", id = 248197, zone = "The Barrens", x = 49.8, y = 29.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
             { type = "vendor", name = "Stondry Darkhammer", id = 256730, zone = "Redridge Mountains", x = 10.4, y = 74.6, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Mithril Plate Gloves
-    -- Reagents: 8 Mithril Bar, 6 Heavy Leather, 4 Mageweave Cloth. Skill thresholds: 215 to 235.
-    [9942] = {
-        items = {
-            { 7977 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
     },
 
     -- Radiant Gloves
@@ -2737,7 +2692,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 7988 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "The Mithril Order", zone = "Stranglethorn Vale", x = 50.7, y = 20.5, faction = "Both" }, -- According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Officer's Sabatons
@@ -3068,7 +3025,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 7986 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "The Mithril Order", zone = "Stranglethorn Vale", x = 50.7, y = 20.5, faction = "Both" }, -- According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Truesilver Breastplate
@@ -3167,7 +3126,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 20554, 300 }, -- Plans: Darkrune Breastplate (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+        },
     },
 
     -- Enriched Thorium Breastplate
@@ -3389,7 +3350,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 20553, 300 }, -- Plans: Darkrune Gauntlets (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+        },
     },
 
     -- Justice Gauntlets
@@ -3485,7 +3448,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 7987 }, -- 
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "The Mithril Order", zone = "Stranglethorn Vale", x = 50.7, y = 20.5, faction = "Both" }, -- According to the user: from the quests that Galvan the Ancient gives after The Mithril Order; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Thorium Helm
@@ -3573,7 +3538,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 20555, 300 }, -- Plans: Darkrune Helm (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+        },
     },
 
     -- Enriched Thorium Helm
@@ -4060,15 +4027,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Darkspear
-    -- Reagents: 20 Enchanted Thorium Bar, 20 Powerful Mojo, 2 Huge Emerald, 2 Azerothian Diamond, 2 Dense Grinding Stone. Skill thresholds: 325 to 350.
-    [16987] = {
-        items = {
-            { 12832 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Reagents ----------
 
     -- Rough Grinding Stone
@@ -4117,7 +4075,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 10713, 200 }, -- Plans: Inlaid Mithril Cylinder (needs skill 200)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "other", name = "Made with Engineering: Inlaid Mithril Cylinder Plans", faction = "Both" }, -- Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it, 2027-01-01
+        },
     },
 
     -- Dense Grinding Stone
@@ -4134,7 +4094,9 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         items = {
             { 266133, 300 }, -- Plans: Dark Iron Brazier (needs skill 300)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Letter of Recommendation: Blacksmithing", id = 95357, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+        },
     },
 
     ---------- Shields ----------
@@ -4251,15 +4213,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Bleakwood Hew
-    -- Reagents: 30 Thorium Bar, 6 Living Essence, 6 Wildvine, 6 Large Opal, 2 Dense Grinding Stone, 8 Rugged Leather. Skill thresholds: 270 to 295.
-    [16965] = {
-        items = {
-            { 12817 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Huge Thorium Battleaxe
     -- Reagents: 40 Thorium Bar, 6 Dense Grinding Stone, 6 Rugged Leather. Skill thresholds: 280 to 305.
     [16971] = {
@@ -4369,15 +4322,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Inlaid Thorium Hammer
-    -- Reagents: 30 Thorium Bar, 4 Gold Bar, 2 Truesilver Bar, 2 Blue Sapphire, 4 Rugged Leather. Skill thresholds: 270 to 295.
-    [16967] = {
-        items = {
-            { 12818 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     -- Thorium Greatmace
     -- Reagents: 18 Thorium Bar, 4 Heavy Thorium Bar, 4 Essence of Earth, 10 Azerothium Bar, 2 Dense Grinding Stone. Skill thresholds: 270 to 290.
     [1252362] = {
@@ -4477,15 +4421,6 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "trainer", teachers = 6, price = 13500, requires = "Blacksmithing 235" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
-    },
-
-    -- Thorium Greatsword
-    -- Reagents: 16 Thorium Bar, 2 Dense Grinding Stone, 4 Rugged Leather. Skill thresholds: 260 to 285.
-    [16960] = {
-        items = {
-            { 12816 }, -- 
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
     },
 
     -- Corruption
