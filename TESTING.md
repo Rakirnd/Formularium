@@ -1,13 +1,25 @@
-# Formularium 1.2.0: still to test in game
+# Formularium 1.3.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. The tests for 1.2.0 are all in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Before you start: restart the game once, then `/console scriptErrors 1`.
 
 "Rank" means a row in the Skills group at the top of Unlearned, such as "Artisan Alchemy".
 It is only there if the character still lacks that rank.
+
+## Open problem: "blocked an action"
+
+On 2027-01-01 the user clicked a Waylaid Crate, and the game said that Formularium was blocked from an action. After `/reload` it did not come back. The cause is not known. The released 1.2.0 has the same code, so it probably has the problem too. Blizzard's code works with the addon's rows in the profession window, which is the main suspect, but no path from there to the bags was found.
+
+- [ ] **P1. Catch it.** When there is time to reproduce it:
+      1. Type `/console taintLog 2`, then `/reload`.
+      2. Open a profession, click some unlearned recipes and a pin, and close the window.
+      3. Click a Waylaid Crate.
+      4. If the message appears, take a screenshot and choose Ignore (Disable turns the addon off). Then type `/reload`, which saves the log.
+      5. Write down which profession and crate it was. Claude reads `Logs\taint.log`.
+      6. Type `/console taintLog 0`, because logging can slow the game down.
 
 ## A. Could not be tested yet
 

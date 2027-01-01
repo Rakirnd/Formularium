@@ -13,5 +13,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Trainer: 50 silver, requires Mining 175", the pin leads to the nearest trainer who teaches it.
 - [ ] **MI4. Drop.** Open Rock Garden.
       Expect: "Drop: Relic Guardian, Excavation Site: Wetlands", the pin leads to the entrance.
-- [ ] **MI5. Quest in a dungeon.** Open Smelt Dark Iron and click its pin.
+- [x] **MI5. Quest in a dungeon.** (Tested by the user on 2027-01-01, no errors.) Open Smelt Dark Iron and click its pin.
       Expect: "Quest: The Spectral Chalice, Blackrock Depths, requires Mining 230", the pin leads to the entrance.

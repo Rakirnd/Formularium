@@ -37,5 +37,9 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Trainer: Apothecary Renferrel, Silverpine Forest" (Horde) or "Trainer: Odd Child, Westfall" (Alliance), the pin leads there.
 - [x] **AL16. Quest per faction.** (Tested by the user on 2027-01-01, no problem reported.) Open Greater Mender's Potion and click its pin.
       Expect: "Quest: Badlands Reagent Run", in Badlands (Horde) or Loch Modan (Alliance), the pin leads there.
-- [ ] **AL17. Merchant's Favor.** Open Elixir of Lesser Spirit with a Horde character.
+- [x] **AL17. Merchant's Favor.** (Tested by the user on 2027-01-01, no errors.) Open Elixir of Lesser Spirit with a Horde character.
       Expect: "Vendor: Apothecary Durelle, The Barrens, 45 Merchant's Favor", with the icon of the currency and a pin. With an Alliance character, the cost is the same at Nina Surefire in Redridge Mountains.
+- [ ] **AL18. Cost and reputation.** Open Greater Frenzy Potion.
+      Expect: "Vendor: Gorhak, Desolace, 15 Carved Centaur Totem, requires Magram Clan Centaur - Honored", and "Vendor: Molkar, Desolace, 60 Carved Centaur Totem, requires Gelkis Clan Centaur - Exalted", each with a pin.
+- [ ] **AL19. Cost in beads.** Open Alchemist's Stone.
+      Expect: "Vendor: Dala Fairmaw, Mount Hyjal, 10 Deadwood Tribal Beads, requires Barkskin Burrow - Exalted", with a pin.

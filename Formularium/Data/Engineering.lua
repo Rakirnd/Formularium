@@ -516,8 +516,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Gizmo for Warug", id = 1371, zone = "Desolace", x = 74.8, y = 68.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432, requires = "Magram Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432, requires = "Gelkis Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
         },
     },
 
@@ -666,8 +666,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Gizmo for Warug", id = 1371, zone = "Desolace", x = 74.8, y = 68.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432, requires = "Magram Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432, requires = "Gelkis Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
         },
     },
 

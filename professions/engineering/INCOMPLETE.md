@@ -106,7 +106,7 @@ May be right, or the other faction's source is missing.
 - Blue Firework (23067): Alliance only
 - Harvester Override Signalcaster (1302161): Alliance only
 
-## Missing details (6)
+## Missing details (4)
 
 In the addon, but something about the source is not known.
 
@@ -114,5 +114,3 @@ In the addon, but something about the source is not known.
 - Lifelike Mechanical Toad (19793): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
 - Steam Tonk Controller (28327): price (Gelvas Grimegate)
 - Moongazer's Lens (1277782): zone and coordinates (Letter of Recommendation: Engineering)
-- Centaur Banner Deployment Device (1286792): price (Gorhak, Molkar)
-- Hoof-Shaped Foot Pedal (1286796): price (Gorhak, Molkar)

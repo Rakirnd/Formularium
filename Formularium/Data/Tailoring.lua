@@ -1430,8 +1430,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "I Need a Tailor", id = 92814, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
         },
     },
 
@@ -4339,8 +4339,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "I Need a Tailor", id = 92814, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
         },
     },
 
@@ -4455,7 +4455,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254134, 255 }, -- Pattern: Mooncloth Reagent Bag (needs skill 255)
         },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439, requires = "Barkskin Burrow - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
         },
     },
 

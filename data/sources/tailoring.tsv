@@ -145,8 +145,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 12061	trainer						Both	2500	Tailoring 180	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 12062	drop	Maraudine Stormer	4658	Desolace	29.0	51.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 12063	quest	I Need a Tailor	92814	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-12063	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-12063	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+12063	vendor	Gorhak	253139	Desolace	66.3	79.5	Both		Magram Clan Centaur - Exalted	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
+12063	vendor	Molkar	253140	Desolace	35.7	92.1	Both		Gelkis Clan Centaur - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
 12064	vendor	Elynna	4168	Darnassus	64.6	22.1	Alliance	3000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 12064	vendor	Mahu	3005	Thunder Bluff	43.7	44.8	Horde	3000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 12065	trainer						Both	5000	Tailoring 190	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -391,8 +391,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1257411	vendor	Jim'bek	248202	The Barrens	49.6	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1257411	vendor	Mivin Shadowweave	256735	Redridge Mountains	10.0	72.8	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1257412	quest	I Need a Tailor	92814	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1257412	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1257412	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1257412	vendor	Gorhak	253139	Desolace	66.3	79.5	Both		Magram Clan Centaur - Exalted	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
+1257412	vendor	Molkar	253140	Desolace	35.7	92.1	Both		Gelkis Clan Centaur - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
 1257413	world						Both			ForeverDB, commit 818581c, lists 31 creatures, not checked in game	1.60.1.71619	2027-01-01
 1257414	world						Both			ForeverDB, commit 818581c, lists 31 creatures, not checked in game	1.60.1.71619	2027-01-01
 1257415	drop			Blackfathom Deeps			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
@@ -510,7 +510,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1257489	drop	Dreadmaul Warlock	5978	Blasted Lands	47.7	43.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1257490	drop	Plague Ravager	8520	Eastern Plaguelands	54.9	68.8	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1257491	drop	Tortured Druid	12178	Silithus	62.7	52.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1257492	vendor	Dala Fairmaw	256629	Mount Hyjal	21.0	78.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1257492	vendor	Dala Fairmaw	256629	Mount Hyjal	21.0	78.7	Both		Barkskin Burrow - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
 1257493	drop	Withered Protector	7149	Felwood	51.0	25.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1257494	drop	Searing Ghoul	1795	Western Plaguelands	44.6	68.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1257495	drop			Stratholme (Main Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30

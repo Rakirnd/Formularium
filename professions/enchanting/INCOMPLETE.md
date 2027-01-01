@@ -98,10 +98,8 @@ May be right, or the other faction's source is missing.
 - Enchant Chest - Lesser Intellect (7776): Horde only
 - Enchanted Lute (1230643): trainers known for Horde only
 
-## Missing details (3)
+## Missing details (1)
 
 In the addon, but something about the source is not known.
 
-- Enchant Bracer - Lesser Agility (1248460): price (Gorhak, Molkar)
-- Enchant Bracer - Lesser Healing Power (1248498): price (Gorhak, Molkar)
 - Wisplight Lantern (1277781): zone and coordinates (Letter of Recommendation: Enchanting)

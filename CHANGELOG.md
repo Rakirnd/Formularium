@@ -1,12 +1,16 @@
 # Changelog
 
-## 1.2.1 (not released yet)
+## 1.3.0 (2027-01-02)
 
 ### All professions
 
+- Sources can show a cost in a currency or in items, not only in money.
 - Recipes sold by Durotar Supply and Logistics (Horde, in The Barrens) and the Azeroth Commerce Authority (Alliance, in Redridge Mountains) show their cost in Merchant's Favor: 312 recipes of seven professions.
 - The 72 recipes of Aisarra Nightmeadow in Mount Hyjal show their cost in Malleable Essence of Nature.
+- The 12 recipes of Gorhak and Molkar in Desolace show their cost in Carved Centaur Totems, and the reputation they need with the Magram or Gelkis Clan Centaur.
+- The 4 recipes of Dala Fairmaw in Mount Hyjal show their cost in Deadwood Tribal Beads, and the reputation they need with the Barkskin Burrow. Two of them showed a wrong price of 50 silver.
 - The 28 recipes that drop from trash in Hyjal Summit and The Barrow Deeps name both raids, such as Cloak of Earth and Sky. Before, most of them said "Dropped by various creatures".
+- Known problem: clicking a Waylaid Crate once gave the message that Formularium was blocked from an action. If you see it, choose Ignore and type `/reload`.
 
 ### Engineering
 

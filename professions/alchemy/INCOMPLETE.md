@@ -89,11 +89,8 @@ May be right, or the other faction's source is missing.
 - Cerulean Dye (1249630): trainers known for Horde only
 - Sulfuric Acid (1249633): trainers known for Horde only
 
-## Missing details (4)
+## Missing details (1)
 
 In the addon, but something about the source is not known.
 
-- Alchemist's Stone (17632): price (Dala Fairmaw)
-- Greater Spellblasting Potion (1251732): price (Gorhak, Molkar)
-- Greater Frenzy Potion (1251738): price (Gorhak, Molkar)
 - Blessed Moonwell Water (1277779): zone and coordinates (Letter of Recommendation: Alchemy)

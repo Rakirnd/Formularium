@@ -208,12 +208,10 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-## Missing details (5)
+## Missing details (3)
 
 In the addon, but something about the source is not known.
 
 - Black Dragonscale Breastplate (19085): coordinates (Plugger Spazzring)
 - Gordok Ogre Suit (22815): coordinates (The Gordok Ogre Suit)
-- Mystic Thick Armor Kit (1255074): price (Gorhak, Molkar)
 - Drums of Glory (1277783): zone and coordinates (Letter of Recommendation: Leatherworking)
-- Centaur Hoofwarmers (1294289): price (Gorhak, Molkar)

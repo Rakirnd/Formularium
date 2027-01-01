@@ -173,7 +173,7 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-## Missing details (9)
+## Missing details (7)
 
 In the addon, but something about the source is not known.
 
@@ -183,6 +183,4 @@ In the addon, but something about the source is not known.
 - Darkrune Gauntlets (24912): zone and coordinates (Decoded True Believer Clippings)
 - Darkrune Helm (24913): zone and coordinates (Decoded True Believer Clippings)
 - Darkrune Breastplate (24914): zone and coordinates (Decoded True Believer Clippings)
-- Hard Gold Gauntlet (1252287): price (Gorhak, Molkar)
-- Iron Morningstar (1252355): price (Gorhak, Molkar)
 - Dark Iron Brazier (1277780): zone and coordinates (Letter of Recommendation: Blacksmithing)

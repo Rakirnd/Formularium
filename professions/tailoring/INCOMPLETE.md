@@ -146,17 +146,14 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-## Missing details (10)
+## Missing details (7)
 
 In the addon, but something about the source is not known.
 
 - Rich Purple Silk Shirt (3872): zone and coordinates (Large Mithril Bound Chest, Large Solid Chest)
-- Stormcloth Gloves (12063): price (Gorhak, Molkar)
 - Mooncloth Shoulders (18448): zone and coordinates (Fel Iron Chest, Large Mithril Bound Chest, Large Solid Chest, Mithril Bound Chest)
 - Gordok Ogre Suit (22813): coordinates (The Gordok Ogre Suit)
 - Mooncloth Robe (22902): coordinates (Shen'dralar Provisioner)
 - Runed Stygian Belt (24902): zone and coordinates (Decoded True Believer Clippings)
 - Runed Stygian Boots (24903): zone and coordinates (Decoded True Believer Clippings)
-- Silk Reagent Bag (1257412): price (Gorhak, Molkar)
-- Mooncloth Reagent Bag (1257492): price (Dala Fairmaw)
 - Shroud of Stars (1277784): zone and coordinates (Letter of Recommendation: Tailoring)

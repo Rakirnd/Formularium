@@ -1,4 +1,5 @@
 profession	recipe_id	vendor_id	vendor	kind	paid_with_id	paid_with	amount	origin	build	date
+alchemy	17632	256629	Dala Fairmaw	item	263439	Deadwood Tribal Beads	10	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 alchemy	1250777	248196	Apothecary Durelle	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 alchemy	1250777	256729	Nina Surefire	currency	3402	Merchant's Favor	180	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
 alchemy	1250778	248196	Apothecary Durelle	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -37,10 +38,14 @@ alchemy	1250801	248196	Apothecary Durelle	currency	3402	Merchant's Favor	45	Seen
 alchemy	1250801	256729	Nina Surefire	currency	3402	Merchant's Favor	45	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
 alchemy	1251731	248196	Apothecary Durelle	currency	3402	Merchant's Favor	45	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 alchemy	1251731	256729	Nina Surefire	currency	3402	Merchant's Favor	45	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
+alchemy	1251732	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+alchemy	1251732	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 alchemy	1251734	248196	Apothecary Durelle	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 alchemy	1251734	256729	Nina Surefire	currency	3402	Merchant's Favor	180	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
 alchemy	1251737	248196	Apothecary Durelle	currency	3402	Merchant's Favor	45	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 alchemy	1251737	256729	Nina Surefire	currency	3402	Merchant's Favor	45	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
+alchemy	1251738	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+alchemy	1251738	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 alchemy	1251740	248196	Apothecary Durelle	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 alchemy	1251740	256729	Nina Surefire	currency	3402	Merchant's Favor	240	According to the user: the same as at Apothecary Durelle, not seen in game	1.60.1.71619	2027-01-01
 alchemy	1251743	248196	Apothecary Durelle	currency	3402	Merchant's Favor	45	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -115,6 +120,8 @@ blacksmithing	1252280	248197	Gor'mak	currency	3402	Merchant's Favor	30	Seen in g
 blacksmithing	1252280	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	30	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
 blacksmithing	1252281	248197	Gor'mak	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 blacksmithing	1252281	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	30	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
+blacksmithing	1252287	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+blacksmithing	1252287	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 blacksmithing	1252310	248197	Gor'mak	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 blacksmithing	1252310	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	90	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
 blacksmithing	1252311	248197	Gor'mak	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -171,6 +178,8 @@ blacksmithing	1252345	248197	Gor'mak	currency	3402	Merchant's Favor	120	Seen in 
 blacksmithing	1252345	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	120	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
 blacksmithing	1252346	248197	Gor'mak	currency	3402	Merchant's Favor	120	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 blacksmithing	1252346	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	120	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
+blacksmithing	1252355	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+blacksmithing	1252355	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 blacksmithing	1252362	248197	Gor'mak	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 blacksmithing	1252362	256730	Stondry Darkhammer	currency	3402	Merchant's Favor	90	According to the user: the same as at Gor'mak, not seen in game	1.60.1.71619	2027-01-01
 blacksmithing	1252363	248197	Gor'mak	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -215,6 +224,7 @@ cooking	1249967	248198	Aza'bek	currency	3402	Merchant's Favor	60	Seen in game by
 cooking	1249967	256731	Kalsey Sanden	currency	3402	Merchant's Favor	60	According to the user: the same as at Aza'bek, not seen in game	1.60.1.71619	2027-01-01
 cooking	1249968	248198	Aza'bek	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 cooking	1249968	256731	Kalsey Sanden	currency	3402	Merchant's Favor	90	According to the user: the same as at Aza'bek, not seen in game	1.60.1.71619	2027-01-01
+cooking	1294014	256629	Dala Fairmaw	item	263439	Deadwood Tribal Beads	5	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 enchanting	1213622	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 enchanting	1213622	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
 enchanting	1213626	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -227,6 +237,10 @@ enchanting	1219587	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in gam
 enchanting	1219587	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
 enchanting	1220624	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 enchanting	1220624	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
+enchanting	1248460	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+enchanting	1248460	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+enchanting	1248498	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+enchanting	1248498	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 enchanting	1248607	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 enchanting	1248607	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
 enchanting	1248636	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -293,6 +307,7 @@ enchanting	1249152	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in gam
 enchanting	1249152	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
 enchanting	1249154	248199	Beneris	currency	3402	Merchant's Favor	240	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 enchanting	1249154	256732	Alynsia	currency	3402	Merchant's Favor	240	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
+enchanting	1294054	256629	Dala Fairmaw	item	263439	Deadwood Tribal Beads	10	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 enchanting	1328948	248199	Beneris	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 enchanting	1328948	256732	Alynsia	currency	3402	Merchant's Favor	180	According to the user: the same as at Beneris, not seen in game	1.60.1.71619	2027-01-01
 engineering	1266893	248200	Fizzlefuse	currency	3402	Merchant's Favor	45	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -325,6 +340,10 @@ engineering	1266938	248200	Fizzlefuse	currency	3402	Merchant's Favor	360	Seen in
 engineering	1266938	256733	Fritz Fizzle	currency	3402	Merchant's Favor	360	According to the user: the same as at Fizzlefuse, not seen in game	1.60.1.71619	2027-01-01
 engineering	1266940	248200	Fizzlefuse	currency	3402	Merchant's Favor	360	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 engineering	1266940	256733	Fritz Fizzle	currency	3402	Merchant's Favor	360	According to the user: the same as at Fizzlefuse, not seen in game	1.60.1.71619	2027-01-01
+engineering	1286792	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+engineering	1286792	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+engineering	1286796	253139	Gorhak	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+engineering	1286796	253140	Molkar	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 engineering	1308178	248200	Fizzlefuse	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 engineering	1308178	256733	Fritz Fizzle	currency	3402	Merchant's Favor	180	According to the user: the same as at Fizzlefuse, not seen in game	1.60.1.71619	2027-01-01
 engineering	1308179	248200	Fizzlefuse	currency	3402	Merchant's Favor	180	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -437,6 +456,8 @@ leatherworking	1255071	248201	Pawani	currency	3402	Merchant's Favor	60	Seen in g
 leatherworking	1255071	256734	Daniel Stitchsong	currency	3402	Merchant's Favor	60	According to the user: the same as at Pawani, not seen in game	1.60.1.71619	2027-01-01
 leatherworking	1255073	248201	Pawani	currency	3402	Merchant's Favor	60	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 leatherworking	1255073	256734	Daniel Stitchsong	currency	3402	Merchant's Favor	60	According to the user: the same as at Pawani, not seen in game	1.60.1.71619	2027-01-01
+leatherworking	1255074	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+leatherworking	1255074	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 leatherworking	1255082	248201	Pawani	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 leatherworking	1255082	256734	Daniel Stitchsong	currency	3402	Merchant's Favor	30	According to the user: the same as at Pawani, not seen in game	1.60.1.71619	2027-01-01
 leatherworking	1255083	248201	Pawani	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -541,10 +562,14 @@ leatherworking	1292973	264797	Aisarra Nightmeadow	item	274030	Malleable Essence 
 leatherworking	1292974	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 leatherworking	1292975	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 leatherworking	1292976	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
+leatherworking	1294289	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+leatherworking	1294289	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 leatherworking	1299914	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	8	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 leatherworking	1299915	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 leatherworking	1299916	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 leatherworking	1299917	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
+tailoring	12063	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+tailoring	12063	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 tailoring	1257370	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 tailoring	1257370	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	30	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
 tailoring	1257371	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -605,6 +630,8 @@ tailoring	1257410	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game 
 tailoring	1257410	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	30	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
 tailoring	1257411	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 tailoring	1257411	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	30	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
+tailoring	1257412	253139	Gorhak	item	254432	Carved Centaur Totem	60	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
+tailoring	1257412	253140	Molkar	item	254432	Carved Centaur Totem	15	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 tailoring	1257419	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 tailoring	1257419	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	30	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
 tailoring	1257420	248202	Jim'bek	currency	3402	Merchant's Favor	30	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
@@ -679,6 +706,7 @@ tailoring	1257483	248202	Jim'bek	currency	3402	Merchant's Favor	90	Seen in game 
 tailoring	1257483	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	90	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
 tailoring	1257484	248202	Jim'bek	currency	3402	Merchant's Favor	90	Seen in game by the user (screenshot of the vendor)	1.60.1.71619	2027-01-01
 tailoring	1257484	256735	Mivin Shadowweave	currency	3402	Merchant's Favor	90	According to the user: the same as at Jim'bek, not seen in game	1.60.1.71619	2027-01-01
+tailoring	1257492	256629	Dala Fairmaw	item	263439	Deadwood Tribal Beads	10	Seen by the user on Wowhead	1.60.1.71619	2027-01-01
 tailoring	1292941	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	8	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 tailoring	1292942	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01
 tailoring	1292943	264797	Aisarra Nightmeadow	item	274030	Malleable Essence of Nature	6	Seen in game by the user (screenshot of the vendor); what she wants worked out from its icon and the game's table of costs	1.60.1.71619	2027-01-01

@@ -374,10 +374,11 @@ def required_event(db, row):
     return events.pop() if len(events) == 1 else ""
 
 
-def complete(db, row, items, build):
-    """Adds the price, place, reputation and event that a recorded source lacks. Returns what was added."""
+def complete(db, row, items, build, other_price=False):
+    """Adds the price, place, reputation and event that a recorded source lacks. Returns what was added.
+    With other_price, the vendor is known to take a currency or items, so no price in money is added."""
     added = []
-    if row["type"] == "vendor" and row["id"] and not row["price_copper"]:
+    if row["type"] == "vendor" and row["id"] and not row["price_copper"] and not other_price:
         selling = [item for item in items if int(row["id"]) in values(db.get("vend", item))] or items[:1]
         price = db.price(selling[0], row["id"]) if selling else ""
         if price:
@@ -691,6 +692,7 @@ def main():
         known_spells[row["profession"]].add(row["spell_id"])
     writes, everyone, taught, steps, special, before, build, abilities = [], [], [], [], [], [], "", {}
     levels = []
+    other_prices = {(row["profession"], row["recipe_id"], row["vendor_id"]) for row in read_tsv(ROOT / "data/other-prices.tsv")}
     for profession in read_tsv(ROOT / "data/professions.tsv"):
         slug = profession["slug"]
         catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
@@ -708,7 +710,7 @@ def main():
             if sources_tool.from_user(row["origin"]):
                 check_user_source(db, row, items, recipes[row["recipe_id"]]["name"])
             else:
-                count.update(complete(db, row, items, build))
+                count.update(complete(db, row, items, build, (slug, row["recipe_id"], row["id"]) in other_prices))
         new = []
         for key, recipe in recipes.items():
             decision = review.get((slug, key), "" if recipe["flag"] else "include")
