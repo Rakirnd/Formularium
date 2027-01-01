@@ -33,7 +33,7 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Made with Engineering: Goblin Rocket Fuel Recipe", without a pin.
 - [ ] **AL14. Legendary questline.** Open Blessed Moonwell Water.
       Expect: "Quest: Letter of Recommendation: Alchemy, requires the legendary questline", without a pin.
-- [ ] **AL15. Trainer with a name.** Open Discolored Healing Potion and click its pin.
+- [x] **AL15. Trainer with a name.** (Tested by the user on 2027-01-01, no problem reported.) Open Discolored Healing Potion and click its pin.
       Expect: "Trainer: Apothecary Renferrel, Silverpine Forest" (Horde) or "Trainer: Odd Child, Westfall" (Alliance), the pin leads there.
-- [ ] **AL16. Quest per faction.** Open Greater Mender's Potion and click its pin.
+- [x] **AL16. Quest per faction.** (Tested by the user on 2027-01-01, no problem reported.) Open Greater Mender's Potion and click its pin.
       Expect: "Quest: Badlands Reagent Run", in Badlands (Horde) or Loch Modan (Alliance), the pin leads there.

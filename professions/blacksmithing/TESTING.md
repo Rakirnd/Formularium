@@ -35,9 +35,9 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Made with Engineering: Inlaid Mithril Cylinder Plans", without a pin.
 - [ ] **BS15. Object.** Open Darkrune Helm.
       Expect: "Found in: Decoded True Believer Clippings", without a pin.
-- [ ] **BS16. Legendary questline.** Open Dark Iron Brazier.
+- [x] **BS16. Legendary questline.** (Tested by the user on 2027-01-01, no problem reported.) Open Dark Iron Brazier.
       Expect: "Quest: Letter of Recommendation: Blacksmithing, requires the legendary questline", without a pin.
-- [ ] **BS17. Galvan.** Open Ornate Mithril Helm and click its pin.
+- [x] **BS17. Galvan.** (Tested by the user on 2027-01-01, no problem reported.) Open Ornate Mithril Helm and click its pin.
       Expect: "Quest: The Mithril Order, Stranglethorn Vale", the pin leads there.
 - [ ] **BS18. Hidden old recipes.** Search for "bleakwood".
       Expect: nothing under Unlearned.

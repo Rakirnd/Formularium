@@ -1,7 +1,7 @@
-# Formularium 1.1.0: still to test in game
+# Formularium 1.2.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. The tests for 1.2.0 are all in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Before you start: restart the game once, then `/console scriptErrors 1`.
