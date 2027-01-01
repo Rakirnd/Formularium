@@ -16,8 +16,14 @@ local PIN_SIZE = 16
 local PIN_GAP = 3   -- between a pin and its text
 local PIN_ATLAS = "waypoint-mappin-minimap-untracked"
 
--- In money, or in the currency that the vendor wants. Nil if the game does not know the currency.
+-- In money, or in the items or currency that the vendor wants. Nil if the game does not know them.
+-- The name of an item can arrive late: until then, only its icon is shown.
 local function FormatPrice(source)
+    if source.priceItem then
+        local icon = C_Item.GetItemIconByID(source.priceItem)
+        local name = C_Item.GetItemNameByID(source.priceItem)
+        return icon and FormattingUtil.GetCostString(icon, source.price) .. (name and " " .. name or "")
+    end
     if not source.currency then
         return GetMoneyString(source.price)
     end
@@ -266,6 +272,17 @@ function UpdateText(recipeID, recipe, data)
         AddTeachingItems(lines, recipeID, recipe, data)
         if #lines > 0 then -- empty while the item's name is still loading
             table.insert(blocks, table.concat(lines, "\n"))
+        end
+    end
+    for i = 1, math.min(#sources, MAX_LINES) do
+        local priceItem = sources[i].priceItem
+        if priceItem and not C_Item.IsItemDataCachedByID(priceItem) then
+            Item:CreateFromItemID(priceItem):ContinueOnItemLoad(function()
+                if shownRecipeID == recipeID then
+                    UpdateText(recipeID, recipe, data)
+                end
+            end)
+            break -- one refresh is enough: a vendor's prices are all in the same item
         end
     end
     local firstSource = #blocks + 1

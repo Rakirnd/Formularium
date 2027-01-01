@@ -71,6 +71,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Dire Maul (North)"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Dire Maul (West)"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
+        ["Hyjal Summit"] = { 2482, 89.7, 32.6 }, -- Mount Hyjal
         ["Lower Blackrock Spire"] = { 1428, 29.4, 38.3 }, -- Burning Steppes
         ["Maraudon"] = { 1443, 29.1, 62.9 }, -- Desolace
         ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
@@ -79,6 +80,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         ["Stratholme (Main Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Stratholme (Service Gate)"] = { 1423, 26.1, 10.4 }, -- Eastern Plaguelands
         ["Sunken Temple"] = { 1435, 70.0, 52.9 }, -- Swamp of Sorrows
+        ["The Barrow Deeps"] = { 1452, 49.8, 47.1 }, -- Winterspring
         ["Wailing Caverns"] = { 1413, 46.0, 36.3 }, -- The Barrens
     },
 
@@ -709,7 +711,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279316, 300 }, -- Pattern: Mana-infused Cord (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1064,7 +1067,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279318, 300 }, -- Pattern: Fel Cape (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1075,7 +1079,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279319, 300 }, -- Pattern: Cloak of Earth and Sky (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 61, maxLevel = 61 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
         },
     },
 
@@ -1664,7 +1669,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273973, 300 }, -- Pattern: Manaflare Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1675,7 +1680,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273989, 300 }, -- Pattern: Gloves of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1686,7 +1691,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273993, 300 }, -- Pattern: Handguards of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1697,7 +1702,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274009, 300 }, -- Pattern: Demonheart Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2475,7 +2480,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273972, 300 }, -- Pattern: Manaflare Pants (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2486,7 +2491,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273988, 300 }, -- Pattern: Pants of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2497,7 +2502,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273992, 300 }, -- Pattern: Leggings of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2508,7 +2513,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274008, 300 }, -- Pattern: Demonheart Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3218,7 +3223,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279315, 300 }, -- Pattern: Robes of Fiery Devastation (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3894,7 +3900,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279317, 300 }, -- Pattern: Rime-encrusted Boots (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3905,7 +3912,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273975, 300 }, -- Pattern: Manaflare Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3916,7 +3923,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273991, 300 }, -- Pattern: Treads of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3927,7 +3934,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273995, 300 }, -- Pattern: Boots of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3938,7 +3945,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274011, 300 }, -- Pattern: Demonheart Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4259,7 +4266,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273974, 300 }, -- Pattern: Manaflare Mantle (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4270,7 +4277,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273990, 300 }, -- Pattern: Mantle of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4281,7 +4288,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273994, 300 }, -- Pattern: Pauldrons of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4292,7 +4299,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274010, 300 }, -- Pattern: Demonheart Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4459,7 +4466,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279320, 300 }, -- Pattern: Felblood Soul Bag (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 

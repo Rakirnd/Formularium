@@ -40,7 +40,11 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 - **THEN** the field names that item and its required skill, and says that where to get it is unknown
 
 ### Requirement: Price in another currency
-When a vendor wants a currency instead of money, the source SHALL show the amount with the icon and the name of that currency. If the game does not know the currency, the price SHALL be left out.
+When a vendor wants a currency or items instead of money, the source SHALL show the amount with the icon and the name of what is wanted. If the game does not know it, the price SHALL be left out.
+
+#### Scenario: Malleable Essence of Nature
+- **WHEN** Justice Leggings is shown
+- **THEN** the source of Aisarra Nightmeadow shows a price of 8 Malleable Essence of Nature
 
 #### Scenario: Merchant's Favor
 - **WHEN** Elixir of Lesser Spirit is shown to a Horde character

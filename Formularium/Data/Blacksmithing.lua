@@ -2332,7 +2332,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279310, 300 }, -- Plans: Greenhammer (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2448,7 +2449,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279308, 300 }, -- Plans: Ironwood Blade (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2843,7 +2845,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279312, 300 }, -- Plans: Depleted Thorium Sabatons (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2854,7 +2857,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273979, 300 }, -- Plans: Justice Greaves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2865,7 +2868,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273983, 300 }, -- Plans: Justice Treads (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2876,7 +2879,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273987, 300 }, -- Plans: Justice Sabatons (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2887,7 +2890,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274015, 300 }, -- Plans: Greaves of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2898,7 +2901,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274019, 300 }, -- Plans: Sabatons of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3314,7 +3317,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279313, 300 }, -- Plans: Heavy Thorium Gauntlets (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3362,7 +3366,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273977, 300 }, -- Plans: Justice Gauntlets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3373,7 +3377,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273981, 300 }, -- Plans: Justice Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3384,7 +3388,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273985, 300 }, -- Plans: Justice Handguards (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3395,7 +3399,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274013, 300 }, -- Plans: Gauntlets of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3406,7 +3410,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274017, 300 }, -- Plans: Handguards of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3655,7 +3659,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279314, 300 }, -- Plans: Azerothium Legplates (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3720,7 +3725,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273976, 300 }, -- Plans: Justice Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3731,7 +3736,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273980, 300 }, -- Plans: Justice Legplates (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3742,7 +3747,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273984, 300 }, -- Plans: Justice Legguards (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3753,7 +3758,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274012, 300 }, -- Plans: Legplates of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3764,7 +3769,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274016, 300 }, -- Plans: Legguards of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3924,7 +3929,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273978, 300 }, -- Plans: Justice Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3935,7 +3940,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273982, 300 }, -- Plans: Justice Epaulets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3946,7 +3951,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 273986, 300 }, -- Plans: Justice Pauldrons (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3957,7 +3962,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274014, 300 }, -- Plans: Shoulders of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3968,7 +3973,7 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 274018, 300 }, -- Plans: Pauldrons of Glory (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4108,7 +4113,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279311, 300 }, -- Plans: Evergreen Shield (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 61, maxLevel = 61 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -4231,7 +4237,8 @@ ns.DataLoaders[164] = function() return { build = "1.60.1.71619",
             { 279309, 300 }, -- Plans: Forest Defender's Axe (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 

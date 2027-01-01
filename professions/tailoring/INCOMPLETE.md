@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-399 recipes in the addon, 397 with a source. 549 of 555 sources have not been checked in game.
+399 recipes in the addon, 397 with a source. 543 of 561 sources have not been checked in game.
 
 ## Not confirmed to exist (1)
 
@@ -146,7 +146,7 @@ May be right, or the other faction's source is missing.
 - Azure Stormsewn Cowl (1301540): Alliance only
 - Azure Stormsewn Epaulets (1301541): Alliance only
 
-## Missing details (26)
+## Missing details (10)
 
 In the addon, but something about the source is not known.
 
@@ -160,19 +160,3 @@ In the addon, but something about the source is not known.
 - Silk Reagent Bag (1257412): price (Gorhak, Molkar)
 - Mooncloth Reagent Bag (1257492): price (Dala Fairmaw)
 - Shroud of Stars (1277784): zone and coordinates (Letter of Recommendation: Tailoring)
-- Manaflare Pants (1292941): price (Aisarra Nightmeadow)
-- Manaflare Gloves (1292942): price (Aisarra Nightmeadow)
-- Manaflare Mantle (1292943): price (Aisarra Nightmeadow)
-- Manaflare Boots (1292944): price (Aisarra Nightmeadow)
-- Pants of Conviction (1292957): price (Aisarra Nightmeadow)
-- Gloves of Conviction (1292958): price (Aisarra Nightmeadow)
-- Mantle of Conviction (1292959): price (Aisarra Nightmeadow)
-- Treads of Conviction (1292960): price (Aisarra Nightmeadow)
-- Leggings of Conviction (1292961): price (Aisarra Nightmeadow)
-- Handguards of Conviction (1292962): price (Aisarra Nightmeadow)
-- Pauldrons of Conviction (1292963): price (Aisarra Nightmeadow)
-- Boots of Conviction (1292964): price (Aisarra Nightmeadow)
-- Demonheart Leggings (1292977): price (Aisarra Nightmeadow)
-- Demonheart Gloves (1292978): price (Aisarra Nightmeadow)
-- Demonheart Spaulders (1292979): price (Aisarra Nightmeadow)
-- Demonheart Boots (1292980): price (Aisarra Nightmeadow)

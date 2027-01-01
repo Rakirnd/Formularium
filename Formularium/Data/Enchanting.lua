@@ -1525,11 +1525,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279296, 300 }, -- Formula: Steadfast Libram (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Blackmaw Augur", id = 267530, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Blackmaw Warrior", id = 267533, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Druid of the Talon", id = 256478, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frostsaber", id = 256502, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1540,7 +1537,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279297, 300 }, -- Formula: Libram of Infusion (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Elder Nightsaber", id = 256503, zone = "Hyjal Summit", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1551,10 +1549,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279298, 300 }, -- Formula: Totem of Urgency (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Deathvenom Crawler", id = 265694, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Druid of the Talon", id = 256478, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frostsaber", id = 256502, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1565,7 +1561,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279299, 300 }, -- Formula: Idol of Swiftness (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1576,7 +1573,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279300, 300 }, -- Formula: Idol of the Ursine Twins (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2108,7 +2106,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279295, 300 }, -- Formula: Torch of Light (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 

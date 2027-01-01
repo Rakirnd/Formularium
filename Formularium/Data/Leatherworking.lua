@@ -362,7 +362,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279307, 300 }, -- Pattern: Wild Leather Armor Kit (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 61, maxLevel = 62 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1060,7 +1061,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279301, 300 }, -- Pattern: Elderwild Waistcord (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Fel Imp", id = 271418, zone = "The Barrow Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1592,7 +1594,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273955, 300 }, -- Pattern: Grovekeeper Stompers (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1603,7 +1605,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273959, 300 }, -- Pattern: Grovekeeper Sandals (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1614,7 +1616,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273963, 300 }, -- Pattern: Grovekeeper Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1625,7 +1627,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273967, 300 }, -- Pattern: Grovekeeper Treads (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1636,7 +1638,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273999, 300 }, -- Pattern: Grimstitch Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2990,7 +2992,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273953, 300 }, -- Pattern: Grovekeeper Grips (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3001,7 +3003,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273957, 300 }, -- Pattern: Grovekeeper Mitts (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3012,7 +3014,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273961, 300 }, -- Pattern: Grovekeeper Handguards (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3023,7 +3025,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273965, 300 }, -- Pattern: Grovekeeper Gauntlets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3034,7 +3036,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273997, 300 }, -- Pattern: Grimstitch Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3341,9 +3343,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279302, 300 }, -- Pattern: Outlaw's Collar (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Deepscar Brute", id = 266598, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Druid of the Talon", id = 256477, zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3822,7 +3823,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279303, 300 }, -- Pattern: Elderwild Pants (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- ForeverDB, commit 590e946: three creatures there drop it; not listed there in Dungeon Journal 4.0.3, as seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3844,7 +3846,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273952, 300 }, -- Pattern: Grovekeeper Trousers (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3855,7 +3857,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273956, 300 }, -- Pattern: Grovekeeper Kilt (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3866,7 +3868,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273960, 300 }, -- Pattern: Grovekeeper Legguards (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3877,7 +3879,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273964, 300 }, -- Pattern: Grovekeeper Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3888,7 +3890,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273996, 300 }, -- Pattern: Grimstitch Pants (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4172,7 +4174,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273954, 300 }, -- Pattern: Grovekeeper Shoulderpads (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4183,7 +4185,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273958, 300 }, -- Pattern: Grovekeeper Mantle (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4194,7 +4196,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273962, 300 }, -- Pattern: Grovekeeper Pauldrons (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4205,7 +4207,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273966, 300 }, -- Pattern: Grovekeeper Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4216,7 +4218,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273998, 300 }, -- Pattern: Grimstitch Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4527,7 +4529,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273971, 300 }, -- Pattern: Wildstalker's Greaves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4538,7 +4540,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274003, 300 }, -- Pattern: Spiritcaller Treads (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4549,7 +4551,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274007, 300 }, -- Pattern: Spiritcaller Greaves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4560,7 +4562,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 276545, 300 }, -- Pattern: Spiritcaller Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4706,10 +4708,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279305, 300 }, -- Pattern: Tranquil Wristguards (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Blackmaw Augur", id = 267530, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Blackmaw Shaman", id = 267532, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Frost Elemental", id = 260152, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Fungal Abomination", id = 260433, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -5051,7 +5051,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279306, 300 }, -- Pattern: Mourning Handguards (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -5062,7 +5063,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273969, 300 }, -- Pattern: Wildstalker's Gauntlets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5073,7 +5074,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274001, 300 }, -- Pattern: Spiritcaller Grips (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5084,7 +5085,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274005, 300 }, -- Pattern: Spiritcaller Gauntlets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5095,7 +5096,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 276543, 300 }, -- Pattern: Spiritcaller Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5301,7 +5302,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273968, 300 }, -- Pattern: Wildstalker's Legguards (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5312,7 +5313,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274000, 300 }, -- Pattern: Spiritcaller Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5323,7 +5324,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274004, 300 }, -- Pattern: Spiritcaller Pants (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5334,7 +5335,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 276542, 300 }, -- Pattern: Spiritcaller Kilt (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5461,7 +5462,8 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 279304, 300 }, -- Pattern: Eternity Pauldrons (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -5472,7 +5474,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 273970, 300 }, -- Pattern: Wildstalker's Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5483,7 +5485,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274002, 300 }, -- Pattern: Spiritcaller Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5494,7 +5496,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 274006, 300 }, -- Pattern: Spiritcaller Epaulets (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -5505,7 +5507,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 276544, 300 }, -- Pattern: Spiritcaller Mantle (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

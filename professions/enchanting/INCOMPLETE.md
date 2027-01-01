@@ -2,9 +2,9 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-212 recipes in the addon, 212 with a source. 310 of 323 sources have not been checked in game.
+212 recipes in the addon, 212 with a source. 297 of 322 sources have not been checked in game.
 
-## Faction assumed (92)
+## Faction assumed (82)
 
 In the addon for both factions, because the real one is not known.
 
@@ -90,16 +90,6 @@ In the addon for both factions, because the real one is not known.
 - Arcane Salvager (1263056): drop Charlga Razorflank
 - Arcane Forge (1263082): drop Nanaya
 - Enchant Gloves - Lotus Claw (1294054): vendor Dala Fairmaw
-- Steadfast Libram (1306521): drop Blackmaw Augur
-- Steadfast Libram (1306521): drop Blackmaw Warrior
-- Steadfast Libram (1306521): drop Druid of the Talon
-- Steadfast Libram (1306521): drop Frost Elemental
-- Steadfast Libram (1306521): drop Frostsaber
-- Libram of Infusion (1306522): drop Elder Nightsaber
-- Totem of Urgency (1306523): drop Deathvenom Crawler
-- Totem of Urgency (1306523): drop Druid of the Talon
-- Totem of Urgency (1306523): drop Frost Elemental
-- Totem of Urgency (1306523): drop Frostsaber
 
 ## Source for one faction only (2)
 
@@ -108,12 +98,10 @@ May be right, or the other faction's source is missing.
 - Enchant Chest - Lesser Intellect (7776): Horde only
 - Enchanted Lute (1230643): trainers known for Horde only
 
-## Missing details (5)
+## Missing details (3)
 
 In the addon, but something about the source is not known.
 
 - Enchant Bracer - Lesser Agility (1248460): price (Gorhak, Molkar)
 - Enchant Bracer - Lesser Healing Power (1248498): price (Gorhak, Molkar)
 - Wisplight Lantern (1277781): zone and coordinates (Letter of Recommendation: Enchanting)
-- Steadfast Libram (1306521): zone and coordinates (Blackmaw Augur, Blackmaw Warrior, Frost Elemental)
-- Totem of Urgency (1306523): zone and coordinates (Deathvenom Crawler, Frost Elemental)

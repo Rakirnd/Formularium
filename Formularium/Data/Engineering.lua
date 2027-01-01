@@ -60,6 +60,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         ["Deadmines"] = { 1436, 38.2, 77.5 }, -- Westfall
         ["Dire Maul (North)"] = { 1444, 59.2, 45.1 }, -- Feralas
         ["Gnomeregan"] = { 1426, 24.3, 39.8 }, -- Dun Morogh
+        ["Hyjal Summit"] = { 2482, 89.7, 32.6 }, -- Mount Hyjal
         ["Razorfen Downs"] = { 1413, 50.9, 92.9 }, -- The Barrens
         ["Scholomance"] = { 1422, 69.1, 73.0 }, -- Western Plaguelands
         ["Stratholme"] = { 1423, 26.5, 10.4 }, -- Eastern Plaguelands
@@ -2280,7 +2281,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 279322, 300 }, -- Schematic: Hyper Deluxe Sniper Rifle Mk XVII (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 61, maxLevel = 61 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2363,7 +2365,8 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 279321, 300 }, -- Schematic: SAF-T Ultra Precision Scope (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 } } end

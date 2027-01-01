@@ -23,6 +23,6 @@ Open a profession and scroll down to **Unlearned**. There is nothing to set up. 
 
 ## Credits
 
-Recipe data comes from the game's own tables, read through wago.tools. Many sources come from **Danpiel's Forever Data** and **ForeverDB**, which build on the work of Questie, AllTheThings, pfQuest, VMaNGOS, cMaNGOS, Efficient Games, Drop Tables and many players who recorded what they saw. The full list, with licenses, is in `NOTICE.md` inside the addon.
+Recipe data comes from the game's own tables, read through wago.tools. Many sources come from **Danpiel's Forever Data** and **ForeverDB**, which build on the work of Questie, AllTheThings, pfQuest, VMaNGOS, cMaNGOS, Efficient Games, Drop Tables and many players who recorded what they saw. Raid drops were checked with **Dungeon Journal** by Exehn. The full list, with licenses, is in `NOTICE.md` inside the addon.
 
 Free software under the GNU General Public License, version 3 or later. Not affiliated with Blizzard Entertainment.

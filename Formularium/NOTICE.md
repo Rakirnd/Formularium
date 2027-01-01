@@ -25,6 +25,10 @@ Its authors ask for this credit:
 - **Chain Reaction**, a guild whose players recorded what they saw in game: [website](https://cr.danpiel.net), MIT license.
 - Dungeon drops may also build on **AtlasLoot Forever** by Sliccer, which Danpiel's project credits for facts about which creature drops what.
 
+### Dungeon Journal
+
+Which of the two raids drop 28 recipes was checked in [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) 4.0.3 by Exehn, as shown in the game. In the data files, their origin says "Dungeon Journal". None of its files or texts were copied. It names its own sources in its `SOURCES.txt`.
+
 ### ForeverDB
 
 Recipe sources, prices and places that were missing, the entrances of WoW Forever's new dungeons and a few others, the list of trainers and which recipes they teach, the ranks of the professions and who teaches them, some of the recipes that need a specialization, the quests and places of the specializations, the levels of creatures that drop a recipe, and the factions of many vendors come from [ForeverDB](https://github.com/foreverfraddons/forever-db), licensed under the GNU General Public License, version 3. In the data files, their origin says "ForeverDB". Changed here: only what we lacked was taken, many creatures that drop the same recipe were combined into one entry, one place was chosen for each creature, levels were reduced to the range of the middle half, and drop chances were only used to choose which creatures to name.

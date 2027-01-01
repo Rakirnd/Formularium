@@ -553,13 +553,20 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1301535	vendor	Archmage Alvareaux	32287	Alterac Mountains	14.0	63.2	Alliance	100000	Kirin Tor - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1302598	quest	The Quarry's Smith	95217	Dun Morogh	69.0	55.9	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1302598	quest	This Is Spinal Axe	96874	Orgrimmar	80.6	23.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1306533	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306534	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306535	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306536	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306537	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306538	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306539	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1306533	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306533	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306534	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306534	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306535	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306535	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306536	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306536	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306537	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306537	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306538	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306538	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306539	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306539	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
 1317962	vendor	Gor'mak	248197	The Barrens	49.8	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1317962	vendor	Stondry Darkhammer	256730	Redridge Mountains	10.4	74.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1317963	vendor	Gor'mak	248197	The Barrens	49.8	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

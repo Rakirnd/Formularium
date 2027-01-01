@@ -23,11 +23,11 @@ role == "special" {
 }
 # The recipes that need one of them
 role == "needs" { if ($1 == slug) needs[$2] = $3; next }
-# Prices in another currency than money, by recipe and vendor
+# Prices in a currency or in items instead of money, by recipe and vendor
 role == "cost" {
     if ($1 == slug) {
-        if (NF != 10 || $5 !~ /^[0-9]+$/ || $7 !~ /^[1-9][0-9]*$/) { print "ERROR: " FILENAME " line " FNR " is not a price in a currency" > "/dev/stderr"; failed = 1; exit 1 }
-        cost[$2, $3] = $7; currency[$2, $3] = $5
+        if (NF != 11 || $5 !~ /^(currency|item)$/ || $6 !~ /^[0-9]+$/ || $8 !~ /^[1-9][0-9]*$/) { print "ERROR: " FILENAME " line " FNR " is not a price in a currency or in items" > "/dev/stderr"; failed = 1; exit 1 }
+        cost[$2, $3] = number("price", $8) number($5 == "item" ? "priceItem" : "currency", $6)
     }
     next
 }
@@ -153,10 +153,10 @@ function write_specializations(    n, spell, i, f, id, list, count) {
     print ""
 }
 
-# In copper, or in the currency that the vendor wants
+# In copper, or in what else the vendor wants
 function price(id, f) {
     if (f[2] == "vendor" && (id, f[4]) in cost)
-        return number("price", cost[id, f[4]]) number("currency", currency[id, f[4]])
+        return cost[id, f[4]]
     return number("price", f[9])
 }
 

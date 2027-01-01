@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-399 recipes in the addon, 398 with a source. 533 of 540 sources have not been checked in game.
+399 recipes in the addon, 398 with a source. 526 of 547 sources have not been checked in game.
 
 ## No source (1)
 
@@ -173,7 +173,7 @@ May be right, or the other faction's source is missing.
 - Azure Skyforged Helm (1301534): Alliance only
 - Azure Skyforged Pauldrons (1301535): Alliance only
 
-## Missing details (29)
+## Missing details (9)
 
 In the addon, but something about the source is not known.
 
@@ -186,23 +186,3 @@ In the addon, but something about the source is not known.
 - Hard Gold Gauntlet (1252287): price (Gorhak, Molkar)
 - Iron Morningstar (1252355): price (Gorhak, Molkar)
 - Dark Iron Brazier (1277780): zone and coordinates (Letter of Recommendation: Blacksmithing)
-- Justice Leggings (1292945): price (Aisarra Nightmeadow)
-- Justice Gauntlets (1292946): price (Aisarra Nightmeadow)
-- Justice Spaulders (1292947): price (Aisarra Nightmeadow)
-- Justice Greaves (1292948): price (Aisarra Nightmeadow)
-- Justice Legplates (1292949): price (Aisarra Nightmeadow)
-- Justice Gloves (1292950): price (Aisarra Nightmeadow)
-- Justice Epaulets (1292951): price (Aisarra Nightmeadow)
-- Justice Treads (1292952): price (Aisarra Nightmeadow)
-- Justice Legguards (1292953): price (Aisarra Nightmeadow)
-- Justice Handguards (1292954): price (Aisarra Nightmeadow)
-- Justice Pauldrons (1292955): price (Aisarra Nightmeadow)
-- Justice Sabatons (1292956): price (Aisarra Nightmeadow)
-- Legplates of Glory (1292981): price (Aisarra Nightmeadow)
-- Gauntlets of Glory (1292982): price (Aisarra Nightmeadow)
-- Shoulders of Glory (1292983): price (Aisarra Nightmeadow)
-- Greaves of Glory (1292984): price (Aisarra Nightmeadow)
-- Legguards of Glory (1292985): price (Aisarra Nightmeadow)
-- Handguards of Glory (1292986): price (Aisarra Nightmeadow)
-- Pauldrons of Glory (1292987): price (Aisarra Nightmeadow)
-- Sabatons of Glory (1292988): price (Aisarra Nightmeadow)

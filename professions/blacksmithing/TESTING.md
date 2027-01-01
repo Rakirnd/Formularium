@@ -41,3 +41,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Quest: The Mithril Order, Stranglethorn Vale", the pin leads there.
 - [ ] **BS18. Hidden old recipes.** Search for "bleakwood".
       Expect: nothing under Unlearned.
+- [ ] **BS19. Price in items.** Open Justice Leggings.
+      Expect: "Vendor: Aisarra Nightmeadow, Mount Hyjal, 8 Malleable Essence of Nature", with the icon of the item and a pin.

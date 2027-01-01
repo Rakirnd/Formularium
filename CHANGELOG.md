@@ -5,6 +5,8 @@
 ### All professions
 
 - Recipes sold by Durotar Supply and Logistics (Horde, in The Barrens) and the Azeroth Commerce Authority (Alliance, in Redridge Mountains) show their cost in Merchant's Favor: 312 recipes of seven professions.
+- The 72 recipes of Aisarra Nightmeadow in Mount Hyjal show their cost in Malleable Essence of Nature.
+- The 28 recipes that drop from trash in Hyjal Summit and The Barrow Deeps name both raids, such as Cloak of Earth and Sky. Before, most of them said "Dropped by various creatures".
 
 ### Engineering
 

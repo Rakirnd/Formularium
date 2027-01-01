@@ -272,8 +272,10 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1293849	quest	Choice Ammunition	96414	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1293850	quest	Choice Ammunition	96414	Mount Hyjal	71.1	51.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 1302161	quest	Harvesting the Harvesters	92911	Westfall	51.6	32.2	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1306546	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306547	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1306546	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306546	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306547	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306547	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
 1308178	vendor	Fizzlefuse	248200	The Barrens	49.8	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1308178	vendor	Fritz Fizzle	256733	Redridge Mountains	10.4	74.4	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1308179	vendor	Fizzlefuse	248200	The Barrens	49.8	29.7	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-492 recipes in the addon, 492 with a source. 715 of 718 sources have not been checked in game.
+492 recipes in the addon, 492 with a source. 703 of 720 sources have not been checked in game.
 
 ## Not confirmed to exist (9)
 
@@ -18,7 +18,7 @@ In the addon, but the game files suggest that they may be unused.
 - Bramblewood Boots (28473): teaching item looks unused, but has a source
 - Bramblewood Belt (28474): teaching item looks unused, but has a source
 
-## Faction assumed (175)
+## Faction assumed (167)
 
 In the addon for both factions, because the real one is not known.
 
@@ -189,14 +189,6 @@ In the addon for both factions, because the real one is not known.
 - Tanning Rack (1263031): drop Razorclaw the Butcher
 - Sewing Machine (1263079): drop Vectus
 - Centaur Hoofwarmers (1294289): vendor Gorhak
-- Elderwild Waistcord (1306526): drop Fel Imp
-- Outlaw's Collar (1306527): drop Deepscar Brute
-- Outlaw's Collar (1306527): drop Druid of the Talon
-- Outlaw's Collar (1306527): drop Frost Elemental
-- Tranquil Wristguards (1306530): drop Blackmaw Augur
-- Tranquil Wristguards (1306530): drop Blackmaw Shaman
-- Tranquil Wristguards (1306530): drop Frost Elemental
-- Tranquil Wristguards (1306530): drop Fungal Abomination
 
 ## Source for one faction only (13)
 
@@ -216,7 +208,7 @@ May be right, or the other faction's source is missing.
 - Azure Windraveled Cover (1301538): Alliance only
 - Azure Windraveled Drapes (1301539): Alliance only
 
-## Missing details (43)
+## Missing details (5)
 
 In the addon, but something about the source is not known.
 
@@ -224,42 +216,4 @@ In the addon, but something about the source is not known.
 - Gordok Ogre Suit (22815): coordinates (The Gordok Ogre Suit)
 - Mystic Thick Armor Kit (1255074): price (Gorhak, Molkar)
 - Drums of Glory (1277783): zone and coordinates (Letter of Recommendation: Leatherworking)
-- Grovekeeper Trousers (1292920): price (Aisarra Nightmeadow)
-- Grovekeeper Grips (1292921): price (Aisarra Nightmeadow)
-- Grovekeeper Shoulderpads (1292923): price (Aisarra Nightmeadow)
-- Grovekeeper Stompers (1292924): price (Aisarra Nightmeadow)
-- Grovekeeper Kilt (1292925): price (Aisarra Nightmeadow)
-- Grovekeeper Mitts (1292926): price (Aisarra Nightmeadow)
-- Grovekeeper Mantle (1292927): price (Aisarra Nightmeadow)
-- Grovekeeper Sandals (1292928): price (Aisarra Nightmeadow)
-- Grovekeeper Legguards (1292929): price (Aisarra Nightmeadow)
-- Grovekeeper Handguards (1292930): price (Aisarra Nightmeadow)
-- Grovekeeper Pauldrons (1292931): price (Aisarra Nightmeadow)
-- Grovekeeper Boots (1292932): price (Aisarra Nightmeadow)
-- Grovekeeper Leggings (1292933): price (Aisarra Nightmeadow)
-- Grovekeeper Gauntlets (1292934): price (Aisarra Nightmeadow)
-- Grovekeeper Spaulders (1292935): price (Aisarra Nightmeadow)
-- Grovekeeper Treads (1292936): price (Aisarra Nightmeadow)
-- Wildstalker's Legguards (1292937): price (Aisarra Nightmeadow)
-- Wildstalker's Gauntlets (1292938): price (Aisarra Nightmeadow)
-- Wildstalker's Spaulders (1292939): price (Aisarra Nightmeadow)
-- Wildstalker's Greaves (1292940): price (Aisarra Nightmeadow)
-- Grimstitch Pants (1292965): price (Aisarra Nightmeadow)
-- Grimstitch Gloves (1292966): price (Aisarra Nightmeadow)
-- Grimstitch Spaulders (1292967): price (Aisarra Nightmeadow)
-- Grimstitch Boots (1292968): price (Aisarra Nightmeadow)
-- Spiritcaller Leggings (1292969): price (Aisarra Nightmeadow)
-- Spiritcaller Grips (1292970): price (Aisarra Nightmeadow)
-- Spiritcaller Spaulders (1292971): price (Aisarra Nightmeadow)
-- Spiritcaller Treads (1292972): price (Aisarra Nightmeadow)
-- Spiritcaller Pants (1292973): price (Aisarra Nightmeadow)
-- Spiritcaller Gauntlets (1292974): price (Aisarra Nightmeadow)
-- Spiritcaller Epaulets (1292975): price (Aisarra Nightmeadow)
-- Spiritcaller Greaves (1292976): price (Aisarra Nightmeadow)
 - Centaur Hoofwarmers (1294289): price (Gorhak, Molkar)
-- Spiritcaller Kilt (1299914): price (Aisarra Nightmeadow)
-- Spiritcaller Gloves (1299915): price (Aisarra Nightmeadow)
-- Spiritcaller Mantle (1299916): price (Aisarra Nightmeadow)
-- Spiritcaller Boots (1299917): price (Aisarra Nightmeadow)
-- Outlaw's Collar (1306527): zone and coordinates (Deepscar Brute, Frost Elemental)
-- Tranquil Wristguards (1306530): zone and coordinates (Blackmaw Augur, Blackmaw Shaman, Frost Elemental, Fungal Abomination)

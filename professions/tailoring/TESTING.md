@@ -39,3 +39,5 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: neither recipe under Unlearned.
 - [ ] **TA17. Merchant's Favor.** Open Golden Sandals with a Horde character.
       Expect: "Vendor: Jim'bek, The Barrens, 90 Merchant's Favor", with the icon of the currency and a pin. With an Alliance character, the cost is the same at Mivin Shadowweave in Redridge Mountains.
+- [ ] **TA18. Raid drop.** Open Cloak of Earth and Sky.
+      Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps", each with a pin at the entrance.

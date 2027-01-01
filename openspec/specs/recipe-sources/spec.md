@@ -21,7 +21,7 @@ A source SHALL hold the details a player needs to find it, where they apply: nam
 - **THEN** the source is recorded with the price left empty
 
 ### Requirement: Prices in a currency
-A price in another currency than money SHALL be recorded per recipe and vendor, with the currency, the amount and the origin, apart from the sources, so that an import cannot change it. It SHALL NOT be assumed for another vendor who sells the same recipe, unless the user says that it is the same.
+A price in a currency or in items instead of money SHALL be recorded per recipe and vendor, with what is wanted, the amount and the origin, apart from the sources, so that an import cannot change it. It SHALL NOT be assumed for another vendor who sells the same recipe, unless the user says that it is the same.
 
 #### Scenario: Same cost for the other faction
 - **WHEN** the user has seen the cost at Apothecary Durelle, and says that Nina Surefire charges the same
@@ -144,3 +144,10 @@ The system SHALL support sources that are objects, and drops of many creatures w
 #### Scenario: Zone drop
 - **WHEN** many creatures drop a recipe and 39 of the 40 known ones are in The Barrens
 - **THEN** the Source field shows "Zone Drop: The Barrens" and names no creature
+
+### Requirement: Recipes of raid trash
+The 28 recipes from Torch of Light (1306520) to Hyper Deluxe Sniper Rifle Mk XVII (1306547) SHALL be recorded as drops in Hyjal Summit and in The Barrow Deeps, without naming creatures and not as widespread drops. The user confirmed it for Cloak of Earth and Sky, and Dungeon Journal by Exehn for the others. Only Elderwild Pants in Hyjal Summit comes from ForeverDB alone.
+
+#### Scenario: Cloak of Earth and Sky
+- **WHEN** Cloak of Earth and Sky is shown
+- **THEN** its sources are a drop in Hyjal Summit and a drop in The Barrow Deeps, each with a pin at the entrance

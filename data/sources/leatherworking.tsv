@@ -719,15 +719,17 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1301539	vendor	Archmage Alvareaux	32287	Alterac Mountains	14.0	63.2	Alliance	100000	Kirin Tor - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1302604	quest	Beasts of Thunder Ridge	96875	Orgrimmar	63.1	45.0	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1302604	vendor	Saenorion	4225	Darnassus	63.6	22.6	Alliance	150		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-1306526	drop	Fel Imp	271418	The Barrow Deeps			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-1306527	drop	Deepscar Brute	266598				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306527	drop	Druid of the Talon	256477	Hyjal Summit			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306527	drop	Frost Elemental	260152				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306528	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306529	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306530	drop	Blackmaw Augur	267530				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306530	drop	Blackmaw Shaman	267532				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306530	drop	Frost Elemental	260152				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306530	drop	Fungal Abomination	260433				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1306531	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-1306532	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1306526	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306526	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306527	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306527	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306528	drop			Hyjal Summit			Both			ForeverDB, commit 590e946: three creatures there drop it; not listed there in Dungeon Journal 4.0.3, as seen by the user	1.60.1.71619	2027-01-01
+1306528	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306529	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306529	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306530	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306530	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306531	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306531	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306532	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
+1306532	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01

@@ -28,7 +28,7 @@ new_root() {
     printf 'profession\tmax_skill\tspell_id\ttype\tname\tid\tzone\tx\ty\tfaction\tprice_copper\tskill\tlevel\titem_id\torigin\tbuild\tdate\n' > "$R/data/ranks.tsv"
     printf 'profession\tspell_id\tparent\tlabel\tlevel\ttype\tname\tid\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/specialization-sources.tsv"
     printf 'profession\trecipe_id\tspell_id\torigin\tbuild\tdate\n' > "$R/data/specializations.tsv"
-    printf 'profession\trecipe_id\tvendor_id\tvendor\tcurrency_id\tcurrency\tamount\torigin\tbuild\tdate\n' > "$R/data/currency-prices.tsv"
+    printf 'profession\trecipe_id\tvendor_id\tvendor\tkind\tpaid_with_id\tpaid_with\tamount\torigin\tbuild\tdate\n' > "$R/data/other-prices.tsv"
 }
 run() { out="$(bash "$TOOLS/$1" "${@:2}" 2>&1)"; code=$?; }
 ok() { [ "$code" -eq 0 ]; }
@@ -220,14 +220,18 @@ check "holds the book of a rank" grep -Fq 'spell = 901, skill = 125, book = 1608
 check "a named trainer stays as it is" grep -Fq '{ type = "trainer", name = "Named", zone = "Durotar", x = 3, y = 4, faction = "Horde" }' "$lua"
 check "says nothing about specializations when there are none" is "$(grep -c "specializations = {" "$lua")" 0
 source_for 200 vendor --origin test --name Trader --id 77 --zone Durotar --x 1 --y 2
-printf 'first-aid\t200\t77\tTrader\t3402\tFavor\t45\ttest\t1\t1\n' >> "$R/data/currency-prices.tsv"
+printf 'first-aid\t200\t77\tTrader\tcurrency\t3402\tFavor\t45\ttest\t1\t1\n' >> "$R/data/other-prices.tsv"
 run generate-lua.sh first-aid
 check "holds a price in another currency" grep -Fq 'name = "Trader", id = 77, zone = "Durotar", x = 1, y = 2, faction = "Horde", price = 45, currency = 3402 }' "$lua"
+source_for 201 vendor --origin test --name Trader --id 77 --zone Durotar --x 1 --y 2
+printf 'first-aid\t201\t77\tTrader\titem\t274030\tEssence\t8\ttest\t1\t1\n' >> "$R/data/other-prices.tsv"
+run generate-lua.sh first-aid
+check "holds a price in items" grep -Fq 'faction = "Horde", price = 8, priceItem = 274030 }' "$lua"
 check "and leaves prices in money as they are" grep -Fq '{ type = "trainer", teachers = 1, price = 100 }' "$lua"
-printf 'first-aid\t200\t78\tTrader\t3402\tFavor\tmany\ttest\t1\t1\n' >> "$R/data/currency-prices.tsv"
+printf 'first-aid\t200\t78\tTrader\tcurrency\t3402\tFavor\tmany\ttest\t1\t1\n' >> "$R/data/other-prices.tsv"
 run generate-lua.sh first-aid
 check "stops at a bad amount" stopped
-sed -i '$d' "$R/data/currency-prices.tsv"
+sed -i '$d' "$R/data/other-prices.tsv"
 special() { printf 'first-aid\t%s\t%s\t%s\t%s\t%s\t%s\t%s\tDurotar\t7\t8\tHorde\ttest\t1\t1\n' "$@" >> "$R/data/specialization-sources.tsv"; }
 needs() { printf 'first-aid\t%s\t%s\ttest\t1\t1\n' "$@" >> "$R/data/specializations.tsv"; }
 special 555 "" Healer 40 quest "The Way" 12
