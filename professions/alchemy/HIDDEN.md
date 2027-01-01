@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with `review-recipe.sh`, then run the script again.
 
-24 recipes are in the game files, but not in the addon.
+26 recipes are in the game files, but not in the addon.
 
 ## Closed raid: Molten Core (1)
 
@@ -39,6 +39,14 @@ Written by `tools/write-professions.py`. Do not edit: hide or show a recipe with
 - Mildly Irradiated Rejuvenation Potion (435971), 2026-12-30
 - Revealing Draught (1250775), 2026-12-30
 
+## Nobody found it in the game, hidden at the user's request (1)
+
+- Refined Scale of Onyxia (22430), 2027-01-01
+
 ## Not in the game yet, according to the user (1)
 
 - Restorative Potion (11452), 2026-12-31
+
+## Not in the game, according to the user (1)
+
+- Greater Holy Protection Potion (17579), 2027-01-01

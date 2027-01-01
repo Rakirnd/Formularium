@@ -147,7 +147,17 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1230564	quest	Camping 101: Alchemy	97951	Tirisfal Glades	57.3	55.5	Horde			According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game	1.60.1.71619	2026-12-31
 1230564	quest	Camping 101: Alchemy	97963	Zephras Isle	41.7	44.8	Both			According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game	1.60.1.71619	2026-12-31
 1230564	trainer						Both	100	Alchemy 20	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1231583	trainer	Apothecary Renferrel	1937	Silverpine Forest	42.9	40.9	Horde			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1231583	trainer	Odd Child	249713	Westfall	42.8	72.8	Alliance			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 1244421	quest	Running Firewater	86927	Azshara	57.7	21.0	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+1244645	trainer	Apothecary Renferrel	1937	Silverpine Forest	42.9	40.9	Horde			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244645	trainer	Odd Child	249713	Westfall	42.8	72.8	Alliance			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244646	trainer	Apothecary Renferrel	1937	Silverpine Forest	42.9	40.9	Horde			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244646	trainer	Odd Child	249713	Westfall	42.8	72.8	Alliance			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244647	trainer	Apothecary Renferrel	1937	Silverpine Forest	42.9	40.9	Horde			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244647	trainer	Odd Child	249713	Westfall	42.8	72.8	Alliance			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244648	trainer	Apothecary Renferrel	1937	Silverpine Forest	42.9	40.9	Horde			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1244648	trainer	Odd Child	249713	Westfall	42.8	72.8	Alliance			According to the user; place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 1245246	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1245250	automatic						Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1249630	trainer						Both	150	Alchemy 40	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -230,6 +240,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1251742	drop	Theramore Preserver	3386	The Barrens	61.8	54.9	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251743	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251743	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
+1251744	quest	Badlands Reagent Run	2258	Badlands	2.5	46.2	Horde			According to the user; quest giver and place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
+1251744	quest	Badlands Reagent Run	2500	Loch Modan	37.1	49.3	Alliance			According to the user; quest giver and place from ForeverDB, commit 590e946	1.60.1.71619	2027-01-01
 1251745	drop	Vilebranch Witch Doctor	2640	The Hinterlands	67.0	69.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1251747	vendor	Apothecary Durelle	248196	The Barrens	49.9	29.5	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1251747	vendor	Nina Surefire	256729	Redridge Mountains	10.8	72.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

@@ -3,6 +3,8 @@ alchemy	2334	include	Included at the user's request, not confirmed to exist	2026
 alchemy	2365	exclude	Looks unused in the game files, and not in Danpiel's Forever Data	2026-12-30
 alchemy	11447	include	Included at the user's request, not confirmed to exist	2026-12-30
 alchemy	11452	exclude	Not in the game yet, according to the user	2026-12-31
+alchemy	17579	exclude	Not in the game, according to the user	2027-01-01
+alchemy	22430	exclude	Nobody found it in the game, hidden at the user's request	2027-01-01
 alchemy	24266	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	24365	exclude	Closed raid: Zul'Gurub	2027-01-01
 alchemy	24366	exclude	Closed raid: Zul'Gurub	2027-01-01

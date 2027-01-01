@@ -25,11 +25,15 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Zone Drop: The Barrens", the pin opens the map of the zone.
 - [ ] **AL10. Many creatures.** Open Magic Resistance Potion.
       Expect: "Dropped by various creatures: mostly level 40 to 45", without a pin.
-- [ ] **AL11. Source not known.** Open Greater Holy Protection Potion.
-      Expect: the recipe and its materials as usual, and the source is shown as unknown.
+- [ ] **AL11. Hidden.** Search for "holy protection", then for "scale of onyxia".
+      Expect: neither Greater Holy Protection Potion nor Refined Scale of Onyxia under Unlearned.
 - [ ] **AL12. Hidden until Molten Core opens.** Search for "elemental fire".
       Expect: Transmute: Elemental Fire is not found.
 - [ ] **AL13. Made by another profession.** Open Goblin Rocket Fuel.
       Expect: "Made with Engineering: Goblin Rocket Fuel Recipe", without a pin.
 - [ ] **AL14. Legendary questline.** Open Blessed Moonwell Water.
       Expect: "Quest: Letter of Recommendation: Alchemy, requires the legendary questline", without a pin.
+- [ ] **AL15. Trainer with a name.** Open Discolored Healing Potion and click its pin.
+      Expect: "Trainer: Apothecary Renferrel, Silverpine Forest" (Horde) or "Trainer: Odd Child, Westfall" (Alliance), the pin leads there.
+- [ ] **AL16. Quest per faction.** Open Greater Mender's Potion and click its pin.
+      Expect: "Quest: Badlands Reagent Run", in Badlands (Horde) or Loch Modan (Alliance), the pin leads there.

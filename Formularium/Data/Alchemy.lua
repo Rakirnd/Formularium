@@ -1381,7 +1381,10 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 250991, 180 }, -- Recipe: Greater Mender's Potion (needs skill 180)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "quest", name = "Badlands Reagent Run", id = 2258, zone = "Badlands", x = 2.5, y = 46.2, faction = "Horde" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "quest", name = "Badlands Reagent Run", id = 2500, zone = "Loch Modan", x = 37.1, y = 49.3, faction = "Alliance" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Greater Spellblasting Potion
@@ -1731,15 +1734,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Greater Holy Protection Potion
-    -- Reagents: 1 Elemental Air, 1 Dreamfoil, 1 Crystal Vial. Skill thresholds: 305 to 345.
-    [17579] = {
-        items = {
-            { 13500, 290 }, -- Recipe: Greater Holy Protection Potion (needs skill 290)
-        },
-        -- Source: partial (we know the item that teaches it, not where to get it)
-    },
-
     ---------- Reagents ----------
 
     -- Cerulean Dye
@@ -1821,12 +1815,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
     },
 
-    -- Refined Scale of Onyxia
-    -- Reagents: 1 Scale of Onyxia. Skill thresholds: 315 to 330.
-    [22430] = {
-        -- Source: unknown
-    },
-
     -- Blessed Moonwell Water
     -- Reagents: 1 Peculiar Fungus, 12 Black Lotus, 32 Dreamfoil. Skill thresholds: 315 to 315.
     [1277779] = {
@@ -1871,13 +1859,19 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Lesser Discolored Healing Potion
     -- Reagents: 1 Empty Vial, 1 Briarthorn, 1 Murloc Eye. Skill thresholds: 85 to 125.
     [1244645] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Discolored Healing Potion
     -- Reagents: 1 Leaded Vial, 1 Bruiseweed, 1 Murloc Eye. Skill thresholds: 135 to 175.
     [1244646] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Lesser Mana Potion
@@ -1891,7 +1885,10 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Greater Discolored Healing Potion
     -- Reagents: 1 Leaded Vial, 1 Kingsblood, 1 Murloc Eye. Skill thresholds: 175 to 215.
     [1244647] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Mana Potion
@@ -1924,7 +1921,10 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Superior Discolored Healing Potion
     -- Reagents: 1 Crystal Vial, 1 Sungrass, 1 Murloc Eye. Skill thresholds: 230 to 270.
     [1244648] = {
-        -- Source: unknown
+        sources = {
+            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Dreamless Sleep Potion
@@ -1953,7 +1953,10 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 241651, 250 }, -- Recipe: Major Discolored Healing Potion (needs skill 250)
         },
-        -- Source: partial (we know the item that teaches it, not where to get it)
+        sources = {
+            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+        },
     },
 
     -- Major Mana Potion

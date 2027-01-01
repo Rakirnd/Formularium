@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-173 recipes in the addon, 165 with a source. 246 of 248 sources have not been checked in game.
+171 recipes in the addon, 171 with a source. 246 of 260 sources have not been checked in game.
 
 ## Not confirmed to exist (2)
 
@@ -10,19 +10,6 @@ In the addon, but the game files suggest that they may be unused.
 
 - Elixir of Minor Fortitude (2334): teaching item looks unused, but has a source
 - Draught of Water Walking (11447): teaching item looks unused, but has a source
-
-## No source (8)
-
-The addon says that the source is unknown.
-
-- Greater Holy Protection Potion (17579), taught by Recipe: Greater Holy Protection Potion
-- Refined Scale of Onyxia (22430)
-- Major Discolored Healing Potion (1231583), taught by Recipe: Major Discolored Healing Potion
-- Lesser Discolored Healing Potion (1244645)
-- Discolored Healing Potion (1244646)
-- Greater Discolored Healing Potion (1244647)
-- Superior Discolored Healing Potion (1244648)
-- Greater Mender's Potion (1251744), taught by Recipe: Greater Mender's Potion
 
 ## Faction assumed (66)
 
