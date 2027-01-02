@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-211 recipes in the addon, 205 with a source. 270 of 278 sources have not been checked in game.
+211 recipes in the addon, 205 with a source. 269 of 278 sources have not been checked in game.
 
 ## Not confirmed to exist (15)
 
@@ -35,7 +35,7 @@ The addon says that the source is unknown.
 - SAF-T Teleport (1266943), taught by Schematic: SAF-T Teleport
 - Serrated Strap (1308182), taught by Schematic: Serrated Strap
 
-## Faction assumed (57)
+## Faction assumed (56)
 
 In the addon for both factions, because the real one is not known.
 
@@ -45,7 +45,6 @@ In the addon for both factions, because the real one is not known.
 - Flash Bomb (8243): drop Mekgineer Thermaplugg
 - Flash Bomb (8243): quest Flash Bomb Recipe
 - EZ-Thro Dynamite (8339): drop Scarlet Neophyte
-- Goblin Rocket Boots (8895): drop Mekgineer Thermaplugg
 - Bright-Eye Goggles (12587): drop Withered Quilguard
 - Pet Bombling (15628): drop Mekgineer Thermaplugg
 - Lil' Smoky (15633): drop Gnomeregan

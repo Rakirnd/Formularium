@@ -510,7 +510,6 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
     -- Reagents: 14 Heavy Leather, 2 Bolt of Silk Cloth, 2 Silken Thread. Skill thresholds: 180 to 200.
     [7153] = {
         items = {
-            { 4295, 125 }, -- Pattern: Double-stitched Leather Gloves OLD (needs skill 125)
             { 5974, 160 }, -- Pattern: Guardian Cloak (needs skill 160)
         },
         sources = {
@@ -1554,6 +1553,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -4209,6 +4209,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 

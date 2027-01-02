@@ -1,6 +1,9 @@
 # Writes one profession as Lua that both the game and people can read. Use after status.awk.
 # Comments hold what the game can supply itself (names, reagents). They cost no memory in game.
-BEGIN { STANDING = " - (Friendly|Honored|Revered|Exalted)$" }
+BEGIN {
+    STANDING = " - (Friendly|Honored|Revered|Exalted)$"
+    CLASS = "^(Druid|Hunter|Mage|Paladin|Priest|Rogue|Shaman|Warlock|Warrior)$"
+}
 role == "map" { map_id[$1] = $2; map_count[$1]++; next }
 role == "entrance" { entrance[$1] = $2 "\t" $3 "\t" $4; next }
 # The trainers of this profession: name, zone, x, y, faction
@@ -32,10 +35,10 @@ role == "cost" {
     }
     next
 }
-# The reputation that a recipe asks for, or only the one that a vendor asks for
+# The reputation that a recipe asks for, or only the one that a vendor asks for. Or the only class that can get it.
 role == "reputation" {
     if ($1 == slug) {
-        if (NF != 8 || $5 !~ STANDING || ($3 == "") != ($4 == "")) { print "ERROR: " FILENAME " line " FNR " is not a reputation" > "/dev/stderr"; failed = 1; exit 1 }
+        if (NF != 8 || ($5 !~ STANDING && $5 !~ CLASS) || ($3 == "") != ($4 == "")) { print "ERROR: " FILENAME " line " FNR " is not a reputation" > "/dev/stderr"; failed = 1; exit 1 }
         reputations[$2] = reputations[$2] ", " quote($5 ($4 != "" ? " (" $4 ")" : ""))
     }
     next
@@ -177,7 +180,7 @@ function write_sources(id,    i, f, group_id, faction) {
     print "        sources = {"
     for (i = 1; i <= source_count[id]; i++) {
         split(source[id][i], f, "\t")
-        if (f[10] ~ STANDING) fail("recipe " id ": a reputation belongs in data/reputations.tsv, not in a source")
+        if (f[10] ~ STANDING || f[10] ~ CLASS) fail("recipe " id ": a reputation belongs in data/reputations.tsv, not in a source")
         # Trainers have their own faction, so that the source needs none
         group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
         faction = group_id != "" && f[8] == "Both" ? "" : f[8]

@@ -2,9 +2,9 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-212 recipes in the addon, 212 with a source. 292 of 319 sources have not been checked in game.
+212 recipes in the addon, 212 with a source. 293 of 321 sources have not been checked in game.
 
-## Faction assumed (81)
+## Faction assumed (80)
 
 In the addon for both factions, because the real one is not known.
 
@@ -57,7 +57,6 @@ In the addon for both factions, because the real one is not known.
 - Enchant Weapon - Lifestealing (20032): drop Scholomance
 - Enchant Weapon - Unholy Weapon (20033): drop Stratholme (Main Gate)
 - Enchant Weapon - Unholy Weapon (20033): drop Stratholme (Service Gate)
-- Enchant Weapon - Crusader (20034): drop Scarlet Spellbinder
 - Enchant 2H Weapon - Major Spirit (20035): drop Scholomance
 - Enchant 2H Weapon - Major Intellect (20036): drop Stratholme (Main Gate)
 - Enchant 2H Weapon - Major Intellect (20036): drop Stratholme (Service Gate)

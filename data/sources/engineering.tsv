@@ -61,7 +61,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 8334	trainer						Both	300	Engineering 100	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 8339	drop	Scarlet Neophyte	1539	Tirisfal Glades	79.0	28.5	Both			ForeverDB, commit 818581c, rate 11.61%, sample unknown, not checked in game, faction unknown, assumed Both	1.60.1.71619	2027-01-01
 8339	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
-8895	drop	Mekgineer Thermaplugg	7800	Gnomeregan			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+8895	drop	Mekgineer Thermaplugg	7800	Gnomeregan			Both			Confirmed by the user, who also saw the schematic on the auction house	1.60.1.71619	2027-01-02
 9269	vendor	Gearcutter Cogspinner	5175	Ironforge	67.9	43.3	Alliance	1200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 9269	vendor	Jinky Twizzlefixxit	6730	Thousand Needles	77.7	77.8	Both	1200		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 9271	trainer						Both	500	Engineering 150	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30

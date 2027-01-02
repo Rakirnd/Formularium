@@ -62,7 +62,7 @@ When a vendor wants a currency or items instead of money, the amount SHALL be sh
 - **THEN** the price next to the recipe item is 45 with the icon of Merchant's Favor
 
 ### Requirement: Required reputation
-The reputations that a recipe needs SHALL be shown in a section "Requires:" below the "Source:" section and in the same style, one per line as "<faction> - <standing>". The sources SHALL NOT repeat them. When vendors ask for different reputations, each SHALL have its own line, with the vendor in brackets. Without a required reputation, there SHALL be no such section.
+The reputations that a recipe needs SHALL be shown in a section "Requires:" below the "Source:" section and in the same style, one per line as "<faction> - <standing>". The sources SHALL NOT repeat them. If only one class can learn the recipe, the section SHALL name that class. When vendors ask for different reputations, each SHALL have its own line, with the vendor in brackets. Without a required reputation, there SHALL be no such section.
 
 #### Scenario: One reputation for all vendors
 - **WHEN** Enchant Bracer - Healing Power is shown
@@ -71,6 +71,10 @@ The reputations that a recipe needs SHALL be shown in a section "Requires:" belo
 #### Scenario: Vendors with different reputations
 - **WHEN** Enchant Bracer - Lesser Healing Power is shown
 - **THEN** the section holds "Magram Clan Centaur - Exalted (Gorhak)" and "Gelkis Clan Centaur - Honored (Molkar)"
+
+#### Scenario: Only for one class
+- **WHEN** Thistle Tea is shown
+- **THEN** the section "Requires:" holds one line, "Rogue"
 
 #### Scenario: No reputation needed
 - **WHEN** Enchant Chest - Major Stamina is shown after a recipe that needs a reputation
@@ -135,8 +139,8 @@ Each shown source with coordinates, with a known trainer for the player's factio
 A source with a name and a pin SHALL leave out its zone and coordinates, to save room. The tooltip of the pin SHALL show them instead: the zone and the coordinates, or for a dungeon its name and the zone and coordinates of its entrance. A source without a name or without a pin SHALL keep its zone in the text. The tooltip that lists all sources SHALL show their places.
 
 #### Scenario: Vendor with a pin
-- **WHEN** Enchant Bracer - Healing Power is shown to a Horde character
-- **THEN** the source reads "Vendor: Argent Quartermaster Hasana", and the tooltip of its pin shows "Tirisfal Glades" and "83.2, 68.2"
+- **WHEN** Enchant Bracer - Healing Power is shown
+- **THEN** one source reads "Vendor: Quartermaster Miranda Breechlock", and the tooltip of its pin shows "Eastern Plaguelands" and "71.7, 50.2"
 
 #### Scenario: Drop that only names a dungeon
 - **WHEN** Cloak of Earth and Sky is shown

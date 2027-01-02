@@ -18,6 +18,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 18630	trainer	Doctor Gustaf VanHowzen		Dustwallow Marsh	67.8	48.9	Alliance			Confirmed by the user (Trauma Surgeon); place from ForeverDB, commit 818581c, approved by the user	1.60.1.71619	2026-12-31
 23787	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Horde	100000		Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
 23787	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Alliance	100000		Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
+23787	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both	100000		Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user	1.60.1.71619	2027-01-02
 1230117	trainer						Both	100	First Aid 20	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1244431	trainer						Both	100	First Aid 1	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1244432	trainer						Both	150	First Aid 55	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30

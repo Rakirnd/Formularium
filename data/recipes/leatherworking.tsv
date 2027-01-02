@@ -57,7 +57,7 @@ recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	r
 7147	Guardian Pants	2559	Leather Legguards	5962	Guardian Pants	155	175	4234:12,4305:2,2321:2				12 Heavy Leather, 2 Bolt of Silk Cloth, 2 Fine Thread
 7149	Barbaric Leggings	2559	Leather Legguards	5963	Barbaric Leggings	165	185	4234:10,2321:2,1206:1	5973:145	Pattern: Barbaric Leggings		10 Heavy Leather, 2 Fine Thread, 1 Moss Agate
 7151	Barbaric Shoulders	2554	Leather Pauldrons	5964	Barbaric Shoulders	170	190	4234:8,4236:1,2321:2				8 Heavy Leather, 1 Cured Heavy Hide, 2 Fine Thread
-7153	Guardian Cloak	2552	Cloaks	5965	Guardian Cloak	180	200	4234:14,4305:2,4291:2	4295:125,5974:160	Pattern: Double-stitched Leather Gloves OLD; Pattern: Guardian Cloak		14 Heavy Leather, 2 Bolt of Silk Cloth, 2 Silken Thread
+7153	Guardian Cloak	2552	Cloaks	5965	Guardian Cloak	180	200	4234:14,4305:2,4291:2	5974:160	Pattern: Guardian Cloak		14 Heavy Leather, 2 Bolt of Silk Cloth, 2 Silken Thread
 7156	Guardian Gloves	2557	Leather Gauntlets	5966	Guardian Gloves	185	205	4234:4,4236:1,4291:1				4 Heavy Leather, 1 Cured Heavy Hide, 1 Silken Thread
 7953	Deviate Scale Cloak	2552	Cloaks	6466	Deviate Scale Cloak	95	125	6470:8,4231:1,2321:1	6474:65	Pattern: Deviate Scale Cloak		8 Deviate Scale, 1 Cured Light Hide, 1 Fine Thread
 7954	Deviate Scale Gloves	2557	Leather Gauntlets	6467	Deviate Scale Gloves	105	130	6471:2,6470:6,2321:2	6475:80	Pattern: Deviate Scale Gloves		2 Perfect Deviate Scale, 6 Deviate Scale, 2 Fine Thread

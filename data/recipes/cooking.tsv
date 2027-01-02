@@ -47,7 +47,7 @@ recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	r
 8238	Savory Deviate Delight	2636	Miscellaneous Cuisines	6657	Savory Deviate Delight	125	165	6522:1,2678:1	6661:85	Recipe: Savory Deviate Delight		1 Deviate Fish, 1 Mild Spices
 8604	Herb Baked Egg	2640	Stamina Food	6888	Herb Baked Egg	45	85	6889:1,2678:1	6891:		teaching item looks unused	1 Small Egg, 1 Mild Spices
 8607	Smoked Bear Meat	2633	Strength Food	6890	Smoked Bear Meat	80	120	3173:1	6892:40	Recipe: Smoked Bear Meat		1 Bear Meat
-9513	Thistle Tea	2636	Miscellaneous Cuisines	7676	Thistle Tea	100	140	2452:1,159:1	7678:60,18160:60	Recipe: Thistle Tea; Recipe: Thistle Tea		1 Swiftthistle, 1 Refreshing Spring Water
+9513	Thistle Tea	2636	Miscellaneous Cuisines	7676	Thistle Tea	100	140	2452:1,159:1	18160:60	Recipe: Thistle Tea		1 Swiftthistle, 1 Refreshing Spring Water
 13028	Goldthorn Tea	2636	Miscellaneous Cuisines	10841	Goldthorn Tea	215	255	3821:1,159:1				1 Goldthorn, 1 Refreshing Spring Water
 15853	Lean Wolf Steak	2634	Agility Food	12209	Lean Wolf Steak	165	205	1015:1,2678:1	12227:125	Recipe: Lean Wolf Steak		1 Lean Wolf Flank, 1 Mild Spices
 15855	Roast Raptor	2635	Intellect Food	12210	Roast Raptor	215	255	12184:1,2692:1	12228:175	Recipe: Roast Raptor		1 Raptor Flesh, 1 Hot Spices

@@ -300,7 +300,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 286153, 225 }, -- Recipe: Plated Armorfish (needs skill 225)
         },
         sources = {
-            { type = "object", name = "Recipe: Raw Plated Armorfish", id = 694054, zone = "Deadwind Pass", x = 52.4, y = 34.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Wagon at Ariden's Camp", id = 694054, zone = "Deadwind Pass", x = 52.4, y = 34.4, faction = "Both" }, -- Seen in game by the user (screenshot of 2027-01-02): the scroll "Recipe: Raw Plated Armorfish" lies on a crate in the wagon; coordinates from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -621,10 +621,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 12239, 200 }, -- Recipe: Dragonbreath Chili (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Searing Hatchling", id = 4323, zone = "Dustwallow Marsh", x = 45.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "vendor", name = "Helenia Olden", id = 4897, zone = "Dustwallow Marsh", x = 66.4, y = 51.5, faction = "Alliance", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "vendor", name = "Ogg'marr", id = 4879, zone = "Dustwallow Marsh", x = 36.7, y = 31.0, faction = "Horde", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.5, y = 79.4, faction = "Both", price = 7000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Searing Hatchling", id = 4323, zone = "Dustwallow Marsh", x = 45.0, y = 73.0, faction = "Both" }, -- Seen by the user on Wowhead: in Forever only from this creature, not from vendors; place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -917,13 +914,13 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Swiftthistle, 1 Refreshing Spring Water. Skill thresholds: 100 to 140.
     [9513] = {
         items = {
-            { 7678, 60 }, -- Recipe: Thistle Tea (needs skill 60)
             { 18160, 60 }, -- Recipe: Thistle Tea (needs skill 60)
         },
+        reputations = { "Rogue" },
         sources = {
             { type = "quest", name = "Klaven's Tower", id = 2359, zone = "Westfall", x = 68.4, y = 70.1, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; place from ForeverDB, commit 818581c, 2026-12-30
             { type = "quest", name = "Mission: Possible But Not Probable", id = 2478, zone = "The Barrens", x = 55.4, y = 5.6, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Smudge Thunderwood", id = 6779, zone = "Alterac Mountains", x = 86.0, y = 79.6, faction = "Both", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Smudge Thunderwood", id = 6779, zone = "Alterac Mountains", x = 86.0, y = 79.6, faction = "Both", price = 200 }, -- Confirmed by the user: sold only to rogues, binds when picked up; place and price from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -1108,7 +1105,7 @@ ns.DataLoaders[185] = function() return { build = "1.60.1.71619",
             { 274972, 200 }, -- Recipe: Briny Seafood Stew (needs skill 200)
         },
         sources = {
-            { type = "quest", name = "A Taste of the Sea", id = 95121, zone = "Riverglades", x = 79.0, y = 54.2, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "quest", name = "A Taste of the Sea", id = 95121, zone = "Riverglades", x = 79.0, y = 54.2, faction = "Both" }, -- Confirmed by the user: only from this quest, not sold by Fimbo Greasemitz; place from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 

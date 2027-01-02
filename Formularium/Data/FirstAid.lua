@@ -25,6 +25,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
+        ["Eastern Plaguelands"] = 1423,
         ["Elwynn Forest"] = 1429,
         ["Feralas"] = 1444,
         ["Ironforge"] = 1455,
@@ -335,6 +336,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 

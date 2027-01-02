@@ -12,7 +12,7 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **FA3. Trainer.** Open Lesser Healing Potion.
       Expect: "Trainer: 1 silver 50 copper, requires First Aid 55", the pin leads to the nearest trainer who teaches it.
 - [ ] **FA4. Vendor.** Open Powerful Anti-Venom.
-      Expect: with a Horde character only "Vendor: Argent Quartermaster Hasana", with an Alliance character only "Vendor: Argent Quartermaster Lightspark", the pin leads there. 10 gold after the name of the recipe item. Under "Requires:", "Argent Dawn - Honored".
+      Expect: "Vendor: Quartermaster Miranda Breechlock", and above or below her "Argent Quartermaster Hasana" with a Horde character, or "Argent Quartermaster Lightspark" with an Alliance character. Each pin leads to its vendor. 10 gold after the name of the recipe item. Under "Requires:", "Argent Dawn - Honored".
 - [ ] **FA5. Quest.** Open Powerful Poultice.
       Expect: "Quest: Transmuted Tincture", the pin leads there.
 - [ ] **FA6. Drop.** Open Potent Anti-Venom.

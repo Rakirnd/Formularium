@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.1 (not released yet)
+
+### All professions
+
+- Recipes of the Argent Dawn also name Quartermaster Miranda Breechlock at Light's Hope Chapel in Eastern Plaguelands, who serves both factions, beside the quartermaster of your own faction.
+- Old recipe items that nobody can get are no longer shown. This concerned Thistle Tea, Elixir of Minor Fortitude, Enchant Cloak - Minor Protection, Enchant Boots - Minor Stamina and Guardian Cloak.
+
+### Cooking
+
+- Thistle Tea shows only the recipe that binds when picked up, and that it is for rogues.
+- Dragonbreath Chili drops only from the Searing Hatchling in Dustwallow Marsh. Vendors do not sell it in WoW Forever.
+- Plated Armorfish says where its recipe lies: in the wagon at Ariden's Camp in Deadwind Pass.
+
 ## 1.4.0 (2027-01-02)
 
 ### All professions

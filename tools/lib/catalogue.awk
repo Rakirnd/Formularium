@@ -41,6 +41,9 @@ table == "ItemXItemEffect" {
 }
 table == "ItemSparse" {
     item_name[col("ID")] = clean(col("Display_lang"))
+    # The game's own mark for old items. It is not always right: the user saw Schematic: Goblin Rocket
+    # Boots (7192) on the auction house.
+    if (and(col("Flags_0"), 16) && col("ID") != 7192) deprecated[col("ID")] = 1
     if (col("RequiredSkill") in lines) item_skill[col("ID")] = col("RequiredSkillRank")
     next
 }
@@ -79,6 +82,7 @@ END {
         total = usable = 0
         if (spell in teachers)
             for (item in teachers[spell]) {
+                if (item in deprecated) continue
                 items = items (total ? "," : "") item ":" item_skill[item]
                 teach_names = teach_names (total ? "; " : "") item_name[item]
                 total++

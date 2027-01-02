@@ -1,7 +1,7 @@
 # Formularium 1.4.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, and G is for 1.4.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0 and H for 1.4.1. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 Since 1.4.0, the zone and coordinates of a named source are in the tooltip of its pin, and a price that is the same at all vendors is next to the recipe item. Ticked tests still show the old text.
@@ -126,7 +126,7 @@ Memory and CPU, with the two lines from C:
 
 ## G. Shorter sources, and the section "Requires:" (1.4.0)
 
-- [x] **G1. One quartermaster.** (Seen in the user's screenshot of 2027-01-02, Horde.) Open Enchant Bracer - Healing Power (Enchanting) with a Horde character.
+- [x] **G1. One quartermaster (1.4.0, now H1).** (Seen in the user's screenshot of 2027-01-02, Horde.) Open Enchant Bracer - Healing Power (Enchanting) with a Horde character.
       Expect: one vendor, Argent Quartermaster Hasana, with the price and without a place. Below it "Requires:" and "Argent Dawn - Revered", inside the window. With an Alliance character, the vendor is Argent Quartermaster Lightspark.
 - [x] **G2. Place in the tooltip.** (Tested by the user on 2027-01-02, no errors.) Hover over the pin of that vendor.
       Expect: "Show on map", "Tirisfal Glades" and "83.2, 68.2". A click still opens the map there.
@@ -154,3 +154,8 @@ Memory and CPU, with the two lines from C:
       Expect: the gray gavel exactly where the tooltip says "Binds when picked up".
 - [x] **G14. Price on the second row.** (The user said on 2027-01-02 that it looks great.) Open Enchant Bracer - Greater Spellpower (Enchanting), and Iron Morningstar (Blacksmithing).
       Expect: the icon of the price is about as high as the number before it, and does not touch the name above it. At Iron Morningstar, everything still fits in the window.
+
+## H. Argent Dawn (1.4.1)
+
+- [x] **H1. Two vendors.** (Tested by the user on 2027-01-02, with Enchant Bracer - Healing Power.) Open Enchant Bracer - Healing Power (Enchanting) or Powerful Anti-Venom (First Aid).
+      Expect: "Vendor: Quartermaster Miranda Breechlock", and the vendor of your faction: Argent Quartermaster Hasana (Horde) or Lightspark (Alliance). Each pin leads to its vendor. The price is shown once, after the recipe item. Everything, with "Requires:", fits in the window.

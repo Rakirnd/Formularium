@@ -63,8 +63,10 @@ check "leaves out rank spells and other professions" is "$(grep -c '^[0-9]' "$R/
 check "records the build" is "$(head -1 "$R/data/recipes/first-aid.tsv")" "# build $B1"
 check "reads quotes and commas" is "$(row 201 2)" "Healer's \"Best\", Bandage"
 check "reads reagents" is "$(row 201 9)" "2589:2,4338:3"
+lacks_item() { ! cut -f10 "$R/data/recipes/first-aid.tsv" | grep -q "$1"; }
 check "reads teaching item with child skill line" is "$(row 201 10)" "800:40"
 check "reads records with line breaks" is "$(row 201 11)" 'Manual: "Best", Bandage'
+check "leaves out a deprecated teaching item" lacks_item 803
 check "leaves teaching item empty when there is none" is "$(row 200 10)" ""
 check "flags unnamed teaching item" says "review   202"
 check "finds recipes for one faction, but not those for races of both" \
@@ -241,6 +243,10 @@ run generate-lua.sh first-aid
 check "holds a reputation once" is "$(grep -c "Argent Dawn - Honored" "$lua")" 1
 check "holds it beside the sources" grep -Fq '        reputations = { "Argent Dawn - Honored" },' "$lua"
 check "names the vendors when their reputations differ" grep -Fq 'reputations = { "Magram Clan - Exalted (Trader)", "Gelkis Clan - Honored (Other)" },' "$lua"
+standing 201 "" "" "Rogue"
+run generate-lua.sh first-aid
+check "holds the only class that can learn it" grep -Fq '"Rogue" },' "$lua"
+sed -i '$d' "$R/data/reputations.tsv"
 standing 200 "" "" "Argent Dawn"
 run generate-lua.sh first-aid
 check "stops at a reputation without a standing" says "is not a reputation"

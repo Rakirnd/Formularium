@@ -355,9 +355,6 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Elixir of Minor Fortitude
     -- Reagents: 2 Earthroot, 1 Peacebloom, 1 Empty Vial. Skill thresholds: 80 to 120.
     [2334] = {
-        items = {
-            { 2554, 50 }, -- Deprecated Recipe: Elixir of Fortitude (needs skill 50)
-        },
         sources = {
             { type = "trainer", teachers = 2, price = 250, requires = "Alchemy 50" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
@@ -1075,6 +1072,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 

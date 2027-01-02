@@ -4,7 +4,7 @@ recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	r
 2331	Minor Mana Potion	2621	Recovery Potions	2455	Minor Mana Potion	65	105	785:1,2447:1,3371:1				1 Mageroyal, 1 Peacebloom, 1 Empty Vial
 2332	Minor Rejuvenation Potion	2621	Recovery Potions	2456	Minor Rejuvenation Potion	70	110	785:2,2447:1,3371:1				2 Mageroyal, 1 Peacebloom, 1 Empty Vial
 2333	Elixir of Lesser Agility	2450	Elixirs	3390	Elixir of Lesser Agility	165	205	3355:1,2452:1,3372:1	3396:140	Recipe: Elixir of Lesser Agility		1 Wild Steelbloom, 1 Swiftthistle, 1 Leaded Vial
-2334	Elixir of Minor Fortitude	2450	Elixirs	2458	Elixir of Minor Fortitude	80	120	2449:2,2447:1,3371:1	2554:50	Deprecated Recipe: Elixir of Fortitude	teaching item looks unused	2 Earthroot, 1 Peacebloom, 1 Empty Vial
+2334	Elixir of Minor Fortitude	2450	Elixirs	2458	Elixir of Minor Fortitude	80	120	2449:2,2447:1,3371:1				2 Earthroot, 1 Peacebloom, 1 Empty Vial
 2335	Swiftness Potion	2449	Potions	2459	Swiftness Potion	90	130	2452:1,2450:1,3371:1	2555:60	Recipe: Swiftness Potion		1 Swiftthistle, 1 Briarthorn, 1 Empty Vial
 2365	Draught of Tongues	2651	Draughts	2460		100	140	2449:2,785:2,3371:1	2556:		teaching item looks unused	2 Earthroot, 2 Mageroyal, 1 Empty Vial
 3170	Minor Troll's Blood Elixir	2450	Elixirs	3382	Minor Troll's Blood Elixir	60	100	2447:1,2449:2,3371:1				1 Peacebloom, 2 Earthroot, 1 Empty Vial

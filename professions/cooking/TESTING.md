@@ -19,11 +19,15 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Vendor: Kelsey Yance", and 1 gold 60 silver after the name of the recipe item, the pin leads there.
 - [ ] **CO7. Drop.** Open Peace Tea.
       Expect: "Drop: Frostmane Seer", the pin leads there.
-- [ ] **CO8. Object.** Open Plated Armorfish.
-      Expect: "Found in: Recipe: Raw Plated Armorfish", the pin leads there.
+- [x] **CO8. Object.** (Tested by the user on 2027-01-02.) Open Plated Armorfish.
+      Expect: "Found in: Wagon at Ariden's Camp", the pin leads there, in Deadwind Pass.
 - [ ] **CO9. Many creatures.** Open Prehistoric Pulled Raptor.
       Expect: "Dropped by various creatures: mostly level 59 to 61", without a pin.
 - [ ] **CO10. Source not known.** Open Spinefin Halibut.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
 - [x] **CO11. Event.** (No errors, the user, 2027-01-01.) Open Egg Nog with a Horde character.
       Expect: "Vendor: Penney Copperpinch, Orgrimmar, 2 silver 40 copper, requires Feast of Winter Veil" among the sources, with a pin.
+- [x] **CO12. Thistle Tea.** (Tested by the user on 2027-01-02.) Open Thistle Tea.
+      Expect: one recipe item, with the gray gavel. "Requires:" and "Rogue" below the sources.
+- [x] **CO13. Dragonbreath Chili.** (Tested by the user on 2027-01-02.) Open Dragonbreath Chili.
+      Expect: only "Drop: Searing Hatchling", without vendors and without a price.

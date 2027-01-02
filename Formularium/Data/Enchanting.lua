@@ -197,9 +197,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Enchant Boots - Minor Stamina
     -- Reagents: 4 Strange Dust. Skill thresholds: 150 to 190.
     [7863] = {
-        items = {
-            { 6376, 125 }, -- Formula: Enchant Boots - Minor Stamina (needs skill 125)
-        },
         sources = {
             { type = "trainer", teachers = 2, price = 1400, requires = "Enchanting 125" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
@@ -599,6 +596,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -650,6 +648,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         sources = {
             { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
             { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -913,9 +912,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Enchant Cloak - Minor Protection
     -- Reagents: 2 Strange Dust. Skill thresholds: 110 to 150.
     [7771] = {
-        items = {
-            { 6345, 90 }, -- Formula: Imbue Cloak - Protection (needs skill 90)
-        },
         sources = {
             { type = "trainer", teachers = 1, price = 200, requires = "Enchanting 70" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
@@ -2333,7 +2329,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16252, 300 }, -- Formula: Enchant Weapon - Crusader (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Scarlet Spellbinder", id = 4494, zone = "Western Plaguelands", x = 55.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Spellbinder", id = 4494, zone = "Western Plaguelands", x = 55.0, y = 33.0, faction = "Both" }, -- Confirmed by the user on 2027-01-02; place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 

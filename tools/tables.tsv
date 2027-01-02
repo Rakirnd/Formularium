@@ -6,6 +6,6 @@ SpellEffect	SpellID,Effect,EffectItemType
 TradeSkillCategory	ID,Name_lang
 ItemEffect	ID,SpellID,TriggerType
 ItemXItemEffect	ItemEffectID,ItemID
-ItemSparse	ID,Display_lang,RequiredSkill,RequiredSkillRank,MinFactionID,MinReputation
+ItemSparse	ID,Display_lang,RequiredSkill,RequiredSkillRank,MinFactionID,MinReputation,Flags_0
 UiMap	ID,Name_lang,System
 Faction	ID,Name_lang

@@ -1486,7 +1486,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
             { 221339 }, -- 
         },
         sources = {
-            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Mekgineer Thermaplugg", id = 7800, zone = "Gnomeregan", faction = "Both" }, -- Confirmed by the user, who also saw the schematic on the auction house, 2027-01-02
         },
     },
 

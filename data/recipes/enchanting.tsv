@@ -11,7 +11,7 @@ recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	r
 7745	Enchant 2H Weapon - Minor Impact	2501	Two-Handed Weapon Enchants			130	170	10940:1,10978:1				1 Strange Dust, 1 Small Glimmering Shard
 7748	Enchant Chest - Lesser Stamina	2495	Chest Enchants			105	145	10940:1,10938:1				1 Strange Dust, 1 Lesser Magic Essence
 7766	Enchant Bracer - Minor Spirit	2496	Bracer Enchants			105	145	10938:1	6344:60	Formula: Enchant Bracer - Minor Spirit		1 Lesser Magic Essence
-7771	Enchant Cloak - Minor Protection	2506	Cloak Enchants			110	150	10940:2	6345:90	Formula: Imbue Cloak - Protection		2 Strange Dust
+7771	Enchant Cloak - Minor Protection	2506	Cloak Enchants			110	150	10940:2				2 Strange Dust
 7776	Enchant Chest - Lesser Intellect	2495	Chest Enchants			115	155	10938:2	6346:80	Formula: Enchant Chest - Lesser Intellect		2 Lesser Magic Essence
 7779	Enchant Bracer - Minor Agility	2496	Bracer Enchants			115	155	10940:1,10938:2				1 Strange Dust, 2 Lesser Magic Essence
 7782	Enchant Bracer - Minor Strength	2496	Bracer Enchants			115	155	10940:3	6347:80	Formula: Enchant Bracer - Minor Strength		3 Strange Dust
@@ -22,7 +22,7 @@ recipe_id	name	category_id	category	output_id	output_name	skill_low	skill_high	r
 7857	Enchant Chest - Stamina	2495	Chest Enchants			145	185	10940:2,10998:1				2 Strange Dust, 1 Lesser Astral Essence
 7859	Enchant Bracer - Lesser Spirit	2496	Bracer Enchants			145	185	10998:1	6375:120	Formula: Enchant Bracer - Lesser Spirit		1 Lesser Astral Essence
 7861	Enchant Cloak - Lesser Fire Resistance	2506	Cloak Enchants			150	190	6371:1,10998:1				1 Fire Oil, 1 Lesser Astral Essence
-7863	Enchant Boots - Minor Stamina	2500	Boots Enchants			150	190	10940:4	6376:125	Formula: Enchant Boots - Minor Stamina		4 Strange Dust
+7863	Enchant Boots - Minor Stamina	2500	Boots Enchants			150	190	10940:4				4 Strange Dust
 7867	Enchant Boots - Minor Agility	2500	Boots Enchants			150	190	10940:3,10998:1	6377:125	Formula: Enchant Boots - Minor Agility		3 Strange Dust, 1 Lesser Astral Essence
 13378	Enchant Shield - Minor Stamina	2503	Shield Enchants			130	170	10998:1,10940:1				1 Lesser Astral Essence, 1 Strange Dust
 13380	Enchant 2H Weapon - Lesser Spirit	2501	Two-Handed Weapon Enchants			135	175	10998:1,10940:3	11038:110	Formula: Enchant 2H Weapon - Lesser Spirit		1 Lesser Astral Essence, 3 Strange Dust

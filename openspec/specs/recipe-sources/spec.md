@@ -152,9 +152,13 @@ The 28 recipes from Torch of Light (1306520) to Hyper Deluxe Sniper Rifle Mk XVI
 - **WHEN** Cloak of Earth and Sky is shown
 - **THEN** its sources are a drop in Hyjal Summit and a drop in The Barrow Deeps, each with a pin at the entrance
 
-### Requirement: One Argent Dawn quartermaster per faction
-The recipes of the Argent Dawn quartermasters SHALL name Argent Quartermaster Hasana in Tirisfal Glades for the Horde, and Argent Quartermaster Lightspark in Western Plaguelands for the Alliance. Quartermaster Miranda Breechlock in Eastern Plaguelands serves both and sells the same, but SHALL NOT be listed: one is enough (the user's decision, 2027-01-02).
+### Requirement: Argent Dawn quartermasters
+The recipes of the Argent Dawn SHALL name Argent Quartermaster Hasana in Tirisfal Glades for the Horde, Argent Quartermaster Lightspark in Western Plaguelands for the Alliance, and Quartermaster Miranda Breechlock at Light's Hope Chapel in Eastern Plaguelands for both (the user's decision, 2027-01-02).
 
 #### Scenario: Horde character
 - **WHEN** Enchant Bracer - Healing Power is shown to a Horde character
-- **THEN** its only source is Argent Quartermaster Hasana
+- **THEN** its sources are Argent Quartermaster Hasana and Quartermaster Miranda Breechlock
+
+#### Scenario: Alliance character
+- **WHEN** Enchant Bracer - Healing Power is shown to an Alliance character
+- **THEN** its sources are Argent Quartermaster Lightspark and Quartermaster Miranda Breechlock

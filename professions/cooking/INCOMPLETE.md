@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-124 recipes in the addon, 122 with a source. 204 of 208 sources have not been checked in game.
+124 recipes in the addon, 122 with a source. 197 of 205 sources have not been checked in game.
 
 ## No source (2)
 
@@ -11,12 +11,11 @@ The addon says that the source is unknown.
 - Spinefin Halibut (1247741)
 - Soaring Pamplona (1250143), taught by Recipe: Soaring Pamplona
 
-## Faction assumed (32)
+## Faction assumed (29)
 
 In the addon for both factions, because the real one is not known.
 
 - Barbecued Buzzard Wing (4094): quest Barbecued Buzzard Wings
-- Dragonbreath Chili (15906): drop Searing Hatchling
 - Runn Tum Tuber Surprise (22761): drop Pusillin
 - Peace Tea (1249957): drop Frostmane Seer
 - Royal Tea (1249958): drop Windshear Geomancer
@@ -45,8 +44,6 @@ In the addon for both factions, because the real one is not known.
 - Journeyman Campfire (1283400): drop Lord Serpentis
 - Expert Campfire (1291341): drop Slavecrusher Grox
 - Sweetpaw Jam (1294014): vendor Dala Fairmaw
-- Briny Seafood Stew (1295805): quest A Taste of the Sea
-- Plated Armorfish (1319313): object Recipe: Raw Plated Armorfish
 
 ## Source for one faction only (25)
 

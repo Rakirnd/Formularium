@@ -24,6 +24,10 @@ Each catalogue entry SHALL hold the recipe ID, profession, category, crafted ite
 - **WHEN** Mageweave Bandage (10840) is in the catalogue
 - **THEN** its entry shows 1 Mageweave Cloth (4338) as reagent, and Manual: Mageweave Bandage (16113), requiring skill 210, as teaching item
 
+#### Scenario: Deprecated teaching item
+- **WHEN** the game files mark an item that teaches a recipe as deprecated, as with Recipe: Thistle Tea (7678)
+- **THEN** the entry leaves that item out, and keeps the other one (18160)
+
 #### Scenario: Recipe with no teaching item
 - **WHEN** Heavy Linen Bandage (3276) is in the catalogue
 - **THEN** its entry shows 2 Linen Cloth (2589) as reagents and no teaching item
