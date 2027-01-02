@@ -105,7 +105,6 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         { 5174, 11017, 8736, 249235 }, -- 3
         { 8736, 249235 }, -- 4
         { 7944, 7406, 8738 }, -- 5
-        { 249235 }, -- 6
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -239,7 +238,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Handful of Copper Bolts, 1 Copper Tube. Skill thresholds: 20 to 20.
     [1230656] = {
         sources = {
-            { type = "trainer", teachers = 6, price = 100, requires = "Engineering 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Engineering 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -808,7 +807,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Itching for a Fixing", id = 91564, zone = "Mount Hyjal", x = 15.6, y = 50.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -1759,7 +1758,7 @@ ns.DataLoaders[202] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bauxite, 1 Bolt of Linen Cloth. Skill thresholds: 130 to 155.
     [1249634] = {
         sources = {
-            { type = "trainer", teachers = 6, price = 500, requires = "Engineering 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 3, price = 500, requires = "Engineering 120" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

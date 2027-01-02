@@ -2320,7 +2320,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Leather for Inclement Weather", id = 90854, zone = "Mount Hyjal", x = 13.9, y = 54.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -4872,7 +4872,7 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         },
         sources = {
             { type = "quest", name = "Leather for Inclement Weather", id = 90854, zone = "Mount Hyjal", x = 13.9, y = 54.8, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 

@@ -40,6 +40,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         ["Undercity"] = 1458,
         ["Western Plaguelands"] = 1422,
         ["Wetlands"] = 1437,
+        ["Zephras Isle"] = 2521,
     },
 
     -- Entrance of each dungeon with a source or trainer: { map ID, x, y }
@@ -64,12 +65,14 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         [5939] = { "Vira Younghoof", "Horde", "Mulgore", 46.0, 64.0 },
         [5943] = { "Rawrk", "Horde", "Durotar", 54.2, 42.0 },
         [6094] = { "Byancie", "Alliance", "Teldrassil", 55.3, 56.8 },
+        [251977] = { "Angelique Butler", "Both", "Alterac Mountains", 17.2, 61.1 },
+        [257007] = { "Melasa Fairmend", "Both", "Zephras Isle", 63.2, 72.6 },
+        [257018] = { "Naleeia Tattermend", "Both", "Zephras Isle", 43.1, 46.3 },
     },
 
     -- Groups of trainers who teach the same recipes
     teachers = {
-        { 2327, 2798, 3373, 4211, 4591, 5150, 2326, 2329, 3181, 5759, 5939, 5943, 6094 }, -- 1
-        { 5759 }, -- 2
+        { 2327, 2798, 3373, 4211, 4591, 5150, 2326, 2329, 3181, 5759, 5939, 5943, 6094, 251977, 257007, 257018 }, -- 1
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -197,7 +200,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Linen Bandage, 1 Refreshing Spring Water. Skill thresholds: 20 to 20.
     [1230117] = {
         sources = {
-            { type = "trainer", teachers = 2, price = 100, requires = "First Aid 20" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "First Aid 20" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -237,7 +240,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Spider Ichor, 1 Mild Spices, 1 Bottle of Dalaran Noir. Skill thresholds: 90 to 160.
     [1259342] = {
         sources = {
-            { type = "trainer", teachers = 2, price = 250, requires = "First Aid 90" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 250, requires = "First Aid 90" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -245,7 +248,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Wool Cloth, 2 Fine Thread. Skill thresholds: 120 to 190.
     [1259347] = {
         sources = {
-            { type = "trainer", teachers = 2, price = 1200, requires = "First Aid 120" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 1200, requires = "First Aid 120" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -267,7 +270,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255724, 140 }, -- Manual: Clever Poultice (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Defias Enchanter", id = 910, zone = "Duskwood", x = 25.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Defias Enchanter", id = 910, zone = "Duskwood", x = 25.0, y = 73.0, faction = "Both" }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -278,7 +281,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255726, 200 }, -- Manual: Leather Tourniquet (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Shadowforge Tunneler", id = 2739, zone = "Badlands", x = 53.3, y = 32.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Shadowforge Tunneler", id = 2739, zone = "Badlands", x = 53.3, y = 32.6, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -289,7 +292,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255727, 210 }, -- Manual: Superior Poultice (needs skill 210)
         },
         sources = {
-            { type = "drop", name = "Syndicate Sentry", id = 2243, zone = "Alterac Mountains", x = 55.0, y = 29.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Syndicate Sentry", id = 2243, zone = "Alterac Mountains", x = 55.0, y = 29.0, faction = "Both" }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -300,7 +303,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255728, 215 }, -- Manual: Potent Anti-Venom (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Lost One Muckdweller", id = 760, zone = "Swamp of Sorrows", x = 63.9, y = 25.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "drop", name = "Lost One Muckdweller", id = 760, zone = "Swamp of Sorrows", x = 63.9, y = 25.9, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -311,7 +314,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255730, 265 }, -- Manual: Surgical Tourniquet (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Scarlet Trainee", id = 6575, zone = "Scarlet Monastery", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Trainee", id = 6575, zone = "Scarlet Monastery", faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -354,7 +357,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Empty Vial, 2 Mild Spices, 1 Briarthorn. Skill thresholds: 85 to 125.
     [1244432] = {
         sources = {
-            { type = "trainer", teachers = 2, price = 150, requires = "First Aid 55" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 150, requires = "First Aid 55" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -362,7 +365,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Leaded Vial, 1 Hot Spices, 1 Bruiseweed. Skill thresholds: 135 to 175.
     [1244433] = {
         sources = {
-            { type = "trainer", teachers = 2, price = 800, requires = "First Aid 110" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 800, requires = "First Aid 110" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -373,7 +376,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255723, 155 }, -- Manual: Greater Healing Potion (needs skill 155)
         },
         sources = {
-            { type = "drop", name = "Syndicate Mercenary", id = 2589, zone = "Arathi Highlands", x = 32.1, y = 27.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "drop", name = "Syndicate Mercenary", id = 2589, zone = "Arathi Highlands", x = 32.1, y = 27.6, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -384,7 +387,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255725, 215 }, -- Manual: Superior Healing Potion (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Gordunni Shaman", id = 5236, zone = "Feralas", x = 59.6, y = 68.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Gordunni Shaman", id = 5236, zone = "Feralas", x = 59.6, y = 68.7, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -395,8 +398,8 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255729, 275 }, -- Manual: Major Healing Potion (needs skill 275)
         },
         sources = {
-            { type = "quest", name = "A Rest Without Pain", id = 96622, zone = "Mount Hyjal", x = 13.0, y = 52.9, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 80000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "quest", name = "A Rest Without Pain", id = 96622, zone = "Mount Hyjal", x = 13.0, y = 52.9, faction = "Horde" }, -- Confirmed by the user, also that it is for the Horde only. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 80000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 } } end

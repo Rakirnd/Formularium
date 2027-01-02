@@ -8,7 +8,7 @@ cooking	150	3412	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepte
 cooking	225	19886	vendor	Shandrina	3955	Ashenvale	49.5	67.1	Alliance	10000	125		16072	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 cooking	225	19886	vendor	Wulan	12033	Desolace	26.2	69.7	Horde	10000	125		16072	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 cooking	300	18261	quest	Clamlette Surprise	6610	Tanaris	52.6	28.1	Both		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
-fishing	150	7734	trainer						Both	500	50			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+fishing	150	7734	trainer						Both	500	50	10		Level, skill and price confirmed by the user with a screenshot of the trainer (4 silver 50 copper with the 10% discount of Honored)	1.60.1.71619	2027-01-02
 fishing	225	19889	vendor	Old Man Heming	2626	Stranglethorn Vale	27.5	77.1	Both	10000	125	20	16083	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 fishing	300	18249	quest	Nat Pagle, Angler Extreme	6607	Dustwallow Marsh	58.6	60.0	Both		225	35		Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked	1.60.1.71619	2026-12-31
 alchemy	150	2280	trainer						Both	500	50	10		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31

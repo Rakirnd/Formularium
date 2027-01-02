@@ -79,9 +79,9 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
     ranks = {
         [150] = {
-            spell = 7734, skill = 50,
+            spell = 7734, skill = 50, level = 10,
             sources = {
-                { type = "trainer", teachers = 1, price = 500 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "trainer", teachers = 1, price = 500 }, -- Level, skill and price confirmed by the user with a screenshot of the trainer (4 silver 50 copper with the 10% discount of Honored), 2027-01-02
             },
         },
         [225] = {
@@ -106,7 +106,7 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Raw Brilliant Smallfish, 1 Empty Vial. Skill thresholds: 20 to 20.
     [1229745] = {
         sources = {
-            { type = "trainer", name = "Lumak", id = 3332, zone = "Orgrimmar", x = 69.7, y = 29.2, faction = "Horde", price = 90, requires = "Fishing 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", teachers = 1, price = 100, requires = "Fishing 20" }, -- According to the user: every Fishing trainer teaches it, for 1 silver. Skill from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 

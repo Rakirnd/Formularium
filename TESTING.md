@@ -171,7 +171,7 @@ Memory and CPU, with the two lines from C:
       Expect: the nearest trainer in white with the zone on one line, the others in gray, and the pin leads to the first.
 - [ ] **H7. Memory and CPU.** Open and close the window a few times.
       Expect: memory as before, and CPU about 0 when the window is closed.
-- [ ] **H8. Same first line.** (Tested by the user on 2027-01-02, except the zone.) Hover over the pins of Hot Smoked Bass (one vendor), Savory Deviate Delight (a zone) and a boss in a dungeon.
+- [x] **H8. Same first line.** (Tested by the user on 2027-01-02.) Hover over the pins of Hot Smoked Bass (one vendor), Savory Deviate Delight (a zone) and a boss in a dungeon.
       Expect: the first line of each is "Show on map" in gold, also for trainers and several vendors. No tooltip shows coordinates.
 - [x] **H9. Teachers of a specialization.** (Tested by the user on 2027-01-02.) Open The Big One (Engineering) and hover over the pin, then click it.
       Expect: one line, "Trainer". The tooltip names Nixx Sprocketspring, Tanaris and Vazario Linkgrease, The Barrens, nearest first, and the pin leads to the first.

@@ -94,7 +94,7 @@ ns.DataLoaders[393] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Light Leather, 2 Simple Wood. Skill thresholds: 20 to 20.
     [1229517] = {
         sources = {
-            { type = "trainer", name = "Killian Hagey", id = 7087, zone = "Undercity", x = 70.3, y = 59.4, faction = "Horde", price = 100, requires = "Skinning 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", teachers = 1, price = 100, requires = "Skinning 20" }, -- According to the user: every Skinning trainer teaches it. Price and skill from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 

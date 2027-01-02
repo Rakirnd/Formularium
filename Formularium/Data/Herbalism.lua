@@ -103,7 +103,7 @@ ns.DataLoaders[182] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Peacebloom, 1 Silverleaf. Skill thresholds: 20 to 20.
     [1229705] = {
         sources = {
-            { type = "trainer", name = "Martha Alliestar", id = 4614, zone = "Undercity", x = 54.1, y = 49.7, faction = "Horde", price = 100, requires = "Herbalism 20" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", teachers = 1, price = 100, requires = "Herbalism 20" }, -- According to the user: every Herbalism trainer teaches it. Price and skill from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 

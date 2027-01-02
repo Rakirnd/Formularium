@@ -1,5 +1,5 @@
 recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
-1229517	trainer	Killian Hagey	7087	Undercity	70.3	59.4	Horde	100	Skinning 20	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+1229517	trainer						Both	100	Skinning 20	According to the user: every Skinning trainer teaches it. Price and skill from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
 1262982	drop	Houndmaster Loksey	3974	Scarlet Monastery			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1262982	drop	The Beast	10430	Blackrock Spire			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1262985	drop	Lady Anacondra	3671	Wailing Caverns			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31

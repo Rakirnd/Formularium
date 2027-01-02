@@ -23,17 +23,17 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1244431	trainer						Both	100	First Aid 1	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1244432	trainer						Both	150	First Aid 55	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1244433	trainer						Both	800	First Aid 110	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
-1244434	drop	Syndicate Mercenary	2589	Arathi Highlands	32.1	27.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
-1244435	drop	Gordunni Shaman	5236	Feralas	59.6	68.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1244436	quest	A Rest Without Pain	96622	Mount Hyjal	13.0	52.9	Horde			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
-1244436	vendor	Pexmit	266901	Mount Hyjal	58.8	41.8	Both	80000		Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-1259341	drop	Lost One Muckdweller	760	Swamp of Sorrows	63.9	25.9	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
+1244434	drop	Syndicate Mercenary	2589	Arathi Highlands	32.1	27.6	Both			Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d	1.60.1.71619	2027-01-02
+1244435	drop	Gordunni Shaman	5236	Feralas	59.6	68.7	Both			Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
+1244436	quest	A Rest Without Pain	96622	Mount Hyjal	13.0	52.9	Horde			Confirmed by the user, also that it is for the Horde only. Place from Danpiel's Forever Data, commit 690479d	1.60.1.71619	2027-01-02
+1244436	vendor	Pexmit	266901	Mount Hyjal	58.8	41.8	Both	80000		Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d	1.60.1.71619	2027-01-02
+1259341	drop	Lost One Muckdweller	760	Swamp of Sorrows	63.9	25.9	Both			Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d	1.60.1.71619	2027-01-02
 1259342	trainer						Both	250	First Aid 90	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
-1259343	drop	Defias Enchanter	910	Duskwood	25.0	73.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1259344	drop	Syndicate Sentry	2243	Alterac Mountains	55.0	29.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1259343	drop	Defias Enchanter	910	Duskwood	25.0	73.0	Both			Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
+1259344	drop	Syndicate Sentry	2243	Alterac Mountains	55.0	29.0	Both			Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
 1259345	quest	Transmuted Tincture	86812	Azshara	41.6	19.6	Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1259347	trainer						Both	1200	First Aid 120	Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
-1259348	drop	Shadowforge Tunneler	2739	Badlands	53.3	32.6	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
-1259349	drop	Scarlet Trainee	6575	Scarlet Monastery			Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
+1259348	drop	Shadowforge Tunneler	2739	Badlands	53.3	32.6	Both			Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
+1259349	drop	Scarlet Trainee	6575	Scarlet Monastery			Both			Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
 1262996	drop	Commander Springvale	4278	Shadowfang Keep			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30
 1263001	drop	Doctor Theolen Krastinov	11261	Scholomance			Both			Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game	1.60.1.71619	2026-12-30

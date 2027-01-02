@@ -102,8 +102,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         { 1317, 3011, 3345, 4213, 4616, 5157, 11065, 11066, 11067, 11068, 11070, 11071, 3606, 5695, 7949, 11072, 11073, 11074 }, -- 1
         { 1317, 3011, 3345, 4213, 4616, 5157, 7949, 11072, 11073, 11074 }, -- 2
         { 11072, 11073, 11074 }, -- 3
-        { 11066 }, -- 4
-        { 11073 }, -- 5
+        { 11073 }, -- 4
     },
 
     -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it
@@ -123,7 +122,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         [300] = {
             spell = 13921, skill = 200, level = 35,
             sources = {
-                { type = "trainer", teachers = 5, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "trainer", teachers = 4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             },
         },
     },
@@ -694,7 +693,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood, 1 Strange Dust. Skill thresholds: 20 to 20.
     [1230643] = {
         sources = {
-            { type = "trainer", teachers = 4, price = 100, requires = "Enchanting 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "trainer", teachers = 1, price = 100, requires = "Enchanting 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

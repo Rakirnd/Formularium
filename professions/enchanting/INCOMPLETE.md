@@ -89,12 +89,11 @@ In the addon for both factions, because the real one is not known.
 - Arcane Forge (1263082): drop Nanaya
 - Enchant Gloves - Lotus Claw (1294054): vendor Dala Fairmaw
 
-## Source for one faction only (2)
+## Source for one faction only (1)
 
 May be right, or the other faction's source is missing.
 
 - Enchant Chest - Lesser Intellect (7776): Horde only
-- Enchanted Lute (1230643): trainers known for Horde only
 
 ## Missing details (2)
 

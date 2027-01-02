@@ -16,6 +16,33 @@
 - Dragonbreath Chili drops only from the Searing Hatchling in Dustwallow Marsh. Vendors do not sell it in WoW Forever.
 - Plated Armorfish says where its recipe lies: in the wagon at Ariden's Camp in Deadwind Pass.
 
+### Enchanting
+
+- Enchanted Lute is taught by every Enchanting trainer, for both factions. Before, only Jhag in Orgrimmar was listed.
+
+### Engineering
+
+- Reagent Bot is taught by every Engineering trainer, except the Goblin and Gnomish masters. Before, only Kaylaena Springwhisper in Mount Hyjal was listed.
+- Sandpaper is also taught by Springspindle Fizzlegear in Ironforge, Roxxik in Orgrimmar and Buzzek Bracketswing in Tanaris.
+
+### First Aid
+
+- First Aid Kit, Lesser Healing Potion, Healing Potion, Simple Poultice and Woolen Tourniquet are taught by every First Aid trainer. Before, only Nurse Neela in Tirisfal Glades was listed, so the Alliance had no trainer for them.
+- New trainers who serve both factions: Angelique Butler in Alterac Mountains, and Melasa Fairmend and Naleeia Tattermend on Zephras Isle. They teach the same as the other First Aid trainers.
+
+### Fishing
+
+- Fish Bowl is taught by every Fishing trainer, for both factions, and costs 1 silver. Before, only Lumak in Orgrimmar was listed, with 90 copper.
+- Journeyman Fishing shows that it requires level 10.
+
+### Herbalism
+
+- Incense Candle is taught by every Herbalism trainer, for both factions. Before, only Martha Alliestar in Undercity was listed.
+
+### Skinning
+
+- Camp Chair is taught by every Skinning trainer, for both factions. Before, only Killian Hagey in Undercity was listed.
+
 ## 1.4.0 (2027-01-02)
 
 ### All professions
