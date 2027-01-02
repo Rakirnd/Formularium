@@ -4,6 +4,7 @@
 -- [recipe ID] = {
 --     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
+--     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
@@ -1070,10 +1071,10 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 13482, 275 }, -- Recipe: Transmute Air to Fire (needs skill 275)
         },
+        reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 15000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 15000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 15000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 
@@ -1094,8 +1095,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 13484, 275 }, -- Recipe: Transmute Earth to Water (needs skill 275)
         },
+        reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 15000, requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1173,8 +1175,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 13517, 275 }, -- Recipe: Alchemist's Stone (needs skill 275)
         },
+        reputations = { "Barkskin Burrow - Exalted" },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439, requires = "Barkskin Burrow - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1393,10 +1396,11 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 250979, 185 }, -- Recipe: Greater Spellblasting Potion (needs skill 185)
         },
+        reputations = { "Magram Clan Centaur - Honored (Gorhak)", "Gelkis Clan Centaur - Exalted (Molkar)" },
         sources = {
             { type = "quest", name = "A New Need for Shadow Protection", id = 92754, zone = "Desolace", x = 70.5, y = 70.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432, requires = "Magram Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432, requires = "Gelkis Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1419,10 +1423,11 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         items = {
             { 250985, 190 }, -- Recipe: Greater Frenzy Potion (needs skill 190)
         },
+        reputations = { "Magram Clan Centaur - Honored (Gorhak)", "Gelkis Clan Centaur - Exalted (Molkar)" },
         sources = {
             { type = "quest", name = "A New Need for Shadow Protection", id = 92754, zone = "Desolace", x = 70.5, y = 70.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432, requires = "Magram Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432, requires = "Gelkis Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 

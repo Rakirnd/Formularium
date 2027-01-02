@@ -18,11 +18,11 @@ Patterns that Mishta and Kania sell in Silithus SHALL be shown with the reputati
 
 #### Scenario: Cenarion Herb Bag
 - **WHEN** the player opens Cenarion Herb Bag
-- **THEN** the source names Mishta and Cenarion Circle - Friendly
+- **THEN** the source names Mishta, and "Cenarion Circle - Friendly" is shown under "Requires:"
 
 #### Scenario: No reputation needed
 - **WHEN** the player opens Enchanted Runecloth Bag
-- **THEN** the source names Kania and no reputation
+- **THEN** the source names Kania, and no reputation is shown
 
 ### Requirement: Recipes of Molten Core
 Recipes that need Fiery Core or Lava Core SHALL be hidden until Molten Core opens, such as Flarecore Robe.

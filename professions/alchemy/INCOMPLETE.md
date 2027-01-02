@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: solve an entry with `/add-source` or `review-recipe.sh`, then run the script again.
 
-171 recipes in the addon, 171 with a source. 246 of 260 sources have not been checked in game.
+171 recipes in the addon, 171 with a source. 245 of 259 sources have not been checked in game.
 
 ## Not confirmed to exist (2)
 

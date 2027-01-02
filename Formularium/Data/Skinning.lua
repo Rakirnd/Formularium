@@ -4,6 +4,7 @@
 -- [recipe ID] = {
 --     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
+--     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it

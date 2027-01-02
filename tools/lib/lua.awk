@@ -1,5 +1,6 @@
 # Writes one profession as Lua that both the game and people can read. Use after status.awk.
 # Comments hold what the game can supply itself (names, reagents). They cost no memory in game.
+BEGIN { STANDING = " - (Friendly|Honored|Revered|Exalted)$" }
 role == "map" { map_id[$1] = $2; map_count[$1]++; next }
 role == "entrance" { entrance[$1] = $2 "\t" $3 "\t" $4; next }
 # The trainers of this profession: name, zone, x, y, faction
@@ -28,6 +29,14 @@ role == "cost" {
     if ($1 == slug) {
         if (NF != 11 || $5 !~ /^(currency|item)$/ || $6 !~ /^[0-9]+$/ || $8 !~ /^[1-9][0-9]*$/) { print "ERROR: " FILENAME " line " FNR " is not a price in a currency or in items" > "/dev/stderr"; failed = 1; exit 1 }
         cost[$2, $3] = number("price", $8) number($5 == "item" ? "priceItem" : "currency", $6)
+    }
+    next
+}
+# The reputation that a recipe asks for, or only the one that a vendor asks for
+role == "reputation" {
+    if ($1 == slug) {
+        if (NF != 8 || $5 !~ STANDING || ($3 == "") != ($4 == "")) { print "ERROR: " FILENAME " line " FNR " is not a reputation" > "/dev/stderr"; failed = 1; exit 1 }
+        reputations[$2] = reputations[$2] ", " quote($5 ($4 != "" ? " (" $4 ")" : ""))
     }
     next
 }
@@ -168,6 +177,7 @@ function write_sources(id,    i, f, group_id, faction) {
     print "        sources = {"
     for (i = 1; i <= source_count[id]; i++) {
         split(source[id][i], f, "\t")
+        if (f[10] ~ STANDING) fail("recipe " id ": a reputation belongs in data/reputations.tsv, not in a source")
         # Trainers have their own faction, so that the source needs none
         group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
         faction = group_id != "" && f[8] == "Both" ? "" : f[8]
@@ -214,6 +224,7 @@ END {
     print "-- [recipe ID] = {"
     print "--     faction = the only faction that can learn it. Left out if both can."
     print "--     items   = items that teach the recipe: { item ID, skill needed }"
+    print "--     reputations = needed to get it. With a vendor in brackets if only that one asks for it."
     print "--     sources = where to get it. Prices are in copper."
     print "--               teachers = the group of trainers who teach it"
     print "--               minLevel, maxLevel = of the middle half of the creatures that drop it"
@@ -274,6 +285,7 @@ END {
         print "    [" id "] = {"
         if (id in only) print "        faction = " quote(only[id]) ","
         write_items(id)
+        if (id in reputations) print "        reputations = { " substr(reputations[id], 3) " },"
         write_sources(id)
         print "    },"
     }

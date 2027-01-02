@@ -16,22 +16,22 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **LW5. Trainer.** Open Heavy Armor Kit.
       Expect: "Trainer: 7 silver 50 copper, requires Leatherworking 125", the pin leads to the nearest trainer who teaches it.
 - [ ] **LW6. Vendor.** Open Grimstitch Pants.
-      Expect: "Vendor: Aisarra Nightmeadow, Mount Hyjal", the pin leads there.
+      Expect: "Vendor: Aisarra Nightmeadow", the pin leads there.
 - [ ] **LW7. Quest.** Open Moonglow Vest.
-      Expect: "Quest: Moonglow Vest, Darnassus" (Alliance only), the pin leads there.
+      Expect: "Quest: Moonglow Vest" (Alliance only), the pin leads there.
 - [ ] **LW8. Drop.** Open Nightscape Cloak.
-      Expect: "Drop: Bristleback Nomad, Shen'dralas", the pin leads there.
+      Expect: "Drop: Bristleback Nomad", the pin leads there.
 - [ ] **LW9. Object.** Open Dark Leather Shoulders.
-      Expect: "Found in: Large Iron Bound Chest, Shadowfang Keep" and "Found in: Large Solid Chest, Scarlet Monastery", each pin leads to the entrance.
+      Expect: "Found in: Large Iron Bound Chest" and "Found in: Large Solid Chest", each pin leads to the entrance.
 - [ ] **LW10. Many creatures.** Open Mender's Mail Boots.
       Expect: "Dropped by various creatures: mostly level 40 to 45", without a pin.
 - [ ] **LW11. Hidden.** Search for "onyxia scale breastplate".
       Expect: nothing under Unlearned.
 - [ ] **LW12. Event.** Open Winter Boots with a Horde character.
-      Expect: "Vendor: Penney Copperpinch, Orgrimmar, 50 silver, requires Feast of Winter Veil" among the sources, with a pin.
+      Expect: "Vendor: Penney Copperpinch, requires Feast of Winter Veil", and 50 silver after the name of the recipe item, among the sources, with a pin.
 - [ ] **LW13. Legendary questline.** Open Drums of Glory.
       Expect: "Quest: Letter of Recommendation: Leatherworking, requires the legendary questline", without a pin.
 - [ ] **LW14. Quest in a dungeon.** Open Gordok Ogre Suit and click its pin.
-      Expect: "Quest: The Gordok Ogre Suit, Dire Maul (North)", the pin leads to the entrance.
+      Expect: "Quest: The Gordok Ogre Suit", the pin leads to the entrance.
 - [ ] **LW15. Hidden until Blackwing Lair opens.** Search for "onyxia scale cloak".
       Expect: nothing under Unlearned.

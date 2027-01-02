@@ -18,7 +18,7 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **BS6 (was E9). Open raids.** Open Elemental Sharpening Stone.
       Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps". The pins go to the entrances, in Mount Hyjal and Winterspring.
 - [ ] **BS7 (was F9). Reputation.** Open Dawnbringer Shoulders.
-      Expect: at the end of the source, "requires Argent Dawn - Revered".
+      Expect: under "Requires:", "Argent Dawn - Revered".
 - [ ] **BS8. The list.** Open Blacksmithing with a character that lacks some of its recipes.
       Expect: Unlearned at the bottom of the list, sorted into categories. A learned recipe is not in it.
 - [ ] **BS9. Learned automatically.** Look for Rough Copper Vest.
@@ -26,9 +26,9 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **BS10. Trainer.** Open Heavy Mithril Breastplate.
       Expect: "Trainer: 1 gold 50 silver, requires Blacksmithing 205", the pin leads to the nearest trainer who teaches it.
 - [ ] **BS11. Vendor.** Open Goregasher Stompers.
-      Expect: "Vendor: Vargus, Silithus, 7 gold 50 silver, requires Cenarion Circle - Honored", the pin leads there.
+      Expect: "Vendor: Vargus", and 7 gold 50 silver after the name of the recipe item, and "Cenarion Circle - Honored" under "Requires:", the pin leads there.
 - [ ] **BS12. Quest.** Open Barbaric Iron Shoulders.
-      Expect: "Quest: On Iron Pauldrons, Orgrimmar" (Horde only), the pin leads there.
+      Expect: "Quest: On Iron Pauldrons" (Horde only), the pin leads there.
 - [ ] **BS13. Source not known.** Open Champion's Legplates.
       Expect: the recipe and its materials as usual, and the source is shown as unknown.
 - [ ] **BS14. Made by another profession.** Open Inlaid Mithril Cylinder.

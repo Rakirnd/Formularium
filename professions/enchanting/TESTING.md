@@ -24,7 +24,7 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **EN9 (was E9). Open raids.** Open Enchant Weapon - Spell Power.
       Expect: "Drop: Hyjal Summit" and "Drop: The Barrow Deeps". The pins go to the entrances, in Mount Hyjal and Winterspring.
 - [ ] **EN10 (was F9). Reputation.** Open Enchant Cloak - Greater Fire Resistance.
-      Expect: at the end of the source, "requires Cenarion Circle - Friendly".
+      Expect: under "Requires:", "Cenarion Circle - Friendly".
 - [ ] **EN11. The list.** Open Enchanting with a character that lacks some of its recipes.
       Expect: Unlearned at the bottom of the list, sorted into categories. A learned recipe is not in it.
 - [ ] **EN12. Learned automatically.** Look for Enchant Bracer - Minor Deflect.
@@ -32,14 +32,20 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **EN13. Trainer.** Open Enchant Chest - Superior Stamina.
       Expect: "Trainer: 48 silver, requires Enchanting 220", the pin leads to the nearest trainer who teaches it.
 - [ ] **EN14. Vendor.** Open Enchant Weapon - Agility.
-      Expect: "Vendor: Meilosh, Felwood, 3 gold, requires Timbermaw Hold - Honored", the pin leads there.
+      Expect: "Vendor: Meilosh", and 3 gold after the name of the recipe item, and "Timbermaw Hold - Honored" under "Requires:", the pin leads there.
 - [ ] **EN15. Quest.** Open Enchant Shield - Critical Strike.
-      Expect: "Quest: Dust to Dust, Mount Hyjal", the pin leads there.
+      Expect: "Quest: Dust to Dust", the pin leads there.
 - [ ] **EN16. Object.** Open Enchant Bracer - Lesser Spirit.
-      Expect: "Found in: Solid Chest, Redridge Mountains", the pin leads there.
+      Expect: "Found in: Solid Chest", the pin leads there.
 - [ ] **EN17. Many creatures.** Open Enchant Cloak - Lesser Shadow Resistance.
       Expect: "Dropped by various creatures: mostly level 25 to 30", without a pin.
 - [ ] **EN18. Legendary questline.** Open Wisplight Lantern.
       Expect: "Quest: Letter of Recommendation: Enchanting, requires the legendary questline", without a pin.
 - [ ] **EN19. Hidden until Molten Core opens.** Search for "mighty spirit".
       Expect: Enchant Weapon - Mighty Spirit is not found.
+- [x] **EN20. Crusader.** (Tested by the user on 2027-01-02, no errors.) Open Enchant Weapon - Crusader.
+      Expect: "Drop: Scarlet Spellbinder, Western Plaguelands" with a pin, and no Scarlet Archmage.
+- [x] **EN21. Major Stamina.** (Tested by the user on 2027-01-02, no errors.) Open Enchant Chest - Major Stamina.
+      Expect: "Drop: Blackrock Sorcerer, Burning Steppes" with a pin, and no vendor.
+- [x] **EN22. Greater Stats.** (Tested by the user on 2027-01-02, no errors.) Open Enchant Chest - Greater Stats.
+      Expect: "Drop: Various endgame dungeons", without a pin.

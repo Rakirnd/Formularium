@@ -39,27 +39,42 @@ The field SHALL say "Unknown" when no source is recorded, and SHALL leave out de
 - **WHEN** a recipe has a teaching item and no recorded source
 - **THEN** the field names that item and its required skill, and says that where to get it is unknown
 
+### Requirement: Price next to the teaching item
+When one item teaches the recipe and every vendor the player can use asks for the same price, the price SHALL be shown once, after the name and skill of that item, and not at the vendors. When prices differ or one is unknown, or when several items teach the recipe, each price SHALL stay with its vendor. Prices of trainers and ranks SHALL stay with their source.
+
+#### Scenario: One vendor
+- **WHEN** Elixir of Nature Power is shown
+- **THEN** the field shows "Recipe: Elixir of Nature Power (285), 180" and the icon of Merchant's Favor, and the vendor is shown without a price
+
+#### Scenario: Different prices
+- **WHEN** Greater Frenzy Potion is shown
+- **THEN** Gorhak shows 15 and Molkar 60, each with the icon of the Carved Centaur Totem, and nothing is added to the name of the recipe item
+
 ### Requirement: Price in another currency
-When a vendor wants a currency or items instead of money, the source SHALL show the amount with the icon and the name of what is wanted. If the game does not know it, the price SHALL be left out.
+When a vendor wants a currency or items instead of money, the amount SHALL be shown with the icon of what is wanted, without its name. When the mouse is over the amount or the icon, a tooltip SHALL show the name in the color of its quality. The tooltip that lists all sources SHALL add the name. If the game does not know it, the price SHALL be left out.
 
 #### Scenario: Malleable Essence of Nature
-- **WHEN** Justice Leggings is shown
-- **THEN** the source of Aisarra Nightmeadow shows a price of 8 Malleable Essence of Nature
+- **WHEN** Justice Leggings is shown, and the mouse is over its price
+- **THEN** the price is 8 with an icon next to the plans, and the tooltip shows "Malleable Essence of Nature" in the color of its quality
 
 #### Scenario: Merchant's Favor
 - **WHEN** Elixir of Lesser Spirit is shown to a Horde character
-- **THEN** the source of Apothecary Durelle shows a price of 45 Merchant's Favor
+- **THEN** the price next to the recipe item is 45 with the icon of Merchant's Favor
 
 ### Requirement: Required reputation
-When the item that a source gives asks for a reputation, the source SHALL name the faction and the standing, also for drops.
+The reputations that a recipe needs SHALL be shown in a section "Requires:" below the "Source:" section and in the same style, one per line as "<faction> - <standing>". The sources SHALL NOT repeat them. When vendors ask for different reputations, each SHALL have its own line, with the vendor in brackets. Without a required reputation, there SHALL be no such section.
 
-#### Scenario: Vendor of a faction
-- **WHEN** Enchant Cloak - Greater Fire Resistance is shown, sold by Kania
-- **THEN** the source ends with "requires Cenarion Circle - Friendly"
+#### Scenario: One reputation for all vendors
+- **WHEN** Enchant Bracer - Healing Power is shown
+- **THEN** the section "Requires:" holds one line, "Argent Dawn - Revered", and no source names a reputation
 
-#### Scenario: Several teaching items
-- **WHEN** a source could give different items, and only some of them ask for a reputation
-- **THEN** no reputation is shown for that source
+#### Scenario: Vendors with different reputations
+- **WHEN** Enchant Bracer - Lesser Healing Power is shown
+- **THEN** the section holds "Magram Clan Centaur - Exalted (Gorhak)" and "Gelkis Clan Centaur - Honored (Molkar)"
+
+#### Scenario: No reputation needed
+- **WHEN** Enchant Chest - Major Stamina is shown after a recipe that needs a reputation
+- **THEN** there is no section "Requires:"
 
 ### Requirement: Required event
 When a source is only there during an event, it SHALL name the event as the game does, like a required reputation. When nothing but the event is known, the source SHALL start with "Requires".
@@ -111,6 +126,17 @@ Each shown source with coordinates, with a known trainer for the player's factio
 #### Scenario: Trainers of the other faction only
 - **WHEN** all recorded trainers of a recipe belong to the other faction
 - **THEN** the source is shown without an icon
+
+### Requirement: Place in the tooltip of the pin
+A source with a name and a pin SHALL leave out its zone and coordinates, to save room. The tooltip of the pin SHALL show them instead: the zone and the coordinates, or for a dungeon its name and the zone and coordinates of its entrance. A source without a name or without a pin SHALL keep its zone in the text. The tooltip that lists all sources SHALL show their places.
+
+#### Scenario: Vendor with a pin
+- **WHEN** Enchant Bracer - Healing Power is shown to a Horde character
+- **THEN** the source reads "Vendor: Argent Quartermaster Hasana", and the tooltip of its pin shows "Tirisfal Glades" and "83.2, 68.2"
+
+#### Scenario: Drop that only names a dungeon
+- **WHEN** Cloak of Earth and Sky is shown
+- **THEN** the sources still read "Drop: Hyjal Summit" and "Drop: The Barrow Deeps"
 
 ### Requirement: Order of sources
 The field SHALL list trainers first, then vendors, then quests, then all other sources. Within each of these, sources with coordinates or known trainers SHALL come first, then zone drops and those in dungeons with a known entrance, then the rest.

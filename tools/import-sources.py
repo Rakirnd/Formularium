@@ -135,8 +135,6 @@ class Dataset:
         self.recipes = {str(recipe["spell"]): recipe for recipe in (found[0]["recipes"] if found else [])}
         self.origin = f"{DATASET}, commit {commit[:7]}, {REVIEWED}"
         self.zones = read_table(build, "UiMap")
-        self.items = read_table(build, "ItemSparse")
-        self.factions = read_table(build, "Faction")
 
     def place(self, npc):
         if npc.get("instance"):
@@ -147,9 +145,6 @@ class Dataset:
         if str(zone) not in self.zones:
             stop(f"map {zone} is not in the game table UiMap")
         return {"zone": self.zones[str(zone)]["Name_lang"], "x": f"{x * 100:.1f}", "y": f"{y * 100:.1f}"}
-
-    def reputation(self, item):
-        return reputation(self.items.get(item, {}), self.factions)
 
     def sources(self, recipe, profession):
         """Every source the dataset has for a recipe."""
@@ -172,7 +167,6 @@ class Dataset:
                           "name": npc.get("name", ""), **self.place(npc)}
                 if kind == "v":
                     source["price"] = str(self.data["vendor_prices"].get(item, ""))
-                    source["requires"] = self.reputation(item)
             elif kind == "q":
                 quest = self.data["quests"].get(key, {})
                 giver = quest.get("giver", "")

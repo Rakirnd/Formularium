@@ -29,6 +29,7 @@ new_root() {
     printf 'profession\tspell_id\tparent\tlabel\tlevel\ttype\tname\tid\tzone\tx\ty\tfaction\torigin\tbuild\tdate\n' > "$R/data/specialization-sources.tsv"
     printf 'profession\trecipe_id\tspell_id\torigin\tbuild\tdate\n' > "$R/data/specializations.tsv"
     printf 'profession\trecipe_id\tvendor_id\tvendor\tkind\tpaid_with_id\tpaid_with\tamount\torigin\tbuild\tdate\n' > "$R/data/other-prices.tsv"
+    printf 'profession\trecipe_id\tvendor_id\tvendor\treputation\torigin\tbuild\tdate\n' > "$R/data/reputations.tsv"
 }
 run() { out="$(bash "$TOOLS/$1" "${@:2}" 2>&1)"; code=$?; }
 ok() { [ "$code" -eq 0 ]; }
@@ -232,6 +233,26 @@ printf 'first-aid\t200\t78\tTrader\tcurrency\t3402\tFavor\tmany\ttest\t1\t1\n' >
 run generate-lua.sh first-aid
 check "stops at a bad amount" stopped
 sed -i '$d' "$R/data/other-prices.tsv"
+standing() { printf 'first-aid\t%s\t%s\t%s\t%s\ttest\t1\t1\n' "$@" >> "$R/data/reputations.tsv"; }
+standing 200 "" "" "Argent Dawn - Honored"
+standing 201 77 Trader "Magram Clan - Exalted"
+standing 201 78 Other "Gelkis Clan - Honored"
+run generate-lua.sh first-aid
+check "holds a reputation once" is "$(grep -c "Argent Dawn - Honored" "$lua")" 1
+check "holds it beside the sources" grep -Fq '        reputations = { "Argent Dawn - Honored" },' "$lua"
+check "names the vendors when their reputations differ" grep -Fq 'reputations = { "Magram Clan - Exalted (Trader)", "Gelkis Clan - Honored (Other)" },' "$lua"
+standing 200 "" "" "Argent Dawn"
+run generate-lua.sh first-aid
+check "stops at a reputation without a standing" says "is not a reputation"
+sed -i '$d' "$R/data/reputations.tsv"
+source_for 200 vendor --origin test --name Ann --requires "Argent Dawn - Honored"
+check "refuses a reputation in a source" says "a reputation belongs in data/reputations.tsv"
+cp "$R/data/sources/first-aid.tsv" "$WORK/sources.standing"
+source_for 200 vendor --origin test --name Ann --requires "WRONG"
+sed -i 's/WRONG/Argent Dawn - Honored/' "$R/data/sources/first-aid.tsv"
+run generate-lua.sh first-aid
+check "stops when a source holds one anyway" says "recipe 200: a reputation belongs in data/reputations.tsv"
+mv "$WORK/sources.standing" "$R/data/sources/first-aid.tsv"
 special() { printf 'first-aid\t%s\t%s\t%s\t%s\t%s\t%s\t%s\tDurotar\t7\t8\tHorde\ttest\t1\t1\n' "$@" >> "$R/data/specialization-sources.tsv"; }
 needs() { printf 'first-aid\t%s\t%s\ttest\t1\t1\n' "$@" >> "$R/data/specializations.tsv"; }
 special 555 "" Healer 40 quest "The Way" 12
@@ -333,7 +354,7 @@ check "keeps a recorded source with slightly different coordinates" says "record
 check "proposes one source for all trainers" is "$(proposal trainer 4,10,12,13)" $'trainer\tBoth\t100\tFirst Aid 40'
 check "leaves an unknown faction empty" is "$(proposal Ann 10)" ""
 check "takes the zone name from the game tables" is "$(proposal Ann 7,8,9)" $'Durotar\t10.0\t20.5'
-check "takes the reputation from the game tables" is "$(proposal Ann 13)" "Argent Dawn - Honored"
+check "leaves the reputation to its own table" is "$(proposal Ann 13)" ""
 check "names the dungeon of a creature" is "$(proposal Boss 7,8)" $'Shadowfang Keep\t'
 check "leaves out excluded recipes" silent_on "202"
 check "names a chest" is "$(proposal Solid 4,5,6)" $'object\tSolid Chest\t9'
@@ -441,6 +462,10 @@ print("events", [fill.required_event(db, source(*case)) for case in (
     ("vendor", "20"), ("vendor", "1"), ("vendor", ""), ("quest", "500"), ("quest", "501"), ("drop", "20"))])
 row = {"type": "vendor", "id": "20", "zone": "Here", "name": "Seller", "price_copper": "1", "requires": "", "origin": "test"}
 print("added", fill.complete(db, row, [], "1"), fill.complete(db, row, [], "1"), row["requires"])
+asks = lambda npc, name: {**source("vendor", npc), "name": name}
+db.raw["vend"]["7"], db.reputations["7"] = "{6}", "Kirin Tor - Friendly"
+print("standing", fill.missing_reputations(db, [asks("5", "A")], [9]), fill.missing_reputations(db, [asks("5", "A"), asks("6", "B")], [9, 7]),
+      fill.missing_reputations(db, [asks("5", "A"), source("quest", "3")], [9]), fill.missing_reputations(db, [asks("1", "C")], [8]))
 db.raw["vend"]["8"] = "{1,20}"
 db.raw["iprice"] = {"8": "{5000}"}
 db.parsed = {}
@@ -456,6 +481,7 @@ check "leaves outliers and placeholders out of the levels" says "(12, 15, 5, 8)"
 check "names only droppers with a real rate, and no raid boss" says "[2, 4]"
 check "knows the event of a vendor or quest giver" says "events ['Feast of Winter Veil', '', '', 'Lunar Festival', '', '']"
 check "adds the event to a recorded source once" says "added ['event'] [] Feast of Winter Veil"
+check "gives one reputation for all sources, or one per vendor" says "standing [('', '', 'Argent Dawn - Honored')] [('5', 'A', 'Argent Dawn - Honored'), ('6', 'B', 'Kirin Tor - Friendly')] [('5', 'A', 'Argent Dawn - Honored')] []"
 check "adds no price in money where a vendor takes something else" says "prices [] ['price']"
 check "takes the reputation of the item that the source gives" says "needs ['Argent Dawn - Honored', '', 'Argent Dawn - Honored', 'Argent Dawn - Honored', '', '']"
 

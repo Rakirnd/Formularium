@@ -14,7 +14,7 @@ The system SHALL support these source types: trainer, vendor, drop, quest, known
 - **THEN** all three sources are recorded for it
 
 ### Requirement: Source details
-A source SHALL hold the details a player needs to find it, where they apply: name, zone, coordinates, price, and required reputation or skill. Missing details SHALL stay empty.
+A source SHALL hold the details a player needs to find it, where they apply: name, zone, coordinates, price, and required skill or event. Missing details SHALL stay empty. A required reputation SHALL be recorded once per recipe in `data/reputations.tsv`, not in a source, or once per vendor if vendors ask for different ones.
 
 #### Scenario: Partly known vendor
 - **WHEN** a vendor's name and zone are known but the price is not
@@ -151,3 +151,10 @@ The 28 recipes from Torch of Light (1306520) to Hyper Deluxe Sniper Rifle Mk XVI
 #### Scenario: Cloak of Earth and Sky
 - **WHEN** Cloak of Earth and Sky is shown
 - **THEN** its sources are a drop in Hyjal Summit and a drop in The Barrow Deeps, each with a pin at the entrance
+
+### Requirement: One Argent Dawn quartermaster per faction
+The recipes of the Argent Dawn quartermasters SHALL name Argent Quartermaster Hasana in Tirisfal Glades for the Horde, and Argent Quartermaster Lightspark in Western Plaguelands for the Alliance. Quartermaster Miranda Breechlock in Eastern Plaguelands serves both and sells the same, but SHALL NOT be listed: one is enough (the user's decision, 2027-01-02).
+
+#### Scenario: Horde character
+- **WHEN** Enchant Bracer - Healing Power is shown to a Horde character
+- **THEN** its only source is Argent Quartermaster Hasana

@@ -36,7 +36,7 @@ Enchant Cloak - Greater Fire Resistance and Enchant Cloak - Greater Nature Resis
 
 #### Scenario: Fire resistance
 - **WHEN** the player opens Enchant Cloak - Greater Fire Resistance
-- **THEN** the source names Kania, the price of 10 gold and Cenarion Circle - Friendly
+- **THEN** the source names Kania, the price of 10 gold is shown, and "Cenarion Circle - Friendly" is shown under "Requires:"
 
 ### Requirement: Recipes of Lokhtos Darkbargainer
 Recipes that only Lokhtos Darkbargainer sells SHALL be hidden until Molten Core opens, such as Enchant Weapon - Mighty Spirit. The user did not find him in the game on 2027-01-01.
@@ -44,3 +44,24 @@ Recipes that only Lokhtos Darkbargainer sells SHALL be hidden until Molten Core 
 #### Scenario: Molten Core is closed
 - **WHEN** the player searches for "mighty spirit"
 - **THEN** Enchant Weapon - Mighty Spirit is not found under Unlearned
+
+### Requirement: Crusader does not drop from the Scarlet Archmage
+Enchant Weapon - Crusader (20034) SHALL NOT name the Scarlet Archmage (9451) as a source. According to the user (2027-01-02), he does not drop it in WoW Forever yet. ForeverDB lists him without a drop rate. He can be added again once someone has seen him drop it.
+
+#### Scenario: Crusader
+- **WHEN** Enchant Weapon - Crusader is shown
+- **THEN** it names the Scarlet Spellbinder in Western Plaguelands and not the Scarlet Archmage
+
+### Requirement: Major Stamina is a drop
+Enchant Chest - Major Stamina (20026) SHALL name the Blackrock Sorcerer (7026) in Burning Steppes as its source, and no vendor. The user said so on 2027-01-02. Both datasets list Qia (11189) in Winterspring as its vendor, which is wrong in WoW Forever.
+
+#### Scenario: Major Stamina
+- **WHEN** Enchant Chest - Major Stamina is shown
+- **THEN** it names the Blackrock Sorcerer in Burning Steppes, with a pin, and not Qia
+
+### Requirement: Greater Stats drops in endgame dungeons
+Enchant Chest - Greater Stats (20025) SHALL say that it drops in various endgame dungeons, as the user said on 2027-01-02. Single dungeons SHALL NOT be named until someone confirms them: the creatures that ForeverDB lists are mostly in raids, closed ones among them, or world bosses.
+
+#### Scenario: Greater Stats
+- **WHEN** Enchant Chest - Greater Stats is shown
+- **THEN** its source is "Drop: Various endgame dungeons", without a pin

@@ -1,9 +1,10 @@
 # Formularium 1.3.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, and G is for 1.4.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
+Since 1.4.0, the zone and coordinates of a named source are in the tooltip of its pin, and a price that is the same at all vendors is next to the recipe item. Ticked tests still show the old text.
 Before you start: restart the game once, then `/console scriptErrors 1`.
 
 "Rank" means a row in the Skills group at the top of Unlearned, such as "Artisan Alchemy".
@@ -122,3 +123,26 @@ Memory and CPU, with the two lines from C:
 - [x] **F11. Binds when picked up.** Open unlearned recipes that bind and others that do not. (The user saw no errors on 2027-01-01.)
       Expect: "Binds when picked up" below the recipe item exactly where the item's own tooltip says so, for example
       at a vendor. Greater Arcane Elixir (Alchemy) has no such line.
+
+## G. Shorter sources, and the section "Requires:" (1.4.0)
+
+- [x] **G1. One quartermaster.** (Seen in the user's screenshot of 2027-01-02, Horde.) Open Enchant Bracer - Healing Power (Enchanting) with a Horde character.
+      Expect: one vendor, Argent Quartermaster Hasana, with the price and without a place. Below it "Requires:" and "Argent Dawn - Revered", inside the window. With an Alliance character, the vendor is Argent Quartermaster Lightspark.
+- [x] **G2. Place in the tooltip.** (Tested by the user on 2027-01-02, no errors.) Hover over the pin of that vendor.
+      Expect: "Show on map", "Tirisfal Glades" and "83.2, 68.2". A click still opens the map there.
+- [x] **G3. Several requirements.** (Tested by the user on 2027-01-02, with Iron Morningstar and Hard Gold Gauntlet.) Open Enchant Bracer - Lesser Healing Power (Enchanting), and one of the centaur recipes with more reagents, such as Hard Gold Gauntlet (Blacksmithing).
+      Expect: under "Requires:" two lines, one for Gorhak and one for Molkar. Nothing overlaps or leaves the window.
+- [ ] **G4. Dungeon.** Open a recipe that a boss in a dungeon drops, such as Goblin Rocket Boots (Engineering), and hover over its pin.
+      Expect: "Show the entrance on the map", the dungeon, and the zone and coordinates of its entrance.
+- [ ] **G5. Sources without a name.** Open Cloak of Earth and Sky (Tailoring).
+      Expect: still "Drop: Hyjal Summit" and "Drop: The Barrow Deeps".
+- [ ] **G6. No requirement.** After a recipe with "Requires:", click Enchant Chest - Major Stamina (Enchanting), and a rank in the Skills group if you have one.
+      Expect: no "Requires:" section.
+- [ ] **G7. Price next to the recipe item.** Open Elixir of Nature Power (Alchemy).
+      Expect: "Recipe: Elixir of Nature Power (285), 180" and an icon, and the vendor without a price.
+- [x] **G8. Name of the currency.** (Tested by the user on 2027-01-02, with Justice Leggings.) Hover over that price, and over the one of Justice Leggings (Blacksmithing).
+      Expect: a tooltip with "Merchant's Favor" and with "Malleable Essence of Nature", each in the color of its rarity. It goes away with the mouse.
+- [x] **G9. Different prices.** (Tested by the user on 2027-01-02, no errors.) Open Greater Frenzy Potion (Alchemy), and hover over both prices.
+      Expect: Gorhak 15 and Molkar 60, each with an icon but without the name, no price after the recipe item, and the tooltip "Carved Centaur Totem" at both.
+- [x] **G10. Price in gold.** (Tested by the user on 2027-01-02, with an alchemy recipe.) Open Enchant Bracer - Healing Power (Enchanting), and a recipe of a trainer.
+      Expect: 6 gold after the formula. The trainer's price stays at the trainer.

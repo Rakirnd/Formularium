@@ -2,6 +2,12 @@
 
 Written by `tools/write-professions.py`. Do not edit: write a change under "### Enchanting" in [the main changelog](../../CHANGELOG.md), then run the script again. Changes that concern all professions are only there.
 
+## 1.4.0 (not released yet)
+
+- Enchant Weapon - Crusader no longer names the Scarlet Archmage, who does not drop it in WoW Forever yet. The Scarlet Spellbinder in Western Plaguelands stays.
+- Enchant Chest - Major Stamina drops from the Blackrock Sorcerer in Burning Steppes. It is not sold by Qia in Winterspring.
+- Enchant Chest - Greater Stats says that it drops in various endgame dungeons, instead of from various creatures of level 60 to 63.
+
 ## 1.2.0 (2027-01-01)
 
 - Enchant Weapon - Strength, - Mighty Spirit and - Mighty Intellect are hidden until Molten Core opens: Lokhtos Darkbargainer, who sells them, is not in the game yet.

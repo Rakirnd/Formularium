@@ -16,11 +16,11 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **CO5. Trainer.** Open Dry Pork Ribs.
       Expect: "Trainer: 1 silver 50 copper, requires Cooking 80", the pin leads to the nearest trainer who teaches it.
 - [ ] **CO6. Vendor.** Open Hot Smoked Bass.
-      Expect: "Vendor: Kelsey Yance, Stranglethorn Vale, 1 gold 60 silver", the pin leads there.
+      Expect: "Vendor: Kelsey Yance", and 1 gold 60 silver after the name of the recipe item, the pin leads there.
 - [ ] **CO7. Drop.** Open Peace Tea.
-      Expect: "Drop: Frostmane Seer, Dun Morogh", the pin leads there.
+      Expect: "Drop: Frostmane Seer", the pin leads there.
 - [ ] **CO8. Object.** Open Plated Armorfish.
-      Expect: "Found in: Recipe: Raw Plated Armorfish, Deadwind Pass", the pin leads there.
+      Expect: "Found in: Recipe: Raw Plated Armorfish", the pin leads there.
 - [ ] **CO9. Many creatures.** Open Prehistoric Pulled Raptor.
       Expect: "Dropped by various creatures: mostly level 59 to 61", without a pin.
 - [ ] **CO10. Source not known.** Open Spinefin Halibut.

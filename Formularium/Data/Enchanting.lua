@@ -4,6 +4,7 @@
 -- [recipe ID] = {
 --     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
+--     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
@@ -428,10 +429,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 249486, 140 }, -- Formula: Enchant Bracer - Lesser Agility (needs skill 140)
         },
+        reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
             { type = "quest", name = "Mysterious Mysticism", id = 92755, zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -496,10 +498,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 249489, 205 }, -- Formula: Enchant Bracer - Lesser Healing Power (needs skill 205)
         },
+        reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
             { type = "quest", name = "Mysterious Mysticism", id = 92755, zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -592,10 +595,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 19446, 290 }, -- Formula: Enchant Bracer - Mana Regeneration (needs skill 290)
         },
+        reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 30000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 
@@ -643,10 +646,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 19447, 300 }, -- Formula: Enchant Bracer - Healing (needs skill 300)
         },
+        reputations = { "Argent Dawn - Revered" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 60000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 
@@ -871,7 +874,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16221, 275 }, -- Formula: Enchant Chest - Major Stamina (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Blackrock Sorcerer", id = 7026, zone = "Burning Steppes", x = 45.0, y = 55.0, faction = "Both" }, -- According to the user: drops from him and is not sold by a vendor. ID and place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -893,7 +896,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16253, 300 }, -- Formula: Enchant Chest - Greater Stats (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Various endgame dungeons", faction = "Both" }, -- According to the user, 2027-01-02
         },
     },
 
@@ -1032,8 +1035,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20732, 300 }, -- Formula: Enchant Cloak - Greater Fire Resistance (needs skill 300)
             { 229008, 300 }, -- Formula: Enchant Cloak - Greater Fire Resistance (needs skill 300)
         },
+        reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Friendly" }, -- Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619, 2027-01-01
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -1044,8 +1048,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20733, 300 }, -- Formula: Enchant Cloak - Greater Nature Resistance (needs skill 300)
             { 229009, 300 }, -- Formula: Enchant Cloak - Greater Nature Resistance (needs skill 300)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000, requires = "Cenarion Circle - Honored" }, -- Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619, 2027-01-01
+            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -1254,8 +1259,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 274424, 295 }, -- Formula: Enchant Gloves - Lotus Claw (needs skill 295)
         },
+        reputations = { "Barkskin Burrow - Honored" },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439, requires = "Barkskin Burrow - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1937,8 +1943,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 22392, 290 }, -- Formula: Enchant 2H Weapon - Agility (needs skill 290)
         },
+        reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 25000, requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 25000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2279,8 +2286,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         items = {
             { 19445, 290 }, -- Formula: Enchant Weapon - Agility (needs skill 290)
         },
+        reputations = { "Timbermaw Hold - Honored" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 30000, requires = "Timbermaw Hold - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2325,7 +2333,6 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16252, 300 }, -- Formula: Enchant Weapon - Crusader (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Scarlet Archmage", id = 9451, zone = "Eastern Plaguelands", x = 77.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
             { type = "drop", name = "Scarlet Spellbinder", id = 4494, zone = "Western Plaguelands", x = 55.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },

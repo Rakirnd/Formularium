@@ -4,6 +4,7 @@
 -- [recipe ID] = {
 --     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
+--     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
@@ -24,7 +25,6 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         ["Durotar"] = 1411,
         ["Duskwood"] = 1431,
         ["Dustwallow Marsh"] = 1445,
-        ["Eastern Plaguelands"] = 1423,
         ["Elwynn Forest"] = 1429,
         ["Feralas"] = 1444,
         ["Ironforge"] = 1455,
@@ -331,10 +331,10 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         items = {
             { 19442, 300 }, -- Formula: Powerful Anti-Venom (needs skill 300)
         },
+        reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 100000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 100000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 100000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 

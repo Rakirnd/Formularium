@@ -50,6 +50,7 @@ TABLES = {"npc", "obj", "item", "quest", "qg", "qflag", "qgone", "vend", "vp", "
 SOURCE_FIELDS = ["recipe_id", "type", "name", "id", "zone", "x", "y", "faction", "price_copper", "requires",
                  "origin", "build", "date"]
 TRAINER_FIELDS = ["profession", "id", "name", "zone", "x", "y", "faction", "origin", "build", "date"]
+REPUTATION_FIELDS = ["profession", "recipe_id", "vendor_id", "vendor", "reputation", "origin", "build", "date"]
 LESSON_FIELDS = ["profession", "recipe_id", "trainer_ids", "origin", "build", "date"]
 PROFESSIONS = [row["skill_line"] for row in read_tsv(ROOT / "data/professions.tsv")]
 RANK_FIELDS = ["profession", "max_skill", "spell_id", "type", "name", "id", "zone", "x", "y", "faction",
@@ -362,6 +363,15 @@ def required_reputation(db, row, items):
     return needs.pop() if len(needs) == 1 else ""
 
 
+def missing_reputations(db, rows, items):
+    """The reputation for all sources of a recipe, or else by vendor: a list of vendor ID, vendor, reputation"""
+    needs = [(row, required_reputation(db, {"id": "", **row}, items)) for row in rows]
+    found = {need for _, need in needs if need}
+    if len(found) == 1 and all(need for _, need in needs):
+        return [("", "", found.pop())]
+    return [(row["id"], row["name"], need) for row, need in needs if need and row["type"] == "vendor" and row["id"]]
+
+
 def required_event(db, row):
     """The event during which a vendor or quest is there, by the title of the vendor or quest giver"""
     if row["type"] == "quest":
@@ -375,7 +385,7 @@ def required_event(db, row):
 
 
 def complete(db, row, items, build, other_price=False):
-    """Adds the price, place, reputation and event that a recorded source lacks. Returns what was added.
+    """Adds the price, place and event that a recorded source lacks. Returns what was added.
     With other_price, the vendor is known to take a currency or items, so no price in money is added."""
     added = []
     if row["type"] == "vendor" and row["id"] and not row["price_copper"] and not other_price:
@@ -396,11 +406,6 @@ def complete(db, row, items, build, other_price=False):
         added.append("name")
     if added:
         row["origin"] += f"; {' and '.join(added)} from ForeverDB, commit {COMMIT[:7]}"
-    if not row["requires"]:
-        row["requires"] = required_reputation(db, row, items)
-        if row["requires"]:
-            row["origin"] += f"; reputation from the game files, build {build}"
-            added.append("reputation")
     event = required_event(db, row)
     if event and event not in row["requires"]:
         row["requires"] = ", ".join(filter(None, [event, row["requires"]]))
@@ -693,6 +698,8 @@ def main():
     writes, everyone, taught, steps, special, before, build, abilities = [], [], [], [], [], [], "", {}
     levels = []
     other_prices = {(row["profession"], row["recipe_id"], row["vendor_id"]) for row in read_tsv(ROOT / "data/other-prices.tsv")}
+    standings = read_tsv(ROOT / "data/reputations.tsv")  # recorded ones are never changed
+    with_standing = {(row["profession"], row["recipe_id"]) for row in standings}
     for profession in read_tsv(ROOT / "data/professions.tsv"):
         slug = profession["slug"]
         catalogue = ROOT / "data/recipes" / f"{slug}.tsv"
@@ -718,9 +725,7 @@ def main():
                 continue
             found = find_sources(db, recipe)
             for row in found:
-                items = [int(part.split(":")[0]) for part in recipe["teach_items"].split(",") if part]
-                row["requires"] = row.get("requires") or required_reputation(db, {"id": "", **row}, items)
-                row["requires"] = ", ".join(filter(None, [required_event(db, {"id": "", **row}), row["requires"]]))
+                row["requires"] = ", ".join(filter(None, [required_event(db, {"id": "", **row}), row.get("requires", "")]))
             count["recipes with a new source"] += bool(found)
             count["recipes still without"] += not found
             new += [{**row, "price_copper": row.get("price", ""), "build": build, "date": today} for row in found]
@@ -738,6 +743,16 @@ def main():
                                    "\t".join(row.get(field, "") for field in SOURCE_FIELDS[1:]).encode()))
         print(f"{slug}: {len(new)} new sources, " + ", ".join(f"{n} {what}" for what, n in sorted(count.items())))
         writes.append((path, SOURCE_FIELDS, rows))
+        by_recipe = collections.defaultdict(list)
+        for row in rows:
+            by_recipe[row["recipe_id"]].append(row)
+        for key, own in by_recipe.items():
+            if (slug, key) not in with_standing:
+                items = [int(part.split(":")[0]) for part in recipes[key]["teach_items"].split(",") if part]
+                for vendor, title, need in missing_reputations(db, own, items):
+                    print(f"{slug}: {key} {recipes[key]['name']} needs {need}" + (f" at {title}" if title else ""))
+                    standings.append({"profession": slug, "recipe_id": key, "vendor_id": vendor, "vendor": title, "reputation": need,
+                                      "origin": f"game files, build {build}", "build": build, "date": today})
         for key in dict.fromkeys(row["recipe_id"] for row in rows if row["type"] == "world"):
             found = drop_levels(db, recipes[key])
             if found:
@@ -767,7 +782,7 @@ def main():
     path, rows, count = entrances(db, build, today)
     writes += [(path, ["dungeon", "zone", "x", "y", "origin", "build", "date"], rows),
                (trainers_path, TRAINER_FIELDS, everyone), (lessons_path, LESSON_FIELDS, taught),
-               (levels_path, LEVEL_FIELDS, levels),
+               (levels_path, LEVEL_FIELDS, levels), (ROOT / "data/reputations.tsv", REPUTATION_FIELDS, standings),
                (ranks_path, RANK_FIELDS, steps), (special_path, SPECIALIZATION_FIELDS, special)]
     print(f"{count} entrances, {len(everyone)} trainers, {sum(bool(row.get('zone')) for row in everyone)} with a place, "
           f"{len(taught)} recipes and ranks that they teach, {len(steps)} sources of ranks, "

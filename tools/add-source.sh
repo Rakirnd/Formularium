@@ -2,7 +2,7 @@
 # Records where a recipe can be obtained.
 # Usage: add-source.sh --profession first-aid --recipe 10840 --type vendor --faction Horde --origin "..." --build 1.60.1.71619
 #        [--name NPC] [--id NPC_ID] [--zone ZONE] [--x 12.3 --y 45.6]
-#        [--price COPPER] [--requires "Argent Dawn - Honored"]
+#        [--price COPPER] [--requires "Feast of Winter Veil"]
 # Factions: Alliance, Horde, Both (who can use this source)
 # Types: trainer, vendor, drop (a creature or a dungeon), zone (many creatures, all in one zone), world (many
 # creatures in several zones), object (such as a
@@ -31,6 +31,7 @@ case "${v[type]}" in trainer|vendor|drop|zone|world|object|quest|automatic|other
 [ "${v[type]}" != zone ] || [[ -n "${v[zone]}" && -z "${v[name]}${v[id]}${v[x]}" ]] || die "a zone drop needs --zone, and no name, id or coordinates"
 case "${v[faction]}" in Alliance|Horde|Both) ;; *) die "faction must be Alliance, Horde or Both" ;; esac
 [[ "${v[id]}" =~ ^[0-9]*$ ]] || die "id must be a number"
+[[ ! "${v[requires]}" =~ \ -\ (Friendly|Honored|Revered|Exalted)$ ]] || die "a reputation belongs in data/reputations.tsv, not in a source"
 [[ "${v[price]}" =~ ^[0-9]*$ ]] || die "price must be a whole number of copper"
 [[ ( -z "${v[x]}" && -z "${v[y]}" ) || ( -n "${v[x]}" && -n "${v[y]}" ) ]] || die "give both x and y, or neither"
 for key in x y; do

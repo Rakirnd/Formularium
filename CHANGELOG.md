@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.0 (not released yet)
+
+### All professions
+
+- The reputation that a recipe needs is shown once, in a section "Requires:" below the sources. Before, every vendor repeated it.
+- Shorter sources: the zone and coordinates of a vendor, creature or quest are now in the tooltip of its map pin.
+- The price is shown next to the item that teaches the recipe, such as "Recipe: Elixir of Nature Power (285), 180" and the icon. If vendors ask for different prices, each keeps its own.
+- A price in a currency or in items shows only the amount and the icon. Hover over it to see what it is, in the color of its quality.
+- Recipes of the Argent Dawn name one quartermaster: Hasana in Tirisfal Glades for the Horde, Lightspark in Western Plaguelands for the Alliance.
+
+### Enchanting
+
+- Enchant Weapon - Crusader no longer names the Scarlet Archmage, who does not drop it in WoW Forever yet. The Scarlet Spellbinder in Western Plaguelands stays.
+- Enchant Chest - Major Stamina drops from the Blackrock Sorcerer in Burning Steppes. It is not sold by Qia in Winterspring.
+- Enchant Chest - Greater Stats says that it drops in various endgame dungeons, instead of from various creatures of level 60 to 63.
+
 ## 1.3.0 (2027-01-02)
 
 ### All professions

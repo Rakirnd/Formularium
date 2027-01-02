@@ -4,6 +4,7 @@
 -- [recipe ID] = {
 --     faction = the only faction that can learn it. Left out if both can.
 --     items   = items that teach the recipe: { item ID, skill needed }
+--     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
@@ -316,10 +317,11 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 252833, 185 }, -- Pattern: Mystic Thick Armor Kit (needs skill 185)
         },
+        reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
             { type = "quest", name = "Leather Technique", id = 92817, zone = "Desolace", x = 34.5, y = 87.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -599,8 +601,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276937, 50 }, -- Pattern: Cloudy Gustwoven Belt (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -610,8 +613,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276943, 50 }, -- Pattern: Cloudy Windraveled Strap (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -621,8 +625,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276961, 50 }, -- Pattern: Azure Gustwoven Belt (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -632,8 +637,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276967, 50 }, -- Pattern: Azure Windraveled Strap (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -993,8 +999,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 19326, 265 }, -- Pattern: Might of the Timbermaw (needs skill 265)
         },
+        reputations = { "Timbermaw Hold - Honored" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 22000, requires = "Timbermaw Hold - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1027,8 +1034,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275587, 290 }, -- Pattern: Bileblister Girdle (needs skill 290)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1038,8 +1046,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275590, 290 }, -- Pattern: Hivethrasher's Girdle (needs skill 290)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1154,8 +1163,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276939, 55 }, -- Pattern: Cloudy Gustwoven Boots (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1165,8 +1175,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276945, 55 }, -- Pattern: Cloudy Windraveled Footwraps (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1176,8 +1187,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276963, 55 }, -- Pattern: Azure Gustwoven Boots (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1187,8 +1199,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276969, 55 }, -- Pattern: Azure Windraveled Footwraps (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1308,9 +1321,10 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 274491, 165 }, -- Pattern: Centaur Hoofwarmers (needs skill 165)
         },
+        reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432, requires = "Magram Clan Centaur - Exalted" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432, requires = "Gelkis Clan Centaur - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead, 2026-12-30
+            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1536,10 +1550,10 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 19328, 265 }, -- Pattern: Dawn Treaders (needs skill 265)
             { 227894 }, -- 
         },
+        reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 22000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 22000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 22000, requires = "Argent Dawn - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 
@@ -1549,8 +1563,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275588, 295 }, -- Pattern: Bileblister Boots (needs skill 295)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1560,8 +1575,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275591, 295 }, -- Pattern: Hivethrasher's Boots (needs skill 295)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1658,8 +1674,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276935, 50 }, -- Pattern: Cloudy Gustwoven Bracers (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1669,8 +1686,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276941, 50 }, -- Pattern: Cloudy Windraveled Armguards (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1680,8 +1698,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276959, 50 }, -- Pattern: Azure Gustwoven Bracers (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1691,8 +1710,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276965, 50 }, -- Pattern: Azure Windraveled Armguards (needs skill 50)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1896,8 +1916,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276934, 60 }, -- Pattern: Cloudy Gustwoven Harness (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1907,8 +1928,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276940, 60 }, -- Pattern: Cloudy Windraveled Jerkin (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1918,8 +1940,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276958, 60 }, -- Pattern: Azure Gustwoven Harness (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1929,8 +1952,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276964, 60 }, -- Pattern: Azure Windraveled Jerkin (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2282,8 +2306,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 15742, 250 }, -- Pattern: Warbear Harness (needs skill 250)
             { 20253, 250 }, -- Pattern: Warbear Harness (needs skill 250)
         },
+        reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 16000, requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2429,8 +2454,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276936, 55 }, -- Pattern: Cloudy Gustwoven Gloves (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2440,8 +2466,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276942, 55 }, -- Pattern: Cloudy Windraveled Mitts (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2451,8 +2478,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276960, 55 }, -- Pattern: Azure Gustwoven Gloves (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2462,8 +2490,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276966, 55 }, -- Pattern: Azure Windraveled Mitts (needs skill 55)
         },
+        reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100, requires = "Nightclaw Druids - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2946,8 +2975,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275586, 285 }, -- Pattern: Bileblister Claws (needs skill 285)
         },
+        reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2957,8 +2987,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275589, 285 }, -- Pattern: Hivethrasher's Claws (needs skill 285)
         },
+        reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2980,8 +3011,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 19327, 295 }, -- Pattern: Timbermaw Brawlers (needs skill 295)
         },
+        reputations = { "Timbermaw Hold - Revered" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 40000, requires = "Timbermaw Hold - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3193,8 +3225,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276978, 175 }, -- Pattern: Cloudy Gustwoven Hood (needs skill 175)
         },
+        reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000, requires = "Earthen Ring - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3204,8 +3237,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276980, 175 }, -- Pattern: Cloudy Windraveled Cover (needs skill 175)
         },
+        reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000, requires = "Earthen Ring - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3215,8 +3249,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276986, 175 }, -- Pattern: Azure Gustwoven Hood (needs skill 175)
         },
+        reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000, requires = "Kirin Tor - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3226,8 +3261,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276988, 175 }, -- Pattern: Azure Windraveled Cover (needs skill 175)
         },
+        reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000, requires = "Kirin Tor - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3397,8 +3433,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276938, 60 }, -- Pattern: Cloudy Gustwoven Trousers (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3408,8 +3445,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276944, 60 }, -- Pattern: Cloudy Windraveled Pants (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3419,8 +3457,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276962, 60 }, -- Pattern: Azure Gustwoven Trousers (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3430,8 +3469,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276968, 60 }, -- Pattern: Azure Windraveled Pants (needs skill 60)
         },
+        reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250, requires = "Nightclaw Druids - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3761,8 +3801,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 20254, 260 }, -- Pattern: Warbear Woolies (needs skill 260)
         },
+        reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 20000, requires = "Timbermaw Hold - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3941,8 +3982,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276979, 175 }, -- Pattern: Cloudy Gustwoven Spaulders (needs skill 175)
         },
+        reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000, requires = "Earthen Ring - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3952,8 +3994,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276981, 175 }, -- Pattern: Cloudy Windraveled Drapes (needs skill 175)
         },
+        reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000, requires = "Earthen Ring - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3963,8 +4006,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276987, 175 }, -- Pattern: Azure Gustwoven Spaulders (needs skill 175)
         },
+        reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000, requires = "Kirin Tor - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3974,8 +4018,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 276989, 175 }, -- Pattern: Azure Windraveled Drapes (needs skill 175)
         },
+        reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000, requires = "Kirin Tor - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4160,10 +4205,10 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
             { 19329, 295 }, -- Pattern: Golden Mantle of the Dawn (needs skill 295)
             { 227895, 300 }, -- Pattern: Golden Mantle of the Dawn (needs skill 300)
         },
+        reputations = { "Argent Dawn - Revered" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Both", price = 40000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Both", price = 40000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 40000, requires = "Argent Dawn - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
         },
     },
 
@@ -4313,8 +4358,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 19202, 265 }, -- Pattern: Heavy Timbermaw Belt (needs skill 265)
         },
+        reputations = { "Timbermaw Hold - Honored" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 22000, requires = "Timbermaw Hold - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4324,8 +4370,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275593, 290 }, -- Pattern: Scalegut Belt (needs skill 290)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4335,8 +4382,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275596, 290 }, -- Pattern: Broodwatcher's Belt (needs skill 290)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4473,8 +4521,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275594, 295 }, -- Pattern: Scalegut Treaders (needs skill 295)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4484,8 +4533,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275597, 295 }, -- Pattern: Broodwatcher's Treaders (needs skill 295)
         },
+        reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Honored" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4495,8 +4545,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 19204, 295 }, -- Pattern: Heavy Timbermaw Boots (needs skill 295)
         },
+        reputations = { "Timbermaw Hold - Revered" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 40000, requires = "Timbermaw Hold - Revered" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -5006,8 +5057,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275592, 285 }, -- Pattern: Scalegut Clenchers (needs skill 285)
         },
+        reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -5017,8 +5069,9 @@ ns.DataLoaders[165] = function() return { build = "1.60.1.71619",
         items = {
             { 275595, 285 }, -- Pattern: Broodwatcher's Clenchers (needs skill 285)
         },
+        reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000, requires = "Cenarion Circle - Friendly" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Aendel Windspear", id = 15293, zone = "Silithus", x = 62.6, y = 49.8, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 

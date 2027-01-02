@@ -2,53 +2,77 @@ local _, ns = ...
 local L = ns.L
 
 -- Adds a "Source" field below the materials of an unlearned recipe, with a map pin next to each
--- source whose place is known.
+-- source whose place is known. Below the sources follows a "Requires" section, if a reputation is needed.
 
 local MAX_LINES = 3 -- sources shown at once. The tooltip lists all of them.
 local MAX_TRAINERS = 5 -- in the tooltip of a pin
 local TYPE_ORDER = { trainer = 1, vendor = 2, quest = 3 }
 local OTHER_TYPES = 4 -- after those
 local WIDTH = 305   -- same as Blizzard's recipe description
+local SECTION_GAP = 20 -- above "Source"
+local REQUIRES_GAP = 10 -- above "Requires". Small, because the window has little room.
 local LABEL_GAP = 6
 local BLOCK_GAP = 5 -- between the teaching item and each source
+
+local PRICE_LINK = "|H%s:%d|h%s|h" -- "item" or "currency", its ID, and the amount with the icon
 
 local PIN_SIZE = 16
 local PIN_GAP = 3   -- between a pin and its text
 local PIN_ATLAS = "waypoint-mappin-minimap-untracked"
 
 -- In money, or in the items or currency that the vendor wants. Nil if the game does not know them.
--- The name of an item can arrive late: until then, only its icon is shown.
-local function FormatPrice(source)
+-- Items and currencies are links, so that the mouse can show what they are. Their name is only added where
+-- the mouse cannot go: in a tooltip.
+local function FormatPrice(source, withName)
     if source.priceItem then
         local icon = C_Item.GetItemIconByID(source.priceItem)
         local name = C_Item.GetItemNameByID(source.priceItem)
-        return icon and FormattingUtil.GetCostString(icon, source.price) .. (name and " " .. name or "")
+        return icon and PRICE_LINK:format("item", source.priceItem, FormattingUtil.GetCostString(icon, source.price))
+            .. (withName and name and " " .. name or "")
     end
     if not source.currency then
         return GetMoneyString(source.price)
     end
     local info = C_CurrencyInfo.GetCurrencyInfo(source.currency)
-    return info and GetCurrencyString(source.currency, source.price) .. " " .. info.name
+    return info and PRICE_LINK:format("currency", source.currency, GetCurrencyString(source.currency, source.price))
+        .. (withName and " " .. info.name or "")
+end
+
+-- The first vendor, if all vendors ask for the same price. Otherwise nil: also if a price is unknown.
+local function GetPriceForAll(sources)
+    local first
+    for _, source in ipairs(sources) do
+        if source.type == "vendor" then
+            first = first or source
+            if not source.price or source.price ~= first.price or source.currency ~= first.currency
+                or source.priceItem ~= first.priceItem then
+                return nil
+            end
+        end
+    end
+    return first
 end
 
 local field -- created when first needed, then reused
 local shownRecipeID
 
--- For example "Vendor: Balai Lok'Wein, Dustwallow Marsh (36.6, 30.6), 47s 64c"
-local function FormatSource(source)
+-- For example "Vendor: Balai Lok'Wein, Dustwallow Marsh (36.6, 30.6), 47s 64c". Without the place, if the
+-- pin's tooltip shows it, and without the price, if it is shown next to the teaching item.
+local function FormatSource(source, withoutPlace, withoutPrice, inTooltip)
     local label = L.SOURCE_TYPES[source.type]
     local parts = {}
     if source.name then
         table.insert(parts, source.name)
     end
-    local coordinates = source.x and ("(%.1f, %.1f)"):format(source.x, source.y)
-    if source.zone then
-        table.insert(parts, coordinates and source.zone .. " " .. coordinates or source.zone)
+    local zone = not withoutPlace and source.zone
+    local coordinates = not withoutPlace and source.x and ("(%.1f, %.1f)"):format(source.x, source.y)
+    if zone then
+        table.insert(parts, coordinates and zone .. " " .. coordinates or zone)
     elseif coordinates then
         table.insert(parts, coordinates)
     end
-    if source.price then
-        table.insert(parts, FormatPrice(source)) -- adds nothing if it is nil
+    if source.price and not withoutPrice then
+        table.insert(parts, FormatPrice(source, inTooltip)) -- adds nothing if it is nil
     end
     if source.minLevel then
         table.insert(parts, source.minLevel == source.maxLevel and L.DROP_LEVEL:format(source.minLevel)
@@ -141,6 +165,14 @@ local function OnPinEnter(self)
     else
         GameTooltip:SetText(not self.x and L.SHOW_ZONE_ON_MAP or self.isEntrance and L.SHOW_ENTRANCE_ON_MAP
             or L.SHOW_ON_MAP)
+        if self.place then
+            GameTooltip_AddHighlightLine(GameTooltip, self.place) -- the zone, or the dungeon
+        end
+        if self.x then
+            local map = self.isEntrance and C_Map.GetMapInfo(self.mapID)
+            local coordinates = ("%.1f, %.1f"):format(self.x, self.y)
+            GameTooltip_AddHighlightLine(GameTooltip, map and map.name .. ", " .. coordinates or coordinates)
+        end
     end
     GameTooltip:Show()
 end
@@ -149,8 +181,32 @@ local function OnEnter(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
     GameTooltip_SetTitle(GameTooltip, L.SOURCE)
     for _, source in ipairs(self.sources) do
-        GameTooltip_AddHighlightLine(GameTooltip, FormatSource(source))
+        GameTooltip_AddHighlightLine(GameTooltip, FormatSource(source, false, false, true))
     end
+    GameTooltip:Show()
+end
+
+-- The name of the item or currency of a price, in the color of its quality. Placed as in Blizzard's own
+-- recipe window.
+local function OnPriceEnter(self, link, _, region, left, bottom, width)
+    local kind, id = link:match("^(%a+):(%d+)")
+    id = tonumber(id)
+    local name, quality
+    if kind == "item" then
+        name, quality = C_Item.GetItemNameByID(id), C_Item.GetItemQualityByID(id)
+    elseif kind == "currency" then
+        local info = C_CurrencyInfo.GetCurrencyInfo(id)
+        if info then
+            name, quality = info.name, info.quality
+        end
+    end
+    if not name then
+        return
+    end
+    GameTooltip:SetOwner(self, "ANCHOR_PRESERVE")
+    GameTooltip:ClearAllPoints()
+    GameTooltip:SetPoint("BOTTOMLEFT", region, "TOPLEFT", left + width, bottom)
+    GameTooltip:SetText(quality and ColorManager.GetFormattedStringForItemQuality(name, quality) or name)
     GameTooltip:Show()
 end
 
@@ -165,6 +221,9 @@ local function CreateField(form)
     frame.Pins = {}
     frame:SetScript("OnEnter", OnEnter)
     frame:SetScript("OnLeave", GameTooltip_Hide)
+    frame:SetHyperlinksEnabled(true)
+    frame:SetScript("OnHyperlinkEnter", OnPriceEnter)
+    frame:SetScript("OnHyperlinkLeave", GameTooltip_Hide)
     return frame
 end
 
@@ -194,6 +253,32 @@ local function SetBlocks(frame, blocks, firstSource)
         frame.Blocks[i]:Hide()
     end
     frame:SetHeight(height)
+end
+
+-- Shows the reputations in a section of their own below the blocks, one per line, or hides it if there
+-- are none. The texts are created when first needed, then reused.
+local function SetRequirements(frame, reputations)
+    if not reputations then
+        if frame.RequiresLabel then
+            frame.RequiresLabel:Hide()
+            frame.Requirements:Hide()
+        end
+        return
+    end
+    if not frame.RequiresLabel then
+        frame.RequiresLabel = frame:CreateFontString(nil, "BACKGROUND", "GameFontNormalSmall")
+        frame.RequiresLabel:SetText(L.REPUTATIONS)
+        frame.Requirements = frame:CreateFontString(nil, "BACKGROUND", "GameFontHighlightSmall")
+        frame.Requirements:SetJustifyH("LEFT")
+        frame.Requirements:SetWidth(WIDTH)
+        frame.Requirements:SetPoint("TOPLEFT", frame.RequiresLabel, "BOTTOMLEFT", 0, -LABEL_GAP)
+    end
+    local top = frame:GetHeight() + REQUIRES_GAP -- SetBlocks has just set the height
+    frame.RequiresLabel:SetPoint("TOPLEFT", 0, -top)
+    frame.Requirements:SetText(table.concat(reputations, "\n"))
+    frame.RequiresLabel:Show()
+    frame.Requirements:Show()
+    frame:SetHeight(top + frame.RequiresLabel:GetStringHeight() + LABEL_GAP + frame.Requirements:GetStringHeight())
 end
 
 -- Whether the source gets a pin
@@ -227,6 +312,7 @@ local function SetPin(frame, i, source, faction, data)
         pin:SetScript("OnLeave", GameTooltip_Hide)
         frame.Pins[i] = pin
     end
+    pin.place = source.zone
     pin.teachers = source.teachers -- only the number of the group, so that no data is kept
     if source.type == "zone" then
         pin.mapID, pin.x, pin.y = data.maps[source.zone], nil, nil
@@ -239,15 +325,16 @@ end
 
 local UpdateText
 
--- For example "Recipe: Transmute Elemental Fire (300)", and below it "Binds when picked up" if other
--- players cannot sell it
-local function AddTeachingItems(lines, recipeID, recipe, data)
+-- For example "Recipe: Transmute Elemental Fire (300)", followed by the price if there is one for all
+-- vendors, and below it "Binds when picked up" if other players cannot sell it
+local function AddTeachingItems(lines, recipeID, recipe, data, price)
     for _, teachingItem in ipairs(recipe.items) do
         local itemID, skill = teachingItem[1], teachingItem[2]
         local item = Item:CreateFromItemID(itemID)
         if item:IsItemDataCached() then
             local name = item:GetItemQualityColor().color:WrapTextInColorCode(item:GetItemName())
-            table.insert(lines, skill and L.TEACHING_ITEM:format(name, skill) or name)
+            local line = skill and L.TEACHING_ITEM:format(name, skill) or name
+            table.insert(lines, price and line .. ", " .. price or line)
             if select(14, C_Item.GetItemInfo(itemID)) == Enum.ItemBind.OnAcquire then
                 table.insert(lines, ITEM_BIND_ON_PICKUP) -- the game's own text, as in the item's tooltip
             end
@@ -267,29 +354,31 @@ function UpdateText(recipeID, recipe, data)
     local faction, factionName = UnitFactionGroup("player")
     local sources = GetUsableSources(recipe, faction, data)
     local blocks = {}
+    local priceIsShown
     if recipe.items then
         local lines = {}
-        AddTeachingItems(lines, recipeID, recipe, data)
+        -- With several items it is not clear which one a vendor sells, so their prices stay with the vendors
+        local priced = #recipe.items == 1 and GetPriceForAll(sources)
+        local price = priced and FormatPrice(priced)
+        AddTeachingItems(lines, recipeID, recipe, data, price)
         if #lines > 0 then -- empty while the item's name is still loading
+            priceIsShown = price
             table.insert(blocks, table.concat(lines, "\n"))
         end
     end
-    for i = 1, math.min(#sources, MAX_LINES) do
-        local priceItem = sources[i].priceItem
-        if priceItem and not C_Item.IsItemDataCachedByID(priceItem) then
-            Item:CreateFromItemID(priceItem):ContinueOnItemLoad(function()
-                if shownRecipeID == recipeID then
-                    UpdateText(recipeID, recipe, data)
-                end
-            end)
-            break -- one refresh is enough: a vendor's prices are all in the same item
+    for _, source in ipairs(sources) do
+        if source.priceItem then
+            C_Item.RequestLoadItemDataByID(source.priceItem) -- so that its name is there for the tooltips
         end
     end
     local firstSource = #blocks + 1
     local hasPins = false
     for i = 1, math.min(#sources, MAX_LINES) do
-        table.insert(blocks, FormatSource(sources[i]))
-        hasPins = hasPins or HasPlace(sources[i], faction, data)
+        local hasPlace = HasPlace(sources[i], faction, data)
+        -- A source without a name is only known by its zone, so that one stays
+        table.insert(blocks, FormatSource(sources[i], hasPlace and sources[i].name,
+            priceIsShown and sources[i].type == "vendor"))
+        hasPins = hasPins or hasPlace
     end
     if #sources > MAX_LINES then
         table.insert(blocks, L.SOURCE_MORE:format(#sources - MAX_LINES))
@@ -303,6 +392,7 @@ function UpdateText(recipeID, recipe, data)
 
     field.sources = sources
     SetBlocks(field, blocks, hasPins and firstSource or nil)
+    SetRequirements(field, recipe.reputations)
     for i = 1, #field.Blocks do
         local index = i - firstSource + 1
         SetPin(field, i, index <= MAX_LINES and sources[index] or nil, faction, data)
@@ -324,7 +414,7 @@ function ns.ShowSourceField(form, id, recipe, data, above)
     shownRecipeID = id
     UpdateText(id, recipe, data)
     field:ClearAllPoints()
-    field:SetPoint("TOPLEFT", above, "BOTTOMLEFT", 0, -20)
+    field:SetPoint("TOPLEFT", above, "BOTTOMLEFT", 0, -SECTION_GAP)
     field:Show()
 end
 

@@ -11,13 +11,14 @@ ns.L = {
     LEVEL = "level %d",
 
     SOURCE = "Source:",
+    REPUTATIONS = "Requires:", -- below it, one per line: "Argent Dawn - Honored"
     SHOW_ON_MAP = "Show on map",
     SHOW_ENTRANCE_ON_MAP = "Show the entrance on the map",
     SHOW_ZONE_ON_MAP = "Show the zone on the map",
     SHOW_TRAINER_ON_MAP = "Show the nearest trainer on the map",
     DROP_LEVEL = "mostly level %d", -- of the creatures that drop it
     DROP_LEVELS = "mostly level %d to %d",
-    SOURCE_REQUIRES = "requires %s", -- a skill, an event, or a faction and the standing: "Argent Dawn - Honored"
+    SOURCE_REQUIRES = "requires %s", -- a skill or an event
     SOURCE_MORE = "%d more",
     SOURCE_UNKNOWN_FOR_FACTION = "No source known for the %s",
     ITEM_SOURCE_UNKNOWN = "Where to get it is unknown",

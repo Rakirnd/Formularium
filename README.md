@@ -43,6 +43,7 @@ Is a source wrong or missing, or does something not work? [Open an issue](https:
 | `data/drop-levels.tsv` | The levels of most creatures that drop a recipe, for widespread drops | `fill-gaps.py`, or by hand |
 | `data/ranks.tsv` | How to learn Journeyman, Expert and Artisan in each profession | `fill-gaps.py`, or by hand |
 | `data/specializations.tsv` | Which recipes need a specialization, such as Goblin Engineer | `fill-gaps.py`, or by hand |
+| `data/reputations.tsv` | The reputation that a recipe needs, or one per vendor if they differ | `fill-gaps.py` adds missing ones, or hand |
 | `data/specialization-sources.tsv` | Each specialization and where to learn it | hand |
 | `data/review.tsv` | Whether doubtful recipes are included, and why | `review-recipe.sh`, and `hide-closed.py` for closed raids |
 | `data/sources/` | Where recipes are obtained, and how we know | `add-source.sh`, `import-sources.py` after confirmation, or hand for corrections |

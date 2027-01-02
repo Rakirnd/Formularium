@@ -14,13 +14,13 @@ The addon also shows coordinates after a zone, which are left out here.
 - [ ] **AL4. Trainer.** Open Elixir of Minor Strength.
       Expect: "Trainer: 50 copper, requires Alchemy 15", the pin leads to the nearest trainer who teaches it.
 - [ ] **AL5. Vendor.** Open Transmute: Water to Air.
-      Expect: "Vendor: Magnus Frostwake, Western Plaguelands, 1 gold 50 silver", the pin leads there.
+      Expect: "Vendor: Magnus Frostwake", and 1 gold 50 silver after the name of the recipe item, the pin leads there.
 - [ ] **AL6. Quest.** Open Flask of Natural Aggression.
-      Expect: "Quest: A Useful Concoction, Mount Hyjal", the pin leads there.
+      Expect: "Quest: A Useful Concoction", the pin leads there.
 - [ ] **AL7. Drop.** Open Flask of the Titans.
-      Expect: "Drop: General Drakkisath, Upper Blackrock Spire", the pin leads to the entrance.
+      Expect: "Drop: General Drakkisath", the pin leads to the entrance.
 - [ ] **AL8. Object.** Open Draught of Water Walking.
-      Expect: "Found in: Fishing Bobber, Stranglethorn Vale", the pin leads there.
+      Expect: "Found in: Fishing Bobber", the pin leads there.
 - [ ] **AL9. Zone drop.** Open Elixir of Giant Growth.
       Expect: "Zone Drop: The Barrens", the pin opens the map of the zone.
 - [ ] **AL10. Many creatures.** Open Magic Resistance Potion.
@@ -39,7 +39,7 @@ The addon also shows coordinates after a zone, which are left out here.
       Expect: "Quest: Badlands Reagent Run", in Badlands (Horde) or Loch Modan (Alliance), the pin leads there.
 - [x] **AL17. Merchant's Favor.** (Tested by the user on 2027-01-01, no errors.) Open Elixir of Lesser Spirit with a Horde character.
       Expect: "Vendor: Apothecary Durelle, The Barrens, 45 Merchant's Favor", with the icon of the currency and a pin. With an Alliance character, the cost is the same at Nina Surefire in Redridge Mountains.
-- [ ] **AL18. Cost and reputation.** Open Greater Frenzy Potion.
-      Expect: "Vendor: Gorhak, Desolace, 15 Carved Centaur Totem, requires Magram Clan Centaur - Honored", and "Vendor: Molkar, Desolace, 60 Carved Centaur Totem, requires Gelkis Clan Centaur - Exalted", each with a pin.
-- [ ] **AL19. Cost in beads.** Open Alchemist's Stone.
+- [x] **AL18. Cost and reputation.** (Tested by the user on 2027-01-02, no errors.) Open Greater Frenzy Potion.
+      Expect: "Vendor: Gorhak, Desolace, 15 Carved Centaur Totem, requires Magram Clan Centaur - Honored", and "Vendor: Molkar, Desolace, 60 Carved Centaur Totem, requires Gelkis Clan Centaur - Exalted", each with a pin. Since 1.4.0, the reputations are in a section "Requires:": see G1 and G2 in [the main list](../../TESTING.md).
+- [x] **AL19. Cost in beads.** (Tested by the user on 2027-01-02, no errors.) Open Alchemist's Stone.
       Expect: "Vendor: Dala Fairmaw, Mount Hyjal, 10 Deadwood Tribal Beads, requires Barkskin Burrow - Exalted", with a pin.

@@ -147,8 +147,8 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 20020	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 20023	world						Both			ForeverDB, commit 818581c, lists 40 creatures, not checked in game	1.60.1.71619	2027-01-01
 20024	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-20025	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-20026	vendor	Qia	11189	Winterspring	61.2	37.2	Both	16000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+20025	drop	Various endgame dungeons					Both			According to the user	1.60.1.71619	2027-01-02
+20026	drop	Blackrock Sorcerer	7026	Burning Steppes	45.0	55.0	Both			According to the user: drops from him and is not sold by a vendor. ID and place from ForeverDB, commit 818581c	1.60.1.71619	2027-01-02
 20028	drop	Scarlet Enchanter	9452	Eastern Plaguelands	73.0	69.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 20029	drop	Anguished Highborne	7524	Winterspring	53.0	43.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 20030	drop			Upper Blackrock Spire			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
@@ -157,7 +157,6 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 20032	drop			Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 20033	drop			Stratholme (Main Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 20033	drop			Stratholme (Service Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
-20034	drop	Scarlet Archmage	9451	Eastern Plaguelands	77.0	73.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 20034	drop	Scarlet Spellbinder	4494	Western Plaguelands	55.0	33.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 20035	drop			Scholomance			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 20036	drop			Stratholme (Main Gate)			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
@@ -168,24 +167,22 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 22749	drop			The Barrow Deeps			Both			According to the user: drops from trash	1.60.1.71619	2027-01-01
 22750	drop			Hyjal Summit			Both			According to the user	1.60.1.71619	2027-01-01
 22750	drop			The Barrow Deeps			Both			According to the user	1.60.1.71619	2027-01-01
-23799	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	30000	Thorium Brotherhood - Friendly	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
-23800	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	30000	Timbermaw Hold - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23801	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both	30000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23801	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Both	30000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23801	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both	30000	Argent Dawn - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23802	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Both	60000	Argent Dawn - Revered	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23802	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Both	60000	Argent Dawn - Revered	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23802	vendor	Quartermaster Miranda Breechlock	11536	Eastern Plaguelands	71.7	50.2	Both	60000	Argent Dawn - Revered	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
-23803	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	80000	Thorium Brotherhood - Honored	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
-23804	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	100000	Thorium Brotherhood - Revered	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
+23799	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	30000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+23800	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	30000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+23801	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Horde	30000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
+23801	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Alliance	30000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
+23802	vendor	Argent Quartermaster Hasana	10856	Tirisfal Glades	83.2	68.2	Horde	60000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
+23802	vendor	Argent Quartermaster Lightspark	10857	Western Plaguelands	42.8	83.8	Alliance	60000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user	1.60.1.71619	2026-12-30
+23803	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	80000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+23804	vendor	Lokhtos Darkbargainer	12944	Blackrock Depths			Both	100000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25072	drop	Emperor Vek'nilash	15275				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 25073	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25074	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25078	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25079	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25080	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
-25081	vendor	Kania	15419	Silithus	52.0	39.7	Both	100000	Cenarion Circle - Friendly	Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619	1.60.1.71619	2027-01-01
-25082	vendor	Kania	15419	Silithus	52.0	39.7	Both	100000	Cenarion Circle - Honored	Seen in game by the user (screenshot of 2027-01-01); reputation from the game files, build 1.60.1.71619	1.60.1.71619	2027-01-01
+25081	vendor	Kania	15419	Silithus	52.0	39.7	Both	100000		Seen in game by the user (screenshot of 2027-01-01)	1.60.1.71619	2027-01-01
+25082	vendor	Kania	15419	Silithus	52.0	39.7	Both	100000		Seen in game by the user (screenshot of 2027-01-01)	1.60.1.71619	2027-01-01
 25083	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
 25084	drop	Emperor Vek'lor	15276				Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 25086	world						Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
@@ -203,9 +200,9 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 25126	vendor	Nata Dawnstrider	3012	Thunder Bluff	45.2	39.1	Horde	4000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 25127	vendor	Kania	15419	Silithus	52.0	39.7	Both	10000		Seen in game by the user (screenshot of 2027-01-01)	1.60.1.71619	2027-01-01
 25128	vendor	Kania	15419	Silithus	52.0	39.7	Both	20000		Seen in game by the user (screenshot of 2027-01-01)	1.60.1.71619	2027-01-01
-25129	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	40000	Zandalar Tribe - Honored	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
-25130	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	40000	Zandalar Tribe - Friendly	ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game; reputation from the game files, build 1.60.1.71619	1.60.1.71619	2026-12-31
-27837	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	25000	Timbermaw Hold - Friendly	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
+25129	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	40000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+25130	vendor	Rin'wosho the Trader	14921	Stranglethorn Vale	15.1	16.0	Both	40000		ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-31
+27837	vendor	Meilosh	11557	Felwood	65.6	2.8	Both	25000		Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c	1.60.1.71619	2026-12-30
 1213622	vendor	Alynsia	256732	Redridge Mountains	11.2	71.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1213622	vendor	Beneris	248199	The Barrens	49.7	29.8	Horde			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1213626	vendor	Alynsia	256732	Redridge Mountains	11.2	71.6	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
@@ -229,13 +226,13 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1248458	drop	Vile Fin Tidehunter	1768	Silverpine Forest	59.1	18.1	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248459	drop	Dark Strand Cultist	3725	Ashenvale	31.1	30.3	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248460	quest	Mysterious Mysticism	92755	Desolace	35.5	92.2	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1248460	vendor	Gorhak	253139	Desolace	66.3	79.5	Both		Magram Clan Centaur - Exalted	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
-1248460	vendor	Molkar	253140	Desolace	35.7	92.1	Both		Gelkis Clan Centaur - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
+1248460	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1248460	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1248461	drop	Boulderfist Magus	2567	Arathi Highlands	53.0	75.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248497	drop	Mage Hunter	4681	Desolace	56.7	75.7	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248498	quest	Mysterious Mysticism	92755	Desolace	35.5	92.2	Alliance			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
-1248498	vendor	Gorhak	253139	Desolace	66.3	79.5	Both		Magram Clan Centaur - Exalted	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
-1248498	vendor	Molkar	253140	Desolace	35.7	92.1	Both		Gelkis Clan Centaur - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
+1248498	vendor	Gorhak	253139	Desolace	66.3	79.5	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
+1248498	vendor	Molkar	253140	Desolace	35.7	92.1	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game	1.60.1.71619	2026-12-30
 1248500	drop	Deadwood Gardener	7154	Felwood	48.8	90.4	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248505	drop	Muculent Ooze	6556	Un'Goro Crater	69.0	37.0	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
 1248509	drop	Dustbelcher Ogre Mage	2720	Badlands	8.6	88.2	Both			ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-31
@@ -320,7 +317,7 @@ recipe_id	type	name	id	zone	x	y	faction	price_copper	requires	origin	build	date
 1263056	drop	Charlga Razorflank	4421	Razorfen Kraul			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1263082	drop	Nanaya	261809	The Shaper's Terrace			Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1277781	quest	Letter of Recommendation: Enchanting	95358				Both		the legendary questline	According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files	1.60.1.71619	2027-01-01
-1294054	vendor	Dala Fairmaw	256629	Mount Hyjal	21.0	78.7	Both		Barkskin Burrow - Honored	Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; reputation seen by the user on Wowhead	1.60.1.71619	2026-12-30
+1294054	vendor	Dala Fairmaw	256629	Mount Hyjal	21.0	78.7	Both			Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both	1.60.1.71619	2026-12-30
 1306520	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
 1306520	drop			The Barrow Deeps			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
 1306521	drop			Hyjal Summit			Both			Dungeon Journal 4.0.3 by Exehn, seen by the user	1.60.1.71619	2027-01-01
