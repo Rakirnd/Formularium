@@ -30,9 +30,9 @@ function ns.FreeData()
 end
 
 -- True if a character of this faction ("Alliance" or "Horde") can use the source, or learn the
--- recipe. Without a faction, both can. The trainers of a source have their own.
+-- recipe. Without a faction, both can. Trainers in a group have their own.
 function ns.IsForFaction(source, faction)
-    return not source.faction or source.faction == "Both" or source.faction == faction
+    return not source.faction or source.faction == faction
 end
 
 -- The skill lines of the character's professions, or nil if that is not certain

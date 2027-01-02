@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -86,15 +87,15 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         [225] = {
             spell = 19903, skill = 125, book = 16084,
             sources = {
-                { type = "vendor", name = "Deneb Walker", id = 2805, zone = "Arathi Highlands", x = 27.1, y = 58.8, faction = "Alliance", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-                { type = "vendor", name = "Balai Lok'Wein", id = 13476, zone = "Dustwallow Marsh", x = 36.5, y = 30.5, faction = "Horde", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "vendor", name = "Deneb Walker", zone = "Arathi Highlands", x = 27.1, y = 58.8, faction = "Alliance", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "vendor", name = "Balai Lok'Wein", zone = "Dustwallow Marsh", x = 36.5, y = 30.5, faction = "Horde", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             },
         },
         [300] = {
             spell = 10847, skill = 225, level = 35,
             sources = {
-                { type = "quest", name = "Triage", id = 6622, zone = "Arathi Highlands", x = 73.4, y = 36.8, faction = "Horde" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
-                { type = "quest", name = "Triage", id = 6624, zone = "Dustwallow Marsh", x = 67.8, y = 48.9, faction = "Alliance" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Triage", zone = "Arathi Highlands", x = 73.4, y = 36.8, faction = "Horde" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Triage", zone = "Dustwallow Marsh", x = 67.8, y = 48.9, faction = "Alliance" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
             },
         },
     },
@@ -107,7 +108,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Linen Cloth. Skill thresholds: 30 to 60.
     [3275] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -150,8 +151,8 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 16112, 180 }, -- Manual: Heavy Silk Bandage (needs skill 180)
         },
         sources = {
-            { type = "vendor", name = "Balai Lok'Wein", id = 13476, zone = "Dustwallow Marsh", x = 36.5, y = 30.4, faction = "Horde", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Deneb Walker", id = 2805, zone = "Arathi Highlands", x = 27.0, y = 58.8, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Balai Lok'Wein", zone = "Dustwallow Marsh", x = 36.5, y = 30.4, faction = "Horde", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Deneb Walker", zone = "Arathi Highlands", x = 27.0, y = 58.8, faction = "Alliance", price = 2200 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -211,7 +212,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 273105, 140 }, -- Blueprint: Toxin Study (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Commander Springvale", id = 4278, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "drop", name = "Commander Springvale", zone = "Shadowfang Keep" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -222,7 +223,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 273118, 300 }, -- Blueprint: Plague Doctor's Laboratory (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Doctor Theolen Krastinov", id = 11261, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "drop", name = "Doctor Theolen Krastinov", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -259,7 +260,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 6454, 130 }, -- Manual: Strong Anti-Venom (needs skill 130)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 25, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 25, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -270,7 +271,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255724, 140 }, -- Manual: Clever Poultice (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Defias Enchanter", id = 910, zone = "Duskwood", x = 25.0, y = 73.0, faction = "Both" }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Defias Enchanter", zone = "Duskwood", x = 25.0, y = 73.0 }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -281,7 +282,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255726, 200 }, -- Manual: Leather Tourniquet (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Shadowforge Tunneler", id = 2739, zone = "Badlands", x = 53.3, y = 32.6, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Shadowforge Tunneler", zone = "Badlands", x = 53.3, y = 32.6 }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -292,7 +293,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255727, 210 }, -- Manual: Superior Poultice (needs skill 210)
         },
         sources = {
-            { type = "drop", name = "Syndicate Sentry", id = 2243, zone = "Alterac Mountains", x = 55.0, y = 29.0, faction = "Both" }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Syndicate Sentry", zone = "Alterac Mountains", x = 55.0, y = 29.0 }, -- Confirmed by the user on Wowhead: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -303,7 +304,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255728, 215 }, -- Manual: Potent Anti-Venom (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Lost One Muckdweller", id = 760, zone = "Swamp of Sorrows", x = 63.9, y = 25.9, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "drop", name = "Lost One Muckdweller", zone = "Swamp of Sorrows", x = 63.9, y = 25.9 }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -314,7 +315,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255730, 265 }, -- Manual: Surgical Tourniquet (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Scarlet Trainee", id = 6575, zone = "Scarlet Monastery", faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Scarlet Trainee", zone = "Scarlet Monastery" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -325,7 +326,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255731, 280 }, -- Manual: Powerful Poultice (needs skill 280)
         },
         sources = {
-            { type = "quest", name = "Transmuted Tincture", id = 86812, zone = "Azshara", x = 41.6, y = 19.6, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
+            { type = "quest", name = "Transmuted Tincture", zone = "Azshara", x = 41.6, y = 19.6 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game, 2026-12-30
         },
     },
 
@@ -337,9 +338,9 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 100000 }, -- Danpiel's Forever Data, commit 690479d, approved by the user, not checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -376,7 +377,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255723, 155 }, -- Manual: Greater Healing Potion (needs skill 155)
         },
         sources = {
-            { type = "drop", name = "Syndicate Mercenary", id = 2589, zone = "Arathi Highlands", x = 32.1, y = 27.6, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "drop", name = "Syndicate Mercenary", zone = "Arathi Highlands", x = 32.1, y = 27.6 }, -- Confirmed by the user: the only creature that drops it. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -387,7 +388,7 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255725, 215 }, -- Manual: Superior Healing Potion (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Gordunni Shaman", id = 5236, zone = "Feralas", x = 59.6, y = 68.7, faction = "Both" }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Gordunni Shaman", zone = "Feralas", x = 59.6, y = 68.7 }, -- Confirmed by the user: the only creature that drops it. Place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -398,8 +399,8 @@ ns.DataLoaders[129] = function() return { build = "1.60.1.71619",
             { 255729, 275 }, -- Manual: Major Healing Potion (needs skill 275)
         },
         sources = {
-            { type = "quest", name = "A Rest Without Pain", id = 96622, zone = "Mount Hyjal", x = 13.0, y = 52.9, faction = "Horde" }, -- Confirmed by the user, also that it is for the Horde only. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 80000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "quest", name = "A Rest Without Pain", zone = "Mount Hyjal", x = 13.0, y = 52.9, faction = "Horde" }, -- Confirmed by the user, also that it is for the Horde only. Place from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "vendor", name = "Pexmit", zone = "Mount Hyjal", x = 58.8, y = 41.8, price = 80000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 } } end

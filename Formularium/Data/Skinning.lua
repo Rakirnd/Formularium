@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -105,7 +106,7 @@ ns.DataLoaders[393] = function() return { build = "1.60.1.71619",
             { 273098, 140 }, -- Blueprint: Field Guide (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Lady Anacondra", id = 3671, zone = "Wailing Caverns", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Lady Anacondra", zone = "Wailing Caverns" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -116,8 +117,8 @@ ns.DataLoaders[393] = function() return { build = "1.60.1.71619",
             { 273109, 300 }, -- Blueprint: Trapper's Workbench (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Houndmaster Loksey", id = 3974, zone = "Scarlet Monastery", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "The Beast", id = 10430, zone = "Blackrock Spire", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Houndmaster Loksey", zone = "Scarlet Monastery" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "The Beast", zone = "Blackrock Spire" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 } } end

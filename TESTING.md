@@ -1,4 +1,4 @@
-# Formularium 1.4.0: still to test in game
+# Formularium 1.5.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
 Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0 and H for 1.5.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
@@ -64,9 +64,7 @@ Use this line for memory (it cleans up first; a short freeze is normal):
 
     /run collectgarbage() UpdateAddOnMemoryUsage() print(GetAddOnMemoryUsage("Formularium"))
 
-And this one for CPU:
-
-    /run print(C_AddOnProfiler.GetAddOnMetric("Formularium", Enum.AddOnProfilerMetric.RecentAverageTime))
+The game's own CPU measurement always gives 0 for this addon. CPU is timed in another way: see "Measurements" in `CLAUDE.md`.
 
 | When | Memory (KB) | CPU (ms) |
 |---|---|---|
@@ -94,8 +92,8 @@ Restart the game first: there is a new file. Use a character without a specializ
 - [x] **D5. Collapse.** Collapse a specialization group, then close and reopen the window. Expect: it stays collapsed.
 - [x] **D6. Search.** Type "smith" in Blacksmithing or "tribal" in Leatherworking. Expect: the specializations are found.
 - [x] **D7. Other profession.** Open Alchemy or Cooking. Expect: everything as before.
-- [ ] **D9. Memory.** The memory line from C, with the window open and 90 seconds after closing.
-- [ ] **D10. CPU.** The CPU line from C, at the same two moments.
+- [x] **D9. Memory.** (Replaced by H7.) The memory line from C, with the window open and 90 seconds after closing.
+- [x] **D10. CPU.** (Replaced by H7.) The CPU line from C, at the same two moments.
 
 ## E. Drops and closed raids (0.7.0)
 
@@ -169,8 +167,8 @@ Memory and CPU, with the two lines from C:
       Expect: "Vendor: Kelsey Yance", as before.
 - [x] **H6. Trainers.** (Tested by the user on 2027-01-02.) Hover over the pin of a recipe that trainers teach, and click it.
       Expect: the nearest trainer in white with the zone on one line, the others in gray, and the pin leads to the first.
-- [ ] **H7. Memory and CPU.** Open and close the window a few times.
-      Expect: memory as before, and CPU about 0 when the window is closed.
+- [x] **H7. Memory and CPU.** (Tested by the user on 2027-01-02. The readings are in `CLAUDE.md`, under "Measurements".) Open and close the window 10 times, twice, with a large profession, and wait 90 seconds each time.
+      Expect: memory does not grow. Opening, searching and clicking cause no noticeable hitch.
 - [x] **H8. Same first line.** (Tested by the user on 2027-01-02.) Hover over the pins of Hot Smoked Bass (one vendor), Savory Deviate Delight (a zone) and a boss in a dungeon.
       Expect: the first line of each is "Show on map" in gold, also for trainers and several vendors. No tooltip shows coordinates.
 - [x] **H9. Teachers of a specialization.** (Tested by the user on 2027-01-02.) Open The Big One (Engineering) and hover over the pin, then click it.

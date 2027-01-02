@@ -55,6 +55,8 @@ function quote(s) {
 }
 function text(key, value) { return value == "" ? "" : ", " key " = " quote(value) }
 function number(key, value) { return value == "" ? "" : ", " key " = " value }
+# The faction that can use a source. Left out if both can: most can, and it costs memory in game.
+function side(faction) { return text("faction", faction == "Both" ? "" : faction) }
 
 function fail(message) {
     print "ERROR: " message > "/dev/stderr"
@@ -114,7 +116,7 @@ function write_items(id,    n, i, list, names, part) {
     print "        },"
 }
 
-function write_ranks(    max, i, f, group_id, faction) {
+function write_ranks(    max, i, f, group_id) {
     print "    -- Ranks by the maximum skill they give, with the skill and level they need, and the book that teaches it"
     print "    ranks = {"
     PROCINFO["sorted_in"] = "@ind_num_asc"
@@ -126,9 +128,8 @@ function write_ranks(    max, i, f, group_id, faction) {
         for (i = 1; i <= rank_count[max]; i++) {
             split(rank[max][i], f, "\t")
             group_id = f[4] == "trainer" && f[5] == "" ? teachers[f[3]] : ""
-            faction = group_id != "" && f[10] == "Both" ? "" : f[10]
-            print "                { type = " quote(f[4]) text("name", f[5]) number("id", f[6]) text("zone", f[7]) \
-                number("x", f[8]) number("y", f[9]) text("faction", faction) number("teachers", group_id) number("price", f[11]) " }, -- " f[15] ", " f[17]
+            print "                { type = " quote(f[4]) text("name", f[5]) text("zone", f[7]) \
+                number("x", f[8]) number("y", f[9]) side(f[10]) number("teachers", group_id) number("price", f[11]) " }, -- " f[15] ", " f[17]
         }
         print "            },"
         print "        },"
@@ -150,8 +151,8 @@ function write_specializations(    n, spell, i, f, id, list, count) {
             print "            sources = {"
             for (i = 1; i <= special_count[spell]; i++) {
                 split(special[spell][i], f, "\t")
-                print "                { type = " quote(f[6]) text("name", f[7]) number("id", f[8]) text("zone", f[9]) \
-                    number("x", f[10]) number("y", f[11]) text("faction", f[12]) " }, -- " f[13] ", " f[15]
+                print "                { type = " quote(f[6]) text("name", f[7]) text("zone", f[9]) \
+                    number("x", f[10]) number("y", f[11]) side(f[12]) " }, -- " f[13] ", " f[15]
             }
             print "            },"
         }
@@ -172,7 +173,7 @@ function price(id, f) {
     return number("price", f[9])
 }
 
-function write_sources(id,    i, f, group_id, faction) {
+function write_sources(id,    i, f, group_id) {
     if (!(id in source)) {
         print "        -- Source: " (items[id] != "" ? "partial (we know the item that teaches it, not where to get it)" : "unknown")
         return
@@ -181,11 +182,9 @@ function write_sources(id,    i, f, group_id, faction) {
     for (i = 1; i <= source_count[id]; i++) {
         split(source[id][i], f, "\t")
         if (f[10] ~ STANDING || f[10] ~ CLASS) fail("recipe " id ": a reputation belongs in data/reputations.tsv, not in a source")
-        # Trainers have their own faction, so that the source needs none
         group_id = f[2] == "trainer" && f[3] == "" ? teachers[id] : ""
-        faction = group_id != "" && f[8] == "Both" ? "" : f[8]
-        print "            { type = " quote(f[2]) text("name", f[3]) number("id", f[4]) text("zone", f[5]) \
-            number("x", f[6]) number("y", f[7]) text("faction", faction) number("teachers", group_id) price(id, f) text("requires", f[10]) \
+        print "            { type = " quote(f[2]) text("name", f[3]) text("zone", f[5]) \
+            number("x", f[6]) number("y", f[7]) side(f[8]) number("teachers", group_id) price(id, f) text("requires", f[10]) \
             (f[2] == "world" ? number("minLevel", min_level[id]) number("maxLevel", max_level[id]) : "") " }, -- " f[11] ", " f[13]
     }
     print "        },"
@@ -229,6 +228,7 @@ END {
     print "--     items   = items that teach the recipe: { item ID, skill needed }"
     print "--     reputations = needed to get it. With a vendor in brackets if only that one asks for it."
     print "--     sources = where to get it. Prices are in copper."
+    print "--               faction = the only one that can use it. Left out if both can."
     print "--               teachers = the group of trainers who teach it"
     print "--               minLevel, maxLevel = of the middle half of the creatures that drop it"
     print "-- }"

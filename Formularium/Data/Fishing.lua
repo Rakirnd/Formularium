@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -87,13 +88,13 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
         [225] = {
             spell = 19889, skill = 125, level = 20, book = 16083,
             sources = {
-                { type = "vendor", name = "Old Man Heming", id = 2626, zone = "Stranglethorn Vale", x = 27.5, y = 77.1, faction = "Both", price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+                { type = "vendor", name = "Old Man Heming", zone = "Stranglethorn Vale", x = 27.5, y = 77.1, price = 10000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
             },
         },
         [300] = {
             spell = 18249, skill = 225, level = 35,
             sources = {
-                { type = "quest", name = "Nat Pagle, Angler Extreme", id = 6607, zone = "Dustwallow Marsh", x = 58.6, y = 60.0, faction = "Both" }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
+                { type = "quest", name = "Nat Pagle, Angler Extreme", zone = "Dustwallow Marsh", x = 58.6, y = 60.0 }, -- Confirmed by the user (this quest teaches Artisan); place from ForeverDB, commit 818581c, not checked, 2026-12-31
             },
         },
     },
@@ -117,7 +118,7 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
             { 273141, 140 }, -- Blueprint: Fishing Rack (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Gelihast", id = 6243, zone = "Blackfathom Deeps", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Gelihast", zone = "Blackfathom Deeps" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -128,7 +129,7 @@ ns.DataLoaders[356] = function() return { build = "1.60.1.71619",
             { 273119, 300 }, -- Blueprint: Fishing Hut (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Jammal'an the Prophet", id = 5710, zone = "Sunken Temple", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Jammal'an the Prophet", zone = "Sunken Temple" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 } } end

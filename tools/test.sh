@@ -152,7 +152,7 @@ lua="$R/Formularium/Data/FirstAid.lua"
 check "generates" ok
 check "escapes quotes" grep -Fq 'name = "Bob \"Quote\" Smith", zone = "Durotar", x = 12.5, y = 40, faction = "Horde" }' "$lua"
 check "holds the faction of a recipe" is "$(grep -A1 -F -e '[200] = {' -e '[201] = {' "$lua" | grep -o '^        faction = .*' | xargs)" "faction = Horde, faction = Alliance,"
-check "holds both sources" grep -Fq '{ type = "drop", name = "Murloc", faction = "Both" }, -- test' "$lua"
+check "holds both sources, without a faction if both can use it" grep -Fq '{ type = "drop", name = "Murloc" }, -- test' "$lua"
 check "holds the teaching item with its name" grep -Fq '{ 800, 40 }, -- Manual: "Best", Bandage (needs skill 40)' "$lua"
 check "names recipes and reagents in comments" grep -Fq -- '-- Reagents: 2 Linen Cloth, 3 item 4338.' "$lua"
 check "says when a source is missing" grep -Fq -- '-- Source: partial' "$lua"
@@ -225,7 +225,7 @@ check "says nothing about specializations when there are none" is "$(grep -c "sp
 source_for 200 vendor --origin test --name Trader --id 77 --zone Durotar --x 1 --y 2
 printf 'first-aid\t200\t77\tTrader\tcurrency\t3402\tFavor\t45\ttest\t1\t1\n' >> "$R/data/other-prices.tsv"
 run generate-lua.sh first-aid
-check "holds a price in another currency" grep -Fq 'name = "Trader", id = 77, zone = "Durotar", x = 1, y = 2, faction = "Horde", price = 45, currency = 3402 }' "$lua"
+check "holds a price in another currency" grep -Fq 'name = "Trader", zone = "Durotar", x = 1, y = 2, faction = "Horde", price = 45, currency = 3402 }' "$lua"
 source_for 201 vendor --origin test --name Trader --id 77 --zone Durotar --x 1 --y 2
 printf 'first-aid\t201\t77\tTrader\titem\t274030\tEssence\t8\ttest\t1\t1\n' >> "$R/data/other-prices.tsv"
 run generate-lua.sh first-aid
@@ -267,7 +267,7 @@ needs 201 555
 run generate-lua.sh first-aid
 check "holds a specialization with its level and recipes" is "$(grep -A7 -- "-- Healer" "$lua" | grep -oE "spell = 555, level = 40,|recipes = \{ 201 \}" | xargs)" "spell = 555, level = 40, recipes = { 201 }"
 check "holds the one it builds on" grep -Fq 'spell = 556, parent = 555,' "$lua"
-check "holds where to learn it" grep -Fq '{ type = "quest", name = "The Way", id = 12, zone = "Durotar", x = 7, y = 8, faction = "Horde" }' "$lua"
+check "holds where to learn it" grep -Fq '{ type = "quest", name = "The Way", zone = "Durotar", x = 7, y = 8, faction = "Horde" }' "$lua"
 needs 200 777
 run generate-lua.sh first-aid
 check "stops at an unknown specialization" says "recipe 200: the specialization 777 is not in data/specialization-sources.tsv"

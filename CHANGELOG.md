@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0 (not released yet)
+## 1.5.0 (2027-01-02)
 
 ### All professions
 
@@ -9,6 +9,7 @@
 - The tooltip of every pin starts with "Show on map", in the same color, and no longer shows coordinates.
 - Recipes of the Argent Dawn also name Quartermaster Miranda Breechlock at Light's Hope Chapel in Eastern Plaguelands, who serves both factions, beside the quartermaster of your own faction.
 - Old recipe items that nobody can get are no longer shown. This concerned Thistle Tea, Elixir of Minor Fortitude, Enchant Cloak - Minor Protection, Enchant Boots - Minor Stamina and Guardian Cloak.
+- The addon uses less memory while the professions window is open.
 
 ### Cooking
 

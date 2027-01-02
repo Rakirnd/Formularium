@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -138,8 +139,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249496, 210 }, -- Formula: Enchant Necklace - Strength (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -150,8 +151,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249502, 210 }, -- Formula: Enchant Necklace - Spell Power (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -162,8 +163,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249503, 210 }, -- Formula: Enchant Necklace - Healing Power (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -174,8 +175,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249504, 210 }, -- Formula: Enchant Necklace - Agility (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -186,8 +187,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249505, 210 }, -- Formula: Enchant Necklace - Deflection (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -208,8 +209,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6377, 125 }, -- Formula: Enchant Boots - Minor Agility (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Zixil", id = 3537, zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Zixil", zone = "Hillsbrad Foothills", x = 60.6, y = 20.3, price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -236,7 +237,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11167, 190 }, -- Formula: Enchant Boots - Lesser Spirit (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -260,7 +261,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Nether Essence. Skill thresholds: 255 to 295.
     [13935] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -271,7 +272,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16215, 260 }, -- Formula: Enchant Boots - Greater Stamina (needs skill 260)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -282,8 +283,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 289560, 280 }, -- Formula: Enchant Boots - Speed (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -294,7 +295,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16220, 275 }, -- Formula: Enchant Boots - Spirit (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -305,7 +306,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16245, 295 }, -- Formula: Enchant Boots - Greater Agility (needs skill 295)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -315,7 +316,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Mote of Magic. Skill thresholds: 20 to 25.
     [7418] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -323,7 +324,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Lesser Magic Essence. Skill thresholds: 80 to 120.
     [7428] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -342,7 +343,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6344, 60 }, -- Formula: Enchant Bracer - Minor Spirit (needs skill 60)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 14, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 14, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -353,8 +354,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249474, 70 }, -- Formula: Enchant Bracer - Minor Intellect (needs skill 70)
         },
         sources = {
-            { type = "drop", name = "Coastal Frenzy", id = 2174, zone = "Darkshore", x = 33.8, y = 61.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Vile Fin Tidehunter", id = 1768, zone = "Silverpine Forest", x = 59.1, y = 18.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Coastal Frenzy", zone = "Darkshore", x = 33.8, y = 61.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vile Fin Tidehunter", zone = "Silverpine Forest", x = 59.1, y = 18.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -373,7 +374,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6347, 80 }, -- Formula: Enchant Bracer - Minor Strength (needs skill 80)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 12, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 12, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -384,7 +385,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249475, 90 }, -- Formula: Enchant Bracer - Minor Healing Power (needs skill 90)
         },
         sources = {
-            { type = "drop", name = "Dark Strand Cultist", id = 3725, zone = "Ashenvale", x = 31.1, y = 30.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Strand Cultist", zone = "Ashenvale", x = 31.1, y = 30.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -395,7 +396,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6375, 120 }, -- Formula: Enchant Bracer - Lesser Spirit (needs skill 120)
         },
         sources = {
-            { type = "object", name = "Solid Chest", id = 2850, zone = "Redridge Mountains", x = 57.8, y = 49.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "object", name = "Solid Chest", zone = "Redridge Mountains", x = 57.8, y = 49.9 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -414,8 +415,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11101, 140 }, -- Formula: Enchant Bracer - Lesser Strength (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Dalria", zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kulwia", zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -427,9 +428,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
-            { type = "quest", name = "Mysterious Mysticism", id = 92755, zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Mysterious Mysticism", zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -456,8 +457,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11163, 170 }, -- Formula: Enchant Bracer - Lesser Deflection (needs skill 170)
         },
         sources = {
-            { type = "vendor", name = "Keena", id = 2821, zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Keena", zone = "Arathi Highlands", x = 74.0, y = 32.7, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Micha Yance", zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -484,7 +485,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249488, 190 }, -- Formula: Enchant Bracer - Agility (needs skill 190)
         },
         sources = {
-            { type = "drop", name = "Mage Hunter", id = 4681, zone = "Desolace", x = 56.7, y = 75.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Mage Hunter", zone = "Desolace", x = 56.7, y = 75.7 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -496,9 +497,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
-            { type = "quest", name = "Mysterious Mysticism", id = 92755, zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Mysterious Mysticism", zone = "Desolace", x = 35.5, y = 92.2, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -517,7 +518,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11204, 220 }, -- Formula: Enchant Bracer - Greater Spirit (needs skill 220)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 38, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 38, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -528,8 +529,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11223, 235 }, -- Formula: Enchant Bracer - Deflection (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Banalash", id = 989, zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Banalash", zone = "Swamp of Sorrows", x = 44.6, y = 56.8, faction = "Horde", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mythrin'dir", zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 5800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -537,7 +538,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Dream Dust, 2 Lesser Nether Essence. Skill thresholds: 260 to 300.
     [13939] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -548,7 +549,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249514, 240 }, -- Formula: Enchant Bracer - Greater Agility (needs skill 240)
         },
         sources = {
-            { type = "drop", name = "Deadwood Gardener", id = 7154, zone = "Felwood", x = 48.8, y = 90.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Deadwood Gardener", zone = "Felwood", x = 48.8, y = 90.4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -559,7 +560,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11225, 245 }, -- Formula: Enchant Bracer - Greater Stamina (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 44, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 44, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -570,7 +571,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16214, 255 }, -- Formula: Enchant Bracer - Greater Intellect (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Vilebranch Shadowcaster", id = 2642, zone = "The Hinterlands", x = 65.0, y = 71.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vilebranch Shadowcaster", zone = "The Hinterlands", x = 65.0, y = 71.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -581,7 +582,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16218, 270 }, -- Formula: Enchant Bracer - Superior Spirit (needs skill 270)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 49, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 49, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -593,9 +594,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -606,7 +607,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16246, 295 }, -- Formula: Enchant Bracer - Superior Strength (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Deadwind Warlock", id = 7372, zone = "Deadwind Pass", x = 61.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Deadwind Warlock", zone = "Deadwind Pass", x = 61.0, y = 75.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -617,8 +618,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249524, 295 }, -- Formula: Enchant Bracer - Superior Agility (needs skill 295)
         },
         sources = {
-            { type = "drop", zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Thuzadin Acolyte", id = 10399, zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Thuzadin Acolyte", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -629,11 +630,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16251, 300 }, -- Formula: Enchant Bracer - Superior Stamina (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Crimson Defender", id = 10421, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Crimson Gallant", id = 10424, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Seeping Slime", id = 262684, zone = "The Shaper's Terrace", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Wormwing Fledgling", id = 249223, zone = "Mount Hyjal", x = 52.0, y = 58.4, faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 15 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 58, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Crimson Defender", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Crimson Gallant", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Seeping Slime", zone = "The Shaper's Terrace" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Wormwing Fledgling", zone = "Mount Hyjal", x = 52.0, y = 58.4 }, -- ForeverDB, commit 818581c, 2 drops from 15 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 58, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -645,9 +646,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Revered" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 60000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -658,8 +659,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274401, 300 }, -- Formula: Enchant Bracer - Greater Spellpower (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -670,8 +671,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249538, 300 }, -- Formula: Enchant Bracer - Superior Intellect (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -682,8 +683,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249539, 300 }, -- Formula: Enchant Bracer - Superior Deflection (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -704,9 +705,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 273103, 140 }, -- Blueprint: Arcane Salvager (needs skill 140)
         },
         sources = {
-            { type = "drop", zone = "City of Dalaran", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Ruins of Lordaeron", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Charlga Razorflank", id = 4421, zone = "Razorfen Kraul", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "City of Dalaran" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Ruins of Lordaeron" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Charlga Razorflank", zone = "Razorfen Kraul" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -717,7 +718,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 273116, 300 }, -- Blueprint: Arcane Forge (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Nanaya", id = 261809, zone = "The Shaper's Terrace", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Nanaya", zone = "The Shaper's Terrace" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -738,10 +739,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6342, 20 }, -- Formula: Enchant Chest - Minor Intellect (needs skill 20)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 300 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 300 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -768,8 +769,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6346, 80 }, -- Formula: Enchant Chest - Lesser Intellect (needs skill 80)
         },
         sources = {
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Lilly", id = 5757, zone = "Silverpine Forest", x = 43.1, y = 50.9, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lilly", zone = "Silverpine Forest", x = 43.1, y = 50.9, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -836,8 +837,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249510, 220 }, -- Formula: Enchant Chest - Absorption (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -853,7 +854,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Greater Nether Essence. Skill thresholds: 250 to 290.
     [13917] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -861,7 +862,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Large Radiant Shard, 1 Dream Dust, 1 Greater Nether Essence. Skill thresholds: 265 to 305.
     [13941] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -872,7 +873,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16221, 275 }, -- Formula: Enchant Chest - Major Stamina (needs skill 275)
         },
         sources = {
-            { type = "drop", name = "Blackrock Sorcerer", id = 7026, zone = "Burning Steppes", x = 45.0, y = 55.0, faction = "Both" }, -- According to the user: drops from him and is not sold by a vendor. ID and place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Blackrock Sorcerer", zone = "Burning Steppes", x = 45.0, y = 55.0 }, -- According to the user: drops from him and is not sold by a vendor. ID and place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -883,7 +884,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16242, 290 }, -- Formula: Enchant Chest - Major Intellect (needs skill 290)
         },
         sources = {
-            { type = "drop", name = "Scarlet Enchanter", id = 9452, zone = "Eastern Plaguelands", x = 73.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Enchanter", zone = "Eastern Plaguelands", x = 73.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -894,7 +895,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16253, 300 }, -- Formula: Enchant Chest - Greater Stats (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Various endgame dungeons", faction = "Both" }, -- According to the user, 2027-01-02
+            { type = "drop", name = "Various endgame dungeons" }, -- According to the user, 2027-01-02
         },
     },
 
@@ -923,9 +924,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11039, 110 }, -- Formula: Enchant Cloak - Minor Agility (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Dalria", id = 3954, zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kulwia", id = 12043, zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "vendor", name = "Dalria", zone = "Ashenvale", x = 35.1, y = 52.1, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kulwia", zone = "Stonetalon Mountains", x = 45.4, y = 59.5, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -952,7 +953,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11098, 135 }, -- Formula: Enchant Cloak - Lesser Shadow Resistance (needs skill 135)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -995,9 +996,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11206, 225 }, -- Formula: Enchant Cloak - Lesser Agility (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Syndicate Assassin", id = 2246, zone = "Alterac Mountains", x = 39.0, y = 17.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Wastewander Assassin", id = 5623, zone = "Tanaris", x = 61.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Wastewander Scofflaw", id = 7805, zone = "Tanaris", x = 66.2, y = 35.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Syndicate Assassin", zone = "Alterac Mountains", x = 39.0, y = 17.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Wastewander Assassin", zone = "Tanaris", x = 61.0, y = 37.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Wastewander Scofflaw", zone = "Tanaris", x = 66.2, y = 35.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1008,7 +1009,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16216, 265 }, -- Formula: Enchant Cloak - Greater Resistance (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Atal'ai Witch Doctor", id = 5259, zone = "Sunken Temple", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Atal'ai Witch Doctor", zone = "Sunken Temple" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1019,7 +1020,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16224, 285 }, -- Formula: Enchant Cloak - Superior Defense (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lorelae Wintersong", zone = "Moonglade", x = 48.3, y = 40.1, price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1032,7 +1033,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -1045,7 +1046,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 100000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -1056,8 +1057,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274399, 300 }, -- Formula: Enchant Cloak - Agility (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1070,7 +1071,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11813, 265 }, -- Formula: Smoking Heart of the Mountain (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Lord Roccor", id = 9025, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Lord Roccor", zone = "Blackrock Depths" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1081,7 +1082,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249519, 265 }, -- Formula: Frozen Heart of the Mountain (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Mor Grayhoof", id = 16080, zone = "Upper Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Mor Grayhoof", zone = "Upper Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1092,7 +1093,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249520, 265 }, -- Formula: Molten Heart of the Mountain (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Pyroguard Emberseer", id = 9816, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Pyroguard Emberseer", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1103,7 +1104,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249521, 265 }, -- Formula: Dormant Heart of the Mountain (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Mother Smolderweb", id = 10596, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Mother Smolderweb", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1116,11 +1117,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11150, 145 }, -- Formula: Enchant Gloves - Mining (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Balgaras the Foul", id = 1364, zone = "Wetlands", x = 61.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Demolitionist", id = 1054, zone = "Wetlands", x = 61.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Dwarf", id = 1051, zone = "Wetlands", x = 51.0, y = 23.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Saboteur", id = 1052, zone = "Wetlands", x = 49.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Tunneler", id = 1053, zone = "Wetlands", x = 51.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Balgaras the Foul", zone = "Wetlands", x = 61.0, y = 25.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Demolitionist", zone = "Wetlands", x = 61.0, y = 25.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Dwarf", zone = "Wetlands", x = 51.0, y = 23.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Saboteur", zone = "Wetlands", x = 49.0, y = 19.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Tunneler", zone = "Wetlands", x = 51.0, y = 19.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1131,11 +1132,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11151, 145 }, -- Formula: Enchant Gloves - Herbalism (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Blackened Ancient", id = 4029, zone = "Stonetalon Mountains", x = 33.0, y = 65.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Charred Ancient", id = 4028, zone = "Stonetalon Mountains", x = 34.2, y = 67.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Crazed Ancient", id = 3834, zone = "Ashenvale", x = 59.0, y = 39.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Vengeful Ancient", id = 4030, zone = "Stonetalon Mountains", x = 35.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Withered Ancient", id = 3919, zone = "Ashenvale", x = 59.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Blackened Ancient", zone = "Stonetalon Mountains", x = 33.0, y = 65.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Charred Ancient", zone = "Stonetalon Mountains", x = 34.2, y = 67.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Crazed Ancient", zone = "Ashenvale", x = 59.0, y = 39.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vengeful Ancient", zone = "Stonetalon Mountains", x = 35.0, y = 75.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Withered Ancient", zone = "Ashenvale", x = 59.0, y = 37.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1146,7 +1147,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11152, 145 }, -- Formula: Enchant Gloves - Fishing (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Torn Fin Oracle", id = 2376, zone = "Hillsbrad Foothills", x = 42.0, y = 67.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Torn Fin Oracle", zone = "Hillsbrad Foothills", x = 42.0, y = 67.8 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1157,11 +1158,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11166, 200 }, -- Formula: Enchant Gloves - Skinning (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Nimar the Slayer", id = 2606, zone = "Arathi Highlands", x = 69.6, y = 66.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Witherbark Berserker", id = 2558, zone = "Arathi Highlands", x = 24.0, y = 65.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Witherbark Headhunter", id = 2556, zone = "Arathi Highlands", x = 69.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Witherbark Shadow Hunter", id = 2557, zone = "Arathi Highlands", x = 67.5, y = 80.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Zalas Witherbark", id = 2605, zone = "Arathi Highlands", x = 66.8, y = 80.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Nimar the Slayer", zone = "Arathi Highlands", x = 69.6, y = 66.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Berserker", zone = "Arathi Highlands", x = 24.0, y = 65.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Headhunter", zone = "Arathi Highlands", x = 69.0, y = 73.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Shadow Hunter", zone = "Arathi Highlands", x = 67.5, y = 80.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Zalas Witherbark", zone = "Arathi Highlands", x = 66.8, y = 80.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1180,7 +1181,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11203, 215 }, -- Formula: Enchant Gloves - Advanced Mining (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Venture Co. Strip Miner", id = 674, zone = "Stranglethorn Vale", x = 41.6, y = 43.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Venture Co. Strip Miner", zone = "Stranglethorn Vale", x = 41.6, y = 43.1 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1191,11 +1192,11 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11205, 225 }, -- Formula: Enchant Gloves - Advanced Herbalism (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Mire Lord", id = 1081, zone = "Swamp of Sorrows", x = 7.0, y = 31.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Molt Thorn", id = 14448, zone = "Swamp of Sorrows", x = 34.5, y = 38.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Swampwalker", id = 764, zone = "Swamp of Sorrows", x = 15.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Swampwalker Elder", id = 765, zone = "Swamp of Sorrows", x = 11.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Tangled Horror", id = 766, zone = "Swamp of Sorrows", x = 57.9, y = 35.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Mire Lord", zone = "Swamp of Sorrows", x = 7.0, y = 31.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Molt Thorn", zone = "Swamp of Sorrows", x = 34.5, y = 38.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Swampwalker", zone = "Swamp of Sorrows", x = 15.0, y = 37.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Swampwalker Elder", zone = "Swamp of Sorrows", x = 11.0, y = 33.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Tangled Horror", zone = "Swamp of Sorrows", x = 57.9, y = 35.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1214,7 +1215,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11226, 250 }, -- Formula: Enchant Gloves - Riding Skill (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 54 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 46, maxLevel = 54 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1222,7 +1223,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Large Radiant Shard, 1 Wildvine. Skill thresholds: 270 to 310.
     [13948] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1233,7 +1234,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249516, 250 }, -- Formula: Enchant Gloves - Advanced Skinning (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Spitelash Myrmidon", id = 6196, zone = "Azshara", x = 47.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Spitelash Myrmidon", zone = "Azshara", x = 47.0, y = 53.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1244,7 +1245,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16219, 270 }, -- Formula: Enchant Gloves - Greater Agility (needs skill 270)
         },
         sources = {
-            { type = "drop", name = "Legashi Rogue", id = 6201, zone = "Azshara", x = 59.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Legashi Rogue", zone = "Azshara", x = 59.0, y = 19.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1256,7 +1257,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Barkskin Burrow - Honored" },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", zone = "Mount Hyjal", x = 21.0, y = 78.7, price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1267,7 +1268,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16244, 295 }, -- Formula: Enchant Gloves - Greater Strength (needs skill 295)
         },
         sources = {
-            { type = "drop", zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1279,8 +1280,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249536, 300 }, -- Formula: Enchant Gloves - Holy Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1292,8 +1293,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249534, 300 }, -- Formula: Enchant Gloves - Arcane Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1305,8 +1306,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274398, 300 }, -- Formula: Enchant Gloves - Superior Strength (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1317,8 +1318,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249535, 300 }, -- Formula: Enchant Gloves - Natural Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1331,7 +1332,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274391, 300 }, -- Formula: Enchant Off Hand - Superior Intellect (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "Dust to Dust", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1342,7 +1343,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274392, 300 }, -- Formula: Enchant Off Hand - Excellent Spirit (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "Dust to Dust", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1353,8 +1354,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274393, 300 }, -- Formula: Enchant Off Hand - Wisdom (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1367,8 +1368,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249484, 140 }, -- Formula: Orb of Mystic Insight (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1379,8 +1380,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249485, 140 }, -- Formula: Orb of Souls (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1391,8 +1392,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249508, 220 }, -- Formula: Truesilver Conduit (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1403,8 +1404,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249509, 220 }, -- Formula: Twisting Essence Jar (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1414,7 +1415,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Strange Dust. Skill thresholds: 10 to 15.
     [1245320] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1422,7 +1423,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Thorium Bar, 3 Dream Dust. Skill thresholds: 250 to 260.
     [17180] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1430,7 +1431,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Rugged Leather, 1 Lesser Eternal Essence. Skill thresholds: 250 to 260.
     [17181] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1441,7 +1442,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 266134, 300 }, -- Formula: Wisplight Lantern (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Letter of Recommendation: Enchanting", id = 95358, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+            { type = "quest", name = "Letter of Recommendation: Enchanting", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
         },
     },
 
@@ -1454,8 +1455,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249476, 130 }, -- Formula: Mystic Mushroom (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1466,8 +1467,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249477, 130 }, -- Formula: Tenets of the Silver Hand (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1478,8 +1479,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249478, 130 }, -- Formula: Polished Driftwood Icon (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1490,8 +1491,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249493, 210 }, -- Formula: Talons of Wrath (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1502,8 +1503,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249494, 210 }, -- Formula: Libram of Invocation (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1514,8 +1515,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249495, 210 }, -- Formula: Totem of Ancestral Protection (needs skill 210)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1526,8 +1527,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279296, 300 }, -- Formula: Steadfast Libram (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1538,8 +1539,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279297, 300 }, -- Formula: Libram of Infusion (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1550,8 +1551,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279298, 300 }, -- Formula: Totem of Urgency (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1562,8 +1563,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279299, 300 }, -- Formula: Idol of Swiftness (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1574,8 +1575,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279300, 300 }, -- Formula: Idol of the Ursine Twins (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1586,8 +1587,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249529, 300 }, -- Formula: Idol of the Dream (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1598,8 +1599,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249530, 300 }, -- Formula: Libram of Holy Alacrity (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1610,8 +1611,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249532, 300 }, -- Formula: Totem of Thunder (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1621,7 +1622,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Copper Rod, 1 Mote of Magic. Skill thresholds: 5 to 10.
     [7421] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1656,7 +1657,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16243, 290 }, -- Formula: Runed Arcanite Rod (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lorelae Wintersong", zone = "Moonglade", x = 48.3, y = 40.1, price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1677,7 +1678,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11081, 115 }, -- Formula: Enchant Shield - Lesser Protection (needs skill 115)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1712,7 +1713,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11168, 195 }, -- Formula: Enchant Shield - Lesser Block (needs skill 195)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 35, maxLevel = 43 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 35, maxLevel = 43 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1723,7 +1724,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11202, 210 }, -- Formula: Enchant Shield - Stamina (needs skill 210)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1731,7 +1732,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Lesser Nether Essence, 1 Dream Dust. Skill thresholds: 250 to 290.
     [13905] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1742,7 +1743,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11224, 235 }, -- Formula: Enchant Shield - Frost Resistance (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 46, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1753,8 +1754,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16217, 265 }, -- Formula: Enchant Shield - Greater Stamina (needs skill 265)
         },
         sources = {
-            { type = "vendor", name = "Daniel Bartlett", id = 4561, zone = "Undercity", x = 64.3, y = 37.8, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mythrin'dir", id = 4229, zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Daniel Bartlett", zone = "Undercity", x = 64.3, y = 37.8, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mythrin'dir", zone = "Darnassus", x = 61.0, y = 17.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1765,7 +1766,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16222, 280 }, -- Formula: Enchant Shield - Superior Spirit (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Scarlet Warder", id = 9447, zone = "Eastern Plaguelands", x = 70.3, y = 69.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Warder", zone = "Eastern Plaguelands", x = 70.3, y = 69.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1776,7 +1777,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274395, 300 }, -- Formula: Enchant Shield - Excellent Stamina (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "Dust to Dust", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1787,7 +1788,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274400, 300 }, -- Formula: Enchant Shield - Critical Strike (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Dust to Dust", id = 96422, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "Dust to Dust", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1800,8 +1801,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249482, 140 }, -- Formula: Glimmering Staff (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1812,8 +1813,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249483, 140 }, -- Formula: Soulstaff (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1824,8 +1825,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249506, 220 }, -- Formula: Radiant Staff (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1836,8 +1837,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249507, 220 }, -- Formula: Dreamstaff (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1858,9 +1859,9 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6349, 100 }, -- Formula: Enchant 2H Weapon - Lesser Intellect (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Tilli Thistlefuzz", id = 5158, zone = "Ironforge", x = 61.5, y = 44.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tilli Thistlefuzz", zone = "Ironforge", x = 61.5, y = 44.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1871,7 +1872,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11038, 110 }, -- Formula: Enchant 2H Weapon - Lesser Spirit (needs skill 110)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1898,7 +1899,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249511, 210 }, -- Formula: Enchant 2H Weapon - Lesser Agility (needs skill 210)
         },
         sources = {
-            { type = "drop", name = "Firemane Scout", id = 4329, zone = "Dustwallow Marsh", x = 43.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Firemane Scout", zone = "Dustwallow Marsh", x = 43.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1909,7 +1910,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249513, 220 }, -- Formula: Enchant 2H Weapon - Lesser Strength (needs skill 220)
         },
         sources = {
-            { type = "drop", name = "Hatecrest Sorceress", id = 5336, zone = "Feralas", x = 27.0, y = 68.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Hatecrest Sorceress", zone = "Feralas", x = 27.0, y = 68.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1917,7 +1918,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Large Radiant Shard, 1 Dream Dust. Skill thresholds: 260 to 300.
     [13937] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1928,7 +1929,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249523, 290 }, -- Formula: Enchant 2H Weapon - Strength (needs skill 290)
         },
         sources = {
-            { type = "drop", zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1940,7 +1941,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 25000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", zone = "Felwood", x = 65.6, y = 2.8, price = 25000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1951,8 +1952,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16247, 295 }, -- Formula: Enchant 2H Weapon - Superior Impact (needs skill 295)
         },
         sources = {
-            { type = "drop", zone = "Upper Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Blackhand Elite", id = 10317, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Upper Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Blackhand Elite", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1963,7 +1964,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16255, 300 }, -- Formula: Enchant 2H Weapon - Major Spirit (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1974,8 +1975,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16249, 300 }, -- Formula: Enchant 2H Weapon - Major Intellect (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1986,8 +1987,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 274394, 300 }, -- Formula: Enchant 2H Weapon - Spellblasting (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1998,8 +1999,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249525, 300 }, -- Formula: Enchant 2H Weapon - Mighty Spell Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2010,8 +2011,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249526, 300 }, -- Formula: Enchant 2H Weapon - Mighty Healing Power (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2021,7 +2022,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Simple Wood, 1 Mote of Magic. Skill thresholds: 10 to 15.
     [1245321] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2064,7 +2065,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249487, 185 }, -- Formula: Twisted Nether Wand (needs skill 185)
         },
         sources = {
-            { type = "drop", name = "Boulderfist Magus", id = 2567, zone = "Arathi Highlands", x = 53.0, y = 75.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Boulderfist Magus", zone = "Arathi Highlands", x = 53.0, y = 75.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2075,7 +2076,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249512, 215 }, -- Formula: Dreambough Wand (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Dustbelcher Ogre Mage", id = 2720, zone = "Badlands", x = 8.6, y = 88.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dustbelcher Ogre Mage", zone = "Badlands", x = 8.6, y = 88.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2086,7 +2087,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249515, 245 }, -- Formula: Lesser Eternal Wand (needs skill 245)
         },
         sources = {
-            { type = "drop", name = "Muculent Ooze", id = 6556, zone = "Un'Goro Crater", x = 69.0, y = 37.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Muculent Ooze", zone = "Un'Goro Crater", x = 69.0, y = 37.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2097,7 +2098,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249522, 275 }, -- Formula: Greater Eternal Wand (needs skill 275)
         },
         sources = {
-            { type = "drop", name = "Flamekin Torcher", id = 9778, zone = "Burning Steppes", x = 35.6, y = 58.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Flamekin Torcher", zone = "Burning Steppes", x = 35.6, y = 58.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2108,8 +2109,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 279295, 300 }, -- Formula: Torch of Light (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -2120,8 +2121,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249537, 275 }, -- Formula: Brilliant Wand (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2134,8 +2135,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 6348, 90 }, -- Formula: Enchant Weapon - Minor Beastslayer (needs skill 90)
         },
         sources = {
-            { type = "drop", name = "Argent Guard Thaelrid", id = 4787, zone = "Blackfathom Deeps", faction = "Both" }, -- ForeverDB, commit 818581c, rate 15.38%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 17, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "drop", name = "Argent Guard Thaelrid", zone = "Blackfathom Deeps" }, -- ForeverDB, commit 818581c, rate 15.38%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 17, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2154,8 +2155,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249479, 140 }, -- Formula: Enchant Weapon - Insight (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2166,8 +2167,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249480, 140 }, -- Formula: Enchant Weapon - Recovery (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2178,8 +2179,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 249481, 140 }, -- Formula: Enchant Weapon - Revelation (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alynsia", id = 256732, zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Beneris", id = 248199, zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Alynsia", zone = "Redridge Mountains", x = 11.2, y = 71.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Beneris", zone = "The Barrens", x = 49.7, y = 29.8, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2198,8 +2199,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11164, 175 }, -- Formula: Enchant Weapon - Lesser Beastslayer (needs skill 175)
         },
         sources = {
-            { type = "drop", name = "Stormscale Warrior", id = 2183, zone = "Darkshore", x = 61.2, y = 19.8, faction = "Both" }, -- ForeverDB, commit 818581c, 3 drops from 23 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 36 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "drop", name = "Stormscale Warrior", zone = "Darkshore", x = 61.2, y = 19.8 }, -- ForeverDB, commit 818581c, 3 drops from 23 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 36 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2210,7 +2211,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11165, 175 }, -- Formula: Enchant Weapon - Lesser Elemental Slayer (needs skill 175)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 35 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2221,7 +2222,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 17725, 190 }, -- Formula: Enchant Weapon - Winter's Might (needs skill 190)
         },
         sources = {
-            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both", requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
+            { type = "quest", name = "A Ticking Present", zone = "Ironforge", x = 33.8, y = 66.7, requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
         },
     },
 
@@ -2241,7 +2242,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 215140 }, -- 
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 45, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 45, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2249,7 +2250,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Large Radiant Shard, 1 Greater Nether Essence. Skill thresholds: 265 to 305.
     [13943] = {
         sources = {
-            { type = "trainer", name = "Annora", id = 11073, zone = "Uldaman", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Annora", zone = "Uldaman" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2260,7 +2261,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 11207, 265 }, -- Formula: Enchant Weapon - Fiery Weapon (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Pyromancer Loregrain", id = 9024, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Pyromancer Loregrain", zone = "Blackrock Depths" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2271,7 +2272,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16223, 285 }, -- Formula: Enchant Weapon - Icy Chill (needs skill 285)
         },
         sources = {
-            { type = "drop", name = "Anguished Highborne", id = 7524, zone = "Winterspring", x = 53.0, y = 43.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Anguished Highborne", zone = "Winterspring", x = 53.0, y = 43.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2283,7 +2284,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Timbermaw Hold - Honored" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", zone = "Felwood", x = 65.6, y = 2.8, price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2294,8 +2295,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16248, 295 }, -- Formula: Enchant Weapon - Unholy Weapon (needs skill 295)
         },
         sources = {
-            { type = "drop", zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2306,7 +2307,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16250, 300 }, -- Formula: Enchant Weapon - Superior Striking (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2317,7 +2318,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16254, 300 }, -- Formula: Enchant Weapon - Lifestealing (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2328,7 +2329,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 16252, 300 }, -- Formula: Enchant Weapon - Crusader (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Scarlet Spellbinder", id = 4494, zone = "Western Plaguelands", x = 55.0, y = 33.0, faction = "Both" }, -- Confirmed by the user on 2027-01-02; place from ForeverDB, commit 818581c, 2027-01-02
+            { type = "drop", name = "Scarlet Spellbinder", zone = "Western Plaguelands", x = 55.0, y = 33.0 }, -- Confirmed by the user on 2027-01-02; place from ForeverDB, commit 818581c, 2027-01-02
         },
     },
 
@@ -2339,8 +2340,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 18259, 300 }, -- Formula: Enchant Weapon - Spell Power (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user: drops from trash, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user: drops from trash, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- According to the user: drops from trash, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- According to the user: drops from trash, 2027-01-01
         },
     },
 
@@ -2351,8 +2352,8 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 18260, 300 }, -- Formula: Enchant Weapon - Healing Power (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- According to the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- According to the user, 2027-01-01
         },
     },
 
@@ -2366,10 +2367,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20758, 5 }, -- Formula: Minor Wizard Oil (needs skill 5)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 500 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 500 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2380,10 +2381,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20752, 150 }, -- Formula: Minor Mana Oil (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 3000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 3000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2394,10 +2395,10 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20753, 200 }, -- Formula: Lesser Wizard Oil (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 4000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 4000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2408,7 +2409,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20754, 250 }, -- Formula: Lesser Mana Oil (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 10000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 10000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -2419,7 +2420,7 @@ ns.DataLoaders[333] = function() return { build = "1.60.1.71619",
             { 20755, 275 }, -- Formula: Wizard Oil (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 } } end

@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -143,13 +144,13 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Peacebloom, 1 Empty Vial. Skill thresholds: 20 to 20.
     [1230564] = {
         sources = {
-            { type = "quest", name = "Camping 101: Alchemy", id = 96045, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97899, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97915, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97927, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97938, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97951, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Alchemy", id = 97963, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Both" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Alchemy", zone = "Zephras Isle", x = 41.7, y = 44.8 }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
             { type = "trainer", teachers = 1, price = 100, requires = "Alchemy 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
@@ -161,7 +162,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 273085, 140 }, -- Blueprint: Fermenter (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Rath'mael", id = 250657, zone = "Ruins of Lordaeron", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Rath'mael", zone = "Ruins of Lordaeron" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -172,7 +173,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 273112, 300 }, -- Blueprint: Alchemy Laboratory (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Ras Frostwhisper", id = 10508, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Ras Frostwhisper", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -193,7 +194,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 288206 }, -- 
         },
         sources = {
-            { type = "object", name = "Fishing Bobber", id = 35591, zone = "Stranglethorn Vale", x = 29.4, y = 27.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Fishing Bobber", zone = "Stranglethorn Vale", x = 29.4, y = 27.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -204,7 +205,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250363, 195 }, -- Recipe: Potion of Predatory Senses (needs skill 195)
         },
         sources = {
-            { type = "drop", name = "Nether Sorceress", id = 4684, zone = "Desolace", x = 51.0, y = 83.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Nether Sorceress", zone = "Desolace", x = 51.0, y = 83.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -215,7 +216,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3832, 195 }, -- Recipe: Elixir of Detect Lesser Invisibility (needs skill 195)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -250,7 +251,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9297, 240 }, -- Recipe: Draught of Dream Vision (needs skill 240)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 45, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 45, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -268,7 +269,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Peacebloom, 1 Empty Vial. Skill thresholds: 10 to 15.
     [1245246] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -276,7 +277,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silverleaf, 1 Empty Vial. Skill thresholds: 10 to 15.
     [1245250] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -287,7 +288,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250380, 15 }, -- Recipe: Elixir of Minor Spirit (needs skill 15)
         },
         sources = {
-            { type = "drop", name = "Kul Tiras Sailor", id = 3128, zone = "Durotar", x = 57.7, y = 57.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Kul Tiras Sailor", zone = "Durotar", x = 57.7, y = 57.7 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -298,8 +299,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250375, 25 }, -- Recipe: Minor Mageblood Elixir (needs skill 25)
         },
         sources = {
-            { type = "drop", name = "Venture Co. Hireling", id = 2975, zone = "Mulgore", x = 51.7, y = 68.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Young Wendigo", id = 1134, zone = "Dun Morogh", x = 42.1, y = 54.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Venture Co. Hireling", zone = "Mulgore", x = 51.7, y = 68.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Young Wendigo", zone = "Dun Morogh", x = 42.1, y = 54.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -310,9 +311,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250366, 45 }, -- Recipe: Minor Cleric's Elixir (needs skill 45)
         },
         sources = {
-            { type = "drop", name = "Murloc Forager", id = 46, zone = "Elwynn Forest", x = 78.1, y = 59.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Vile Fin Attacker", id = 250283, zone = "Tirisfal Glades", x = 16.9, y = 55.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Vile Fin Muckdweller", id = 1545, zone = "Tirisfal Glades", x = 67.0, y = 29.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Murloc Forager", zone = "Elwynn Forest", x = 78.1, y = 59.7 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vile Fin Attacker", zone = "Tirisfal Glades", x = 16.9, y = 55.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vile Fin Muckdweller", zone = "Tirisfal Glades", x = 67.0, y = 29.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -328,7 +329,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Silverleaf, 1 Peacebloom, 1 Empty Vial. Skill thresholds: 55 to 95.
     [7183] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -347,8 +348,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250381, 65 }, -- Recipe: Elixir of Lesser Spirit (needs skill 65)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -367,7 +368,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 2553, 50 }, -- Recipe: Elixir of Minor Agility (needs skill 50)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -378,8 +379,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250376, 75 }, -- Recipe: Lesser Mageblood Elixir (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -390,8 +391,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250367, 95 }, -- Recipe: Lesser Cleric's Elixir (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -402,8 +403,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250388, 95 }, -- Recipe: Elixir of Lesser Intellect (needs skill 95)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -422,7 +423,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6663, 90 }, -- Recipe: Elixir of Giant Growth (needs skill 90)
         },
         sources = {
-            { type = "zone", zone = "The Barrens", faction = "Both" }, -- ForeverDB, commit 818581c, 39 of the 40 creatures it lists are in this zone, not checked in game, 2027-01-01
+            { type = "zone", zone = "The Barrens" }, -- ForeverDB, commit 818581c, 39 of the 40 creatures it lists are in this zone, not checked in game, 2027-01-01
         },
     },
 
@@ -433,7 +434,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250382, 115 }, -- Recipe: Elixir of Spirit (needs skill 115)
         },
         sources = {
-            { type = "drop", name = "Bloodfury Harpy", id = 4022, zone = "Stonetalon Mountains", x = 32.1, y = 61.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Bloodfury Harpy", zone = "Stonetalon Mountains", x = 32.1, y = 61.3 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -444,8 +445,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250378, 120 }, -- Recipe: Lesser Arcane Elixir (needs skill 120)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -456,7 +457,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250389, 135 }, -- Recipe: Elixir of Intellect (needs skill 135)
         },
         sources = {
-            { type = "drop", name = "Galak Mauler", id = 4095, zone = "Thousand Needles", x = 23.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Galak Mauler", zone = "Thousand Needles", x = 23.0, y = 25.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -467,7 +468,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3394, 120 }, -- Recipe: Potion of Poison Cleansing (needs skill 120)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -486,7 +487,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250368, 145 }, -- Recipe: Cleric's Elixir (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Xavian Hellcaller", id = 3757, zone = "Ashenvale", x = 78.4, y = 45.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Xavian Hellcaller", zone = "Ashenvale", x = 78.4, y = 45.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -505,7 +506,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250370, 150 }, -- Recipe: Elixir of Fortitude (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Kolkar Centaur", id = 4632, zone = "Desolace", x = 69.3, y = 44.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Kolkar Centaur", zone = "Desolace", x = 69.3, y = 44.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -516,7 +517,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250385, 150 }, -- Recipe: Elixir of Strength (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Shadethicket Oracle", id = 3931, zone = "Ashenvale", x = 66.7, y = 82.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Shadethicket Oracle", zone = "Ashenvale", x = 66.7, y = 82.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -527,7 +528,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3396, 140 }, -- Recipe: Elixir of Lesser Agility (needs skill 140)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 24, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 24, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -546,8 +547,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250383, 165 }, -- Recipe: Elixir of Greater Spirit (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -558,7 +559,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6211, 150 }, -- Recipe: Elixir of Ogre's Strength (needs skill 150)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 23, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 23, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -569,8 +570,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250377, 175 }, -- Recipe: Greater Mageblood Elixir (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -592,7 +593,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3831, 180 }, -- Recipe: Troll's Blood Elixir (needs skill 180)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -603,8 +604,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250369, 195 }, -- Recipe: Greater Cleric's Elixir (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -623,8 +624,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250371, 200 }, -- Recipe: Elixir of Greater Fortitude (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -635,8 +636,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 17709, 190 }, -- Recipe: Elixir of Frost Power (needs skill 190)
         },
         sources = {
-            { type = "drop", name = "Frenzied Plaguehound", id = 8598, zone = "Eastern Plaguelands", x = 44.5, y = 28.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both", requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
+            { type = "drop", name = "Frenzied Plaguehound", zone = "Eastern Plaguelands", x = 44.5, y = 28.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "quest", name = "A Ticking Present", zone = "Ironforge", x = 33.8, y = 66.7, requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
         },
     },
 
@@ -671,8 +672,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9296, 240 }, -- Recipe: Gift of Arthas (needs skill 240)
         },
         sources = {
-            { type = "drop", name = "Skeletal Flayer", id = 1783, zone = "Western Plaguelands", x = 49.0, y = 77.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Slavering Ghoul", id = 1791, zone = "Western Plaguelands", x = 49.4, y = 77.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Skeletal Flayer", zone = "Western Plaguelands", x = 49.0, y = 77.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Slavering Ghoul", zone = "Western Plaguelands", x = 49.4, y = 77.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -691,8 +692,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250365, 250 }, -- Recipe: Elixir of the Phalanx (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -703,7 +704,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9298, 245 }, -- Recipe: Elixir of Giants (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -714,7 +715,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 236754, 250 }, -- Recipe: Distilled Firewater (needs skill 250)
         },
         sources = {
-            { type = "quest", name = "Running Firewater", id = 86927, zone = "Azshara", x = 57.7, y = 21.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "quest", name = "Running Firewater", zone = "Azshara", x = 57.7, y = 21.0 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -725,8 +726,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9301, 250 }, -- Recipe: Elixir of Shadow Power (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Algernon", id = 4610, zone = "Undercity", x = 51.7, y = 74.7, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Maria Lumere", id = 1313, zone = "Stormwind City", x = 55.6, y = 85.6, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Algernon", zone = "Undercity", x = 51.7, y = 74.7, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Maria Lumere", zone = "Stormwind City", x = 55.6, y = 85.6, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -737,8 +738,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9300, 250 }, -- Recipe: Potion of Demon Slaying (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Nina Lightbrew", id = 8178, zone = "Blasted Lands", x = 66.8, y = 18.6, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Rartar", id = 8177, zone = "Swamp of Sorrows", x = 45.4, y = 57.0, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nina Lightbrew", zone = "Blasted Lands", x = 66.8, y = 18.6, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Rartar", zone = "Swamp of Sorrows", x = 45.4, y = 57.0, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -749,9 +750,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 21547, 250 }, -- Recipe: Elixir of Holy Power (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Dark Iron Slaver", id = 5844, zone = "Searing Gorge", x = 43.0, y = 41.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Taskmaster", id = 5846, zone = "Searing Gorge", x = 42.8, y = 40.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Dark Iron Watchman", id = 8637, zone = "Searing Gorge", x = 63.0, y = 59.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Slaver", zone = "Searing Gorge", x = 43.0, y = 41.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Taskmaster", zone = "Searing Gorge", x = 42.8, y = 40.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Iron Watchman", zone = "Searing Gorge", x = 63.0, y = 59.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -762,8 +763,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13478, 265 }, -- Recipe: Elixir of Superior Defense (needs skill 265)
         },
         sources = {
-            { type = "vendor", name = "Kor'geld", id = 3348, zone = "Orgrimmar", x = 56.1, y = 34.4, faction = "Horde", price = 13000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Soolie Berryfizz", id = 5178, zone = "Ironforge", x = 66.6, y = 54.4, faction = "Alliance", price = 13000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kor'geld", zone = "Orgrimmar", x = 56.1, y = 34.4, faction = "Horde", price = 13000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Soolie Berryfizz", zone = "Ironforge", x = 66.6, y = 54.4, faction = "Alliance", price = 13000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -774,8 +775,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250364, 275 }, -- Recipe: Elixir of Cunning (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -786,8 +787,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250374, 275 }, -- Recipe: Elixir of Sages (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -798,8 +799,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250384, 275 }, -- Recipe: Elixir of the Whale (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -810,8 +811,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250386, 275 }, -- Recipe: Elixir of Ferocity (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -822,11 +823,11 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13479, 270 }, -- Recipe: Elixir of the Sages (needs skill 270)
         },
         sources = {
-            { type = "drop", name = "Scarlet Archmage", id = 9451, zone = "Eastern Plaguelands", x = 77.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Scarlet Cleric", id = 9449, zone = "Eastern Plaguelands", x = 71.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Scarlet Curate", id = 9450, zone = "Eastern Plaguelands", x = 77.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Scarlet Enchanter", id = 9452, zone = "Eastern Plaguelands", x = 73.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Scarlet Inquisitor", id = 15162, zone = "Eastern Plaguelands", x = 71.0, y = 73.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Archmage", zone = "Eastern Plaguelands", x = 77.0, y = 73.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Cleric", zone = "Eastern Plaguelands", x = 71.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Curate", zone = "Eastern Plaguelands", x = 77.0, y = 73.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Enchanter", zone = "Eastern Plaguelands", x = 73.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Scarlet Inquisitor", zone = "Eastern Plaguelands", x = 71.0, y = 73.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -837,8 +838,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250373, 280 }, -- Recipe: Elixir of the Owl (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -849,7 +850,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13481, 275 }, -- Recipe: Elixir of Brute Force (needs skill 275)
         },
         sources = {
-            { type = "quest", name = "Dadanga is Hungry!", id = 5150, zone = "Un'Goro Crater", x = 43.6, y = 7.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "Dadanga is Hungry!", zone = "Un'Goro Crater", x = 43.6, y = 7.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -860,8 +861,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250372, 285 }, -- Recipe: Elixir of Wicked Regeneration (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -872,8 +873,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250379, 285 }, -- Recipe: Elixir of Nature Power (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -884,8 +885,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13491, 280 }, -- Recipe: Elixir of the Mongoose (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Jadefire Rogue", id = 7106, zone = "Felwood", x = 37.0, y = 67.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Legashi Rogue", id = 6201, zone = "Azshara", x = 59.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Jadefire Rogue", zone = "Felwood", x = 37.0, y = 67.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Legashi Rogue", zone = "Azshara", x = 59.0, y = 19.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -896,7 +897,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13493, 285 }, -- Recipe: Greater Arcane Elixir (needs skill 285)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -907,8 +908,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250387, 300 }, -- Recipe: Elixir of the Grizzly (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -921,7 +922,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13518, 300 }, -- Recipe: Flask of Petrification (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 54, maxLevel = 59 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -932,7 +933,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13519, 300 }, -- Recipe: Flask of the Titans (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "General Drakkisath", id = 10363, zone = "Upper Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "General Drakkisath", zone = "Upper Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -943,7 +944,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13520, 300 }, -- Recipe: Flask of Distilled Wisdom (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Balnazzar", id = 10813, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Balnazzar", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -954,7 +955,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13521, 300 }, -- Recipe: Flask of Supreme Power (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Ras Frostwhisper", id = 10508, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Ras Frostwhisper", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -965,7 +966,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13522, 300 }, -- Recipe: Flask of Chromatic Resistance (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Gyth", id = 10339, zone = "Upper Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Gyth", zone = "Upper Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -976,7 +977,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 274277, 300 }, -- Recipe: Flask of Natural Accuracy (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "A Useful Concoction", id = 96404, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "A Useful Concoction", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -987,7 +988,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 274278, 300 }, -- Recipe: Flask of Natural Aggression (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "A Useful Concoction", id = 96404, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "A Useful Concoction", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -998,7 +999,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 274279, 300 }, -- Recipe: Flask of Natural Precision (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "A Useful Concoction", id = 96404, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "A Useful Concoction", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1009,7 +1010,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 274280, 300 }, -- Recipe: Flask of Natural Swiftness (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "A Useful Concoction", id = 96404, zone = "Mount Hyjal", x = 71.1, y = 51.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "quest", name = "A Useful Concoction", zone = "Mount Hyjal", x = 71.1, y = 51.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1022,7 +1023,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 12958, 275 }, -- Recipe: Transmute Arcanite (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Alchemist Pestlezugg", id = 5594, zone = "Tanaris", x = 50.9, y = 27.0, faction = "Both", price = 50000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alchemist Pestlezugg", zone = "Tanaris", x = 50.9, y = 27.0, price = 50000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1033,8 +1034,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 284871, 275 }, -- Recipe: Transmute Legionite (needs skill 275)
         },
         sources = {
-            { type = "drop", name = "Felguard Sentinel", id = 249229, zone = "Mount Hyjal", x = 56.6, y = 35.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Mazzogore", id = 252457, zone = "Mount Hyjal", x = 50.2, y = 39.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Felguard Sentinel", zone = "Mount Hyjal", x = 56.6, y = 35.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Mazzogore", zone = "Mount Hyjal", x = 50.2, y = 39.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1047,7 +1048,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9304, 225 }, -- Recipe: Transmute Iron to Gold (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Alchemist Pestlezugg", id = 5594, zone = "Tanaris", x = 50.9, y = 27.0, faction = "Both", price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alchemist Pestlezugg", zone = "Tanaris", x = 50.9, y = 27.0, price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1058,7 +1059,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9305, 225 }, -- Recipe: Transmute Mithril to Truesilver (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Alchemist Pestlezugg", id = 5594, zone = "Tanaris", x = 50.9, y = 27.0, faction = "Both", price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alchemist Pestlezugg", zone = "Tanaris", x = 50.9, y = 27.0, price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1070,9 +1071,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -1083,7 +1084,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13483, 275 }, -- Recipe: Transmute Fire to Earth (needs skill 275)
         },
         sources = {
-            { type = "drop", name = "Hurley Blackbreath", id = 9537, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Hurley Blackbreath", zone = "Blackrock Depths" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1095,7 +1096,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Timbermaw Hold - Friendly" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", zone = "Felwood", x = 65.6, y = 2.8, price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1106,7 +1107,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13485, 275 }, -- Recipe: Transmute Water to Air (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Magnus Frostwake", id = 11278, zone = "Western Plaguelands", x = 68.1, y = 77.6, faction = "Both", price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Magnus Frostwake", zone = "Western Plaguelands", x = 68.1, y = 77.6, price = 15000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1117,7 +1118,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13486, 275 }, -- Recipe: Transmute Undeath to Water (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 50, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 50, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1128,7 +1129,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13487, 275 }, -- Recipe: Transmute Water to Undeath (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 51, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 51, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1139,7 +1140,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13488, 275 }, -- Recipe: Transmute Life to Earth (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1150,7 +1151,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13489, 275 }, -- Recipe: Transmute Earth to Life (needs skill 275)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 51, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 51, maxLevel = 57 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1163,7 +1164,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9303, 225 }, -- Recipe: Philosopher's Stone (needs skill 225)
         },
         sources = {
-            { type = "vendor", name = "Alchemist Pestlezugg", id = 5594, zone = "Tanaris", x = 50.9, y = 27.0, faction = "Both", price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alchemist Pestlezugg", zone = "Tanaris", x = 50.9, y = 27.0, price = 8000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1175,7 +1176,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Barkskin Burrow - Exalted" },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", zone = "Mount Hyjal", x = 21.0, y = 78.7, price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1188,8 +1189,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250988, 30 }, -- Recipe: Minor Mender's Potion (needs skill 30)
         },
         sources = {
-            { type = "drop", name = "Gnarlpine Mystic", id = 7235, zone = "Teldrassil", x = 68.7, y = 52.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Tirisfal Farmer", id = 1934, zone = "Tirisfal Glades", x = 37.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Gnarlpine Mystic", zone = "Teldrassil", x = 68.7, y = 52.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Tirisfal Farmer", zone = "Tirisfal Glades", x = 37.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1200,8 +1201,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250976, 35 }, -- Recipe: Minor Spellblasting Potion (needs skill 35)
         },
         sources = {
-            { type = "drop", name = "Dustwind Harpy", id = 3115, zone = "Durotar", x = 47.7, y = 30.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Kobold Geomancer", id = 476, zone = "Elwynn Forest", x = 62.2, y = 55.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dustwind Harpy", zone = "Durotar", x = 47.7, y = 30.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Kobold Geomancer", zone = "Elwynn Forest", x = 62.2, y = 55.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1212,7 +1213,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250982, 40 }, -- Recipe: Minor Frenzy Potion (needs skill 40)
         },
         sources = {
-            { type = "drop", name = "Windfury Wind Witch", id = 2963, zone = "Mulgore", x = 34.8, y = 48.7, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Windfury Wind Witch", zone = "Mulgore", x = 34.8, y = 48.7 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1223,8 +1224,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250989, 80 }, -- Recipe: Lesser Mender's Potion (needs skill 80)
         },
         sources = {
-            { type = "drop", name = "Stormscale Siren", id = 2180, zone = "Darkshore", x = 55.2, y = 34.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Theramore Preserver", id = 3386, zone = "The Barrens", x = 61.8, y = 54.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Stormscale Siren", zone = "Darkshore", x = 55.2, y = 34.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Theramore Preserver", zone = "The Barrens", x = 61.8, y = 54.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1235,7 +1236,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 2555, 60 }, -- Recipe: Swiftness Potion (needs skill 60)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 10, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 10, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1246,9 +1247,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 5640, 60 }, -- Recipe: Rage Potion (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Defias Profiteer", id = 1669, zone = "Westfall", x = 43.5, y = 66.9, faction = "Both", price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Hagrus", id = 3335, zone = "Orgrimmar", x = 46.1, y = 46.1, faction = "Horde", price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Xandar Goodbeard", id = 1685, zone = "Loch Modan", x = 82.6, y = 63.2, faction = "Alliance", price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Defias Profiteer", zone = "Westfall", x = 43.5, y = 66.9, price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Hagrus", zone = "Orgrimmar", x = 46.1, y = 46.1, faction = "Horde", price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xandar Goodbeard", zone = "Loch Modan", x = 82.6, y = 63.2, faction = "Alliance", price = 100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1259,8 +1260,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250977, 85 }, -- Recipe: Lesser Spellblasting Potion (needs skill 85)
         },
         sources = {
-            { type = "drop", name = "Blackwood Totemic", id = 2169, zone = "Darkshore", x = 49.0, y = 35.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Witchwing Windcaller", id = 3280, zone = "The Barrens", x = 38.9, y = 14.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Blackwood Totemic", zone = "Darkshore", x = 49.0, y = 35.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witchwing Windcaller", zone = "The Barrens", x = 38.9, y = 14.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1271,7 +1272,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250983, 90 }, -- Recipe: Lesser Frenzy Potion (needs skill 90)
         },
         sources = {
-            { type = "drop", name = "Raging Rot Hide", id = 1943, zone = "Silverpine Forest", x = 65.7, y = 23.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Raging Rot Hide", zone = "Silverpine Forest", x = 65.7, y = 23.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1282,9 +1283,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6053, 100 }, -- Recipe: Holy Protection Potion (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Hula'mahi", id = 3490, zone = "The Barrens", x = 51.4, y = 30.2, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kzixx", id = 3134, zone = "Duskwood", x = 81.8, y = 19.9, faction = "Both", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Xandar Goodbeard", id = 1685, zone = "Loch Modan", x = 82.6, y = 63.2, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Hula'mahi", zone = "The Barrens", x = 51.4, y = 30.2, faction = "Horde", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kzixx", zone = "Duskwood", x = 81.8, y = 19.9, price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xandar Goodbeard", zone = "Loch Modan", x = 82.6, y = 63.2, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1303,7 +1304,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3393, 110 }, -- Recipe: Minor Magic Resistance Potion (needs skill 110)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1314,8 +1315,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250990, 130 }, -- Recipe: Mender's Potion (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1326,8 +1327,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250978, 135 }, -- Recipe: Spellblasting Potion (needs skill 135)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1338,8 +1339,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250984, 140 }, -- Recipe: Frenzy Potion (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 45, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1350,8 +1351,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6054, 135 }, -- Recipe: Shadow Protection Potion (needs skill 135)
         },
         sources = {
-            { type = "vendor", name = "Christoph Jeffcoat", id = 2393, zone = "Hillsbrad Foothills", x = 62.3, y = 19.1, faction = "Horde", price = 900 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Harklan Moongrove", id = 3956, zone = "Ashenvale", x = 50.8, y = 67.0, faction = "Alliance", price = 900 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Christoph Jeffcoat", zone = "Hillsbrad Foothills", x = 62.3, y = 19.1, faction = "Horde", price = 900 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Harklan Moongrove", zone = "Ashenvale", x = 50.8, y = 67.0, faction = "Alliance", price = 900 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1362,9 +1363,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 5642, 150 }, -- Recipe: Free Action Potion (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Kor'geld", id = 3348, zone = "Orgrimmar", x = 56.1, y = 34.4, faction = "Horde", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Soolie Berryfizz", id = 5178, zone = "Ironforge", x = 66.6, y = 54.4, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Ulthir", id = 4226, zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kor'geld", zone = "Orgrimmar", x = 56.1, y = 34.4, faction = "Horde", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Soolie Berryfizz", zone = "Ironforge", x = 66.6, y = 54.4, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ulthir", zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 1800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1383,8 +1384,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250991, 180 }, -- Recipe: Greater Mender's Potion (needs skill 180)
         },
         sources = {
-            { type = "quest", name = "Badlands Reagent Run", id = 2258, zone = "Badlands", x = 2.5, y = 46.2, faction = "Horde" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "quest", name = "Badlands Reagent Run", id = 2500, zone = "Loch Modan", x = 37.1, y = 49.3, faction = "Alliance" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "quest", name = "Badlands Reagent Run", zone = "Badlands", x = 2.5, y = 46.2, faction = "Horde" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "quest", name = "Badlands Reagent Run", zone = "Loch Modan", x = 37.1, y = 49.3, faction = "Alliance" }, -- According to the user; quest giver and place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1396,9 +1397,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Honored (Gorhak)", "Gelkis Clan Centaur - Exalted (Molkar)" },
         sources = {
-            { type = "quest", name = "A New Need for Shadow Protection", id = 92754, zone = "Desolace", x = 70.5, y = 70.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "A New Need for Shadow Protection", zone = "Desolace", x = 70.5, y = 70.4 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1409,9 +1410,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 5643, 175 }, -- Recipe: Great Rage Potion (needs skill 175)
         },
         sources = {
-            { type = "vendor", name = "Hagrus", id = 3335, zone = "Orgrimmar", x = 46.1, y = 46.1, faction = "Horde", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Ulthir", id = 4226, zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Hagrus", zone = "Orgrimmar", x = 46.1, y = 46.1, faction = "Horde", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ulthir", zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", zone = "Desolace", x = 60.3, y = 38.1, price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1423,9 +1424,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Honored (Gorhak)", "Gelkis Clan Centaur - Exalted (Molkar)" },
         sources = {
-            { type = "quest", name = "A New Need for Shadow Protection", id = 92754, zone = "Desolace", x = 70.5, y = 70.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "A New Need for Shadow Protection", zone = "Desolace", x = 70.5, y = 70.4 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1436,8 +1437,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6056, 190 }, -- Recipe: Frost Protection Potion (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Drovnar Strongbrew", id = 2812, zone = "Arathi Highlands", x = 46.4, y = 47.0, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Glyx Brewright", id = 2848, zone = "Stranglethorn Vale", x = 28.1, y = 78.0, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Drovnar Strongbrew", zone = "Arathi Highlands", x = 46.4, y = 47.0, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Glyx Brewright", zone = "Stranglethorn Vale", x = 28.1, y = 78.0, price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1448,8 +1449,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6055, 165 }, -- Recipe: Fire Protection Potion (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jeeda", id = 4083, zone = "Stonetalon Mountains", x = 47.6, y = 61.6, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nandar Branson", id = 2380, zone = "Hillsbrad Foothills", x = 50.9, y = 57.1, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jeeda", zone = "Stonetalon Mountains", x = 47.6, y = 61.6, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nandar Branson", zone = "Hillsbrad Foothills", x = 50.9, y = 57.1, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1460,9 +1461,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6057, 190 }, -- Recipe: Nature Protection Potion (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Alchemist Pestlezugg", id = 5594, zone = "Tanaris", x = 50.9, y = 27.0, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Glyx Brewright", id = 2848, zone = "Stranglethorn Vale", x = 28.1, y = 78.0, faction = "Both", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Logannas", id = 8157, zone = "Feralas", x = 32.6, y = 44.0, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alchemist Pestlezugg", zone = "Tanaris", x = 50.9, y = 27.0, price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Glyx Brewright", zone = "Stranglethorn Vale", x = 28.1, y = 78.0, price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Logannas", zone = "Feralas", x = 32.6, y = 44.0, faction = "Alliance", price = 2000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1481,7 +1482,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9293, 210 }, -- Recipe: Magic Resistance Potion (needs skill 210)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1492,7 +1493,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 4624, 215 }, -- Recipe: Lesser Stoneshield Potion (needs skill 215)
         },
         sources = {
-            { type = "quest", name = "Liquid Stone", id = 715, zone = "Badlands", x = 25.9, y = 44.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "quest", name = "Liquid Stone", zone = "Badlands", x = 25.9, y = 44.5 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1503,7 +1504,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250992, 230 }, -- Recipe: Superior Mender's Potion (needs skill 230)
         },
         sources = {
-            { type = "drop", name = "Vilebranch Witch Doctor", id = 2640, zone = "The Hinterlands", x = 67.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Vilebranch Witch Doctor", zone = "The Hinterlands", x = 67.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1514,7 +1515,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250980, 235 }, -- Recipe: Superior Spellblasting Potion (needs skill 235)
         },
         sources = {
-            { type = "drop", name = "Spitelash Screamer", id = 6193, zone = "Azshara", x = 31.0, y = 55.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Spitelash Screamer", zone = "Azshara", x = 31.0, y = 55.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1525,7 +1526,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250986, 240 }, -- Recipe: Superior Frenzy Potion (needs skill 240)
         },
         sources = {
-            { type = "drop", name = "Northspring Roguefeather", id = 5363, zone = "Feralas", x = 39.1, y = 13.2, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Northspring Roguefeather", zone = "Feralas", x = 39.1, y = 13.2 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1536,7 +1537,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9295, 235 }, -- Recipe: Invisibility Potion (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 51 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 46, maxLevel = 51 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1547,8 +1548,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250997, 245 }, -- Recipe: Dragonfire Potion (needs skill 245)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 120, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1559,7 +1560,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13476, 255 }, -- Recipe: Mighty Rage Potion (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Blackrock Slayer", id = 7027, zone = "Burning Steppes", x = 43.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Blackrock Slayer", zone = "Burning Steppes", x = 43.0, y = 53.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1570,8 +1571,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250995, 265 }, -- Recipe: Caustic Smog Potion (needs skill 265)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1582,7 +1583,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 3395, 250 }, -- Recipe: Limited Invulnerability Potion (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 44, maxLevel = 49 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 44, maxLevel = 49 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1593,8 +1594,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250994, 275 }, -- Recipe: Potion of Venomous Blood (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1605,8 +1606,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250993, 280 }, -- Recipe: Major Mender's Potion (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1617,8 +1618,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250998, 280 }, -- Recipe: Potion of Elemental Purging (needs skill 280)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1629,8 +1630,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250999, 280 }, -- Recipe: Potion of Beast Slaying (needs skill 280)
         },
         sources = {
-            { type = "quest", name = "Gettin' Buzzed", id = 89013, zone = "Azshara", x = 12.6, y = 77.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "quest", name = "Gettin' Buzzed", id = 91608, zone = "Azshara", x = 21.9, y = 52.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Gettin' Buzzed", zone = "Azshara", x = 12.6, y = 77.3, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Gettin' Buzzed", zone = "Azshara", x = 21.9, y = 52.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1641,8 +1642,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250981, 285 }, -- Recipe: Major Spellblasting Potion (needs skill 285)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 180, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1653,7 +1654,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13490, 280 }, -- Recipe: Greater Stoneshield Potion (needs skill 280)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1664,8 +1665,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 250987, 290 }, -- Recipe: Major Frenzy Potion (needs skill 290)
         },
         sources = {
-            { type = "vendor", name = "Apothecary Durelle", id = 248196, zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Nina Surefire", id = 256729, zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Apothecary Durelle", zone = "The Barrens", x = 49.9, y = 29.5, faction = "Horde", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Nina Surefire", zone = "Redridge Mountains", x = 10.8, y = 72.6, faction = "Alliance", price = 240, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1676,7 +1677,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13492, 285 }, -- Recipe: Purification Potion (needs skill 285)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1687,7 +1688,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13494, 290 }, -- Recipe: Greater Fire Protection Potion (needs skill 290)
         },
         sources = {
-            { type = "drop", zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1698,7 +1699,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13495, 290 }, -- Recipe: Greater Frost Protection Potion (needs skill 290)
         },
         sources = {
-            { type = "drop", name = "Frostmaul Giant", id = 7428, zone = "Winterspring", x = 61.9, y = 68.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Frostmaul Giant", zone = "Winterspring", x = 61.9, y = 68.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1709,8 +1710,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13496, 290 }, -- Recipe: Greater Nature Protection Potion (needs skill 290)
         },
         sources = {
-            { type = "drop", name = "Decaying Horror", id = 1813, zone = "Western Plaguelands", x = 62.4, y = 35.5, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Rotting Behemoth", id = 1812, zone = "Western Plaguelands", x = 63.6, y = 36.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Decaying Horror", zone = "Western Plaguelands", x = 62.4, y = 35.5 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Rotting Behemoth", zone = "Western Plaguelands", x = 63.6, y = 36.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1721,7 +1722,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13497, 290 }, -- Recipe: Greater Arcane Protection Potion (needs skill 290)
         },
         sources = {
-            { type = "drop", name = "Cobalt Mageweaver", id = 7437, zone = "Winterspring", x = 57.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Cobalt Mageweaver", zone = "Winterspring", x = 57.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1732,8 +1733,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13499, 290 }, -- Recipe: Greater Shadow Protection Potion (needs skill 290)
         },
         sources = {
-            { type = "drop", name = "Dark Adept", id = 8546, zone = "Eastern Plaguelands", x = 36.1, y = 39.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Shadowmage", id = 8550, zone = "Eastern Plaguelands", x = 36.1, y = 39.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Adept", zone = "Eastern Plaguelands", x = 36.1, y = 39.4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Shadowmage", zone = "Eastern Plaguelands", x = 36.1, y = 39.4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1786,7 +1787,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 10644, 210 }, -- Recipe: Goblin Rocket Fuel (needs skill 210)
         },
         sources = {
-            { type = "other", name = "Made with Engineering: Goblin Rocket Fuel Recipe", faction = "Both" }, -- Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it, 2027-01-01
+            { type = "other", name = "Made with Engineering: Goblin Rocket Fuel Recipe" }, -- Game files, build 1.60.1.71619: this Engineering recipe makes the item that teaches it, 2027-01-01
         },
     },
 
@@ -1813,8 +1814,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9302, 245 }, -- Recipe: Ghost Dye (needs skill 245)
         },
         sources = {
-            { type = "vendor", name = "Bronk", id = 8158, zone = "Feralas", x = 76.0, y = 43.4, faction = "Horde", price = 9000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Logannas", id = 8157, zone = "Feralas", x = 32.6, y = 44.0, faction = "Alliance", price = 9000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Bronk", zone = "Feralas", x = 76.0, y = 43.4, faction = "Horde", price = 9000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Logannas", zone = "Feralas", x = 32.6, y = 44.0, faction = "Alliance", price = 9000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1825,7 +1826,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 266132, 300 }, -- Recipe: Blessed Moonwell Water (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Letter of Recommendation: Alchemy", id = 95356, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+            { type = "quest", name = "Letter of Recommendation: Alchemy", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
         },
     },
 
@@ -1838,8 +1839,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 4597, 50 }, -- Recipe: Minor Discolored Healing Potion (needs skill 50)
         },
         sources = {
-            { type = "quest", name = "My First Real Potion", id = 92110, zone = "Westfall", x = 41.0, y = 79.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "quest", name = "Wild Eyes", id = 91920, zone = "Silverpine Forest", x = 53.4, y = 12.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "My First Real Potion", zone = "Westfall", x = 41.0, y = 79.0, faction = "Alliance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "Wild Eyes", zone = "Silverpine Forest", x = 53.4, y = 12.7, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1863,8 +1864,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Empty Vial, 1 Briarthorn, 1 Murloc Eye. Skill thresholds: 85 to 125.
     [1244645] = {
         sources = {
-            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Apothecary Renferrel", zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1872,8 +1873,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Leaded Vial, 1 Bruiseweed, 1 Murloc Eye. Skill thresholds: 135 to 175.
     [1244646] = {
         sources = {
-            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Apothecary Renferrel", zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1889,8 +1890,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Leaded Vial, 1 Kingsblood, 1 Murloc Eye. Skill thresholds: 175 to 215.
     [1244647] = {
         sources = {
-            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Apothecary Renferrel", zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1917,7 +1918,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 9294, 225 }, -- Recipe: Wildvine Potion (needs skill 225)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 41, maxLevel = 47 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 41, maxLevel = 47 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1925,8 +1926,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Crystal Vial, 1 Sungrass, 1 Murloc Eye. Skill thresholds: 230 to 270.
     [1244648] = {
         sources = {
-            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Apothecary Renferrel", zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1945,8 +1946,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13477, 260 }, -- Recipe: Superior Mana Potion (needs skill 260)
         },
         sources = {
-            { type = "vendor", name = "Algernon", id = 4610, zone = "Undercity", x = 51.7, y = 74.7, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Ulthir", id = 4226, zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Algernon", zone = "Undercity", x = 51.7, y = 74.7, faction = "Horde", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ulthir", zone = "Darnassus", x = 55.8, y = 24.7, faction = "Alliance", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1957,8 +1958,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 241651, 250 }, -- Recipe: Major Discolored Healing Potion (needs skill 250)
         },
         sources = {
-            { type = "trainer", name = "Apothecary Renferrel", id = 1937, zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
-            { type = "trainer", name = "Odd Child", id = 249713, zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Apothecary Renferrel", zone = "Silverpine Forest", x = 42.9, y = 40.9, faction = "Horde" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "trainer", name = "Odd Child", zone = "Westfall", x = 42.8, y = 72.8, faction = "Alliance" }, -- According to the user; place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -1969,8 +1970,8 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 13501, 295 }, -- Recipe: Major Mana Potion (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Darkmaster Gandling", id = 1853, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Magnus Frostwake", id = 11278, zone = "Western Plaguelands", x = 68.1, y = 77.6, faction = "Both", price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Darkmaster Gandling", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Magnus Frostwake", zone = "Western Plaguelands", x = 68.1, y = 77.6, price = 30000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1981,7 +1982,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 18257, 300 }, -- Recipe: Major Rejuvenation Potion (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 63, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1994,9 +1995,9 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 6068, 165 }, -- Recipe: Shadow Oil (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Bliztik", id = 2481, zone = "Duskwood", x = 18.0, y = 54.4, faction = "Both", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Montarr", id = 4878, zone = "Thousand Needles", x = 45.2, y = 50.7, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Vendor-Tron 1000", id = 12245, zone = "Desolace", x = 60.3, y = 38.1, faction = "Both", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Bliztik", zone = "Duskwood", x = 18.0, y = 54.4, price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Montarr", zone = "Thousand Needles", x = 45.2, y = 50.7, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vendor-Tron 1000", zone = "Desolace", x = 60.3, y = 38.1, price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2007,7 +2008,7 @@ ns.DataLoaders[171] = function() return { build = "1.60.1.71619",
             { 14634, 200 }, -- Recipe: Frost Oil (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Bro'kin", id = 2480, zone = "Alterac Mountains", x = 38.0, y = 38.0, faction = "Both", price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Bro'kin", zone = "Alterac Mountains", x = 38.0, y = 38.0, price = 2500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 } } end

@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -114,7 +115,7 @@ ns.DataLoaders[182] = function() return { build = "1.60.1.71619",
             { 273106, 140 }, -- Blueprint: Greenhouse (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Shadetooth", id = 260325, zone = "Excavation Site: Wetlands", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Shadetooth", zone = "Excavation Site: Wetlands" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -125,7 +126,7 @@ ns.DataLoaders[182] = function() return { build = "1.60.1.71619",
             { 273120, 300 }, -- Blueprint: Seed Hybridizer (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Tendris Warpwood", id = 11489, zone = "Dire Maul", faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Tendris Warpwood", zone = "Dire Maul" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 } } end

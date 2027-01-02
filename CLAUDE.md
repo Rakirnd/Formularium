@@ -81,7 +81,7 @@ The user wants to be able to work on one profession at a time. Everything about 
 - **We build skills for updating it**, so that a game patch means running a skill, not hand editing.
 - Forever only.
 - **As immersive and unobtrusive as possible.** What we add must look like Blizzard's own interface and change as little of it as possible. Unlearned recipes sit at the bottom of the list and never show a crafting button.
-- **Sources are faction-specific.** Every source says Alliance, Horde or Both, and the addon shows only those the player's faction can use.
+- **Sources are faction-specific.** Every source in `data/sources/` says Alliance, Horde or Both, and the addon shows only those the player's faction can use. To save memory, the generated Lua leaves out "Both", and the IDs of creatures, vendors and quests, which the addon does not use.
 - Sources come from game files, approved datasets and, later, an in-game collector. Wowhead is only for facts the user looks up.
 - All twelve professions with recipes are supported. `data/professions.tsv` lists them with their skill lines.
 - **A recipe that only one faction can learn is hidden from the other** (the user's decision), in the list and in the search. `build-recipes.sh` reads this from `RaceMasks_0` in `SkillLineAbility` and writes `data/factions.tsv`. In build 1.60.1.71619 this only concerns Tailoring (see its spec).
@@ -142,6 +142,32 @@ Python 3.15 (standard library only), Git Bash (with `gawk`), PowerShell 5.1 and 
 
 Always read memory after a forced clean-up, or the number counts garbage too:
 `/run collectgarbage() UpdateAddOnMemoryUsage() print(GetAddOnMemoryUsage("Formularium"))`
+
+**Do not use `C_AddOnProfiler.GetAddOnMetric` for CPU.** It gives 0 for this addon even as its longest moment, although the profiler is on (158 ms for the whole game). The likely reason is that our code runs in hooks on Blizzard's functions. So "CPU was 0 ms" in the older measurements below proves nothing. Time our functions with `GetTimePreciseSec` instead, in lines that are removed before a commit.
+
+### 1.5.0, before release
+
+Readings by the user on 2027-01-02 with Blacksmithing (399 recipes), on a character of level 14. Memory after a forced clean-up, and after the unused IDs and "Both" were left out of the data:
+
+| After logging in | After using the window | After 10 openings | After 10 more, and a longer wait |
+|---|---|---|---|
+| 381 KB | 3068 KB | 3070 KB | **1152 KB** |
+
+- No growth per opening. The third reading was probably taken before the data was freed.
+
+Time of our functions, including the redraw of Blizzard's list that they cause:
+
+| What | Time |
+|---|---|
+| First opening (of which building the data: 0.8 ms) | 13.5 ms |
+| Every later refresh or opening | 3 to 7 ms |
+| First search: the names of all materials are looked up | 17.2 ms |
+| Every later letter of a search | 4 to 7 ms |
+| Showing a recipe | 0.1 to 0.3 ms |
+| Hovering over a pin, with the nearest trainer or vendor | 0.2 to 0.4 ms |
+| Closing the window | 1 to 4 ms |
+
+- Only the first opening and the first search take about one frame (16.7 ms at 60 frames per second), each once. Splitting them over several frames would make the code more complex for little gain.
 
 ### 0.6.0, before release
 

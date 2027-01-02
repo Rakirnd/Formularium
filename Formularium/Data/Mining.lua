@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -93,13 +94,13 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Rough Stone, 1 Copper Bar. Skill thresholds: 20 to 20.
     [1230161] = {
         sources = {
-            { type = "quest", name = "Camping 101: Mining", id = 96046, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97907, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97923, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97935, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97948, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97959, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Mining", id = 97970, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Both" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Mining", zone = "Zephras Isle", x = 41.7, y = 44.8 }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
             { type = "trainer", teachers = 1, price = 100, requires = "Mining 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
@@ -111,7 +112,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
             { 273097, 140 }, -- Blueprint: Rock Garden (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Relic Guardian", id = 260326, zone = "Excavation Site: Wetlands", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Relic Guardian", zone = "Excavation Site: Wetlands" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -122,7 +123,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
             { 273122, 300 }, -- Blueprint: Molten Foundry (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Ambassador Flamelash", id = 9156, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Ambassador Flamelash", zone = "Blackrock Depths" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -132,7 +133,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Copper Ore. Skill thresholds: 25 to 70.
     [2657] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -204,7 +205,7 @@ ns.DataLoaders[186] = function() return { build = "1.60.1.71619",
     -- Reagents: 8 Dark Iron Ore. Skill thresholds: 230 to 230.
     [14891] = {
         sources = {
-            { type = "quest", name = "The Spectral Chalice", id = 4083, zone = "Blackrock Depths", faction = "Both", requires = "Mining 230" }, -- According to the user; quest and place from ForeverDB, commit 590e946; the skill from the game files, 2027-01-01
+            { type = "quest", name = "The Spectral Chalice", zone = "Blackrock Depths", requires = "Mining 230" }, -- According to the user; quest and place from ForeverDB, commit 590e946; the skill from the game files, 2027-01-01
         },
     },
 

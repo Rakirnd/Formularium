@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: write a change under "### Engineering" in [the main changelog](../../CHANGELOG.md), then run the script again. Changes that concern all professions are only there.
 
-## 1.5.0 (not released yet)
+## 1.5.0 (2027-01-02)
 
 - Reagent Bot is taught by every Engineering trainer, except the Goblin and Gnomish masters. Before, only Kaylaena Springwhisper in Mount Hyjal was listed.
 - Sandpaper is also taught by Springspindle Fizzlegear in Ironforge, Roxxik in Orgrimmar and Buzzek Bracketswing in Tanaris.

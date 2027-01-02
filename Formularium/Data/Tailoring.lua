@@ -6,6 +6,7 @@
 --     items   = items that teach the recipe: { item ID, skill needed }
 --     reputations = needed to get it. With a vendor in brackets if only that one asks for it.
 --     sources = where to get it. Prices are in copper.
+--               faction = the only one that can use it. Left out if both can.
 --               teachers = the group of trainers who teach it
 --               minLevel, maxLevel = of the middle half of the creatures that drop it
 -- }
@@ -173,9 +174,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 5771, 50 }, -- Pattern: Red Linen Bag (needs skill 50)
         },
         sources = {
-            { type = "vendor", name = "Andrew Hilbert", id = 3556, zone = "Silverpine Forest", x = 43.2, y = 40.8, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Gina MacGregor", id = 843, zone = "Westfall", x = 57.6, y = 54.0, faction = "Alliance", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mahu", id = 3005, zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Andrew Hilbert", zone = "Silverpine Forest", x = 43.2, y = 40.8, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Gina MacGregor", zone = "Westfall", x = 57.6, y = 54.0, faction = "Alliance", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mahu", zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -186,7 +187,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4292, 75 }, -- Pattern: Green Woolen Bag (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 16, maxLevel = 20 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 16, maxLevel = 20 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -197,9 +198,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 5772, 90 }, -- Pattern: Red Woolen Bag (needs skill 90)
         },
         sources = {
-            { type = "vendor", name = "Amy Davenport", id = 777, zone = "Redridge Mountains", x = 23.9, y = 47.6, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Jennabink Powerseam", id = 1454, zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Rann Flamespinner", id = 1474, zone = "Loch Modan", x = 36.0, y = 46.0, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Amy Davenport", zone = "Redridge Mountains", x = 23.9, y = 47.6, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jennabink Powerseam", zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Rann Flamespinner", zone = "Loch Modan", x = 36.0, y = 46.0, faction = "Alliance", price = 500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -218,7 +219,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 5774, 140 }, -- Pattern: Green Silk Pack (needs skill 140)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 31, maxLevel = 36 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 31, maxLevel = 36 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -229,7 +230,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 5775, 150 }, -- Pattern: Black Silk Pack (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Theramore Infiltrator", id = 4834, zone = "Dustwallow Marsh", x = 39.0, y = 25.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Theramore Infiltrator", zone = "Dustwallow Marsh", x = 39.0, y = 25.5 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -256,8 +257,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14468, 215 }, -- Pattern: Runecloth Bag (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Ice Thistle Yeti", id = 7458, zone = "Winterspring", x = 66.9, y = 40.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Ice Thistle Yeti", zone = "Winterspring", x = 66.9, y = 40.8 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Qia", zone = "Winterspring", x = 61.2, y = 37.2, price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -268,7 +269,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14499, 255 }, -- Pattern: Mooncloth Bag (needs skill 255)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -279,7 +280,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14510, 300 }, -- Pattern: Bottomless Bag (needs skill 300)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 60, maxLevel = 62 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 60, maxLevel = 62 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -323,7 +324,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -335,7 +336,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -346,8 +347,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253926, 85 }, -- Pattern: Pristine Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -358,8 +359,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253928, 85 }, -- Pattern: Silky Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -370,8 +371,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253930, 85 }, -- Pattern: Flame Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -382,8 +383,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253932, 85 }, -- Pattern: Shadow Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -394,8 +395,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253934, 85 }, -- Pattern: Pearly Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -406,8 +407,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253936, 85 }, -- Pattern: Shining Sash (needs skill 85)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -434,7 +435,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4353, 145 }, -- Pattern: Spider Belt (needs skill 145)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -445,8 +446,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 215369, 150 }, -- Pattern: Invoker's Cord (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Borya", id = 3364, zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Elynna", id = 4168, zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Borya", zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Elynna", zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -457,7 +458,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7086, 160 }, -- Pattern: Earthen Silk Belt (needs skill 160)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -468,8 +469,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4356, 165 }, -- Pattern: Star Belt (needs skill 165)
         },
         sources = {
-            { type = "object", name = "Half-Buried Bottle", id = 2560, zone = "Stranglethorn Vale", x = 36.0, y = 71.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 47 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "object", name = "Half-Buried Bottle", zone = "Stranglethorn Vale", x = 36.0, y = 71.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "world", minLevel = 36, maxLevel = 47 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -480,7 +481,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254038, 190 }, -- Pattern: Gilded Cord (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -491,7 +492,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254040, 190 }, -- Pattern: Frothing Cord (needs skill 190)
         },
         sources = {
-            { type = "drop", zone = "Razorfen Downs", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Razorfen Downs" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -502,7 +503,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254042, 190 }, -- Pattern: Fiery Cord (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 26 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 26 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -513,7 +514,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254044, 190 }, -- Pattern: Black Cord (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -524,7 +525,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254046, 190 }, -- Pattern: Golden Cord (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -535,7 +536,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254048, 190 }, -- Pattern: Radiant Cord (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 40, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 25 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -554,7 +555,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254074, 215 }, -- Pattern: Ghostweave Cord (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Haldarr Trickster", id = 6126, zone = "Azshara", x = 20.6, y = 61.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Haldarr Trickster", zone = "Azshara", x = 20.6, y = 61.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -565,7 +566,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254078, 215 }, -- Pattern: Earthenweave Cord (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Vilebranch Soothsayer", id = 4467, zone = "The Hinterlands", x = 48.4, y = 65.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Vilebranch Soothsayer", zone = "The Hinterlands", x = 48.4, y = 65.8 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -576,8 +577,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254082, 215 }, -- Pattern: Gilded Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -588,8 +589,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254084, 215 }, -- Pattern: Frothing Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -600,8 +601,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254086, 215 }, -- Pattern: Fiery Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -612,8 +613,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254088, 215 }, -- Pattern: Black Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -624,8 +625,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254090, 215 }, -- Pattern: Golden Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -636,8 +637,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254092, 215 }, -- Pattern: Radiant Waistcord (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -648,7 +649,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14473, 220 }, -- Pattern: Ghostweave Belt (needs skill 220)
         },
         sources = {
-            { type = "drop", name = "Lingering Highborne", id = 7864, zone = "Azshara", x = 39.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Lingering Highborne", zone = "Azshara", x = 39.0, y = 53.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -660,7 +661,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Timbermaw Hold - Honored" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", zone = "Felwood", x = 65.6, y = 2.8, price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -672,7 +673,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -684,7 +685,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -695,7 +696,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 20548, 285 }, -- Pattern: Runed Stygian Belt (needs skill 285)
         },
         sources = {
-            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+            { type = "object", name = "Decoded True Believer Clippings" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
         },
     },
 
@@ -706,7 +707,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18414, 295 }, -- Pattern: Belt of the Archmage (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Knot Thimblejack", zone = "Dire Maul (North)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -717,8 +718,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279316, 300 }, -- Pattern: Mana-infused Cord (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -732,7 +733,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -744,7 +745,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 950 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -763,7 +764,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 211247, 125 }, -- Pattern: Phoenix Bindings (needs skill 125)
         },
         sources = {
-            { type = "drop", name = "Burning Blade Augur", id = 4663, zone = "Desolace", x = 55.0, y = 27.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Burning Blade Augur", zone = "Desolace", x = 55.0, y = 27.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -774,7 +775,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254020, 165 }, -- Pattern: Earthen Silk Cuffs (needs skill 165)
         },
         sources = {
-            { type = "drop", name = "Mirefin Murloc", id = 4359, zone = "Dustwallow Marsh", x = 57.0, y = 19.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Mirefin Murloc", zone = "Dustwallow Marsh", x = 57.0, y = 19.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -785,8 +786,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254062, 205 }, -- Pattern: Nethergeld Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -797,8 +798,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254064, 205 }, -- Pattern: Netherfroth Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -809,8 +810,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254066, 205 }, -- Pattern: Netherflame Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -821,8 +822,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254068, 205 }, -- Pattern: Netherpearl Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -833,8 +834,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254070, 205 }, -- Pattern: Nethershine Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -845,8 +846,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254072, 205 }, -- Pattern: Netherlight Cuffs (needs skill 205)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -857,8 +858,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254124, 250 }, -- Pattern: Runecloth Cuffs (needs skill 250)
         },
         sources = {
-            { type = "quest", name = "Threading a Solution", id = 95769, zone = "Mount Hyjal", x = 13.7, y = 53.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Pexmit", id = 266901, zone = "Mount Hyjal", x = 58.8, y = 41.8, faction = "Both", price = 100000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
+            { type = "quest", name = "Threading a Solution", zone = "Mount Hyjal", x = 13.7, y = 53.1, faction = "Horde" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Pexmit", zone = "Mount Hyjal", x = 58.8, y = 41.8, price = 100000 }, -- Goods and price confirmed by the user with a screenshot of Wowhead. Pexmit moves around, so the place is approximate; it is from Danpiel's Forever Data, commit 690479d, 2027-01-02
         },
     },
 
@@ -869,7 +870,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254132, 255 }, -- Pattern: Earthenweave Cuffs (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Tortured Druid", id = 12178, zone = "Silithus", x = 62.7, y = 52.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Tortured Druid", zone = "Silithus", x = 62.7, y = 52.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -880,10 +881,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     [1229504] = {
         faction = "Horde",
         sources = {
-            { type = "quest", name = "Camping 101: Tailoring", id = 96102, zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97937, zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97961, zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97972, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Durotar", x = 52.0, y = 47.3, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Mulgore", x = 46.1, y = 67.4, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Tirisfal Glades", x = 57.3, y = 55.5, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Horde" }, -- Version seen in game by the user on a Horde character. According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
             { type = "trainer", faction = "Horde", teachers = 5, price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction from the race restriction in the game files, 2026-12-30
         },
     },
@@ -893,10 +894,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     [1263425] = {
         faction = "Alliance",
         sources = {
-            { type = "quest", name = "Camping 101: Tailoring", id = 96057, zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97925, zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97950, zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
-            { type = "quest", name = "Camping 101: Tailoring", id = 97973, zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Dun Morogh", x = 46.7, y = 53.9, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Elwynn Forest", x = 44.9, y = 63.4, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Teldrassil", x = 57.6, y = 56.6, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
+            { type = "quest", name = "Camping 101: Tailoring", zone = "Zephras Isle", x = 41.7, y = 44.8, faction = "Alliance" }, -- According to the user: learned by a quest from a camp outside the first towns. The quest, its giver and place from ForeverDB, commit 818581c, not checked in game, 2026-12-31
             { type = "trainer", faction = "Alliance", teachers = 8, price = 100, requires = "Tailoring 20" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction from the race restriction in the game files, 2026-12-30
         },
     },
@@ -908,7 +909,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273099, 140 }, -- Blueprint: Spinning Wheel (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Unstable Sentinel", id = 246017, zone = "City of Dalaran", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Unstable Sentinel", zone = "City of Dalaran" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -919,7 +920,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273124, 300 }, -- Blueprint: Loom (needs skill 300)
         },
         sources = {
-            { type = "drop", name = "Baroness Anastari", id = 10436, zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Baroness Anastari", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -929,7 +930,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 35 to 60.
     [2387] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -964,7 +965,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4346, 80 }, -- Pattern: Heavy Woolen Cloak (needs skill 80)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 16, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 16, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -975,8 +976,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7089, 140 }, -- Pattern: Azure Silk Cloak (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Brienna Starglow", id = 6576, zone = "Feralas", x = 89.0, y = 45.8, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Jun'ha", id = 6574, zone = "Arathi Highlands", x = 72.8, y = 36.6, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Brienna Starglow", zone = "Feralas", x = 89.0, y = 45.8, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jun'ha", zone = "Arathi Highlands", x = 72.8, y = 36.6, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -987,8 +988,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7087, 145 }, -- Pattern: Crimson Silk Cloak (needs skill 145)
         },
         sources = {
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Xizk Goodstitch", id = 2670, zone = "Stranglethorn Vale", x = 28.6, y = 76.8, faction = "Both", price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", zone = "Desolace", x = 40.6, y = 79.2, price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xizk Goodstitch", zone = "Stranglethorn Vale", x = 28.6, y = 76.8, price = 1200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1007,9 +1008,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4355, 165 }, -- Pattern: Icy Cloak (needs skill 165)
         },
         sources = {
-            { type = "drop", name = "Shadowforge Surveyor", id = 4844, zone = "Badlands", x = 42.0, y = 11.8, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Ghok'kah", id = 6567, zone = "Dustwallow Marsh", x = 35.2, y = 30.9, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Micha Yance", id = 2381, zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Shadowforge Surveyor", zone = "Badlands", x = 42.0, y = 11.8 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Ghok'kah", zone = "Dustwallow Marsh", x = 35.2, y = 30.9, faction = "Horde", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Micha Yance", zone = "Hillsbrad Foothills", x = 49.0, y = 55.1, faction = "Alliance", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1020,7 +1021,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14472, 220 }, -- Pattern: Runecloth Cloak (needs skill 220)
         },
         sources = {
-            { type = "vendor", name = "Darnall", id = 7940, zone = "Moonglade", x = 51.6, y = 33.2, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Darnall", zone = "Moonglade", x = 51.6, y = 33.2, price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1031,7 +1032,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14482, 230 }, -- Pattern: Cindercloth Cloak (needs skill 230)
         },
         sources = {
-            { type = "drop", name = "Thaurissan Firewalker", id = 7037, zone = "Burning Steppes", x = 65.0, y = 39.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Thaurissan Firewalker", zone = "Burning Steppes", x = 65.0, y = 39.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1042,7 +1043,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14484, 230 }, -- Pattern: Brightcloth Cloak (needs skill 230)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1053,7 +1054,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14486, 235 }, -- Pattern: Cloak of Fire (needs skill 235)
         },
         sources = {
-            { type = "drop", name = "Overmaster Pyron", id = 9026, zone = "Searing Gorge", x = 25.0, y = 77.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Overmaster Pyron", zone = "Searing Gorge", x = 25.0, y = 77.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1064,7 +1065,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18418, 280 }, -- Pattern: Cloak of Warding (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Knot Thimblejack", zone = "Dire Maul (North)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1075,8 +1076,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279318, 300 }, -- Pattern: Fel Cape (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -1087,8 +1088,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279319, 300 }, -- Pattern: Cloak of Earth and Sky (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- According to the user: drops from trash; also in Dungeon Journal 4.0.3 by Exehn, 2027-01-01
         },
     },
 
@@ -1117,8 +1118,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10325, 140 }, -- Pattern: White Wedding Dress (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Alexandra Bolero", id = 1347, zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mahu", id = 3005, zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alexandra Bolero", zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mahu", zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 10000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1129,8 +1130,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10326, 140 }, -- Pattern: Tuxedo Jacket (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Millie Gregorian", id = 4577, zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Outfitter Eric", id = 8681, zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Millie Gregorian", zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Outfitter Eric", zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1149,8 +1150,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10321, 200 }, -- Pattern: Tuxedo Shirt (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Millie Gregorian", id = 4577, zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Outfitter Eric", id = 8681, zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Millie Gregorian", zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Outfitter Eric", zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1161,8 +1162,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10323, 140 }, -- Pattern: Tuxedo Pants (needs skill 140)
         },
         sources = {
-            { type = "vendor", name = "Millie Gregorian", id = 4577, zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Outfitter Eric", id = 8681, zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Millie Gregorian", zone = "Undercity", x = 70.5, y = 30.0, faction = "Horde", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Outfitter Eric", zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1184,7 +1185,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1196,7 +1197,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1215,8 +1216,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253914, 75 }, -- Pattern: Pristine Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1227,8 +1228,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253916, 75 }, -- Pattern: Silky Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1239,8 +1240,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253918, 75 }, -- Pattern: Flame Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1251,8 +1252,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253920, 75 }, -- Pattern: Shadow Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1263,8 +1264,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253922, 75 }, -- Pattern: Pearly Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1275,8 +1276,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253924, 75 }, -- Pattern: Shining Gloves (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1295,7 +1296,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4348, 100 }, -- Pattern: Phoenix Gloves (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1306,8 +1307,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7114, 120 }, -- Pattern: Azure Silk Gloves (needs skill 120)
         },
         sources = {
-            { type = "vendor", name = "Kireena", id = 9636, zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Wenna Silkbeard", id = 2679, zone = "Wetlands", x = 25.7, y = 25.9, faction = "Alliance", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kireena", zone = "Desolace", x = 51.0, y = 53.4, faction = "Horde", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Wenna Silkbeard", zone = "Wetlands", x = 25.7, y = 25.9, faction = "Alliance", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1318,7 +1319,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7092, 120 }, -- Pattern: Hands of Darkness (needs skill 120)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 23, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 23, maxLevel = 29 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1329,7 +1330,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7091, 125 }, -- Pattern: Truefaith Gloves (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 24, maxLevel = 30 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 24, maxLevel = 30 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1340,7 +1341,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254018, 160 }, -- Pattern: Earthen Silk Gloves (needs skill 160)
         },
         sources = {
-            { type = "drop", name = "Bloodscalp Mystic", id = 701, zone = "Stranglethorn Vale", x = 24.8, y = 12.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Bloodscalp Mystic", zone = "Stranglethorn Vale", x = 24.8, y = 12.3 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1351,7 +1352,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254022, 165 }, -- Pattern: Gilded Handwraps (needs skill 165)
         },
         sources = {
-            { type = "drop", name = "Saltscale Oracle", id = 873, zone = "Stranglethorn Vale", x = 24.5, y = 23.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Saltscale Oracle", zone = "Stranglethorn Vale", x = 24.5, y = 23.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1362,8 +1363,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254024, 165 }, -- Pattern: Frothing Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1374,8 +1375,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254026, 165 }, -- Pattern: Fiery Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1386,8 +1387,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254028, 165 }, -- Pattern: Black Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1398,8 +1399,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254030, 165 }, -- Pattern: Golden Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1410,8 +1411,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254032, 165 }, -- Pattern: Radiant Handwraps (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1440,9 +1441,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
-            { type = "quest", name = "I Need a Tailor", id = 92814, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "I Need a Tailor", zone = "Desolace", x = 35.7, y = 92.1 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1453,7 +1454,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10312, 190 }, -- Pattern: Red Mageweave Gloves (needs skill 190)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 39, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 39, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1469,8 +1470,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Mageweave, 5 Shadow Silk, 2 Heavy Silken Thread. Skill thresholds: 205 to 235.
     [12071] = {
         sources = {
-            { type = "trainer", name = "Jalane Ayrole", id = 9584, zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "trainer", name = "Josephine Lister", id = 4578, zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Jalane Ayrole", zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Josephine Lister", zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1481,7 +1482,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14474, 215 }, -- Pattern: Frostweave Gloves (needs skill 215)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1492,7 +1493,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254076, 215 }, -- Pattern: Earthenweave Gloves (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Inferno Elemental", id = 5852, zone = "Searing Gorge", x = 39.0, y = 57.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Inferno Elemental", zone = "Searing Gorge", x = 39.0, y = 57.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1503,7 +1504,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14476, 225 }, -- Pattern: Cindercloth Gloves (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Twilight Fire Guard", id = 5861, zone = "Searing Gorge", x = 22.0, y = 36.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Twilight Fire Guard", zone = "Searing Gorge", x = 22.0, y = 36.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1514,8 +1515,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14477, 225 }, -- Pattern: Ghostweave Gloves (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Lingering Highborne", id = 7864, zone = "Azshara", x = 39.0, y = 53.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "drop", name = "Unseen Servant", id = 8538, zone = "Eastern Plaguelands", x = 53.0, y = 57.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Lingering Highborne", zone = "Azshara", x = 39.0, y = 53.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Unseen Servant", zone = "Eastern Plaguelands", x = 53.0, y = 57.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1526,7 +1527,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14479, 225 }, -- Pattern: Brightcloth Gloves (needs skill 225)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1537,7 +1538,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254096, 235 }, -- Pattern: Gilded Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1548,7 +1549,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254098, 235 }, -- Pattern: Frothing Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1559,7 +1560,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254100, 235 }, -- Pattern: Fiery Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1570,7 +1571,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254102, 235 }, -- Pattern: Black Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1581,7 +1582,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254104, 235 }, -- Pattern: Golden Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, lists 34 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1592,7 +1593,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254106, 235 }, -- Pattern: Radiant Gloves (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 48, maxLevel = 52 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1603,7 +1604,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14481, 230 }, -- Pattern: Runecloth Gloves (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Qia", zone = "Winterspring", x = 61.2, y = 37.2, price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1615,7 +1616,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1627,7 +1628,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1638,7 +1639,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18415, 280 }, -- Pattern: Felcloth Gloves (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Knot Thimblejack", zone = "Dire Maul (North)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1649,7 +1650,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18416, 280 }, -- Pattern: Inferno Gloves (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Knot Thimblejack", zone = "Dire Maul (North)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1660,7 +1661,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18417, 280 }, -- Pattern: Mooncloth Gloves (needs skill 280)
         },
         sources = {
-            { type = "drop", name = "Knot Thimblejack", id = 14338, zone = "Dire Maul (North)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Knot Thimblejack", zone = "Dire Maul (North)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1671,7 +1672,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14511, 295 }, -- Pattern: Gloves of Spell Mastery (needs skill 295)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1682,7 +1683,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273973, 300 }, -- Pattern: Manaflare Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1693,7 +1694,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273989, 300 }, -- Pattern: Gloves of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1704,7 +1705,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273993, 300 }, -- Pattern: Handguards of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1715,7 +1716,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274009, 300 }, -- Pattern: Demonheart Gloves (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1728,8 +1729,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253950, 100 }, -- Pattern: Pristine Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1740,8 +1741,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253952, 100 }, -- Pattern: Silky Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1752,8 +1753,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253954, 100 }, -- Pattern: Flame Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1764,8 +1765,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253956, 100 }, -- Pattern: Shadow Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1776,8 +1777,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253958, 100 }, -- Pattern: Pearly Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1788,8 +1789,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253960, 100 }, -- Pattern: Shining Circlet (needs skill 100)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -1808,7 +1809,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253976, 125 }, -- Pattern: Filigreed Pristine Circlet (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1819,7 +1820,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253978, 125 }, -- Pattern: Filigreed Silky Circlet (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1830,7 +1831,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253980, 125 }, -- Pattern: Filigreed Flame Circlet (needs skill 125)
         },
         sources = {
-            { type = "drop", zone = "Blackfathom Deeps", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Blackfathom Deeps" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -1841,7 +1842,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253982, 125 }, -- Pattern: Filigreed Shadow Circlet (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 27, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 32 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 27, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 32 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1852,7 +1853,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253984, 125 }, -- Pattern: Filigreed Pearly Circlet (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1863,7 +1864,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253986, 125 }, -- Pattern: Filigreed Shining Circlet (needs skill 125)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 28, maxLevel = 33 }, -- ForeverDB, commit 818581c, lists 31 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1882,8 +1883,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14630, 130 }, -- Pattern: Enchanter's Cowl (needs skill 130)
         },
         sources = {
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Xizk Goodstitch", id = 2670, zone = "Stranglethorn Vale", x = 28.6, y = 76.8, faction = "Both", price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", zone = "Desolace", x = 40.6, y = 79.2, price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Xizk Goodstitch", zone = "Stranglethorn Vale", x = 28.6, y = 76.8, price = 1000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1894,7 +1895,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4351, 135 }, -- Pattern: Shadow Hood (needs skill 135)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 31, maxLevel = 37 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 31, maxLevel = 37 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1905,7 +1906,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254016, 150 }, -- Pattern: Earthen Silk Hood (needs skill 150)
         },
         sources = {
-            { type = "drop", name = "Slitherblade Sea Witch", id = 4719, zone = "Desolace", x = 30.0, y = 11.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Slitherblade Sea Witch", zone = "Desolace", x = 30.0, y = 11.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1916,7 +1917,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10301, 180 }, -- Pattern: White Bandit Mask (needs skill 180)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -1928,7 +1929,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1940,7 +1941,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1959,7 +1960,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10318, 200 }, -- Pattern: Admiral's Hat (needs skill 200)
         },
         sources = {
-            { type = "vendor", name = "Cowardly Crosby", id = 2672, zone = "Stranglethorn Vale", x = 27.0, y = 82.6, faction = "Both", price = 7000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Cowardly Crosby", zone = "Stranglethorn Vale", x = 27.0, y = 82.6, price = 7000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -1971,7 +1972,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254684, 200 }, -- Pattern: Stormcloth Headband (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Firemane Flamecaller", id = 4334, zone = "Dustwallow Marsh", x = 51.1, y = 76.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Firemane Flamecaller", zone = "Dustwallow Marsh", x = 51.1, y = 76.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -1982,7 +1983,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10320, 200 }, -- Pattern: Red Mageweave Headband (needs skill 200)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 46, maxLevel = 50 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -1993,7 +1994,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10463, 200 }, -- Pattern: Shadoweave Mask (needs skill 200)
         },
         sources = {
-            { type = "quest", name = "The Undermarket", id = 3402, zone = "Searing Gorge", x = 41.0, y = 75.0, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "quest", name = "The Undermarket", zone = "Searing Gorge", x = 41.0, y = 75.0 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2012,7 +2013,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14496, 245 }, -- Pattern: Felcloth Hood (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 57, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2023,7 +2024,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14498, 250 }, -- Pattern: Runecloth Headband (needs skill 250)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2034,7 +2035,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14505, 260 }, -- Pattern: Wizardweave Turban (needs skill 260)
         },
         sources = {
-            { type = "drop", name = "Dark Caster", id = 8526, zone = "Eastern Plaguelands", x = 51.6, y = 57.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Caster", zone = "Eastern Plaguelands", x = 51.6, y = 57.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2045,7 +2046,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254136, 260 }, -- Pattern: Ghostweave Hood (needs skill 260)
         },
         sources = {
-            { type = "drop", name = "Withered Protector", id = 7149, zone = "Felwood", x = 51.0, y = 25.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Withered Protector", zone = "Felwood", x = 51.0, y = 25.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2056,7 +2057,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254138, 260 }, -- Pattern: Earthenweave Crown (needs skill 260)
         },
         sources = {
-            { type = "drop", name = "Searing Ghoul", id = 1795, zone = "Western Plaguelands", x = 44.6, y = 68.7, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Searing Ghoul", zone = "Western Plaguelands", x = 44.6, y = 68.7 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2067,7 +2068,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14509, 280 }, -- Pattern: Mooncloth Circlet (needs skill 280)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 60, maxLevel = 63 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2079,7 +2080,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.9, y = 36.4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2089,7 +2090,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 40 to 60.
     [12044] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2109,7 +2110,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2121,7 +2122,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2148,7 +2149,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10316, 70 }, -- Pattern: Colorful Kilt (needs skill 70)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2159,7 +2160,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253938, 100 }, -- Pattern: Filigreed Pristine Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2170,7 +2171,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253940, 100 }, -- Pattern: Filigreed Silky Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2181,7 +2182,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253942, 100 }, -- Pattern: Filigreed Flame Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2192,7 +2193,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253944, 100 }, -- Pattern: Filigreed Shadow Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2203,7 +2204,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253946, 100 }, -- Pattern: Filigreed Pearly Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2214,7 +2215,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253948, 100 }, -- Pattern: Filigreed Shining Leggings (needs skill 100)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 21, maxLevel = 25 }, -- ForeverDB, commit 818581c, lists 18 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2233,10 +2234,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4349, 100 }, -- Pattern: Phoenix Pants (needs skill 100)
         },
         sources = {
-            { type = "drop", name = "Venture Co. Logger", id = 3989, zone = "Stonetalon Mountains", x = 67.9, y = 54.5, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Venture Co. Operator", id = 3988, zone = "Stonetalon Mountains", x = 66.9, y = 54.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "object", name = "Solid Chest", id = 2850, zone = "Redridge Mountains", x = 57.8, y = 49.9, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Venture Co. Logger", zone = "Stonetalon Mountains", x = 67.9, y = 54.5 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Venture Co. Operator", zone = "Stonetalon Mountains", x = 66.9, y = 54.3 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "object", name = "Solid Chest", zone = "Redridge Mountains", x = 57.8, y = 49.9 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2255,8 +2256,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253988, 125 }, -- Pattern: Pristine Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2267,8 +2268,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253990, 125 }, -- Pattern: Silky Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2279,8 +2280,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253992, 125 }, -- Pattern: Flame Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2291,8 +2292,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253994, 125 }, -- Pattern: Shadow Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2303,8 +2304,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253996, 125 }, -- Pattern: Pearly Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2315,8 +2316,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253998, 125 }, -- Pattern: Shining Leggings (needs skill 125)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2327,7 +2328,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254000, 140 }, -- Pattern: Earthen Leggings (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Gravelsnout Surveyor", id = 4116, zone = "Thousand Needles", x = 11.7, y = 22.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Gravelsnout Surveyor", zone = "Thousand Needles", x = 11.7, y = 22.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2351,8 +2352,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 2 Shadow Silk, 1 Heavy Silken Thread. Skill thresholds: 190 to 220.
     [12052] = {
         sources = {
-            { type = "trainer", name = "Jalane Ayrole", id = 9584, zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "trainer", name = "Josephine Lister", id = 4578, zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Jalane Ayrole", zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Josephine Lister", zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2363,7 +2364,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10302, 180 }, -- Pattern: Red Mageweave Pants (needs skill 180)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 41, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2375,7 +2376,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254681, 185 }, -- Pattern: Stormcloth Pants (needs skill 185)
         },
         sources = {
-            { type = "drop", name = "Maraudine Stormer", id = 4658, zone = "Desolace", x = 29.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Maraudine Stormer", zone = "Desolace", x = 29.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2386,7 +2387,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14483, 230 }, -- Pattern: Felcloth Pants (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Lorelae Wintersong", id = 12022, zone = "Moonglade", x = 48.3, y = 40.1, faction = "Both", price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lorelae Wintersong", zone = "Moonglade", x = 48.3, y = 40.1, price = 16000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2397,7 +2398,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14485, 230 }, -- Pattern: Wizardweave Leggings (needs skill 230)
         },
         sources = {
-            { type = "drop", name = "Dark Summoner", id = 8551, zone = "Eastern Plaguelands", x = 52.1, y = 57.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Summoner", zone = "Eastern Plaguelands", x = 52.1, y = 57.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2408,7 +2409,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14489, 235 }, -- Pattern: Frostweave Pants (needs skill 235)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2419,7 +2420,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14490, 235 }, -- Pattern: Cindercloth Pants (needs skill 235)
         },
         sources = {
-            { type = "drop", name = "Thaurissan Firewalker", id = 7037, zone = "Burning Steppes", x = 65.0, y = 39.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Thaurissan Firewalker", zone = "Burning Steppes", x = 65.0, y = 39.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2430,8 +2431,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14491, 240 }, -- Pattern: Runecloth Pants (needs skill 240)
         },
         sources = {
-            { type = "drop", name = "Hakkari Frostwing", id = 5291, zone = "Sunken Temple", faction = "Both" }, -- ForeverDB, commit 818581c, rate 10%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "drop", name = "Hakkari Frostwing", zone = "Sunken Temple" }, -- ForeverDB, commit 818581c, rate 10%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 55, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2442,7 +2443,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14494, 245 }, -- Pattern: Brightcloth Pants (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2453,8 +2454,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14495, 245 }, -- Pattern: Ghostweave Pants (needs skill 245)
         },
         sources = {
-            { type = "drop", zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2465,7 +2466,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254126, 245 }, -- Pattern: Earthenweave Leggings (needs skill 245)
         },
         sources = {
-            { type = "drop", name = "Irontree Stomper", id = 7139, zone = "Felwood", x = 49.0, y = 23.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Irontree Stomper", zone = "Felwood", x = 49.0, y = 23.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2476,7 +2477,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14497, 245 }, -- Pattern: Mooncloth Leggings (needs skill 245)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 53, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 53, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2487,7 +2488,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 20546, 285 }, -- Pattern: Runed Stygian Leggings (needs skill 285)
         },
         sources = {
-            { type = "drop", name = "Twilight Geolord", id = 11881, zone = "Silithus", x = 24.8, y = 39.9, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Twilight Geolord", zone = "Silithus", x = 24.8, y = 39.9 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -2498,7 +2499,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273972, 300 }, -- Pattern: Manaflare Pants (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2509,7 +2510,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273988, 300 }, -- Pattern: Pants of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2520,7 +2521,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273992, 300 }, -- Pattern: Leggings of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2531,7 +2532,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274008, 300 }, -- Pattern: Demonheart Leggings (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 8, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2541,7 +2542,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Bolt of Runecloth, 4 Rugged Leather, 1 Ogre Tannin, 1 Rune Thread. Skill thresholds: 285 to 295.
     [22813] = {
         sources = {
-            { type = "quest", name = "The Gordok Ogre Suit", id = 5518, zone = "Dire Maul (North)", faction = "Both" }, -- According to the user; quest, its giver Knot Thimblejack and place from ForeverDB, commit 590e946, 2027-01-01
+            { type = "quest", name = "The Gordok Ogre Suit", zone = "Dire Maul (North)" }, -- According to the user; quest, its giver Knot Thimblejack and place from ForeverDB, commit 590e946, 2027-01-01
         },
     },
 
@@ -2551,7 +2552,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 2 Linen Cloth. Skill thresholds: 25 to 50.
     [2963] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2594,7 +2595,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14526, 230 }, -- Pattern: Mooncloth (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Qia", id = 11189, zone = "Winterspring", x = 61.2, y = 37.2, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Qia", zone = "Winterspring", x = 61.2, y = 37.2, price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2605,7 +2606,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 266137, 300 }, -- Pattern: Shroud of Stars (needs skill 300)
         },
         sources = {
-            { type = "quest", name = "Letter of Recommendation: Tailoring", id = 95361, faction = "Both", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
+            { type = "quest", name = "Letter of Recommendation: Tailoring", requires = "the legendary questline" }, -- According to the user: the letter comes from the legendary questline; the quest that it starts is in the game files, 2027-01-01
         },
     },
 
@@ -2626,7 +2627,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 2598, 25 }, -- Pattern: Red Linen Robe (needs skill 25)
         },
         sources = {
-            { type = "object", name = "Battered Chest", id = 106318, zone = "Durotar", x = 52.5, y = 26.4, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "object", name = "Battered Chest", zone = "Durotar", x = 52.5, y = 26.4 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2653,7 +2654,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6271, 35 }, -- Pattern: Red Linen Vest (needs skill 35)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 11, maxLevel = 15 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2664,9 +2665,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6270, 35 }, -- Pattern: Blue Linen Vest (needs skill 35)
         },
         sources = {
-            { type = "vendor", name = "Borya", id = 3364, zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Tharynn Bouden", id = 66, zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Wrahk", id = 3485, zone = "The Barrens", x = 52.2, y = 31.7, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Borya", zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Tharynn Bouden", zone = "Elwynn Forest", x = 41.9, y = 67.1, faction = "Alliance", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Wrahk", zone = "The Barrens", x = 52.2, y = 31.7, faction = "Horde", price = 200 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2686,7 +2687,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2698,7 +2699,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Honored" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2709,9 +2710,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6272, 45 }, -- Pattern: Blue Linen Robe (needs skill 45)
         },
         sources = {
-            { type = "vendor", name = "Drake Lindgren", id = 1250, zone = "Elwynn Forest", x = 83.2, y = 66.7, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Ranik", id = 3499, zone = "The Barrens", x = 62.0, y = 38.7, faction = "Both", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Wrahk", id = 3485, zone = "The Barrens", x = 52.2, y = 31.7, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Drake Lindgren", zone = "Elwynn Forest", x = 83.2, y = 66.7, faction = "Alliance", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Ranik", zone = "The Barrens", x = 62.0, y = 38.7, price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Wrahk", zone = "The Barrens", x = 52.2, y = 31.7, faction = "Horde", price = 300 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2722,7 +2723,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253902, 75 }, -- Pattern: Filigreed Pristine Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2733,7 +2734,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253904, 75 }, -- Pattern: Filigreed Silky Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2744,7 +2745,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253906, 75 }, -- Pattern: Filigreed Flame Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2755,7 +2756,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253908, 75 }, -- Pattern: Filigreed Shadow Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2766,7 +2767,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253910, 75 }, -- Pattern: Filigreed Pearly Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2777,7 +2778,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253912, 75 }, -- Pattern: Filigreed Shining Gown (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 19, maxLevel = 20 }, -- ForeverDB, commit 818581c, lists 19 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2796,9 +2797,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6274, 75 }, -- Pattern: Blue Overalls (needs skill 75)
         },
         sources = {
-            { type = "vendor", name = "Alexandra Bolero", id = 1347, zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Gina MacGregor", id = 843, zone = "Westfall", x = 57.6, y = 54.0, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mallen Swain", id = 2394, zone = "Hillsbrad Foothills", x = 62.0, y = 20.9, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alexandra Bolero", zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Gina MacGregor", zone = "Westfall", x = 57.6, y = 54.0, faction = "Alliance", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mallen Swain", zone = "Hillsbrad Foothills", x = 62.0, y = 20.9, faction = "Horde", price = 400 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2809,7 +2810,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 2601, 80 }, -- Pattern: Gray Woolen Robe (needs skill 80)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -2820,9 +2821,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6275, 90 }, -- Pattern: Greater Adept's Robe (needs skill 90)
         },
         sources = {
-            { type = "vendor", name = "Jennabink Powerseam", id = 1454, zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Rann Flamespinner", id = 1474, zone = "Loch Modan", x = 36.0, y = 46.0, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Sheri Zipstitch", id = 2669, zone = "Duskwood", x = 75.6, y = 45.4, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jennabink Powerseam", zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Rann Flamespinner", zone = "Loch Modan", x = 36.0, y = 46.0, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sheri Zipstitch", zone = "Duskwood", x = 75.6, y = 45.4, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2841,8 +2842,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253962, 110 }, -- Pattern: Pristine Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2853,8 +2854,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253964, 110 }, -- Pattern: Silky Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2865,8 +2866,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253966, 110 }, -- Pattern: Flame Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2877,8 +2878,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253968, 110 }, -- Pattern: Shadow Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2889,8 +2890,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253970, 110 }, -- Pattern: Pearly Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2901,8 +2902,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253972, 110 }, -- Pattern: Shining Gown (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -2921,7 +2922,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 5773, 125 }, -- Pattern: Robes of Arcana (needs skill 125)
         },
         sources = {
-            { type = "drop", name = "Defias Enchanter", id = 910, zone = "Duskwood", x = 35.4, y = 75.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Defias Enchanter", zone = "Duskwood", x = 35.4, y = 75.1 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -2932,7 +2933,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7090, 130 }, -- Pattern: Green Silk Armor (needs skill 130)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 30, maxLevel = 37 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 30, maxLevel = 37 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -2967,7 +2968,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7088, 170 }, -- Pattern: Crimson Silk Robe (needs skill 170)
         },
         sources = {
-            { type = "vendor", name = "Vizzklick", id = 6568, zone = "Tanaris", x = 51.0, y = 27.3, faction = "Both", price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vizzklick", zone = "Tanaris", x = 51.0, y = 27.3, price = 5000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -2991,8 +2992,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 3 Bolt of Mageweave, 2 Shadow Silk, 1 Heavy Silken Thread. Skill thresholds: 195 to 225.
     [12055] = {
         sources = {
-            { type = "trainer", name = "Jalane Ayrole", id = 9584, zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "trainer", name = "Josephine Lister", id = 4578, zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Jalane Ayrole", zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Josephine Lister", zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3003,7 +3004,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10300, 180 }, -- Pattern: Red Mageweave Vest (needs skill 180)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 42, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 42, maxLevel = 45 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3040,7 +3041,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14466, 210 }, -- Pattern: Frostweave Tunic (needs skill 210)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 59 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 52, maxLevel = 59 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3051,7 +3052,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14467, 210 }, -- Pattern: Frostweave Robe (needs skill 210)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 50, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 50, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3062,7 +3063,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14469, 215 }, -- Pattern: Runecloth Robe (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Darnall", id = 7940, zone = "Moonglade", x = 51.6, y = 33.2, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Darnall", zone = "Moonglade", x = 51.6, y = 33.2, price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3073,7 +3074,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14470, 215 }, -- Pattern: Runecloth Tunic (needs skill 215)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 53, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 53, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3084,7 +3085,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14471, 215 }, -- Pattern: Cindercloth Vest (needs skill 215)
         },
         sources = {
-            { type = "drop", name = "Twilight Fire Guard", id = 5861, zone = "Searing Gorge", x = 22.0, y = 36.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Twilight Fire Guard", zone = "Searing Gorge", x = 22.0, y = 36.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3095,8 +3096,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14478, 225 }, -- Pattern: Brightcloth Robe (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Noxxion", id = 13282, zone = "Maraudon", faction = "Both" }, -- ForeverDB, commit 818581c, 2 drops from 7 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Noxxion", zone = "Maraudon" }, -- ForeverDB, commit 818581c, 2 drops from 7 corpses, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 52, maxLevel = 56 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3107,7 +3108,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14480, 225 }, -- Pattern: Ghostweave Vest (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Unseen Servant", id = 8538, zone = "Eastern Plaguelands", x = 53.0, y = 57.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Unseen Servant", zone = "Eastern Plaguelands", x = 53.0, y = 57.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3118,9 +3119,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 34261, 250 }, -- Pattern: Green Winter Clothes (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Nardstrum Copperpinch", id = 13429, zone = "Undercity", x = 68.3, y = 39.2, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
-            { type = "vendor", name = "Penney Copperpinch", id = 13420, zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Seen in game by the user (screenshots of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Seersa Copperpinch", id = 13432, zone = "Thunder Bluff", x = 44.0, y = 59.0, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Nardstrum Copperpinch", zone = "Undercity", x = 68.3, y = 39.2, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Penney Copperpinch", zone = "Orgrimmar", x = 53.0, y = 66.0, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Seen in game by the user (screenshots of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Seersa Copperpinch", zone = "Thunder Bluff", x = 44.0, y = 59.0, faction = "Horde", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
         },
     },
 
@@ -3131,8 +3132,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 34319, 250 }, -- Pattern: Red Winter Clothes (needs skill 250)
         },
         sources = {
-            { type = "vendor", name = "Khole Jinglepocket", id = 13435, zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
-            { type = "vendor", name = "Wulmort Jinglepocket", id = 13433, zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Khole Jinglepocket", zone = "Stormwind City", x = 62.3, y = 70.4, faction = "Alliance", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
+            { type = "vendor", name = "Wulmort Jinglepocket", zone = "Ironforge", x = 33.4, y = 67.8, faction = "Alliance", price = 5000, requires = "Feast of Winter Veil" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; event worked out from who offers it, named as in the game files, 2026-12-30
         },
     },
 
@@ -3143,7 +3144,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14493, 245 }, -- Pattern: Robe of Winter Night (needs skill 245)
         },
         sources = {
-            { type = "drop", name = "Cobalt Mageweaver", id = 7437, zone = "Winterspring", x = 57.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Cobalt Mageweaver", zone = "Winterspring", x = 57.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3154,7 +3155,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254122, 250 }, -- Pattern: Earthenweave Vest (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Suffering Highborne", id = 7523, zone = "Winterspring", x = 53.0, y = 43.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Suffering Highborne", zone = "Winterspring", x = 53.0, y = 43.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3165,7 +3166,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14500, 255 }, -- Pattern: Wizardweave Robe (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Dark Caster", id = 8526, zone = "Eastern Plaguelands", x = 51.6, y = 57.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dark Caster", zone = "Eastern Plaguelands", x = 51.6, y = 57.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3176,7 +3177,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14506, 260 }, -- Pattern: Felcloth Robe (needs skill 260)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 61 }, -- ForeverDB, commit 818581c, lists 39 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 57, maxLevel = 61 }, -- ForeverDB, commit 818581c, lists 39 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3187,7 +3188,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14501, 270 }, -- Pattern: Mooncloth Vest (needs skill 270)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 54, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 54, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3198,7 +3199,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 18487, 275 }, -- Pattern: Mooncloth Robe (needs skill 275)
         },
         sources = {
-            { type = "vendor", name = "Shen'dralar Provisioner", id = 14371, zone = "Dire Maul", faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price and place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Shen'dralar Provisioner", zone = "Dire Maul", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price and place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3209,8 +3210,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14512, 295 }, -- Pattern: Truefaith Vestments (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Balnazzar", id = 10813, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Grand Crusader Dathrohan", id = 10812, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Balnazzar", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Grand Crusader Dathrohan", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -3221,7 +3222,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14513, 295 }, -- Pattern: Robe of the Archmage (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Firebrand Pyromancer", id = 9264, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Firebrand Pyromancer", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -3232,7 +3233,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14514, 295 }, -- Pattern: Robe of the Void (needs skill 295)
         },
         sources = {
-            { type = "drop", name = "Darkmaster Gandling", id = 1853, zone = "Scholomance", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Darkmaster Gandling", zone = "Scholomance" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -3243,8 +3244,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279315, 300 }, -- Pattern: Robes of Fiery Devastation (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3262,7 +3263,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 1 Bolt of Linen Cloth, 1 Coarse Thread. Skill thresholds: 35 to 60.
     [3915] = {
         sources = {
-            { type = "automatic", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "automatic" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3313,7 +3314,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14627, 110 }, -- Pattern: Bright Yellow Shirt (needs skill 110)
         },
         sources = {
-            { type = "vendor", name = "Danielle Zipstitch", id = 2668, zone = "Duskwood", x = 75.8, y = 45.4, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Danielle Zipstitch", zone = "Duskwood", x = 75.8, y = 45.4, faction = "Alliance", price = 800 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3324,7 +3325,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6390, 95 }, -- Pattern: Stylish Blue Shirt (needs skill 95)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 19, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3335,7 +3336,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6391, 95 }, -- Pattern: Stylish Green Shirt (needs skill 95)
         },
         sources = {
-            { type = "object", name = "Large Battered Chest", id = 75293, zone = "Wailing Caverns", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "object", name = "Large Battered Chest", zone = "Wailing Caverns" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3346,9 +3347,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 6401, 120 }, -- Pattern: Dark Silk Shirt (needs skill 120)
         },
         sources = {
-            { type = "vendor", name = "Mallen Swain", id = 2394, zone = "Hillsbrad Foothills", x = 62.0, y = 20.9, faction = "Horde", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Sheri Zipstitch", id = 2669, zone = "Duskwood", x = 75.6, y = 45.4, faction = "Alliance", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Super-Seller 680", id = 12246, zone = "Desolace", x = 40.6, y = 79.2, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mallen Swain", zone = "Hillsbrad Foothills", x = 62.0, y = 20.9, faction = "Horde", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sheri Zipstitch", zone = "Duskwood", x = 75.6, y = 45.4, faction = "Alliance", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Super-Seller 680", zone = "Desolace", x = 40.6, y = 79.2, price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3383,10 +3384,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4354, 150 }, -- Pattern: Rich Purple Silk Shirt (needs skill 150)
         },
         sources = {
-            { type = "object", name = "Half-Buried Bottle", id = 2560, zone = "Stranglethorn Vale", x = 36.0, y = 71.1, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Large Mithril Bound Chest", id = 153465, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Large Solid Chest", id = 153462, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "world", faction = "Both", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "object", name = "Half-Buried Bottle", zone = "Stranglethorn Vale", x = 36.0, y = 71.1 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Large Mithril Bound Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Large Solid Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "world", minLevel = 35, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3397,7 +3398,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 17724, 155 }, -- Pattern: Green Holiday Shirt (needs skill 155)
         },
         sources = {
-            { type = "quest", name = "A Ticking Present", id = 8769, zone = "Ironforge", x = 33.8, y = 66.7, faction = "Both", requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
+            { type = "quest", name = "A Ticking Present", zone = "Ironforge", x = 33.8, y = 66.7, requires = "Feast of Winter Veil" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; event worked out from who offers it, named as in the game files, 2026-12-31
         },
     },
 
@@ -3408,7 +3409,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10728, 165 }, -- Pattern: Black Swashbuckler's Shirt (needs skill 165)
         },
         sources = {
-            { type = "vendor", name = "Narkk", id = 2663, zone = "Stranglethorn Vale", x = 28.2, y = 74.5, faction = "Both", price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Narkk", zone = "Stranglethorn Vale", x = 28.2, y = 74.5, price = 1500 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3427,8 +3428,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10311, 185 }, -- Pattern: Orange Martial Shirt (needs skill 185)
         },
         sources = {
-            { type = "vendor", name = "Elynna", id = 4168, zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Mahu", id = 3005, zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Elynna", zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mahu", zone = "Thunder Bluff", x = 43.7, y = 44.8, faction = "Horde", price = 3000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3439,8 +3440,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10314, 190 }, -- Pattern: Lavender Mageweave Shirt (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Borya", id = 3364, zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Outfitter Eric", id = 8681, zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Borya", zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Outfitter Eric", zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3451,8 +3452,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10317, 195 }, -- Pattern: Pink Mageweave Shirt (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Borya", id = 3364, zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Outfitter Eric", id = 8681, zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Borya", zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Outfitter Eric", zone = "Ironforge", x = 43.0, y = 29.2, faction = "Alliance", price = 4000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3474,7 +3475,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3486,7 +3487,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Nightclaw Druids - Friendly" },
         sources = {
-            { type = "vendor", name = "Vayn Moongaze", id = 254151, zone = "Zephras Isle", x = 63.8, y = 36.1, faction = "Both", price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vayn Moongaze", zone = "Zephras Isle", x = 63.8, y = 36.1, price = 1100 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3513,7 +3514,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4345, 75 }, -- Pattern: Red Woolen Boots (needs skill 75)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 16, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 16, maxLevel = 19 }, -- ForeverDB, commit 818581c, lists 40 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -3524,8 +3525,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253890, 60 }, -- Pattern: Pristine Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3536,8 +3537,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253892, 60 }, -- Pattern: Silky Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3548,8 +3549,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253894, 60 }, -- Pattern: Flame Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3560,8 +3561,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253896, 60 }, -- Pattern: Shadow Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3572,8 +3573,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253898, 60 }, -- Pattern: Pearly Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3584,8 +3585,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253900, 60 }, -- Pattern: Shining Boots (needs skill 60)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 30, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3612,9 +3613,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4350, 115 }, -- Pattern: Spider Silk Slippers (needs skill 115)
         },
         sources = {
-            { type = "drop", name = "Tor'gan", id = 2706, zone = "Arathi Highlands", x = 74.7, y = 36.4, faction = "Both" }, -- ForeverDB, commit 818581c, rate 37.9%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "drop", name = "Zaruk", id = 2787, zone = "Arathi Highlands", x = 74.5, y = 35.6, faction = "Both" }, -- ForeverDB, commit 818581c, rate 27.9%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
-            { type = "world", faction = "Both", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "drop", name = "Tor'gan", zone = "Arathi Highlands", x = 74.7, y = 36.4 }, -- ForeverDB, commit 818581c, rate 37.9%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "drop", name = "Zaruk", zone = "Arathi Highlands", x = 74.5, y = 35.6 }, -- ForeverDB, commit 818581c, rate 27.9%, sample unknown, not checked in game, faction unknown, assumed Both, 2027-01-01
+            { type = "world", minLevel = 25, maxLevel = 30 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3691,10 +3692,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4352, 140 }, -- Pattern: Boots of the Enchanter (needs skill 140)
         },
         sources = {
-            { type = "drop", name = "Caverndeep Ambusher", id = 6207, zone = "Gnomeregan", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Haunted Servitor", id = 3875, zone = "Shadowfang Keep", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Plague Spreader", id = 604, zone = "Duskwood", x = 22.9, y = 34.3, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "world", faction = "Both", minLevel = 29, maxLevel = 36 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Caverndeep Ambusher", zone = "Gnomeregan" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Haunted Servitor", zone = "Shadowfang Keep" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Plague Spreader", zone = "Duskwood", x = 22.9, y = 34.3 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", minLevel = 29, maxLevel = 36 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -3705,7 +3706,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254014, 145 }, -- Pattern: Earthen Silk Slippers (needs skill 145)
         },
         sources = {
-            { type = "drop", name = "Witherbark Troll", id = 2552, zone = "Arathi Highlands", x = 35.0, y = 45.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Witherbark Troll", zone = "Arathi Highlands", x = 35.0, y = 45.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3721,8 +3722,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 6 Bolt of Mageweave, 6 Shadow Silk, 3 Heavy Silken Thread, 2 Thick Leather. Skill thresholds: 215 to 245.
     [12082] = {
         sources = {
-            { type = "trainer", name = "Jalane Ayrole", id = 9584, zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "trainer", name = "Josephine Lister", id = 4578, zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Jalane Ayrole", zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Josephine Lister", zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3742,7 +3743,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254686, 205 }, -- Pattern: Stormcloth Boots (needs skill 205)
         },
         sources = {
-            { type = "drop", name = "Hatecrest Serpent Guard", id = 5333, zone = "Feralas", x = 27.0, y = 69.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Hatecrest Serpent Guard", zone = "Feralas", x = 27.0, y = 69.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3753,7 +3754,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254094, 225 }, -- Pattern: Earthenweave Boots (needs skill 225)
         },
         sources = {
-            { type = "drop", name = "Elder Rage Scar", id = 5297, zone = "Feralas", x = 55.0, y = 33.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Elder Rage Scar", zone = "Feralas", x = 55.0, y = 33.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3764,7 +3765,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14488, 235 }, -- Pattern: Runecloth Boots (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Darnall", id = 7940, zone = "Moonglade", x = 51.6, y = 33.2, faction = "Both", price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Darnall", zone = "Moonglade", x = 51.6, y = 33.2, price = 20000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3775,8 +3776,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254108, 235 }, -- Pattern: Gilded Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3787,8 +3788,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254110, 235 }, -- Pattern: Frothing Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3799,8 +3800,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254112, 235 }, -- Pattern: Fiery Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3811,8 +3812,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254114, 235 }, -- Pattern: Black Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3823,8 +3824,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254116, 235 }, -- Pattern: Golden Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3835,8 +3836,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254118, 235 }, -- Pattern: Radiant Sandals (needs skill 235)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 90, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3847,7 +3848,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14492, 240 }, -- Pattern: Felcloth Boots (needs skill 240)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 56, maxLevel = 60 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -3858,7 +3859,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254130, 255 }, -- Pattern: Ghostweave Boots (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Plague Ravager", id = 8520, zone = "Eastern Plaguelands", x = 54.9, y = 68.8, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Plague Ravager", zone = "Eastern Plaguelands", x = 54.9, y = 68.8 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -3871,9 +3872,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Honored" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 22000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -3891,7 +3892,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3903,7 +3904,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Honored" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.8, y = 36.4, faction = "Both", price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.8, y = 36.4, price = 75000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -3914,7 +3915,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 20547, 285 }, -- Pattern: Runed Stygian Boots (needs skill 285)
         },
         sources = {
-            { type = "object", name = "Decoded True Believer Clippings", faction = "Both" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
+            { type = "object", name = "Decoded True Believer Clippings" }, -- ForeverDB, commit 590e946, drop from this item, not checked in game, 2027-01-01
         },
     },
 
@@ -3925,8 +3926,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279317, 300 }, -- Pattern: Rime-encrusted Boots (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -3937,7 +3938,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273975, 300 }, -- Pattern: Manaflare Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3948,7 +3949,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273991, 300 }, -- Pattern: Treads of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3959,7 +3960,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273995, 300 }, -- Pattern: Boots of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3970,7 +3971,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274011, 300 }, -- Pattern: Demonheart Boots (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -3991,7 +3992,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 4347, 95 }, -- Pattern: Reinforced Woolen Shoulders (needs skill 95)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 20, maxLevel = 25 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4010,8 +4011,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 215370, 150 }, -- Pattern: Invoker's Mantle (needs skill 150)
         },
         sources = {
-            { type = "vendor", name = "Borya", id = 3364, zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Elynna", id = 4168, zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Borya", zone = "Orgrimmar", x = 63.1, y = 51.1, faction = "Horde", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Elynna", zone = "Darnassus", x = 64.6, y = 22.1, faction = "Alliance", price = 700 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4022,7 +4023,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7084, 155 }, -- Pattern: Crimson Silk Shoulders (needs skill 155)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 39 creatures, not checked in game, 2027-01-01
+            { type = "world", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, lists 39 creatures, not checked in game, 2027-01-01
         },
     },
 
@@ -4033,7 +4034,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 7085, 155 }, -- Pattern: Azure Shoulders (needs skill 155)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 36, maxLevel = 40 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4044,7 +4045,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254034, 170 }, -- Pattern: Earthen Silk Shoulders (needs skill 170)
         },
         sources = {
-            { type = "drop", name = "Dustbelcher Mystic", id = 2907, zone = "Badlands", x = 64.7, y = 25.6, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dustbelcher Mystic", zone = "Badlands", x = 64.7, y = 25.6 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -4056,7 +4057,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Earthen Ring - Friendly" },
         sources = {
-            { type = "vendor", name = "Sutara Plainstalker", id = 264078, zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Sutara Plainstalker", zone = "Mulgore", x = 34.5, y = 22.9, faction = "Horde", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4068,7 +4069,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Kirin Tor - Friendly" },
         sources = {
-            { type = "vendor", name = "Archmage Alvareaux", id = 32287, zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Archmage Alvareaux", zone = "Alterac Mountains", x = 14.0, y = 63.2, faction = "Alliance", price = 100000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4084,8 +4085,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
     -- Reagents: 5 Bolt of Mageweave, 4 Shadow Silk, 2 Heavy Silken Thread. Skill thresholds: 210 to 240.
     [12076] = {
         sources = {
-            { type = "trainer", name = "Jalane Ayrole", id = 9584, zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
-            { type = "trainer", name = "Josephine Lister", id = 4578, zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Jalane Ayrole", zone = "Stormwind City", x = 40.3, y = 84.6, faction = "Alliance" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "trainer", name = "Josephine Lister", zone = "Undercity", x = 86.6, y = 22.0, faction = "Horde" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4096,7 +4097,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 10315, 195 }, -- Pattern: Red Mageweave Shoulders (needs skill 195)
         },
         sources = {
-            { type = "world", faction = "Both", minLevel = 46, maxLevel = 51 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "world", minLevel = 46, maxLevel = 51 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4107,8 +4108,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254050, 195 }, -- Pattern: Nethergeld Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4119,8 +4120,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254052, 195 }, -- Pattern: Netherfroth Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4131,8 +4132,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254054, 195 }, -- Pattern: Netherflame Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4143,8 +4144,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254056, 195 }, -- Pattern: Netherpearl Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4155,8 +4156,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254058, 195 }, -- Pattern: Nethershine Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4167,8 +4168,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254060, 195 }, -- Pattern: Netherlight Shoulders (needs skill 195)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4180,7 +4181,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254685, 200 }, -- Pattern: Stormcloth Shoulders (needs skill 200)
         },
         sources = {
-            { type = "drop", name = "Glassweb Spider", id = 5856, zone = "Searing Gorge", x = 65.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Glassweb Spider", zone = "Searing Gorge", x = 65.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -4191,7 +4192,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254120, 240 }, -- Pattern: Earthenweave Mantle (needs skill 240)
         },
         sources = {
-            { type = "drop", name = "Skeletal Terror", id = 1785, zone = "Western Plaguelands", x = 47.0, y = 51.0, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Skeletal Terror", zone = "Western Plaguelands", x = 47.0, y = 51.0 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -4202,7 +4203,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254128, 250 }, -- Pattern: Ghostweave Mantle (needs skill 250)
         },
         sources = {
-            { type = "drop", name = "Dreadmaul Warlock", id = 5978, zone = "Blasted Lands", x = 47.7, y = 43.3, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "drop", name = "Dreadmaul Warlock", zone = "Blasted Lands", x = 47.7, y = 43.3 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
         },
     },
 
@@ -4213,10 +4214,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14504, 260 }, -- Pattern: Runecloth Shoulders (needs skill 260)
         },
         sources = {
-            { type = "drop", name = "Halycon", id = 10220, zone = "Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
-            { type = "drop", name = "Spirestone Mystic", id = 9198, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Warbringer Construct", id = 8905, zone = "Blackrock Depths", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Halycon", zone = "Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; place from ForeverDB, commit 818581c, 2026-12-30
+            { type = "drop", name = "Spirestone Mystic", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Warbringer Construct", zone = "Blackrock Depths" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", minLevel = 57, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -4227,10 +4228,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14508, 265 }, -- Pattern: Felcloth Shoulders (needs skill 265)
         },
         sources = {
-            { type = "drop", name = "Blackhand Elite", id = 10317, zone = "Lower Blackrock Spire", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Skeletal Guardian", id = 10390, zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Thuzadin Acolyte", id = 10399, zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "world", faction = "Both", minLevel = 57, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Blackhand Elite", zone = "Lower Blackrock Spire" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Skeletal Guardian", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Thuzadin Acolyte", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "world", minLevel = 57, maxLevel = 61 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -4241,12 +4242,12 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 14507, 275 }, -- Pattern: Mooncloth Shoulders (needs skill 275)
         },
         sources = {
-            { type = "object", name = "Fel Iron Chest", id = 181798, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Large Mithril Bound Chest", id = 153465, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Large Solid Chest", id = 153462, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Mithril Bound Chest", id = 153458, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "object", name = "Solid Chest", id = 153454, zone = "Eastern Plaguelands", x = 59.3, y = 39.4, faction = "Both" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
-            { type = "world", faction = "Both", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "object", name = "Fel Iron Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Large Mithril Bound Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Large Solid Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Mithril Bound Chest" }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "object", name = "Solid Chest", zone = "Eastern Plaguelands", x = 59.3, y = 39.4 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-31
+            { type = "world", minLevel = 51, maxLevel = 58 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4258,7 +4259,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Timbermaw Hold - Revered" },
         sources = {
-            { type = "vendor", name = "Meilosh", id = 11557, zone = "Felwood", x = 65.6, y = 2.8, faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Meilosh", zone = "Felwood", x = 65.6, y = 2.8, price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4271,9 +4272,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Argent Dawn - Revered" },
         sources = {
-            { type = "vendor", name = "Argent Quartermaster Hasana", id = 10856, zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Argent Quartermaster Lightspark", id = 10857, zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
-            { type = "vendor", name = "Quartermaster Miranda Breechlock", id = 11536, zone = "Eastern Plaguelands", x = 71.7, y = 50.2, faction = "Both", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
+            { type = "vendor", name = "Argent Quartermaster Hasana", zone = "Tirisfal Glades", x = 83.2, y = 68.2, faction = "Horde", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Argent Quartermaster Lightspark", zone = "Western Plaguelands", x = 42.8, y = 83.8, faction = "Alliance", price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; faction according to the user, 2026-12-30
+            { type = "vendor", name = "Quartermaster Miranda Breechlock", zone = "Eastern Plaguelands", x = 71.7, y = 50.2, price = 40000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c; serves both factions according to the user, 2027-01-02
         },
     },
 
@@ -4285,7 +4286,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.9, y = 36.4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4296,7 +4297,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273974, 300 }, -- Pattern: Manaflare Mantle (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4307,7 +4308,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273990, 300 }, -- Pattern: Mantle of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4318,7 +4319,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 273994, 300 }, -- Pattern: Pauldrons of Conviction (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4329,7 +4330,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 274010, 300 }, -- Pattern: Demonheart Spaulders (needs skill 300)
         },
         sources = {
-            { type = "vendor", name = "Aisarra Nightmeadow", id = 264797, zone = "Mount Hyjal", x = 71.0, y = 51.1, faction = "Both", price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Aisarra Nightmeadow", zone = "Mount Hyjal", x = 71.0, y = 51.1, price = 6, priceItem = 274030 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4342,9 +4343,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253665, 5 }, -- Pattern: Linen Reagent Bag (needs skill 5)
         },
         sources = {
-            { type = "vendor", name = "Alexandra Bolero", id = 1347, zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Jennabink Powerseam", id = 1454, zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Lohgan Eva", id = 1672, zone = "Duskwood", x = 75.7, y = 44.7, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alexandra Bolero", zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jennabink Powerseam", zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lohgan Eva", zone = "Duskwood", x = 75.7, y = 44.7, faction = "Alliance", price = 150 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4355,9 +4356,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 253668, 70 }, -- Pattern: Woolen Reagent Bag (needs skill 70)
         },
         sources = {
-            { type = "vendor", name = "Alexandra Bolero", id = 1347, zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Jennabink Powerseam", id = 1454, zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Lohgan Eva", id = 1672, zone = "Duskwood", x = 75.7, y = 44.7, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Alexandra Bolero", zone = "Stormwind City", x = 53.3, y = 81.7, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jennabink Powerseam", zone = "Wetlands", x = 8.1, y = 56.0, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Lohgan Eva", zone = "Duskwood", x = 75.7, y = 44.7, faction = "Alliance", price = 250 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4369,9 +4370,9 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Magram Clan Centaur - Exalted (Gorhak)", "Gelkis Clan Centaur - Honored (Molkar)" },
         sources = {
-            { type = "quest", name = "I Need a Tailor", id = 92814, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Gorhak", id = 253139, zone = "Desolace", x = 66.3, y = 79.5, faction = "Both", price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "vendor", name = "Molkar", id = 253140, zone = "Desolace", x = 35.7, y = 92.1, faction = "Both", price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "quest", name = "I Need a Tailor", zone = "Desolace", x = 35.7, y = 92.1 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Gorhak", zone = "Desolace", x = 66.3, y = 79.5, price = 60, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Molkar", zone = "Desolace", x = 35.7, y = 92.1, price = 15, priceItem = 254432 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4382,10 +4383,10 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22307, 190 }, -- Pattern: Enchanted Mageweave Pouch (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Jessara Cordell", id = 1318, zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 6000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
-            { type = "vendor", name = "Kithas", id = 3346, zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
-            { type = "vendor", name = "Nata Dawnstrider", id = 3012, zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Jessara Cordell", zone = "Stormwind City", x = 53.0, y = 74.1, faction = "Alliance", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 6000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kithas", zone = "Orgrimmar", x = 53.7, y = 37.8, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Nata Dawnstrider", zone = "Thunder Bluff", x = 45.2, y = 39.1, faction = "Horde", price = 6000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4396,8 +4397,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254036, 190 }, -- Pattern: Mageweave Reagent Bag (needs skill 190)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4408,7 +4409,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 21358, 215 }, -- Pattern: Soul Pouch (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Vizzklick", id = 6568, zone = "Tanaris", x = 51.0, y = 27.3, faction = "Both", price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
+            { type = "vendor", name = "Vizzklick", zone = "Tanaris", x = 51.0, y = 27.3, price = 12000 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game; price from ForeverDB, commit 818581c, 2026-12-30
         },
     },
 
@@ -4419,8 +4420,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254080, 215 }, -- Pattern: Runecloth Reagent Bag (needs skill 215)
         },
         sources = {
-            { type = "vendor", name = "Jim'bek", id = 248202, zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
-            { type = "vendor", name = "Mivin Shadowweave", id = 256735, zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Jim'bek", zone = "The Barrens", x = 49.6, y = 29.5, faction = "Horde", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
+            { type = "vendor", name = "Mivin Shadowweave", zone = "Redridge Mountains", x = 10.0, y = 72.8, faction = "Alliance", price = 60, currency = 3402 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, 2026-12-30
         },
     },
 
@@ -4431,7 +4432,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22308, 230 }, -- Pattern: Enchanted Runecloth Bag (needs skill 230)
         },
         sources = {
-            { type = "vendor", name = "Kania", id = 15419, zone = "Silithus", x = 52.0, y = 39.7, faction = "Both", price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
+            { type = "vendor", name = "Kania", zone = "Silithus", x = 52.0, y = 39.7, price = 20000 }, -- Seen in game by the user (screenshot of 2027-01-01), 2027-01-01
         },
     },
 
@@ -4443,7 +4444,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Friendly" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 20000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.9, y = 36.4, price = 20000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4454,7 +4455,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 21369 }, -- 
         },
         sources = {
-            { type = "object", name = "Jandice Barov's room", zone = "Scholomance", faction = "Both" }, -- According to another player, passed on by the user: the pattern lies on the ground there; not confirmed, 2027-01-01
+            { type = "object", name = "Jandice Barov's room", zone = "Scholomance" }, -- According to another player, passed on by the user: the pattern lies on the ground there; not confirmed, 2027-01-01
         },
     },
 
@@ -4465,7 +4466,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 22309, 255 }, -- Pattern: Big Bag of Enchantment (needs skill 255)
         },
         sources = {
-            { type = "drop", name = "Magister Kalendris", id = 11487, zone = "Dire Maul (West)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Magister Kalendris", zone = "Dire Maul (West)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -4477,7 +4478,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Cenarion Circle - Revered" },
         sources = {
-            { type = "vendor", name = "Mishta", id = 15179, zone = "Silithus", x = 49.9, y = 36.4, faction = "Both", price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
+            { type = "vendor", name = "Mishta", zone = "Silithus", x = 49.9, y = 36.4, price = 50000 }, -- ForeverDB, commit 818581c, accepted in bulk, not reviewed one by one or checked in game, 2026-12-31
         },
     },
 
@@ -4489,7 +4490,7 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
         },
         reputations = { "Barkskin Burrow - Honored" },
         sources = {
-            { type = "vendor", name = "Dala Fairmaw", id = 256629, zone = "Mount Hyjal", x = 21.0, y = 78.7, faction = "Both", price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "vendor", name = "Dala Fairmaw", zone = "Mount Hyjal", x = 21.0, y = 78.7, price = 10, priceItem = 263439 }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 
@@ -4500,8 +4501,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 279320, 300 }, -- Pattern: Felblood Soul Bag (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Hyjal Summit", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
-            { type = "drop", zone = "The Barrow Deeps", faction = "Both" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "Hyjal Summit" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
+            { type = "drop", zone = "The Barrow Deeps" }, -- Dungeon Journal 4.0.3 by Exehn, seen by the user, 2027-01-01
         },
     },
 
@@ -4512,8 +4513,8 @@ ns.DataLoaders[197] = function() return { build = "1.60.1.71619",
             { 254140, 300 }, -- Pattern: Bottomless Reagent Bag (needs skill 300)
         },
         sources = {
-            { type = "drop", zone = "Stratholme (Main Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
-            { type = "drop", name = "Venom Belcher", id = 10417, zone = "Stratholme (Service Gate)", faction = "Both" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", zone = "Stratholme (Main Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
+            { type = "drop", name = "Venom Belcher", zone = "Stratholme (Service Gate)" }, -- Danpiel's Forever Data, commit 690479d, accepted in bulk, not reviewed one by one or checked in game, faction unknown, assumed Both, 2026-12-30
         },
     },
 } } end
