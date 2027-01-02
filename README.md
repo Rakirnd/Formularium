@@ -12,7 +12,7 @@ A codex for professions in World of Warcraft: Forever. It shows the recipes your
 - **Skills** at the top of that section: the ranks you still lack, such as Expert Engineering, what they need and who teaches them.
 - **Search** in the game's own search box also finds unlearned recipes, by name, material or item level (`52`, `30-40`, `~35`).
 - **Source field** below the materials: the item that teaches the recipe, and where your faction can get it.
-- **Map pin** next to each source whose place is known. Click it to see the place on the map. For a dungeon, the pin shows the entrance. For a trainer, it shows the nearest one who teaches the recipe, and its tooltip names the others. The game does not allow this in combat.
+- **Map pin** next to each source whose place is known. Click it to see the place on the map. For a dungeon, the pin shows the entrance. For trainers and vendors, it shows the nearest one. The game does not allow this in combat.
 - `/formularium` (or `/fm`) prints a summary of the data for your professions.
 - Only the data of your character's professions stays in memory. After learning a new profession, type `/reload` once.
 

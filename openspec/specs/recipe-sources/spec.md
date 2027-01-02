@@ -157,8 +157,8 @@ The recipes of the Argent Dawn SHALL name Argent Quartermaster Hasana in Tirisfa
 
 #### Scenario: Horde character
 - **WHEN** Enchant Bracer - Healing Power is shown to a Horde character
-- **THEN** its sources are Argent Quartermaster Hasana and Quartermaster Miranda Breechlock
+- **THEN** its vendors are Argent Quartermaster Hasana and Quartermaster Miranda Breechlock
 
 #### Scenario: Alliance character
 - **WHEN** Enchant Bracer - Healing Power is shown to an Alliance character
-- **THEN** its sources are Argent Quartermaster Lightspark and Quartermaster Miranda Breechlock
+- **THEN** its vendors are Argent Quartermaster Lightspark and Quartermaster Miranda Breechlock

@@ -1,9 +1,12 @@
 # Changelog
 
-## 1.4.1 (not released yet)
+## 1.5.0 (not released yet)
 
 ### All professions
 
+- If several vendors sell a recipe at the same price, only "Vendor" is shown. The pin leads to the nearest one, and its tooltip shows who and where that is, as well as the others. Vendors with different prices, such as Gorhak and Molkar, stay separate.
+- The same goes for trainers who were listed by name, such as the two teachers of Goblin Engineering.
+- The tooltip of every pin starts with "Show on map", in the same color, and no longer shows coordinates.
 - Recipes of the Argent Dawn also name Quartermaster Miranda Breechlock at Light's Hope Chapel in Eastern Plaguelands, who serves both factions, beside the quartermaster of your own faction.
 - Old recipe items that nobody can get are no longer shown. This concerned Thistle Tea, Elixir of Minor Fortitude, Enchant Cloak - Minor Protection, Enchant Boots - Minor Stamina and Guardian Cloak.
 

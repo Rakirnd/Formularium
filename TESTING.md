@@ -1,10 +1,10 @@
 # Formularium 1.4.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0 and H for 1.4.1. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0 and H for 1.5.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
-Since 1.4.0, the zone and coordinates of a named source are in the tooltip of its pin, and a price that is the same at all vendors is next to the recipe item. Ticked tests still show the old text.
+The zone of a named source is in the tooltip of its pin (since 1.4.0; without coordinates since 1.5.0), and a price that is the same at all vendors is next to the recipe item. Ticked tests still show the old text.
 Before you start: restart the game once, then `/console scriptErrors 1`.
 
 "Rank" means a row in the Skills group at the top of Unlearned, such as "Artisan Alchemy".
@@ -132,8 +132,8 @@ Memory and CPU, with the two lines from C:
       Expect: "Show on map", "Tirisfal Glades" and "83.2, 68.2". A click still opens the map there.
 - [x] **G3. Several requirements.** (Tested by the user on 2027-01-02, with Iron Morningstar and Hard Gold Gauntlet.) Open Enchant Bracer - Lesser Healing Power (Enchanting), and one of the centaur recipes with more reagents, such as Hard Gold Gauntlet (Blacksmithing).
       Expect: under "Requires:" two lines, one for Gorhak and one for Molkar. Nothing overlaps or leaves the window.
-- [ ] **G4. Dungeon.** Open a recipe that a boss in a dungeon drops, such as Goblin Rocket Boots (Engineering), and hover over its pin.
-      Expect: "Show the entrance on the map", the dungeon, and the zone and coordinates of its entrance.
+- [x] **G4. Dungeon.** (Tested by the user on 2027-01-02.) Open a recipe that a boss in a dungeon drops, such as Goblin Rocket Boots (Engineering), and hover over its pin.
+      Expect: "Show on map", and below it the dungeon and the zone of its entrance on one line, such as "Gnomeregan, Dun Morogh".
 - [ ] **G5. Sources without a name.** Open Cloak of Earth and Sky (Tailoring).
       Expect: still "Drop: Hyjal Summit" and "Drop: The Barrow Deeps".
 - [ ] **G6. No requirement.** After a recipe with "Requires:", click Enchant Chest - Major Stamina (Enchanting), and a rank in the Skills group if you have one.
@@ -155,7 +155,23 @@ Memory and CPU, with the two lines from C:
 - [x] **G14. Price on the second row.** (The user said on 2027-01-02 that it looks great.) Open Enchant Bracer - Greater Spellpower (Enchanting), and Iron Morningstar (Blacksmithing).
       Expect: the icon of the price is about as high as the number before it, and does not touch the name above it. At Iron Morningstar, everything still fits in the window.
 
-## H. Argent Dawn (1.4.1)
+## H. Several vendors (1.5.0)
 
-- [x] **H1. Two vendors.** (Tested by the user on 2027-01-02, with Enchant Bracer - Healing Power.) Open Enchant Bracer - Healing Power (Enchanting) or Powerful Anti-Venom (First Aid).
+- [x] **H1. Two vendors (before H2 put them together).** (Tested by the user on 2027-01-02, with Enchant Bracer - Healing Power.) Open Enchant Bracer - Healing Power (Enchanting) or Powerful Anti-Venom (First Aid).
       Expect: "Vendor: Quartermaster Miranda Breechlock", and the vendor of your faction: Argent Quartermaster Hasana (Horde) or Lightspark (Alliance). Each pin leads to its vendor. The price is shown once, after the recipe item. Everything, with "Requires:", fits in the window.
+- [x] **H2. One line for several vendors.** (Tested by the user on 2027-01-02.) Open Enchant Bracer - Healing Power (Enchanting) and hover over the pin.
+      Expect: only "Vendor". The tooltip says "Show on map" in gold, then the nearest vendor in white, such as "Argent Quartermaster Hasana, Tirisfal Glades", then the other one in gray. Each of them is on one line.
+- [x] **H3. Nearest.** (Tested by the user on 2027-01-02.) Click that pin in Eastern Plaguelands or Western Plaguelands, and again near the vendor of your faction.
+      Expect: the pin leads to the vendor who is closer each time.
+- [x] **H4. Different prices.** (Tested by the user on 2027-01-02.) Open Greater Frenzy Potion (Alchemy).
+      Expect: Gorhak and Molkar as two lines, each with its price.
+- [x] **H5. One vendor.** (Tested by the user on 2027-01-02.) Open Hot Smoked Bass (Cooking).
+      Expect: "Vendor: Kelsey Yance", as before.
+- [x] **H6. Trainers.** (Tested by the user on 2027-01-02.) Hover over the pin of a recipe that trainers teach, and click it.
+      Expect: the nearest trainer in white with the zone on one line, the others in gray, and the pin leads to the first.
+- [ ] **H7. Memory and CPU.** Open and close the window a few times.
+      Expect: memory as before, and CPU about 0 when the window is closed.
+- [ ] **H8. Same first line.** (Tested by the user on 2027-01-02, except the zone.) Hover over the pins of Hot Smoked Bass (one vendor), Savory Deviate Delight (a zone) and a boss in a dungeon.
+      Expect: the first line of each is "Show on map" in gold, also for trainers and several vendors. No tooltip shows coordinates.
+- [x] **H9. Teachers of a specialization.** (Tested by the user on 2027-01-02.) Open The Big One (Engineering) and hover over the pin, then click it.
+      Expect: one line, "Trainer". The tooltip names Nixx Sprocketspring, Tanaris and Vazario Linkgrease, The Barrens, nearest first, and the pin leads to the first.

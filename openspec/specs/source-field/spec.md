@@ -121,7 +121,7 @@ When a recipe has more sources than fit, the field SHALL show the first ones and
 - **THEN** three are shown with "3 more", and the tooltip lists all six
 
 ### Requirement: Icon for sources with a location
-Each shown source with coordinates, with a known trainer for the player's faction, or in a dungeon with a known entrance, in a zone that accepts map pins SHALL have a map pin icon. So SHALL a zone drop. Other sources SHALL have none.
+Each shown source with coordinates, with a known trainer for the player's faction, or that stands for several vendors, or in a dungeon with a known entrance, in a zone that accepts map pins SHALL have a map pin icon. So SHALL a zone drop. Other sources SHALL have none.
 
 #### Scenario: Trainer
 - **WHEN** a recipe is taught by trainers without a recorded place
@@ -129,22 +129,51 @@ Each shown source with coordinates, with a known trainer for the player's factio
 
 #### Scenario: Known trainers
 - **WHEN** a recipe is taught by trainers whose places are recorded
-- **THEN** the source shows its price and skill as before, with an icon
+- **THEN** the source shows its price and skill as before, with an icon, and its tooltip names the nearest trainer with its zone, and the others below
 
 #### Scenario: Trainers of the other faction only
 - **WHEN** all recorded trainers of a recipe belong to the other faction
 - **THEN** the source is shown without an icon
 
 ### Requirement: Place in the tooltip of the pin
-A source with a name and a pin SHALL leave out its zone and coordinates, to save room. The tooltip of the pin SHALL show them instead: the zone and the coordinates, or for a dungeon its name and the zone and coordinates of its entrance. A source without a name or without a pin SHALL keep its zone in the text. The tooltip that lists all sources SHALL show their places.
+A source with a name and a pin SHALL leave out its zone and coordinates, to save room. The tooltip of this pin SHALL show the zone instead, or for a dungeon or raid its name and the zone of its entrance on one line, as in "Gnomeregan, Dun Morogh". No tooltip SHALL show coordinates (the user's decision, 2027-01-02): the pin on the map shows the spot. A source without a name or without a pin SHALL keep its zone in the text. The tooltip that lists all sources SHALL show their zones.
 
 #### Scenario: Vendor with a pin
-- **WHEN** Enchant Bracer - Healing Power is shown
-- **THEN** one source reads "Vendor: Quartermaster Miranda Breechlock", and the tooltip of its pin shows "Eastern Plaguelands" and "71.7, 50.2"
+- **WHEN** Hot Smoked Bass is shown
+- **THEN** the source reads "Vendor: Kelsey Yance", and the tooltip of its pin shows "Stranglethorn Vale"
 
 #### Scenario: Drop that only names a dungeon
 - **WHEN** Cloak of Earth and Sky is shown
 - **THEN** the sources still read "Drop: Hyjal Summit" and "Drop: The Barrow Deeps"
+
+### Requirement: Same first line for every pin
+The tooltip of every pin SHALL start with "Show on map", in the gold of the game's headings.
+
+#### Scenario: Vendors and trainers
+- **WHEN** the mouse is over the pin of several vendors, or of trainers
+- **THEN** the first line is "Show on map", as for any other source
+
+### Requirement: Several vendors become one source
+When the player can use several vendors with the same price and requirements, and all of them have a place, the field SHALL show them as one source, "Vendor", without a name. Its pin SHALL lead to the nearest one. The pin's tooltip SHALL name the nearest vendor with its zone, and below it the others, up to five in all. Vendors on another continent SHALL come last. The distances SHALL be worked out only when the pin is used. Otherwise each vendor SHALL stay a source of its own.
+
+#### Scenario: Same price
+- **WHEN** Enchant Bracer - Healing Power is shown to a Horde character in Eastern Plaguelands
+- **THEN** one source reads "Vendor", and its pin leads to Quartermaster Miranda Breechlock. The tooltip also names Argent Quartermaster Hasana
+
+#### Scenario: Different prices
+- **WHEN** Greater Frenzy Potion is shown
+- **THEN** Gorhak and Molkar stay two sources, each with its price (the user's decision, 2027-01-02)
+
+#### Scenario: One vendor
+- **WHEN** the player can use only one vendor
+- **THEN** the source names that vendor
+
+### Requirement: Several named trainers become one source
+Several trainers that are recorded by name, such as the teachers of a specialization, SHALL be shown as one source, "Trainer", under the same rules as several vendors.
+
+#### Scenario: Teachers of Goblin Engineering
+- **WHEN** The Big One is shown
+- **THEN** one source reads "Trainer", and its pin leads to the nearer of Nixx Sprocketspring and Vazario Linkgrease
 
 ### Requirement: Order of sources
 The field SHALL list trainers first, then vendors, then quests, then all other sources. Within each of these, sources with coordinates or known trainers SHALL come first, then zone drops and those in dungeons with a known entrance, then the rest.

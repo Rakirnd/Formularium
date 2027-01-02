@@ -5,7 +5,7 @@ local L = ns.L
 -- source whose place is known. Below the sources follows a "Requires" section, if a reputation is needed.
 
 local MAX_LINES = 3 -- sources shown at once. The tooltip lists all of them.
-local MAX_TRAINERS = 5 -- in the tooltip of a pin
+local MAX_PLACES = 5 -- in the tooltip of a pin
 local TYPE_ORDER = { trainer = 1, vendor = 2, quest = 3 }
 local OTHER_TYPES = 4 -- after those
 local WIDTH = 305   -- same as Blizzard's recipe description
@@ -73,7 +73,7 @@ local function FormatSource(source, withoutPlace, withoutPrice, inTooltip)
         table.insert(parts, source.name)
     end
     local zone = not withoutPlace and source.zone
-    local coordinates = not withoutPlace and source.x and ("(%.1f, %.1f)"):format(source.x, source.y)
+    local coordinates = not withoutPlace and not inTooltip and source.x and ("(%.1f, %.1f)"):format(source.x, source.y)
     if zone then
         table.insert(parts, coordinates and zone .. " " .. coordinates or zone)
     elseif coordinates then
@@ -121,15 +121,61 @@ local function GetUsableSources(recipe, faction, data)
     return usable
 end
 
--- The trainers who teach the shown recipe, nearest first. Worked out only when the pin is used,
+-- Whether the source gets a pin
+local function HasPlace(source, faction, data)
+    if source.isMerged then
+        return true
+    end
+    if source.teachers then
+        return ns.HasTrainer(data, source.teachers, faction)
+    end
+    if source.type == "zone" then
+        return data.maps[source.zone] ~= nil
+    end
+    return ns.FindPlace(data, source.zone, source.x, source.y) ~= nil
+end
+
+-- Puts several vendors, or several trainers known by name, together into one source without a name, if it
+-- does not matter which one the player visits. So they stay separate if their prices or requirements
+-- differ, or if one has no place. Returns the sources, and those that were put together.
+local function MergeSources(sources, sourceType, faction, data)
+    local first
+    local merged, group = {}, {}
+    for _, source in ipairs(sources) do
+        if source.type ~= sourceType then
+            table.insert(merged, source)
+        else
+            if not first then
+                first = source
+                table.insert(merged, { type = sourceType, isMerged = true, price = first.price,
+                    currency = first.currency, priceItem = first.priceItem, requires = first.requires })
+            end
+            if source.price ~= first.price or source.currency ~= first.currency
+                or source.priceItem ~= first.priceItem or source.requires ~= first.requires
+                or source.teachers or not HasPlace(source, faction, data) then
+                return sources
+            end
+            table.insert(group, source)
+        end
+    end
+    if #group < 2 then
+        return sources
+    end
+    return merged, group
+end
+
+-- The trainers or vendors of the shown recipe, nearest first. Worked out only when the pin is used,
 -- because the player moves. The data is still loaded: the pin is only visible with the window open.
-local function GetPinTrainers(pin)
+local function GetPinPlaces(pin)
     local professionInfo = ProfessionsFrame.CraftingPage.professionInfo
     local data = professionInfo and ns.GetData(professionInfo)
-    if not data or not data.teachers then
+    if not data then
         return {}
     end
-    return ns.GetTrainers(data, pin.teachers, (UnitFactionGroup("player")))
+    if pin.isMerged then
+        return ns.GetPlaces(data, field.merged[pin.type] or {})
+    end
+    return data.teachers and ns.GetTrainers(data, pin.teachers, (UnitFactionGroup("player"))) or {}
 end
 
 local function OnPinClick(self)
@@ -139,8 +185,8 @@ local function OnPinClick(self)
         return
     end
     local place = self
-    if self.teachers then
-        place = GetPinTrainers(self)[1]
+    if self.teachers or self.isMerged then
+        place = GetPinPlaces(self)[1]
         if not place then
             return
         end
@@ -155,32 +201,26 @@ end
 
 local function OnPinEnter(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    if self.teachers then
-        GameTooltip_SetTitle(GameTooltip, L.SHOW_TRAINER_ON_MAP)
-        local trainers = GetPinTrainers(self)
-        for i = 1, math.min(#trainers, MAX_TRAINERS) do
-            local line = ("%s, %s"):format(trainers[i].name, trainers[i].zone)
+    -- "false" keeps each line in one piece: the tooltip gets as wide as the longest one
+    GameTooltip_SetTitle(GameTooltip, L.SHOW_ON_MAP, NORMAL_FONT_COLOR, false)
+    if self.teachers or self.isMerged then
+        local places = GetPinPlaces(self)
+        for i = 1, math.min(#places, MAX_PLACES) do
+            local line = ("%s, %s"):format(places[i].name, places[i].zone)
             -- The first one is where the pin goes
             if i == 1 then
-                GameTooltip_AddHighlightLine(GameTooltip, line)
+                GameTooltip_AddHighlightLine(GameTooltip, line, false)
             else
-                GameTooltip_AddDisabledLine(GameTooltip, line)
+                GameTooltip_AddDisabledLine(GameTooltip, line, false)
             end
         end
-        if #trainers > MAX_TRAINERS then
-            GameTooltip_AddDisabledLine(GameTooltip, L.SOURCE_MORE:format(#trainers - MAX_TRAINERS))
+        if #places > MAX_PLACES then
+            GameTooltip_AddDisabledLine(GameTooltip, L.SOURCE_MORE:format(#places - MAX_PLACES))
         end
     else
-        GameTooltip:SetText(not self.x and L.SHOW_ZONE_ON_MAP or self.isEntrance and L.SHOW_ENTRANCE_ON_MAP
-            or L.SHOW_ON_MAP)
-        if self.place then
-            GameTooltip_AddHighlightLine(GameTooltip, self.place) -- the zone, or the dungeon
-        end
-        if self.x then
-            local map = self.isEntrance and C_Map.GetMapInfo(self.mapID)
-            local coordinates = ("%.1f, %.1f"):format(self.x, self.y)
-            GameTooltip_AddHighlightLine(GameTooltip, map and map.name .. ", " .. coordinates or coordinates)
-        end
+        -- The zone, or the dungeon and the zone of its entrance: "Gnomeregan, Dun Morogh"
+        local map = self.x and self.isEntrance and C_Map.GetMapInfo(self.mapID)
+        GameTooltip_AddHighlightLine(GameTooltip, map and self.place .. ", " .. map.name or self.place, false)
     end
     GameTooltip:Show()
 end
@@ -231,6 +271,7 @@ local function CreateField(form)
     frame.Label:SetText(L.SOURCE)
     frame.Blocks = {}
     frame.Pins = {}
+    frame.merged = {} -- by type: the vendors or trainers that are shown as one source
     frame:SetScript("OnEnter", OnEnter)
     frame:SetScript("OnLeave", GameTooltip_Hide)
     frame:SetHyperlinksEnabled(true)
@@ -293,17 +334,6 @@ local function SetRequirements(frame, reputations)
     frame:SetHeight(top + frame.RequiresLabel:GetStringHeight() + LABEL_GAP + frame.Requirements:GetStringHeight())
 end
 
--- Whether the source gets a pin
-local function HasPlace(source, faction, data)
-    if source.teachers then
-        return ns.HasTrainer(data, source.teachers, faction)
-    end
-    if source.type == "zone" then
-        return data.maps[source.zone] ~= nil
-    end
-    return ns.FindPlace(data, source.zone, source.x, source.y) ~= nil
-end
-
 -- Shows a pin next to the block if its source can be shown on the map, and hides it otherwise
 local function SetPin(frame, i, source, faction, data)
     local pin = frame.Pins[i]
@@ -325,10 +355,11 @@ local function SetPin(frame, i, source, faction, data)
         frame.Pins[i] = pin
     end
     pin.place = source.zone
+    pin.type, pin.isMerged = source.type, source.isMerged
     pin.teachers = source.teachers -- only the number of the group, so that no data is kept
     if source.type == "zone" then
         pin.mapID, pin.x, pin.y = data.maps[source.zone], nil, nil
-    elseif not source.teachers then
+    elseif not source.teachers and not source.isMerged then
         pin.mapID, pin.x, pin.y = ns.FindPlace(data, source.zone, source.x, source.y)
         pin.isEntrance = not source.x
     end
@@ -382,6 +413,9 @@ function UpdateText(recipeID, recipe, data)
             C_Item.RequestLoadItemDataByID(source.priceItem) -- so that its name is there for the tooltips
         end
     end
+    field.sources = sources -- each vendor on its own, for the tooltip
+    sources, field.merged.vendor = MergeSources(sources, "vendor", faction, data)
+    sources, field.merged.trainer = MergeSources(sources, "trainer", faction, data)
     local firstSource = #blocks + 1
     local hasPins = false
     for i = 1, math.min(#sources, MAX_LINES) do
@@ -401,7 +435,6 @@ function UpdateText(recipeID, recipe, data)
         end
     end
 
-    field.sources = sources
     SetBlocks(field, blocks, hasPins and firstSource or nil)
     SetRequirements(field, recipe.reputations)
     for i = 1, #field.Blocks do
@@ -415,6 +448,7 @@ local function HideField()
     shownRecipeID = nil
     if field then
         field.sources = nil
+        wipe(field.merged)
         field:Hide()
     end
 end
