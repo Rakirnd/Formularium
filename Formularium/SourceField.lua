@@ -14,7 +14,15 @@ local REQUIRES_GAP = 10 -- above "Requires". Small, because the window has littl
 local LABEL_GAP = 6
 local BLOCK_GAP = 5 -- between the teaching item and each source
 
-local PRICE_LINK = "|H%s:%d|h%s|h" -- "item" or "currency", its ID, and the amount with the icon
+-- "item" or "currency", its ID, the amount and the icon. The icon is about as high as the text: the one of
+-- FormattingUtil.GetCostString is higher, and touches the row above. Its border is cut off.
+local PRICE_LINK = "|H%s:%d|h%s |T%d:12:12:0:0:64:64:5:59:5:59|t|h"
+
+-- Whether the teaching item can be sold on the auction house. The icons are our own, drawn by
+-- tools/draw-icons.py. The links have no ID, only a tooltip.
+local SELLABLE_ICON = "|Hsellable|h|TInterface\\AddOns\\Formularium\\Icons\\Sellable:16:16|t|h"
+local NOT_SELLABLE_ICON = "|Hnotsellable|h|TInterface\\AddOns\\Formularium\\Icons\\NotSellable:16:16|t|h"
+local SELLABLE_BINDS = { [Enum.ItemBind.None] = true, [Enum.ItemBind.OnEquip] = true, [Enum.ItemBind.OnUse] = true }
 
 local PIN_SIZE = 16
 local PIN_GAP = 3   -- between a pin and its text
@@ -27,14 +35,14 @@ local function FormatPrice(source, withName)
     if source.priceItem then
         local icon = C_Item.GetItemIconByID(source.priceItem)
         local name = C_Item.GetItemNameByID(source.priceItem)
-        return icon and PRICE_LINK:format("item", source.priceItem, FormattingUtil.GetCostString(icon, source.price))
+        return icon and PRICE_LINK:format("item", source.priceItem, BreakUpLargeNumbers(source.price), icon)
             .. (withName and name and " " .. name or "")
     end
     if not source.currency then
         return GetMoneyString(source.price)
     end
     local info = C_CurrencyInfo.GetCurrencyInfo(source.currency)
-    return info and PRICE_LINK:format("currency", source.currency, GetCurrencyString(source.currency, source.price))
+    return info and PRICE_LINK:format("currency", source.currency, BreakUpLargeNumbers(source.price), info.iconFileID)
         .. (withName and " " .. info.name or "")
 end
 
@@ -186,13 +194,17 @@ local function OnEnter(self)
     GameTooltip:Show()
 end
 
--- The name of the item or currency of a price, in the color of its quality. Placed as in Blizzard's own
--- recipe window.
-local function OnPriceEnter(self, link, _, region, left, bottom, width)
-    local kind, id = link:match("^(%a+):(%d+)")
+-- The tooltip of a link: the name of the item or currency of a price, in the color of its quality, or
+-- whether the recipe can be sold. Placed as in Blizzard's own recipe window.
+local function OnLinkEnter(self, link, _, region, left, bottom, width)
+    local kind, id = link:match("^(%a+):?(%d*)")
     id = tonumber(id)
     local name, quality
-    if kind == "item" then
+    if kind == "sellable" then
+        name = L.SELLABLE
+    elseif kind == "notsellable" then
+        name = L.NOT_SELLABLE
+    elseif kind == "item" then
         name, quality = C_Item.GetItemNameByID(id), C_Item.GetItemQualityByID(id)
     elseif kind == "currency" then
         local info = C_CurrencyInfo.GetCurrencyInfo(id)
@@ -222,7 +234,7 @@ local function CreateField(form)
     frame:SetScript("OnEnter", OnEnter)
     frame:SetScript("OnLeave", GameTooltip_Hide)
     frame:SetHyperlinksEnabled(true)
-    frame:SetScript("OnHyperlinkEnter", OnPriceEnter)
+    frame:SetScript("OnHyperlinkEnter", OnLinkEnter)
     frame:SetScript("OnHyperlinkLeave", GameTooltip_Hide)
     return frame
 end
@@ -326,7 +338,7 @@ end
 local UpdateText
 
 -- For example "Recipe: Transmute Elemental Fire (300)", followed by the price if there is one for all
--- vendors, and below it "Binds when picked up" if other players cannot sell it
+-- vendors. An icon before it tells whether it can be sold on the auction house.
 local function AddTeachingItems(lines, recipeID, recipe, data, price)
     for _, teachingItem in ipairs(recipe.items) do
         local itemID, skill = teachingItem[1], teachingItem[2]
@@ -334,10 +346,9 @@ local function AddTeachingItems(lines, recipeID, recipe, data, price)
         if item:IsItemDataCached() then
             local name = item:GetItemQualityColor().color:WrapTextInColorCode(item:GetItemName())
             local line = skill and L.TEACHING_ITEM:format(name, skill) or name
-            table.insert(lines, price and line .. ", " .. price or line)
-            if select(14, C_Item.GetItemInfo(itemID)) == Enum.ItemBind.OnAcquire then
-                table.insert(lines, ITEM_BIND_ON_PICKUP) -- the game's own text, as in the item's tooltip
-            end
+            line = price and line .. ", " .. price or line
+            local bind = select(14, C_Item.GetItemInfo(itemID))
+            table.insert(lines, (SELLABLE_BINDS[bind] and SELLABLE_ICON or NOT_SELLABLE_ICON) .. " " .. line)
         else
             -- Fill in the name when it arrives, unless another recipe is open by then
             item:ContinueOnItemLoad(function()

@@ -94,16 +94,20 @@ When an item teaches the recipe, the field SHALL name it in the player's languag
 - **WHEN** Mageweave Bandage is shown
 - **THEN** the field shows "Manual: Mageweave Bandage (210)"
 
-### Requirement: Items that cannot be traded
-When the item that teaches the recipe binds on pickup, the field SHALL say so below its name, in the game's own words. It SHALL say nothing about other items.
+### Requirement: Whether the recipe can be sold
+Before the name of each item that teaches the recipe, the field SHALL show a golden gavel if the item can be sold on the auction house, or a gray gavel with a red slash if it cannot, because it binds when picked up. The tooltip of the icon SHALL say so. The text "Binds when picked up" SHALL NOT be shown.
 
 #### Scenario: Binds on pickup
-- **WHEN** Powerful Anti-Venom is shown
-- **THEN** "Binds when picked up" is shown below the name of its formula
+- **WHEN** Enchant Bracer - Healing Power is shown, and the mouse is over the gray gavel before the name of its formula
+- **THEN** the tooltip says "Cannot be sold on the auction house"
 
-#### Scenario: Can be traded
-- **WHEN** Greater Arcane Elixir is shown
-- **THEN** nothing is said about binding
+#### Scenario: Can be sold
+- **WHEN** Greater Arcane Elixir is shown, and the mouse is over the golden gavel before the name of its recipe item
+- **THEN** the tooltip says "Can be bought and sold on the auction house"
+
+#### Scenario: No teaching item
+- **WHEN** a recipe is only taught by trainers
+- **THEN** neither icon is shown
 
 ### Requirement: Long source lists stay readable
 When a recipe has more sources than fit, the field SHALL show the first ones and say how many more there are, and SHALL list all of them in its tooltip.

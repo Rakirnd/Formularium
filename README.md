@@ -53,6 +53,7 @@ Is a source wrong or missing, or does something not work? [Open an issue](https:
 | `professions/<profession>/HIDDEN.md` | Every recipe hidden from the addon, and why | `write-professions.py` only |
 | `professions/<profession>/CHANGELOG.md` | The changes of this profession, by version | `write-professions.py` only, from `CHANGELOG.md` |
 | `professions/<profession>/TESTING.md` | What to test in game | hand |
+| `Formularium/Icons/` | The addon's own icons | `draw-icons.py` only |
 | `Formularium/Data/` | **The readable overview**, and the data the addon loads | `generate-lua.sh` only |
 
 Game tables come from [wago.tools](https://wago.tools). They describe recipes but not who teaches, sells or drops them, so sources are recorded separately, each with its origin, game build and date. An unknown source stays unknown.

@@ -24,6 +24,8 @@ ns.L = {
     ITEM_SOURCE_UNKNOWN = "Where to get it is unknown",
     -- The game's own tooltip text, already translated
     TEACHING_ITEM = "%s (%d)", -- the item and the skill it needs
+    SELLABLE = "Can be bought and sold on the auction house",
+    NOT_SELLABLE = "Cannot be sold on the auction house",
 
     -- By source type in the data files. "other" has no label.
     SOURCE_TYPES = {

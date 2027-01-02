@@ -2,7 +2,7 @@
 
 Written by `tools/write-professions.py`. Do not edit: write a change under "### Enchanting" in [the main changelog](../../CHANGELOG.md), then run the script again. Changes that concern all professions are only there.
 
-## 1.4.0 (not released yet)
+## 1.4.0 (2027-01-02)
 
 - Enchant Weapon - Crusader no longer names the Scarlet Archmage, who does not drop it in WoW Forever yet. The Scarlet Spellbinder in Western Plaguelands stays.
 - Enchant Chest - Major Stamina drops from the Blackrock Sorcerer in Burning Steppes. It is not sold by Qia in Winterspring.

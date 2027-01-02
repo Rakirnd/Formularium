@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0 (not released yet)
+## 1.4.0 (2027-01-02)
 
 ### All professions
 
@@ -8,6 +8,7 @@
 - Shorter sources: the zone and coordinates of a vendor, creature or quest are now in the tooltip of its map pin.
 - The price is shown next to the item that teaches the recipe, such as "Recipe: Elixir of Nature Power (285), 180" and the icon. If vendors ask for different prices, each keeps its own.
 - A price in a currency or in items shows only the amount and the icon. Hover over it to see what it is, in the color of its quality.
+- An icon before the recipe item shows whether you can find it on the auction house: a golden gavel if it can be bought and sold there, a gray one with a red slash if it cannot. It replaces the line "Binds when picked up".
 - Recipes of the Argent Dawn name one quartermaster: Hasana in Tirisfal Glades for the Horde, Lightspark in Western Plaguelands for the Alliance.
 
 ### Enchanting

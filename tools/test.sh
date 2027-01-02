@@ -574,6 +574,12 @@ echo "-- list of incomplete records"
 out="$(env -u FORMULARIUM_ROOT python -I "$TOOLS/write-professions.py" --check 2>&1)"; code=$?
 check "the files in professions/ are up to date" ok
 
+echo "-- icons"
+for icon in $(grep -oE 'Formularium\\\\Icons\\\\[A-Za-z]+' "$TOOLS/../Formularium/SourceField.lua" | sed 's/.*\\//'); do
+    # A header of 18 bytes, and 32 by 32 pixels of 4 bytes
+    check "the icon $icon is there, in the right size" is "$(wc -c < "$TOOLS/../Formularium/Icons/$icon.tga" | tr -d ' ')" 4114
+done
+
 echo "-- license"
 check "no text of the addon is defined twice" is \
     "$(sed -n 's/^    \([A-Z_]*\) = .*/\1/p' "$TOOLS/../Formularium/Locale.lua" | sort | uniq -d)" ""

@@ -1,4 +1,4 @@
-# Formularium 1.3.0: still to test in game
+# Formularium 1.4.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
 Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, and G is for 1.4.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
@@ -120,7 +120,7 @@ Memory and CPU, with the two lines from C:
 
 - [ ] **F10. Level of a rank.** Click a missing rank in the Skills group that needs a level.
       Expect: "level 20" or similar, not "mostly level 20".
-- [x] **F11. Binds when picked up.** Open unlearned recipes that bind and others that do not. (The user saw no errors on 2027-01-01.)
+- [x] **F11. Binds when picked up (until 1.3.0, now G11).** Open unlearned recipes that bind and others that do not. (The user saw no errors on 2027-01-01.)
       Expect: "Binds when picked up" below the recipe item exactly where the item's own tooltip says so, for example
       at a vendor. Greater Arcane Elixir (Alchemy) has no such line.
 
@@ -146,3 +146,11 @@ Memory and CPU, with the two lines from C:
       Expect: Gorhak 15 and Molkar 60, each with an icon but without the name, no price after the recipe item, and the tooltip "Carved Centaur Totem" at both.
 - [x] **G10. Price in gold.** (Tested by the user on 2027-01-02, with an alchemy recipe.) Open Enchant Bracer - Healing Power (Enchanting), and a recipe of a trainer.
       Expect: 6 gold after the formula. The trainer's price stays at the trainer.
+- [x] **G11. Can be sold.** (The user said on 2027-01-02 that it looks great.) Restart the game once, because the icons are new files. Open Greater Arcane Elixir (Alchemy), and hover over the icon before the recipe item.
+      Expect: a golden gavel, and "Can be bought and sold on the auction house".
+- [x] **G12. Cannot be sold.** (The user said on 2027-01-02 that it looks great.) Open Greater Frenzy Potion (Alchemy) and Enchant Bracer - Healing Power (Enchanting), and hover over the icon.
+      Expect: a gray gavel with a red slash, and "Cannot be sold on the auction house". The line "Binds when picked up" is gone.
+- [ ] **G13. The icons are right.** Compare some recipes with the item's own tooltip, for example in the auction house.
+      Expect: the gray gavel exactly where the tooltip says "Binds when picked up".
+- [x] **G14. Price on the second row.** (The user said on 2027-01-02 that it looks great.) Open Enchant Bracer - Greater Spellpower (Enchanting), and Iron Morningstar (Blacksmithing).
+      Expect: the icon of the price is about as high as the number before it, and does not touch the name above it. At Iron Morningstar, everything still fits in the window.
