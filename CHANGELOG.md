@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 (not released yet)
+
+### All professions
+
+- The plans, pattern, schematic or other item that teaches a recipe shows the game's own tooltip when you hover over its name. Shift-click it to link it in chat.
+- Prices in a currency or in items can be linked in the same way, and show the game's full tooltip instead of only the name.
+
 ## 1.5.0 (2027-01-02)
 
 ### All professions

@@ -1,7 +1,7 @@
 # Formularium 1.5.0: still to test in game
 
 This list holds the tests that concern the whole addon. Those of one profession are in its folder: see [the overview](professions/README.md).
-Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0 and H for 1.5.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
+Sections A to C are from 0.5.0, D from 0.6.0, E from 0.7.0 and F from 1.1.0, G is for 1.4.0, H for 1.5.0 and I for 1.6.0. The tests for 1.2.0 and 1.3.0 are in the folders of the professions. Gaps in the numbers are tests that moved to a profession, where the old number is given.
 
 Tick a box when it works. If something is wrong, write a line under it or take a screenshot.
 The zone of a named source is in the tooltip of its pin (since 1.4.0; without coordinates since 1.5.0), and a price that is the same at all vendors is next to the recipe item. Ticked tests still show the old text.
@@ -173,3 +173,16 @@ Memory and CPU, with the two lines from C:
       Expect: the first line of each is "Show on map" in gold, also for trainers and several vendors. No tooltip shows coordinates.
 - [x] **H9. Teachers of a specialization.** (Tested by the user on 2027-01-02.) Open The Big One (Engineering) and hover over the pin, then click it.
       Expect: one line, "Trainer". The tooltip names Nixx Sprocketspring, Tanaris and Vazario Linkgrease, The Barrens, nearest first, and the pin leads to the first.
+
+## I. Links to items and currencies (1.6.0)
+
+- [x] **I1. Tooltip of the recipe item.** (Tested by the user on 2027-01-02.) Hover over the name of a recipe item, such as the plans of a Blacksmithing recipe.
+      Expect: the game's own tooltip of that item. The gavel before it still has its own short text.
+- [x] **I2. Link it.** (Tested by the user on 2027-01-02.) Press Enter to open the chat, then Shift-click the name.
+      Expect: the link is in the message. Nothing is sent by itself.
+- [x] **I3. Link a currency.** (Tested by the user on 2027-01-02.) The same with a price in a currency, such as Merchant's Favor, and with one in items.
+      Expect: the full tooltip on hover, and the link of the currency or item in the message, without the amount.
+- [x] **I4. Without a chat.** (Tested by the user on 2027-01-02.) Click the name without Shift, then with Shift while no chat is open.
+      Expect: nothing happens, and no error. With the auction house open, its search is filled in instead.
+- [x] **I5. Long names.** (Tested by the user on 2027-01-02.) Look at a recipe whose item name takes two lines.
+      Expect: hovering and Shift-click work on both lines.

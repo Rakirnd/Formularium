@@ -51,11 +51,11 @@ When one item teaches the recipe and every vendor the player can use asks for th
 - **THEN** Gorhak shows 15 and Molkar 60, each with the icon of the Carved Centaur Totem, and nothing is added to the name of the recipe item
 
 ### Requirement: Price in another currency
-When a vendor wants a currency or items instead of money, the amount SHALL be shown with the icon of what is wanted, without its name. When the mouse is over the amount or the icon, a tooltip SHALL show the name in the color of its quality. The tooltip that lists all sources SHALL add the name. If the game does not know it, the price SHALL be left out.
+When a vendor wants a currency or items instead of money, the amount SHALL be shown with the icon of what is wanted, without its name. When the mouse is over the amount or the icon, the game's own tooltip of that currency or item SHALL be shown. The tooltip that lists all sources SHALL add the name. If the game does not know it, the price SHALL be left out.
 
 #### Scenario: Malleable Essence of Nature
 - **WHEN** Justice Leggings is shown, and the mouse is over its price
-- **THEN** the price is 8 with an icon next to the plans, and the tooltip shows "Malleable Essence of Nature" in the color of its quality
+- **THEN** the price is 8 with an icon next to the plans, and the tooltip is that of Malleable Essence of Nature
 
 #### Scenario: Merchant's Favor
 - **WHEN** Elixir of Lesser Spirit is shown to a Horde character
@@ -97,6 +97,17 @@ When an item teaches the recipe, the field SHALL name it in the player's languag
 #### Scenario: Recipe taught by a manual
 - **WHEN** Mageweave Bandage is shown
 - **THEN** the field shows "Manual: Mageweave Bandage (210)"
+
+### Requirement: Links to items and currencies
+When the mouse is over the name of a teaching item, the game's own tooltip of that item SHALL be shown. A Shift-click on a teaching item, or on a price in a currency or in items, SHALL put its link into the open chat, as everywhere in the game. Without an open chat, nothing SHALL be sent or opened.
+
+#### Scenario: Link a recipe item
+- **WHEN** the player types a message and Shift-clicks the plans in the source field
+- **THEN** the link of the plans is added to the message
+
+#### Scenario: Link a currency
+- **WHEN** the player types a message and Shift-clicks a price in Merchant's Favor
+- **THEN** the link of Merchant's Favor is added to the message, without the amount
 
 ### Requirement: Whether the recipe can be sold
 Before the name of each item that teaches the recipe, the field SHALL show a golden gavel if the item can be sold on the auction house, or a gray gavel with a red slash if it cannot, because it binds when picked up. The tooltip of the icon SHALL say so. The text "Binds when picked up" SHALL NOT be shown.

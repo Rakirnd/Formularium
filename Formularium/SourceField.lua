@@ -18,6 +18,8 @@ local BLOCK_GAP = 5 -- between the teaching item and each source
 -- FormattingUtil.GetCostString is higher, and touches the row above. Its border is cut off.
 local PRICE_LINK = "|H%s:%d|h%s |T%d:12:12:0:0:64:64:5:59:5:59|t|h"
 
+local ITEM_LINK = "|Hitem:%d|h%s|h" -- the teaching item: its ID and name
+
 -- Whether the teaching item can be sold on the auction house. The icons are our own, drawn by
 -- tools/draw-icons.py. The links have no ID, only a tooltip.
 local SELLABLE_ICON = "|Hsellable|h|TInterface\\AddOns\\Formularium\\Icons\\Sellable:16:16|t|h"
@@ -234,32 +236,35 @@ local function OnEnter(self)
     GameTooltip:Show()
 end
 
--- The tooltip of a link: the name of the item or currency of a price, in the color of its quality, or
--- whether the recipe can be sold. Placed as in Blizzard's own recipe window.
+-- The tooltip of a link: the game's own one for an item or currency, or whether the recipe can be sold.
+-- Placed as in Blizzard's own recipe window.
 local function OnLinkEnter(self, link, _, region, left, bottom, width)
     local kind, id = link:match("^(%a+):?(%d*)")
-    id = tonumber(id)
-    local name, quality
-    if kind == "sellable" then
-        name = L.SELLABLE
-    elseif kind == "notsellable" then
-        name = L.NOT_SELLABLE
-    elseif kind == "item" then
-        name, quality = C_Item.GetItemNameByID(id), C_Item.GetItemQualityByID(id)
-    elseif kind == "currency" then
-        local info = C_CurrencyInfo.GetCurrencyInfo(id)
-        if info then
-            name, quality = info.name, info.quality
-        end
-    end
-    if not name then
-        return
-    end
     GameTooltip:SetOwner(self, "ANCHOR_PRESERVE")
     GameTooltip:ClearAllPoints()
     GameTooltip:SetPoint("BOTTOMLEFT", region, "TOPLEFT", left + width, bottom)
-    GameTooltip:SetText(quality and ColorManager.GetFormattedStringForItemQuality(name, quality) or name)
+    if kind == "item" then
+        GameTooltip:SetItemByID(tonumber(id))
+    elseif kind == "currency" then
+        GameTooltip:SetCurrencyByID(tonumber(id))
+    else
+        GameTooltip:SetText(kind == "sellable" and L.SELLABLE or L.NOT_SELLABLE)
+    end
     GameTooltip:Show()
+end
+
+-- Shift-click puts an item or currency into the chat, and Ctrl-click opens the dressing room, as
+-- everywhere in the game
+local function OnLinkClick(_, link, _, button)
+    if button ~= "LeftButton" then
+        return
+    end
+    local kind, id = link:match("^(%a+):?(%d*)")
+    if kind == "item" then
+        HandleModifiedItemClick((select(2, C_Item.GetItemInfo(tonumber(id)))))
+    elseif kind == "currency" then
+        HandleModifiedItemClick(C_CurrencyInfo.GetCurrencyLink(tonumber(id)))
+    end
 end
 
 local function CreateField(form)
@@ -277,6 +282,7 @@ local function CreateField(form)
     frame:SetHyperlinksEnabled(true)
     frame:SetScript("OnHyperlinkEnter", OnLinkEnter)
     frame:SetScript("OnHyperlinkLeave", GameTooltip_Hide)
+    frame:SetScript("OnHyperlinkClick", OnLinkClick)
     return frame
 end
 
@@ -376,6 +382,7 @@ local function AddTeachingItems(lines, recipeID, recipe, data, price)
         local item = Item:CreateFromItemID(itemID)
         if item:IsItemDataCached() then
             local name = item:GetItemQualityColor().color:WrapTextInColorCode(item:GetItemName())
+            name = ITEM_LINK:format(itemID, name)
             local line = skill and L.TEACHING_ITEM:format(name, skill) or name
             line = price and line .. ", " .. price or line
             local bind = select(14, C_Item.GetItemInfo(itemID))
