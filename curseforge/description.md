@@ -5,6 +5,7 @@
 - **Unlearned recipes** at the bottom of the recipe list. Click one to see its materials and how many of them you have.
 - **Where to get each recipe:** trainer, vendor, quest or drop, with zone and price where they are known. Only sources that your faction can use are shown.
 - **Map pins:** click the pin next to a source to see it on the world map. For trainers and vendors, it leads to the nearest one. For dungeons, it leads to the entrance.
+- **Links:** hover over the plans, pattern or schematic that teaches a recipe, or over a price in a currency, to see its tooltip. Shift-click it to link it in chat.
 - **Missing skill ranks**, such as Expert and Artisan, and **profession specializations**, with what they need and where to learn them.
 - **Search:** the game's own search box also finds unlearned recipes, by name, material or item level (for example `52` or `30-40`).
 

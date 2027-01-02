@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.6.0 (not released yet)
+## 1.6.0 (2027-01-02)
 
 ### All professions
 
